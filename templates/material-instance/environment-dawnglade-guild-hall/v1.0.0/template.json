@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-dawnglade-guild-hall",
+  "slug": "environment-dawnglade-guild-hall",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:51e2ac0f34b8e9e1966527e59e6fe1926f0caa0cac1d1feea3824670743c7354",
+  "spec": {
+    "display_name": "Dawnglade_GuildHall",
+    "category_tag": "environment",
+    "subcategory_tag": "village-buildings",
+    "unreal_asset": "/Game/BrokenSky/Environment/Village/Buildings/MI_Dawnglade_GuildHall.MI_Dawnglade_GuildHall",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_BC.T_Dawnglade_GuildHall_BC",
+      "t_dawnglade_guild_hall_bc": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_BC.T_Dawnglade_GuildHall_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_N.T_Dawnglade_GuildHall_N",
+      "normal": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_N.T_Dawnglade_GuildHall_N",
+      "packed": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_ORM.T_Dawnglade_GuildHall_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_ORM.T_Dawnglade_GuildHall_ORM",
+      "t_dawnglade_guild_hall_orm": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_GuildHall_ORM.T_Dawnglade_GuildHall_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "override_usage_flags": 262144
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

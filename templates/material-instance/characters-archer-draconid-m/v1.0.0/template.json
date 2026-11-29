@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-archer-draconid-m",
+  "slug": "characters-archer-draconid-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:07b2404a2351d5db1abae4e7a9b39df8d37591ddabe9ed774bc56db0fa036892",
+  "spec": {
+    "display_name": "ArcherDraconidM",
+    "category_tag": "characters",
+    "subcategory_tag": "archer-draconid-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/ArcherDraconidM/MI_ArcherDraconidM.MI_ArcherDraconidM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_BC.T_ArcherDraconidM_BC",
+      "base_color": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_BC.T_ArcherDraconidM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_N.T_ArcherDraconidM_N",
+      "normal": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_N.T_ArcherDraconidM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_ORM.T_ArcherDraconidM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_ORM.T_ArcherDraconidM_ORM",
+      "t_archer_draconid_m_orm": "/Game/BrokenSky/Characters/ArcherDraconidM/Textures/T_ArcherDraconidM_ORM.T_ArcherDraconidM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

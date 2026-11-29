@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-robe-human-f",
+  "slug": "characters-town-robe-human-f",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:48c55f07bf4d4e4e9d8cc6c89d754200b4d5845e0f9ba06aa6840ce6e8e14227",
+  "spec": {
+    "display_name": "TownRobeHumanF",
+    "category_tag": "characters",
+    "subcategory_tag": "town-robe-human-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownRobeHumanF/MI_TownRobeHumanF.MI_TownRobeHumanF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_BC.T_TownRobeHumanF_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_BC.T_TownRobeHumanF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_N.T_TownRobeHumanF_N",
+      "normal": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_N.T_TownRobeHumanF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_ORM.T_TownRobeHumanF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_ORM.T_TownRobeHumanF_ORM",
+      "t_town_robe_human_f_orm": "/Game/BrokenSky/Characters/TownRobeHumanF/Textures/T_TownRobeHumanF_ORM.T_TownRobeHumanF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

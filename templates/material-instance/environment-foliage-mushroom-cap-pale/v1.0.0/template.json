@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-mushroom-cap-pale",
+  "slug": "environment-foliage-mushroom-cap-pale",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:c233a524805aa5757ffe2d97fef923006cb989ea3cc7b4251b262324e46f6624",
+  "spec": {
+    "display_name": "Foliage_MushroomCapPale",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_MushroomCapPale.MI_Foliage_MushroomCapPale",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.3049873,
+        "g": 0.18116425,
+        "b": 0.048171826,
+        "a": 1.0,
+        "hex": "96763E"
+      },
+      "lit_colour": {
+        "r": 0.73046076,
+        "g": 0.49102086,
+        "b": 0.15592647,
+        "a": 1.0,
+        "hex": "DEBA6E"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.0,
+      "clump_variation": 0.08,
+      "roughness": 0.6,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 0.0,
+      "flutter_cm": 0.6,
+      "flutter_speed": 1.5,
+      "wind_reach": 2500.0,
+      "normal_strength": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

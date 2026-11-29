@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-leaves-broadleaf",
+  "slug": "environment-foliage-leaves-broadleaf",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:c86fa50ba8dba814f4b82483870ed236bf232909d22f90681bd46a80314d98c8",
+  "spec": {
+    "display_name": "Foliage_LeavesBroadleaf",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_LeavesBroadleaf.MI_Foliage_LeavesBroadleaf",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "textures": {
+      "leaf_texture": "/Game/BrokenSky/Environment/Flora/Textures/T_Flora_Leaves_BC.T_Flora_Leaves_BC",
+      "t_flora_leaves_bc": "/Game/BrokenSky/Environment/Flora/Textures/T_Flora_Leaves_BC.T_Flora_Leaves_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Flora/Textures/T_Flora_Leaves_N.T_Flora_Leaves_N",
+      "leaf_normal": "/Game/BrokenSky/Environment/Flora/Textures/T_Flora_Leaves_N.T_Flora_Leaves_N"
+    },
+    "colors": {
+      "shadow_colour": {
+        "r": 0.0051815165,
+        "g": 0.0409152,
+        "b": 0.015208514,
+        "a": 1.0,
+        "hex": "103921"
+      },
+      "lit_colour": {
+        "r": 0.07421357,
+        "g": 0.23455058,
+        "b": 0.033104766,
+        "a": 1.0,
+        "hex": "4D8533"
+      },
+      "warm_shadow_colour": {
+        "r": 0.0129830325,
+        "g": 0.048171826,
+        "b": 0.014443844,
+        "a": 1.0,
+        "hex": "1E3E20"
+      },
+      "warm_lit_colour": {
+        "r": 0.13843161,
+        "g": 0.28744084,
+        "b": 0.034339808,
+        "a": 1.0,
+        "hex": "689234"
+      },
+      "cool_shadow_colour": {
+        "r": 0.00303527,
+        "g": 0.020288562,
+        "b": 0.011612245,
+        "a": 1.0,
+        "hex": "0A271C"
+      },
+      "cool_lit_colour": {
+        "r": 0.016807375,
+        "g": 0.12743768,
+        "b": 0.046665087,
+        "a": 1.0,
+        "hex": "23643D"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.25,
+      "clump_variation": 0.12,
+      "roughness": 0.78,
+      "texture_amount": 0.55,
+      "glow": 0.0,
+      "bend_cm": 22.0,
+      "flutter_cm": 5.0,
+      "flutter_speed": 1.6,
+      "wind_reach": 9000.0,
+      "normal_strength": 0.6,
+      "instance_hue": 0.7,
+      "patch_hue": 0.4,
+      "hue_spread": 0.8,
+      "hue_patch_size": 9000.0,
+      "sun_hue": 0.35
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

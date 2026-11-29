@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mage-human-m",
+  "slug": "characters-mage-human-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:95f542f1a8795b661634d8aeb8ac0251cfaf4a512002018331da6901999f617d",
+  "spec": {
+    "display_name": "MageHumanM",
+    "category_tag": "characters",
+    "subcategory_tag": "mage-human-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/MageHumanM/MI_MageHumanM.MI_MageHumanM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_BC.T_MageHumanM_BC",
+      "base_color": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_BC.T_MageHumanM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_N.T_MageHumanM_N",
+      "normal": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_N.T_MageHumanM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_ORM.T_MageHumanM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_ORM.T_MageHumanM_ORM",
+      "t_mage_human_m_orm": "/Game/BrokenSky/Characters/MageHumanM/Textures/T_MageHumanM_ORM.T_MageHumanM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

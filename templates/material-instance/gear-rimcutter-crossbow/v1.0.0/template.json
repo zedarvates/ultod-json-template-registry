@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-rimcutter-crossbow",
+  "slug": "gear-rimcutter-crossbow",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:a5c7655b22dfd32ad2a7f24d2a68e73142f7d37f692f07e40ffacb02fdd05416",
+  "spec": {
+    "display_name": "RimcutterCrossbow",
+    "category_tag": "gear",
+    "subcategory_tag": "rimcutters",
+    "unreal_asset": "/Game/BrokenSky/Gear/Rimcutters/MI_RimcutterCrossbow.MI_RimcutterCrossbow",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_BC.T_RimcutterCrossbow_BC",
+      "t_rimcutter_crossbow_bc": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_BC.T_RimcutterCrossbow_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_N.T_RimcutterCrossbow_N",
+      "normal": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_N.T_RimcutterCrossbow_N",
+      "packed": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_ORM.T_RimcutterCrossbow_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_ORM.T_RimcutterCrossbow_ORM",
+      "t_rimcutter_crossbow_orm": "/Game/BrokenSky/Gear/Rimcutters/T_RimcutterCrossbow_ORM.T_RimcutterCrossbow_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

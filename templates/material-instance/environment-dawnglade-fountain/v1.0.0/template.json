@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-dawnglade-fountain",
+  "slug": "environment-dawnglade-fountain",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:a29c7124e4754e0d341af30e2131cfb256f10e40335394c7ecd9eaed3d06e18b",
+  "spec": {
+    "display_name": "Dawnglade_Fountain",
+    "category_tag": "environment",
+    "subcategory_tag": "village-buildings",
+    "unreal_asset": "/Game/BrokenSky/Environment/Village/Buildings/MI_Dawnglade_Fountain.MI_Dawnglade_Fountain",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_BC.T_Dawnglade_Fountain_BC",
+      "t_dawnglade_fountain_bc": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_BC.T_Dawnglade_Fountain_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_N.T_Dawnglade_Fountain_N",
+      "normal": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_N.T_Dawnglade_Fountain_N",
+      "packed": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_ORM.T_Dawnglade_Fountain_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_ORM.T_Dawnglade_Fountain_ORM",
+      "t_dawnglade_fountain_orm": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Fountain_ORM.T_Dawnglade_Fountain_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "override_usage_flags": 262144
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

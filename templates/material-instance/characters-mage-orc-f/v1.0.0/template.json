@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mage-orc-f",
+  "slug": "characters-mage-orc-f",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:ccf8d8327c8aefd4759f9709255cfcf84057e028876b7d50819e8083569d8d38",
+  "spec": {
+    "display_name": "MageOrcF",
+    "category_tag": "characters",
+    "subcategory_tag": "mage-orc-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/MageOrcF/MI_MageOrcF.MI_MageOrcF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_BC.T_MageOrcF_BC",
+      "base_color": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_BC.T_MageOrcF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_N.T_MageOrcF_N",
+      "normal": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_N.T_MageOrcF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_ORM.T_MageOrcF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_ORM.T_MageOrcF_ORM",
+      "t_mage_orc_f_orm": "/Game/BrokenSky/Characters/MageOrcF/Textures/T_MageOrcF_ORM.T_MageOrcF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

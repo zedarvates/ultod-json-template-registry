@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-draconid-m",
+  "slug": "characters-draconid-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:955d1e86455bc8e1820605599d4e9a583d41b507ca13e22be9a4119acb7497e6",
+  "spec": {
+    "display_name": "DraconidM",
+    "category_tag": "characters",
+    "subcategory_tag": "draconid-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/DraconidM/MI_DraconidM.MI_DraconidM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_BC.T_DraconidM_BC",
+      "base_color": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_BC.T_DraconidM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_N.T_DraconidM_N",
+      "normal": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_N.T_DraconidM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_ORM.T_DraconidM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_ORM.T_DraconidM_ORM",
+      "t_draconid_m_orm": "/Game/BrokenSky/Characters/DraconidM/Textures/T_DraconidM_ORM.T_DraconidM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

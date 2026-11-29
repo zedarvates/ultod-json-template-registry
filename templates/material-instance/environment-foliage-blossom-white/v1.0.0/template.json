@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-blossom-white",
+  "slug": "environment-foliage-blossom-white",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:9d5592452371985ac2fb2790671a67d2032356255b19ed74f0e0db149eb4befd",
+  "spec": {
+    "display_name": "Foliage_BlossomWhite",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_BlossomWhite.MI_Foliage_BlossomWhite",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.38132602,
+        "g": 0.3515326,
+        "b": 0.3049873,
+        "a": 1.0,
+        "hex": "A6A096"
+      },
+      "lit_colour": {
+        "r": 0.92158186,
+        "g": 0.9046612,
+        "b": 0.8713671,
+        "a": 1.0,
+        "hex": "F6F4F0"
+      },
+      "warm_shadow_colour": {
+        "r": 0.3515326,
+        "g": 0.28744084,
+        "b": 0.19461784,
+        "a": 1.0,
+        "hex": "A0927A"
+      },
+      "warm_lit_colour": {
+        "r": 0.9559733,
+        "g": 0.9046612,
+        "b": 0.7156935,
+        "a": 1.0,
+        "hex": "FAF4DC"
+      },
+      "cool_shadow_colour": {
+        "r": 0.33245152,
+        "g": 0.33245152,
+        "b": 0.3712377,
+        "a": 1.0,
+        "hex": "9C9CA4"
+      },
+      "cool_lit_colour": {
+        "r": 0.8713671,
+        "g": 0.8549926,
+        "b": 0.8713671,
+        "a": 1.0,
+        "hex": "F0EEF0"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.25,
+      "clump_variation": 0.06,
+      "roughness": 0.7,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 22.0,
+      "flutter_cm": 5.0,
+      "flutter_speed": 1.6,
+      "wind_reach": 9000.0,
+      "normal_strength": 0.0,
+      "instance_hue": 0.35,
+      "patch_hue": 0.1,
+      "hue_spread": 0.8,
+      "hue_patch_size": 6000.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

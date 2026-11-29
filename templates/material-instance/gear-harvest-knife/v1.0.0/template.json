@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-harvest-knife",
+  "slug": "gear-harvest-knife",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:0d643052ed03f460ab83a8bbf48112e8aa3112fdac4eca26a81d1096af73a83b",
+  "spec": {
+    "display_name": "HarvestKnife",
+    "category_tag": "gear",
+    "subcategory_tag": "skirmisher",
+    "unreal_asset": "/Game/BrokenSky/Gear/Skirmisher/MI_HarvestKnife.MI_HarvestKnife",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_BC.T_HarvestKnife_BC",
+      "t_harvest_knife_bc": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_BC.T_HarvestKnife_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_N.T_HarvestKnife_N",
+      "normal": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_N.T_HarvestKnife_N",
+      "packed": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_ORM.T_HarvestKnife_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_ORM.T_HarvestKnife_ORM",
+      "t_harvest_knife_orm": "/Game/BrokenSky/Gear/Skirmisher/T_HarvestKnife_ORM.T_HarvestKnife_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

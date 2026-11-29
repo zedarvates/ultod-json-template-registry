@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-paving-worn",
+  "slug": "environment-highcrown-paving-worn",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:63b881b9bd9d535f0ca1cea2160f8f398524272c0eed06c0010f8f4ef68f667d",
+  "spec": {
+    "display_name": "Highcrown_PavingWorn",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_PavingWorn.MI_Highcrown_PavingWorn",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Paving_BC.T_Highcrown_Paving_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Paving_BC.T_Highcrown_Paving_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Paving_N.T_Highcrown_Paving_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Paving_N.T_Highcrown_Paving_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Paving_ORM.T_Highcrown_Paving_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Paving_ORM.T_Highcrown_Paving_ORM"
+    },
+    "colors": {
+      "tint": {
+        "r": 0.8,
+        "g": 0.75,
+        "b": 0.7,
+        "a": 1.0,
+        "hex": "E8E1DA"
+      }
+    },
+    "scalars": {
+      "roughness_scale": 0.85
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Stone'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Stone.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

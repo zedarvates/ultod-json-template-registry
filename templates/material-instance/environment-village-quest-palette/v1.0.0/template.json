@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-village-quest-palette",
+  "slug": "environment-village-quest-palette",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:89dca2f83137c1315cd0e544726abf5786e485574cb87fdf9d410fe10cdf53aa",
+  "spec": {
+    "display_name": "Village_QuestPalette",
+    "category_tag": "environment",
+    "subcategory_tag": "village-shared",
+    "unreal_asset": "/Game/BrokenSky/Environment/Village/Shared/MI_Village_QuestPalette.MI_Village_QuestPalette",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_BC.T_Village_QuestPalette_BC",
+      "t_village_quest_palette_bc": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_BC.T_Village_QuestPalette_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_N.T_Village_QuestPalette_N",
+      "normal": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_N.T_Village_QuestPalette_N",
+      "packed": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_ORM.T_Village_QuestPalette_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_ORM.T_Village_QuestPalette_ORM",
+      "t_village_quest_palette_orm": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_ORM.T_Village_QuestPalette_ORM",
+      "pm_emissive": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_E.T_Village_QuestPalette_E",
+      "emissive": "/Game/BrokenSky/Environment/Village/Shared/T_Village_QuestPalette_E.T_Village_QuestPalette_E"
+    },
+    "colors": {
+      "emissive_colour": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0,
+        "hex": "FFFFFF"
+      }
+    },
+    "scalars": {
+      "emissive_strength": 12.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": true,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

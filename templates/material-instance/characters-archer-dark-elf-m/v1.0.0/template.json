@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-archer-dark-elf-m",
+  "slug": "characters-archer-dark-elf-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:f418b2618972af5beefb1496bf8dff1b09d0679e71377a53c7a0137a75f9e721",
+  "spec": {
+    "display_name": "ArcherDarkElfM",
+    "category_tag": "characters",
+    "subcategory_tag": "archer-dark-elf-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/ArcherDarkElfM/MI_ArcherDarkElfM.MI_ArcherDarkElfM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_BC.T_ArcherDarkElfM_BC",
+      "base_color": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_BC.T_ArcherDarkElfM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_N.T_ArcherDarkElfM_N",
+      "normal": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_N.T_ArcherDarkElfM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_ORM.T_ArcherDarkElfM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_ORM.T_ArcherDarkElfM_ORM",
+      "t_archer_dark_elf_m_orm": "/Game/BrokenSky/Characters/ArcherDarkElfM/Textures/T_ArcherDarkElfM_ORM.T_ArcherDarkElfM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

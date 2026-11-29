@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-runestone",
+  "slug": "environment-runestone",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:316b4bd501fdd2dd889cfb68db09427cbe83383b0667f6be3c306f08d086c8f1",
+  "spec": {
+    "display_name": "Runestone",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Runestone.MI_Runestone",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "colors": {
+      "glow_colour": {
+        "r": 1.0,
+        "g": 0.40197778,
+        "b": 0.045186203,
+        "a": 1.0,
+        "hex": "FFAA3C"
+      }
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

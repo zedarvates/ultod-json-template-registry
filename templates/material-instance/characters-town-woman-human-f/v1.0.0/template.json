@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-woman-human-f",
+  "slug": "characters-town-woman-human-f",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:08cdef263a7c1ed6ba0d84d96e3a9d70858f9e135dcd9ef34100522d1ac982df",
+  "spec": {
+    "display_name": "TownWomanHumanF",
+    "category_tag": "characters",
+    "subcategory_tag": "town-woman-human-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownWomanHumanF/MI_TownWomanHumanF.MI_TownWomanHumanF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_BC.T_TownWomanHumanF_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_BC.T_TownWomanHumanF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_N.T_TownWomanHumanF_N",
+      "normal": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_N.T_TownWomanHumanF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_ORM.T_TownWomanHumanF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_ORM.T_TownWomanHumanF_ORM",
+      "t_town_woman_human_f_orm": "/Game/BrokenSky/Characters/TownWomanHumanF/Textures/T_TownWomanHumanF_ORM.T_TownWomanHumanF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-water-flow",
+  "slug": "environment-highcrown-water-flow",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:a6c180629c6ae008ef49bc71d16632f524059d969c19d66a0580854e91ed777e",
+  "spec": {
+    "display_name": "Highcrown_WaterFlow",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_WaterFlow.MI_Highcrown_WaterFlow",
+    "blend_mode": 1,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_WaterFlow_BC.T_Highcrown_WaterFlow_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_WaterFlow_BC.T_Highcrown_WaterFlow_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_WaterFlow_N.T_Highcrown_WaterFlow_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_WaterFlow_N.T_Highcrown_WaterFlow_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_WaterFlow_ORM.T_Highcrown_WaterFlow_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_WaterFlow_ORM.T_Highcrown_WaterFlow_ORM"
+    },
+    "colors": {
+      "glass_colour": {
+        "r": 0.36,
+        "g": 0.62,
+        "b": 0.68,
+        "a": 1.0,
+        "hex": "A2CFD7"
+      },
+      "foam_colour": {
+        "r": 0.93,
+        "g": 0.98,
+        "b": 1.0,
+        "a": 1.0,
+        "hex": "F7FDFF"
+      }
+    },
+    "scalars": {
+      "variation": 0.0,
+      "glow": 0.22,
+      "hold": 1.7,
+      "roughness_scale": 1.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.4,
+        "usage_flags": 4456576,
+        "two_sided": true,
+        "blend_mode": "EBlendMode::BLEND_Masked"
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Stone'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Stone.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}
