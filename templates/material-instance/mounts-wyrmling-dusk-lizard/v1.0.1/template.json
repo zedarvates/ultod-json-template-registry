@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:mounts-wyrmling-dusk-lizard",
+  "slug": "mounts-wyrmling-dusk-lizard",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:0712c21876a00563206af3338ef28f4ce0fb422d089ac23e4266003014877cf3",
+  "spec": {
+    "display_name": "Wyrmling_DuskLizard",
+    "category_tag": "mounts",
+    "subcategory_tag": "wyrmling",
+    "unreal_asset": "/Game/BrokenSky/Mounts/Wyrmling/MI_Wyrmling_DuskLizard.MI_Wyrmling_DuskLizard",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_BC.T_Wyrmling_DuskLizard_BC",
+      "base_color": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_BC.T_Wyrmling_DuskLizard_BC",
+      "pm_normals": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_N.T_Wyrmling_DuskLizard_N",
+      "normal": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_N.T_Wyrmling_DuskLizard_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_ORM.T_Wyrmling_DuskLizard_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_ORM.T_Wyrmling_DuskLizard_ORM",
+      "t_wyrmling_dusk_lizard_orm": "/Game/BrokenSky/Mounts/Wyrmling/Textures/T_Wyrmling_DuskLizard_ORM.T_Wyrmling_DuskLizard_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

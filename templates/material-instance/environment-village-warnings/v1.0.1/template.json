@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-village-warnings",
+  "slug": "environment-village-warnings",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:2bd7963479ea99a9f2dc82f4f8f725d7f449baa2517e3581d784cc6f3794b4c5",
+  "spec": {
+    "display_name": "Village_Warnings",
+    "category_tag": "environment",
+    "subcategory_tag": "village-shared",
+    "unreal_asset": "/Game/BrokenSky/Environment/Village/Shared/MI_Village_Warnings.MI_Village_Warnings",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_BC.T_Village_Warnings_BC",
+      "t_village_warnings_bc": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_BC.T_Village_Warnings_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_N.T_Village_Warnings_N",
+      "normal": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_N.T_Village_Warnings_N",
+      "packed": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_ORM.T_Village_Warnings_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_ORM.T_Village_Warnings_ORM",
+      "t_village_warnings_orm": "/Game/BrokenSky/Environment/Village/Shared/T_Village_Warnings_ORM.T_Village_Warnings_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

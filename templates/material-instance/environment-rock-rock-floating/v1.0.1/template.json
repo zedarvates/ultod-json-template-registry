@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-rock-rock-floating",
+  "slug": "environment-rock-rock-floating",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:18126b8904f53d7c3e49dc32ea85549b33b7949322c52ee62718188bde3eaa77",
+  "spec": {
+    "display_name": "Rock_RockFloating",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Rock_RockFloating.MI_Rock_RockFloating",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "colors": {
+      "rock_colour": {
+        "r": 0.19461784,
+        "g": 0.18116425,
+        "b": 0.15592647,
+        "a": 1.0,
+        "hex": "7A766E"
+      },
+      "moss_colour": {
+        "r": 0.06847817,
+        "g": 0.16202937,
+        "b": 0.02121901,
+        "a": 1.0,
+        "hex": "4A7028"
+      }
+    },
+    "scalars": {
+      "texture_size_cm": 700.0,
+      "moss_amount": 0.5
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

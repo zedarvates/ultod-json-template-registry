@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-kestrel-longbow",
+  "slug": "gear-kestrel-longbow",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:d9af99674b4599f3346e6c287d4d59bbe3c744af070905b7286d6adff4bc8e66",
+  "spec": {
+    "display_name": "KestrelLongbow",
+    "category_tag": "gear",
+    "subcategory_tag": "archer",
+    "unreal_asset": "/Game/BrokenSky/Gear/Archer/MI_KestrelLongbow.MI_KestrelLongbow",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_BC.T_KestrelLongbow_BC",
+      "t_kestrel_longbow_bc": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_BC.T_KestrelLongbow_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_N.T_KestrelLongbow_N",
+      "normal": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_N.T_KestrelLongbow_N",
+      "packed": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_ORM.T_KestrelLongbow_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_ORM.T_KestrelLongbow_ORM",
+      "t_kestrel_longbow_orm": "/Game/BrokenSky/Gear/Archer/T_KestrelLongbow_ORM.T_KestrelLongbow_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

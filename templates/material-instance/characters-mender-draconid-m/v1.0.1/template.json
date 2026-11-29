@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mender-draconid-m",
+  "slug": "characters-mender-draconid-m",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:c17ed771276e29bedf847b52dfb6b20ae7570dda8fcc43578ecdfcbb39f52f96",
+  "spec": {
+    "display_name": "MenderDraconidM",
+    "category_tag": "characters",
+    "subcategory_tag": "mender-draconid-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/MenderDraconidM/MI_MenderDraconidM.MI_MenderDraconidM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_BC.T_MenderDraconidM_BC",
+      "base_color": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_BC.T_MenderDraconidM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_N.T_MenderDraconidM_N",
+      "normal": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_N.T_MenderDraconidM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_ORM.T_MenderDraconidM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_ORM.T_MenderDraconidM_ORM",
+      "t_mender_draconid_m_orm": "/Game/BrokenSky/Characters/MenderDraconidM/Textures/T_MenderDraconidM_ORM.T_MenderDraconidM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

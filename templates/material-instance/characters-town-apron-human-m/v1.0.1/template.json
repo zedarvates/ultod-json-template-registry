@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-apron-human-m",
+  "slug": "characters-town-apron-human-m",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:b915c2957ad2331c9817b5eacf9076b8d9eb26ee430a879f025f8a5f1e1f54c6",
+  "spec": {
+    "display_name": "TownApronHumanM",
+    "category_tag": "characters",
+    "subcategory_tag": "town-apron-human-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownApronHumanM/MI_TownApronHumanM.MI_TownApronHumanM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_BC.T_TownApronHumanM_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_BC.T_TownApronHumanM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_N.T_TownApronHumanM_N",
+      "normal": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_N.T_TownApronHumanM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_ORM.T_TownApronHumanM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_ORM.T_TownApronHumanM_ORM",
+      "t_town_apron_human_m_orm": "/Game/BrokenSky/Characters/TownApronHumanM/Textures/T_TownApronHumanM_ORM.T_TownApronHumanM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

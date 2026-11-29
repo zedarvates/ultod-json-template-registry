@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-rock-stone10",
+  "slug": "environment-rock-stone10",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:535610da88c17f8b77a75cd9c3e556ca36af7b2fe06e70440a74c7dced0d35f1",
+  "spec": {
+    "display_name": "Rock_Stone10",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Rock_Stone10.MI_Rock_Stone10",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "colors": {
+      "rock_colour": {
+        "r": 0.16202937,
+        "g": 0.13843161,
+        "b": 0.14995979,
+        "a": 1.0,
+        "hex": "70686C"
+      },
+      "moss_colour": {
+        "r": 0.06847817,
+        "g": 0.116970666,
+        "b": 0.034339808,
+        "a": 1.0,
+        "hex": "4A6034"
+      },
+      "lichen_colour": {
+        "r": 0.16202937,
+        "g": 0.19461784,
+        "b": 0.093058966,
+        "a": 1.0,
+        "hex": "707A56"
+      },
+      "patch_warm": {
+        "r": 1.1,
+        "g": 1.0,
+        "b": 0.92,
+        "a": 1.0,
+        "hex": "FFFFF6"
+      },
+      "patch_cool": {
+        "r": 0.9,
+        "g": 0.93,
+        "b": 1.07,
+        "a": 1.0,
+        "hex": "F4F7FF"
+      }
+    },
+    "scalars": {
+      "texture_size_cm": 350.0,
+      "moss_amount": 0.18,
+      "cavity_darkness": 0.6,
+      "edge_light": 0.3,
+      "lichen_amount": 0.35,
+      "patch_strength": 1.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-hall",
+  "slug": "environment-highcrown-hall",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:e84fcb755072e9123f0873b72f115d2b5e1a43f1f1b69e030e8aea905cb779f9",
+  "spec": {
+    "display_name": "Highcrown_Hall",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_Hall.MI_Highcrown_Hall",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Hall_BC.T_Highcrown_Hall_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Hall_BC.T_Highcrown_Hall_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Hall_N.T_Highcrown_Hall_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Hall_N.T_Highcrown_Hall_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Hall_ORM.T_Highcrown_Hall_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Hall_ORM.T_Highcrown_Hall_ORM"
+    },
+    "scalars": {
+      "variation": 0.06
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Stone'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Stone.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

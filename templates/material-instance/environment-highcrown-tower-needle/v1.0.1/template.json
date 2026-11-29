@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-tower-needle",
+  "slug": "environment-highcrown-tower-needle",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:6047213916c337ba49e6b10640c58dda357365037c86eaff176603bea6470d28",
+  "spec": {
+    "display_name": "Highcrown_TowerNeedle",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_TowerNeedle.MI_Highcrown_TowerNeedle",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_TowerNeedle_BC.T_Highcrown_TowerNeedle_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_TowerNeedle_BC.T_Highcrown_TowerNeedle_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_TowerNeedle_N.T_Highcrown_TowerNeedle_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_TowerNeedle_N.T_Highcrown_TowerNeedle_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_TowerNeedle_ORM.T_Highcrown_TowerNeedle_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_TowerNeedle_ORM.T_Highcrown_TowerNeedle_ORM"
+    },
+    "scalars": {
+      "variation": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Stone'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Stone.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

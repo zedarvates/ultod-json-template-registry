@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-archer-quiver",
+  "slug": "gear-archer-quiver",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:0aaefe0268976e9b89360c67f1be378a0863e4aec935109b725685b3fb0279e0",
+  "spec": {
+    "display_name": "ArcherQuiver",
+    "category_tag": "gear",
+    "subcategory_tag": "archer",
+    "unreal_asset": "/Game/BrokenSky/Gear/Archer/MI_ArcherQuiver.MI_ArcherQuiver",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_BC.T_ArcherQuiver_BC",
+      "t_archer_quiver_bc": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_BC.T_ArcherQuiver_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_N.T_ArcherQuiver_N",
+      "normal": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_N.T_ArcherQuiver_N",
+      "packed": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_ORM.T_ArcherQuiver_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_ORM.T_ArcherQuiver_ORM",
+      "t_archer_quiver_orm": "/Game/BrokenSky/Gear/Archer/T_ArcherQuiver_ORM.T_ArcherQuiver_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

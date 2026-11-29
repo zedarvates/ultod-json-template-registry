@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-cloth",
+  "slug": "environment-highcrown-cloth",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:a244b50e9ee3151af216f0eee90a2791190a1a18e565a2554fad938fa43b3575",
+  "spec": {
+    "display_name": "Highcrown_Cloth",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_Cloth.MI_Highcrown_Cloth",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Cloth_BC.T_Highcrown_Cloth_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Cloth_BC.T_Highcrown_Cloth_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Cloth_N.T_Highcrown_Cloth_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Cloth_N.T_Highcrown_Cloth_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Cloth_ORM.T_Highcrown_Cloth_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Cloth_ORM.T_Highcrown_Cloth_ORM"
+    },
+    "scalars": {
+      "variation": 0.0,
+      "cloth_wave_length": 340.0,
+      "cloth_normal": 2.0,
+      "cloth_flutter": 1.35,
+      "cloth_speed": 0.4
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194432,
+        "max_world_position_offset_displacement": 100.0,
+        "two_sided": true
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Stone'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Stone.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

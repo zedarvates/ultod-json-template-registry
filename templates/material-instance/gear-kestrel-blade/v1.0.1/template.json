@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-kestrel-blade",
+  "slug": "gear-kestrel-blade",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:116f27f4942b927d9cb6cd25d7f688f07a93cbb8fa15adff8e670e34b0959460",
+  "spec": {
+    "display_name": "KestrelBlade",
+    "category_tag": "gear",
+    "subcategory_tag": "knight",
+    "unreal_asset": "/Game/BrokenSky/Gear/Knight/MI_KestrelBlade.MI_KestrelBlade",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_BC.T_KestrelBlade_BC",
+      "t_kestrel_blade_bc": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_BC.T_KestrelBlade_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_N.T_KestrelBlade_N",
+      "normal": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_N.T_KestrelBlade_N",
+      "packed": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_ORM.T_KestrelBlade_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_ORM.T_KestrelBlade_ORM",
+      "t_kestrel_blade_orm": "/Game/BrokenSky/Gear/Knight/T_KestrelBlade_ORM.T_KestrelBlade_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

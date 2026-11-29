@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:mounts-white-stag-wild",
+  "slug": "mounts-white-stag-wild",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:a05517a8a50a60f3e6632304da67a41ea917b2748337fcd5bd3fe554d6ee853c",
+  "spec": {
+    "display_name": "WhiteStag_Wild",
+    "category_tag": "mounts",
+    "subcategory_tag": "white-stag",
+    "unreal_asset": "/Game/BrokenSky/Mounts/WhiteStag/MI_WhiteStag_Wild.MI_WhiteStag_Wild",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_BC.T_WhiteStag_Wild_BC",
+      "base_color": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_BC.T_WhiteStag_Wild_BC",
+      "pm_normals": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_N.T_WhiteStag_Wild_N",
+      "normal": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_N.T_WhiteStag_Wild_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_ORM.T_WhiteStag_Wild_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_ORM.T_WhiteStag_Wild_ORM",
+      "t_white_stag_wild_orm": "/Game/BrokenSky/Mounts/WhiteStag/Textures/T_WhiteStag_Wild_ORM.T_WhiteStag_Wild_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

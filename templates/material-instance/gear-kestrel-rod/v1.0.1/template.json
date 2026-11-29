@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-kestrel-rod",
+  "slug": "gear-kestrel-rod",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:c63916a11cd5cdd42f461a32831922743c6f5e2a59ce2044dd531eae65a622c5",
+  "spec": {
+    "display_name": "KestrelRod",
+    "category_tag": "gear",
+    "subcategory_tag": "mender",
+    "unreal_asset": "/Game/BrokenSky/Gear/Mender/MI_KestrelRod.MI_KestrelRod",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_BC.T_KestrelRod_BC",
+      "t_kestrel_rod_bc": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_BC.T_KestrelRod_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_N.T_KestrelRod_N",
+      "normal": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_N.T_KestrelRod_N",
+      "packed": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_ORM.T_KestrelRod_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_ORM.T_KestrelRod_ORM",
+      "t_kestrel_rod_orm": "/Game/BrokenSky/Gear/Mender/T_KestrelRod_ORM.T_KestrelRod_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mage-human-f",
+  "slug": "characters-mage-human-f",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:dafed18fc4e3691c83082f0d590ebb865d94251cb67aa7f7084b55d758c543d3",
+  "spec": {
+    "display_name": "MageHumanF",
+    "category_tag": "characters",
+    "subcategory_tag": "mage-human-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/MageHumanF/MI_MageHumanF.MI_MageHumanF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_BC.T_MageHumanF_BC",
+      "base_color": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_BC.T_MageHumanF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_N.T_MageHumanF_N",
+      "normal": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_N.T_MageHumanF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_ORM.T_MageHumanF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_ORM.T_MageHumanF_ORM",
+      "t_mage_human_f_orm": "/Game/BrokenSky/Characters/MageHumanF/Textures/T_MageHumanF_ORM.T_MageHumanF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

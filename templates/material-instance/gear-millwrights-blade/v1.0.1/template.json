@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-millwrights-blade",
+  "slug": "gear-millwrights-blade",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:10336e066a9b886df0a5a76d8385c6f6d3cdc684348bfa5cc0308ee952d9dd0a",
+  "spec": {
+    "display_name": "MillwrightsBlade",
+    "category_tag": "gear",
+    "subcategory_tag": "knight",
+    "unreal_asset": "/Game/BrokenSky/Gear/Knight/MI_MillwrightsBlade.MI_MillwrightsBlade",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_BC.T_MillwrightsBlade_BC",
+      "t_millwrights_blade_bc": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_BC.T_MillwrightsBlade_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_N.T_MillwrightsBlade_N",
+      "normal": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_N.T_MillwrightsBlade_N",
+      "packed": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_ORM.T_MillwrightsBlade_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_ORM.T_MillwrightsBlade_ORM",
+      "t_millwrights_blade_orm": "/Game/BrokenSky/Gear/Knight/T_MillwrightsBlade_ORM.T_MillwrightsBlade_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

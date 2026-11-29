@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-grass-dry",
+  "slug": "environment-foliage-grass-dry",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:165ca0c07d0a890d9df7145a94819a451604f5401f33d32207b30b336b5eff34",
+  "spec": {
+    "display_name": "Foliage_GrassDry",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_GrassDry.MI_Foliage_GrassDry",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.116970666,
+        "g": 0.107023105,
+        "b": 0.02121901,
+        "a": 1.0,
+        "hex": "605C28"
+      },
+      "lit_colour": {
+        "r": 0.47932017,
+        "g": 0.4125426,
+        "b": 0.08865558,
+        "a": 1.0,
+        "hex": "B8AC54"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.0,
+      "clump_variation": 0.12,
+      "roughness": 0.85,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 9.0,
+      "flutter_cm": 3.0,
+      "flutter_speed": 3.0,
+      "wind_reach": 4000.0,
+      "normal_strength": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

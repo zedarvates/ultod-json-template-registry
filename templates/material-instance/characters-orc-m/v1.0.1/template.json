@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-orc-m",
+  "slug": "characters-orc-m",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:1b5e6958244cad2b2d59aa27e0c988239a6bb49c82a681088d9169debd59917b",
+  "spec": {
+    "display_name": "OrcM",
+    "category_tag": "characters",
+    "subcategory_tag": "orc-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/OrcM/MI_OrcM.MI_OrcM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_BC.T_OrcM_BC",
+      "base_color": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_BC.T_OrcM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_N.T_OrcM_N",
+      "normal": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_N.T_OrcM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_ORM.T_OrcM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_ORM.T_OrcM_ORM",
+      "t_orc_m_orm": "/Game/BrokenSky/Characters/OrcM/Textures/T_OrcM_ORM.T_OrcM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

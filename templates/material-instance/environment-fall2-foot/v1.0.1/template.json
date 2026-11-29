@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-fall2-foot",
+  "slug": "environment-fall2-foot",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:b7be05d41eee1ebfbddcd0a38041cf19b5fc54a857815d1495315616380e69f1",
+  "spec": {
+    "display_name": "Fall2Foot",
+    "category_tag": "environment",
+    "subcategory_tag": "water",
+    "unreal_asset": "/Game/BrokenSky/Environment/Water/MI_Fall2Foot.MI_Fall2Foot",
+    "blend_mode": 1,
+    "shading_model": 0,
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.5,
+        "usage_flags": 4194304,
+        "two_sided": true,
+        "blend_mode": "EBlendMode::BLEND_Masked"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

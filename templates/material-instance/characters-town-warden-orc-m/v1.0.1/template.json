@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-warden-orc-m",
+  "slug": "characters-town-warden-orc-m",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:76faaf19b66aa615c0b8ff5ae42deee2f9c457b2f2662e05072fb3d0fdcaf3a8",
+  "spec": {
+    "display_name": "TownWardenOrcM",
+    "category_tag": "characters",
+    "subcategory_tag": "town-warden-orc-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownWardenOrcM/MI_TownWardenOrcM.MI_TownWardenOrcM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_BC.T_TownWardenOrcM_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_BC.T_TownWardenOrcM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_N.T_TownWardenOrcM_N",
+      "normal": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_N.T_TownWardenOrcM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_ORM.T_TownWardenOrcM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_ORM.T_TownWardenOrcM_ORM",
+      "t_town_warden_orc_m_orm": "/Game/BrokenSky/Characters/TownWardenOrcM/Textures/T_TownWardenOrcM_ORM.T_TownWardenOrcM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

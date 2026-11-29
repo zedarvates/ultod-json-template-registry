@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-dark-elf-m",
+  "slug": "characters-dark-elf-m",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:cace5c9a5745b64ecb28efddf2195e37fb016acfe11231d9a1c12b811065b904",
+  "spec": {
+    "display_name": "DarkElfM",
+    "category_tag": "characters",
+    "subcategory_tag": "dark-elf-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/DarkElfM/MI_DarkElfM.MI_DarkElfM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_BC.T_DarkElfM_BC",
+      "base_color": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_BC.T_DarkElfM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_N.T_DarkElfM_N",
+      "normal": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_N.T_DarkElfM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_ORM.T_DarkElfM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_ORM.T_DarkElfM_ORM",
+      "t_dark_elf_m_orm": "/Game/BrokenSky/Characters/DarkElfM/Textures/T_DarkElfM_ORM.T_DarkElfM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}
