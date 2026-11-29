@@ -12,7 +12,7 @@ Templates strict-v1 décrivant des **instances de matériaux Unreal Engine** exp
 | `environment` | 134 | Environnement (Flora, Highcrown, Village, Water, Stage) |
 
 Chaque template est publié en `v1.0.0`, profil `strict-v1`, et référence le schéma
-[`templates/schemas/material-instance/v1.0.0/schema.json`](../../schemas/material-instance/v1.0.0/schema.json).
+[`templates/schemas/material-instance/v1.0.0/schema.json`](../schemas/material-instance/v1.0.0/schema.json).
 
 ## Champs de `spec`
 
