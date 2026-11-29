@@ -40,13 +40,15 @@ def generate():
         blocks.extend([
             f"## {row['name']}",
             f"![{row['name']} — {row['preview_kind']}]({base}/preview.png)",
-            f"[Fiche {row['version'][1:]}]({base}/README.md) · [Recette JSON]({base}/recipe.json)",
+            f"[Fiche {row['version'][1:]}]({base}/README.md) · [Recette JSON]({base}/recipe.json)"
+            + (" · " + row["revalidation_link"] if row.get("revalidation_link") else ""),
             row['summary'], row['scope'],
         ])
     blocks.append('La version statique du [scorpion 0.1.0](scorpion-original/v0.1.0/README.md) '
                   'et le [génome d’araignée déjà catalogué](../../templates/xeno-editor/giant-spider-eight-legs/v0.2.0/README.md) '
                   'restent conservés. L’inventaire et la recréation des autres familles se poursuivent.')
-    return '\n\n'.join(blocks) + '\n'
+    supplement = (DOC / 'revues-complementaires.md').read_text(encoding='utf8').rstrip()
+    return '\n\n'.join(blocks) + '\n\n' + supplement + '\n'
 
 
 if __name__ == '__main__':
