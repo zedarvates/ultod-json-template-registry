@@ -2,15 +2,15 @@ import bpy, math, json, hashlib, random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SRC = ROOT.parent / 'reference-pieces-20261107'
+SRC = ROOT.parent / 'exercices-references-20261107'
 CASES = {
- 'bull': ('bull/bull_rigged_walk.glb',(0.27,0.105,0.048),'hair'),
+ 'bull': ('bull-welded/bull_rigged_walk.glb',(0.27,0.105,0.048),'hair'),
  'horse': ('cheval/cheval_rigged_walk.glb',(0.36,0.16,0.075),'hair'),
  'sheep': ('sheep/sheep_rigged_walk.glb',(0.72,0.66,0.53),'wool'),
  'llama': ('llama/llama_rigged_walk.glb',(0.56,0.35,0.20),'wool'),
  'rat': ('rat/rat_rigged_walk.glb',(0.27,0.22,0.17),'hair'),
  'crab': ('crab/crab_rigged_walk.glb',(0.57,0.19,0.08),'shell'),
- 'snake': ('snake/serpent_rigged_walk.glb',(0.13,0.25,0.20),'scales'),
+ 'snake': ('snake-welded/serpent_rigged_walk.glb',(0.13,0.25,0.20),'scales'),
  'slime': ('gelee/slime_rigged_walk.glb',(0.08,0.43,0.62),'gel'),
 }
 SIZE=256
