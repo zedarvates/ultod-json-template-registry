@@ -1,0 +1,194 @@
+{
+  "species_id": "uo_review_original_giant_raven",
+  "species_name": "Corbeau géant",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.4
+  },
+  "spine": [],
+  "procedural_locomotion": {
+    "appendices": {
+      "appendix_type": "leg2",
+      "body": {
+        "balance_mode": "dynamic",
+        "balance_threshold": 0.18,
+        "body_clearance": 0.82,
+        "hip_offset": 0.5,
+        "pelvis_stabilizer": 0.75,
+        "shoulder_offset": 0.5,
+        "slope_compensation": 0.9,
+        "torque_compensation": 0.65
+      },
+      "count": 2,
+      "ik_profile": "bipod",
+      "step": {
+        "step_duration": 0.35,
+        "step_height": 0.045,
+        "step_length": 0.09,
+        "step_threshold": 0.04
+      },
+      "visual": {
+        "material_template": "feather_black",
+        "mesh_template": "raven_body_02",
+        "scale": 1
+      }
+    },
+    "gait": {
+      "frequency": 0.8333333333333334,
+      "pattern": "bipod",
+      "phase_offset": 0.5,
+      "stability_mode": "stable"
+    },
+    "schema_version": 1,
+    "variants": {}
+  },
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "server:giant_raven",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "dd4b127c465d1bd51766bb2b736252f680c9e7c689aa48dc3d9f864c87508d82",
+    "server_sources": [],
+    "scope": "Static editor example, inspected in the viewport; no rig or animation claim"
+  },
+  "parts": [
+    {
+      "part_id": "raven_body_02",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        -0.1502278164722356,
+        0.05427170815416449
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raven_head_02",
+      "attach_point": "Head",
+      "position": [
+        0.0,
+        -0.13722781647223603,
+        -0.6909999952316285
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raven_wing_r_02",
+      "attach_point": "Chest",
+      "position": [
+        0.20468268445864146,
+        -0.3376789888990066,
+        0.4088782765733375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raven_wing_l_02",
+      "attach_point": "Chest",
+      "position": [
+        -0.20468268445864146,
+        -0.3376789888990066,
+        0.4088782765733375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raven_tail_02",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        -0.6372278164722357,
+        0.9200000047683716
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raven_leg_r_01",
+      "attach_point": "Hips",
+      "position": [
+        0.11799999885261059,
+        -0.4311139184981585,
+        0.17022000160068274
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raven_leg_l_01",
+      "attach_point": "Hips",
+      "position": [
+        -0.11799999885261059,
+        -0.4311139184981585,
+        0.17022000160068274
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

@@ -8,11 +8,11 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ## Corbeau géant
 
-![Corbeau géant — capture de l’éditeur](../../assets/xeno-editor/giant-raven-original/v0.1.1/preview.png)
+![Corbeau géant — capture de l’éditeur](../../assets/xeno-editor/giant-raven-original/v0.1.2/preview.png)
 
-[Fiche 0.1.1](../../templates/xeno-editor/giant-raven-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/giant-raven-original/v0.1.1/source-recipe.json)
+[Fiche 0.1.2](../../templates/xeno-editor/giant-raven-original/v0.1.2/README.md) · [Recette JSON](../../assets/xeno-editor/giant-raven-original/v0.1.2/source-recipe.json)
 
-Le plumage du tronc retrouve ses nuances noires. Les deux ailes repliées et les deux pattes sont montées autour du corps.
+Le bec noir présente un dessus bombé, une mandibule inférieure distincte et une pointe recourbée. Les plumes de gorge et les couvertures bleu ardoise se superposent aux rémiges sombres.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
@@ -38,11 +38,11 @@ Pose statique chargée dans l’éditeur de créatures. Animation et intégratio
 
 ## Oni cornu
 
-![Oni cornu — capture de l’éditeur](../../assets/xeno-editor/horned-oni-original/v0.1.1/preview.png)
+![Oni cornu — capture de l’éditeur](../../assets/xeno-editor/horned-oni-original/v0.1.2/preview.png)
 
-[Fiche 0.1.1](../../templates/xeno-editor/horned-oni-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/horned-oni-original/v0.1.1/source-recipe.json)
+[Fiche 0.1.2](../../templates/xeno-editor/horned-oni-original/v0.1.2/README.md) · [Recette JSON](../../assets/xeno-editor/horned-oni-original/v0.1.2/source-recipe.json)
 
-Le torse rouge présente une surface fermée orientée vers l’extérieur. La fourrure suit le haut du dos.
+Les épaules larges, la poitrine profonde et les avant-bras épais donnent à l’oni sa carrure ramassée. Ses deux cornes s’écartent du front puis remontent vers l’intérieur, du brun strié à l’ivoire.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 

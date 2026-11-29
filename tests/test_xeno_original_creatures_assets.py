@@ -19,8 +19,8 @@ class OriginalCreaturesAssetsTest(unittest.TestCase):
             with self.subTest(version=version):
                 self.check_version(version)
 
-    def test_revised_wings_and_forelegs(self):
-        self.check_version("0.1.2", ("griffon-original", "giant-mantis-original"))
+    def test_revised_concept_models(self):
+        self.check_version("0.1.2")
 
     def check_version(self, version, slugs=SLUGS):
         catalog = json.loads((ROOT / 'templates/catalog.json').read_text(encoding='utf8'))
