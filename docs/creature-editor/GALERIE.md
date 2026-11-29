@@ -18,21 +18,21 @@ Pose statique chargée dans l’éditeur de créatures. Animation et intégratio
 
 ## Griffon
 
-![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.1/preview.png)
+![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.2/preview.png)
 
-[Fiche 0.1.1](../../templates/xeno-editor/griffon-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.1/source-recipe.json)
+[Fiche 0.1.2](../../templates/xeno-editor/griffon-original/v0.1.2/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.2/source-recipe.json)
 
-Les ailes sont à demi déployées au-dessus du torse fauve. Les oreilles sont intégrées à la tête et la touffe à la queue, chacune en un seul exemplaire par emplacement.
+Les ailes relevées ont un profil bombé et douze grandes plumes brunes par côté. Les plumes se chevauchent et leurs pointes arrondies dessinent le bord de fuite.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
 ## Mante religieuse géante
 
-![Mante religieuse géante — capture de l’éditeur](../../assets/xeno-editor/giant-mantis-original/v0.1.1/preview.png)
+![Mante religieuse géante — capture de l’éditeur](../../assets/xeno-editor/giant-mantis-original/v0.1.2/preview.png)
 
-[Fiche 0.1.1](../../templates/xeno-editor/giant-mantis-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/giant-mantis-original/v0.1.1/source-recipe.json)
+[Fiche 0.1.2](../../templates/xeno-editor/giant-mantis-original/v0.1.2/README.md) · [Recette JSON](../../assets/xeno-editor/giant-mantis-original/v0.1.2/source-recipe.json)
 
-Les quatre pattes de marche disposent chacune de leur pièce et de leur point de montage. Les deux pattes ravisseuses restent distinctes.
+Les deux pattes ravisseuses avancent sous la tête. Chaque fémur épaissi porte sept épines et rejoint un tibia ocre recourbé.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
