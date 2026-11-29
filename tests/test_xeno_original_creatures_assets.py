@@ -19,9 +19,12 @@ class OriginalCreaturesAssetsTest(unittest.TestCase):
             with self.subTest(version=version):
                 self.check_version(version)
 
-    def check_version(self, version):
+    def test_revised_wings_and_forelegs(self):
+        self.check_version("0.1.2", ("griffon-original", "giant-mantis-original"))
+
+    def check_version(self, version, slugs=SLUGS):
         catalog = json.loads((ROOT / 'templates/catalog.json').read_text(encoding='utf8'))
-        for slug in SLUGS:
+        for slug in slugs:
             with self.subTest(slug=slug):
                 entries = [x for x in catalog['entries'] if x.get('id') == f'xeno-editor:{slug}' and x.get('version') == version]
                 self.assertEqual(len(entries), 1)
