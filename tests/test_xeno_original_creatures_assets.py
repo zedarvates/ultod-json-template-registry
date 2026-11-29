@@ -25,6 +25,9 @@ class OriginalCreaturesAssetsTest(unittest.TestCase):
     def test_oni_face(self):
         self.check_version("0.1.3", ("horned-oni-original",))
 
+    def test_griffon_head(self):
+        self.check_version("0.1.3", ("griffon-original",))
+
     def check_version(self, version, slugs=SLUGS):
         catalog = json.loads((ROOT / 'templates/catalog.json').read_text(encoding='utf8'))
         for slug in slugs:
