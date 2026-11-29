@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-oats",
+  "slug": "environment-foliage-oats",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:083c1336651e74dc49b2f66d812a7ab5325acf607b0438505fc85a3adaf75a5b",
+  "spec": {
+    "display_name": "Foliage_Oats",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_Oats.MI_Foliage_Oats",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.06847817,
+        "g": 0.116970666,
+        "b": 0.02121901,
+        "a": 1.0,
+        "hex": "4A6028"
+      },
+      "lit_colour": {
+        "r": 0.4125426,
+        "g": 0.47932017,
+        "b": 0.107023105,
+        "a": 1.0,
+        "hex": "ACB85C"
+      },
+      "dry_shadow_colour": {
+        "r": 0.26225066,
+        "g": 0.20863687,
+        "b": 0.08021982,
+        "a": 1.0,
+        "hex": "8C7E50"
+      },
+      "dry_lit_colour": {
+        "r": 0.7758222,
+        "g": 0.6866853,
+        "b": 0.3515326,
+        "a": 1.0,
+        "hex": "E4D8A0"
+      },
+      "warm_shadow_colour": {
+        "r": 0.14995979,
+        "g": 0.12743768,
+        "b": 0.02121901,
+        "a": 1.0,
+        "hex": "6C6428"
+      },
+      "warm_lit_colour": {
+        "r": 0.5647115,
+        "g": 0.5149177,
+        "b": 0.12743768,
+        "a": 1.0,
+        "hex": "C6BE64"
+      },
+      "cool_shadow_colour": {
+        "r": 0.029556835,
+        "g": 0.10224173,
+        "b": 0.031896032,
+        "a": 1.0,
+        "hex": "305A32"
+      },
+      "cool_lit_colour": {
+        "r": 0.24620132,
+        "g": 0.40197778,
+        "b": 0.107023105,
+        "a": 1.0,
+        "hex": "88AA5C"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.0,
+      "clump_variation": 0.04,
+      "roughness": 0.85,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 9.0,
+      "flutter_cm": 3.0,
+      "flutter_speed": 3.0,
+      "wind_reach": 4000.0,
+      "normal_strength": 0.0,
+      "instance_variation": 0.0,
+      "instance_warmth": 0.0,
+      "patch_variation": 0.14,
+      "patch_warmth": 0.05,
+      "instance_hue": 0.0,
+      "patch_hue": 0.7,
+      "hue_spread": 1.0,
+      "hue_patch_size": 2600.0,
+      "sun_hue": 0.0,
+      "patch_spread": 0.6
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:mounts-driftstone-rune",
+  "slug": "mounts-driftstone-rune",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:44c8522a1361c578b0baa594c9d8b991b64a0f3af9fcfd832ad2aec455b4a085",
+  "spec": {
+    "display_name": "Driftstone_Rune",
+    "category_tag": "mounts",
+    "subcategory_tag": "driftstone",
+    "unreal_asset": "/Game/BrokenSky/Mounts/Driftstone/MI_Driftstone_Rune.MI_Driftstone_Rune",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "colors": {
+      "glow_colour": {
+        "r": 0.006048833,
+        "g": 0.55201143,
+        "b": 0.47932017,
+        "a": 1.0,
+        "hex": "12C4B8"
+      }
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305,
+        "two_sided": true
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

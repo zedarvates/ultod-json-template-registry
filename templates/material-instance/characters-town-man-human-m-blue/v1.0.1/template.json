@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-man-human-m-blue",
+  "slug": "characters-town-man-human-m-blue",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:dd78d9ec1765305827f7743ce5ce1f2c0b6949caac0ede51caaeecf6e6b5bd1e",
+  "spec": {
+    "display_name": "TownManHumanMBlue",
+    "category_tag": "characters",
+    "subcategory_tag": "town-man-human-m-blue",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownManHumanMBlue/MI_TownManHumanMBlue.MI_TownManHumanMBlue",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_BC.T_TownManHumanMBlue_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_BC.T_TownManHumanMBlue_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_N.T_TownManHumanMBlue_N",
+      "normal": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_N.T_TownManHumanMBlue_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_ORM.T_TownManHumanMBlue_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_ORM.T_TownManHumanMBlue_ORM",
+      "t_town_man_human_m_blue_orm": "/Game/BrokenSky/Characters/TownManHumanMBlue/Textures/T_TownManHumanMBlue_ORM.T_TownManHumanMBlue_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

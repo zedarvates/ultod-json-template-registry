@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-bark-wood-cut",
+  "slug": "environment-bark-wood-cut",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:b4239e7218a115468375b1785ecc6ee1d8fcbcfccc129305c45d88ca771516c4",
+  "spec": {
+    "display_name": "Bark_WoodCut",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Bark_WoodCut.MI_Bark_WoodCut",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "colors": {
+      "bark_colour": {
+        "r": 0.43415365,
+        "g": 0.3049873,
+        "b": 0.14995979,
+        "a": 1.0,
+        "hex": "B0966C"
+      }
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

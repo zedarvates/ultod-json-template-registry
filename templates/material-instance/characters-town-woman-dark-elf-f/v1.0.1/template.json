@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-woman-dark-elf-f",
+  "slug": "characters-town-woman-dark-elf-f",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:90b08509c34eb1209bfdb2dc1ad53cbd565293e47a7ed4bb8dcf2b3c2a526ea9",
+  "spec": {
+    "display_name": "TownWomanDarkElfF",
+    "category_tag": "characters",
+    "subcategory_tag": "town-woman-dark-elf-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownWomanDarkElfF/MI_TownWomanDarkElfF.MI_TownWomanDarkElfF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_BC.T_TownWomanDarkElfF_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_BC.T_TownWomanDarkElfF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_N.T_TownWomanDarkElfF_N",
+      "normal": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_N.T_TownWomanDarkElfF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_ORM.T_TownWomanDarkElfF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_ORM.T_TownWomanDarkElfF_ORM",
+      "t_town_woman_dark_elf_f_orm": "/Game/BrokenSky/Characters/TownWomanDarkElfF/Textures/T_TownWomanDarkElfF_ORM.T_TownWomanDarkElfF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

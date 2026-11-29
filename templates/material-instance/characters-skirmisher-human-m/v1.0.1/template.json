@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-skirmisher-human-m",
+  "slug": "characters-skirmisher-human-m",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:953c2be56fa38c295300d0df08e4b2372a607c2efe359f1215edb3e54b53b823",
+  "spec": {
+    "display_name": "SkirmisherHumanM",
+    "category_tag": "characters",
+    "subcategory_tag": "skirmisher-human-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/SkirmisherHumanM/MI_SkirmisherHumanM.MI_SkirmisherHumanM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_BC.T_SkirmisherHumanM_BC",
+      "base_color": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_BC.T_SkirmisherHumanM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_N.T_SkirmisherHumanM_N",
+      "normal": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_N.T_SkirmisherHumanM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_ORM.T_SkirmisherHumanM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_ORM.T_SkirmisherHumanM_ORM",
+      "t_skirmisher_human_m_orm": "/Game/BrokenSky/Characters/SkirmisherHumanM/Textures/T_SkirmisherHumanM_ORM.T_SkirmisherHumanM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

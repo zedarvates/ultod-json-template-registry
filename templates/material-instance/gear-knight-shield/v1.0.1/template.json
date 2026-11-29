@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-knight-shield",
+  "slug": "gear-knight-shield",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:3f9930838914c196b2d2101b631c80bb67f6ed0cf840ce3b2a56fa60f3391a0b",
+  "spec": {
+    "display_name": "KnightShield",
+    "category_tag": "gear",
+    "subcategory_tag": "knight",
+    "unreal_asset": "/Game/BrokenSky/Gear/Knight/MI_KnightShield.MI_KnightShield",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Knight/T_KnightShield_BC.T_KnightShield_BC",
+      "t_knight_shield_bc": "/Game/BrokenSky/Gear/Knight/T_KnightShield_BC.T_KnightShield_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Knight/T_KnightShield_N.T_KnightShield_N",
+      "normal": "/Game/BrokenSky/Gear/Knight/T_KnightShield_N.T_KnightShield_N",
+      "packed": "/Game/BrokenSky/Gear/Knight/T_KnightShield_ORM.T_KnightShield_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Knight/T_KnightShield_ORM.T_KnightShield_ORM",
+      "t_knight_shield_orm": "/Game/BrokenSky/Gear/Knight/T_KnightShield_ORM.T_KnightShield_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-fall2-mist",
+  "slug": "environment-fall2-mist",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:cad701f6bb336e3ea5a92d9d1c4f51ba935fc4b7a81ee46b2decc6ec248aa397",
+  "spec": {
+    "display_name": "Fall2Mist",
+    "category_tag": "environment",
+    "subcategory_tag": "water",
+    "unreal_asset": "/Game/BrokenSky/Environment/Water/MI_Fall2Mist.MI_Fall2Mist",
+    "blend_mode": 2,
+    "shading_model": 0,
+    "colors": {
+      "sun_direction": {
+        "r": -0.8566062,
+        "g": 0.3548179,
+        "b": 0.37460658,
+        "a": 1.0,
+        "hex": "00A1A5"
+      }
+    },
+    "scalars": {
+      "cover": 0.75,
+      "puffs_across": 3.0,
+      "puffs_up": 8.0,
+      "rise": 0.03,
+      "drift": 0.012,
+      "top": 0.02,
+      "top_end": 0.2,
+      "edges": 1.0,
+      "thick": 0.42,
+      "soft": 0.3,
+      "near_end": 2000.0,
+      "floor": 0.4,
+      "falloff": 1.2
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194304,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_Unlit",
+        "blend_mode": "EBlendMode::BLEND_TranslucentGreyTransmittance"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": true,
+    "is_null": true
+  }
+}

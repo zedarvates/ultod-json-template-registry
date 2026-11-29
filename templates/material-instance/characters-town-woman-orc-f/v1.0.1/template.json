@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-woman-orc-f",
+  "slug": "characters-town-woman-orc-f",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:5a44cf326b27a25e7bce5fed0d05e20831c778d00cc7ba85fe9ba8c018adff8d",
+  "spec": {
+    "display_name": "TownWomanOrcF",
+    "category_tag": "characters",
+    "subcategory_tag": "town-woman-orc-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownWomanOrcF/MI_TownWomanOrcF.MI_TownWomanOrcF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_BC.T_TownWomanOrcF_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_BC.T_TownWomanOrcF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_N.T_TownWomanOrcF_N",
+      "normal": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_N.T_TownWomanOrcF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_ORM.T_TownWomanOrcF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_ORM.T_TownWomanOrcF_ORM",
+      "t_town_woman_orc_f_orm": "/Game/BrokenSky/Characters/TownWomanOrcF/Textures/T_TownWomanOrcF_ORM.T_TownWomanOrcF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

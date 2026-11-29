@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-rock-rock",
+  "slug": "environment-rock-rock",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:3b8c32fd12806d0e165861029ffbf57bf96589f988bd5ce03917b8ed92e90de2",
+  "spec": {
+    "display_name": "Rock_Rock",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Rock_Rock.MI_Rock_Rock",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "colors": {
+      "rock_colour": {
+        "r": 0.20863687,
+        "g": 0.19806932,
+        "b": 0.1746474,
+        "a": 1.0,
+        "hex": "7E7B74"
+      },
+      "moss_colour": {
+        "r": 0.061246052,
+        "g": 0.14995979,
+        "b": 0.019382361,
+        "a": 1.0,
+        "hex": "466C26"
+      }
+    },
+    "scalars": {
+      "texture_size_cm": 500.0,
+      "moss_amount": 0.42
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-petals-pink",
+  "slug": "environment-foliage-petals-pink",
+  "family": "material-instance",
+  "version": "1.0.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [
+    {
+      "consumer": "python-strict-loader",
+      "version": "1.0.0",
+      "verified_at": "2026-11-29T10:35:36Z",
+      "evidence": "docs/consumers/python-strict-loader-v1.md"
+    }
+  ],
+  "dependencies": [],
+  "spec_checksum": "sha256:f38f0d02859fb48d396811b5220269747c1bcd837813cf799c94962d8f0d51c0",
+  "spec": {
+    "display_name": "Foliage_PetalsPink",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_PetalsPink.MI_Foliage_PetalsPink",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.3049873,
+        "g": 0.10224173,
+        "b": 0.1682694,
+        "a": 1.0,
+        "hex": "965A72"
+      },
+      "lit_colour": {
+        "r": 0.73046076,
+        "g": 0.31398872,
+        "b": 0.43415365,
+        "a": 1.0,
+        "hex": "DE98B0"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.0,
+      "clump_variation": 0.06,
+      "roughness": 0.7,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 7.0,
+      "flutter_cm": 2.5,
+      "flutter_speed": 3.0,
+      "wind_reach": 4000.0,
+      "normal_strength": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}
