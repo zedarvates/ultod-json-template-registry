@@ -784,7 +784,7 @@ The report may contain `ambiguous` or `missing`; those are honest inputs to the 
 - [ ] **Step 5: Run checkup**
 
 ```powershell
-rtk powershell -NoProfile -Command '$env:PYTHONPATH="C:/Users/redga/botte-secrete"; python -m skills.checkup.cli .'
+rtk powershell -NoProfile -Command '$env:PYTHONPATH="./botte-secrete"; python -m skills.checkup.cli .'
 ```
 
 Report infrastructure warnings separately from template-contract failures.
