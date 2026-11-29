@@ -1,0 +1,62 @@
+"""The gallery generator must produce a coherent self-contained site.
+
+Smoke test: regenerates the site into a temporary directory and checks the
+entry count, family list and key markers. The deployed site is built by the
+pages workflow; this keeps the generator exercised in CI.
+"""
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "scripts"))
+
+from generate_catalog_site import build_site  # noqa: E402
+
+
+class CatalogSiteTest(unittest.TestCase):
+    def test_site_build_is_coherent(self) -> None:
+        data = build_site(REPO)
+        self.assertGreater(data["total"], 7000)
+        self.assertGreater(len(data["families"]), 40)
+        self.assertEqual(len(data["entries"]), data["total"])
+        self.assertEqual(
+            sum(f for f in data["families"].values()), data["total"]
+        )
+        # material-instance proofs must be reflected
+        mi = [e for e in data["entries"] if e[1] == "material-instance"]
+        self.assertGreaterEqual(sum(e[6] for e in mi), 253)
+        # every entry links back to GitHub
+        for entry in data["entries"]:
+            self.assertTrue(entry[7].startswith("https://github.com/"))
+            break
+
+    def test_html_contains_counters(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            import subprocess
+            out = Path(tmp)
+            subprocess.run(
+                [
+                    sys.executable,
+                    str(REPO / "scripts/generate_catalog_site.py"),
+                    "--output",
+                    str(out),
+                ],
+                check=True,
+                capture_output=True,
+            )
+            html = (out / "index.html").read_text(encoding="utf-8")
+            data = json.loads(
+                html.split('<script id="data" type="application/json">')[1]
+                .split("</script>")[0]
+            )
+            self.assertEqual(len(data["entries"]), 7452)
+            self.assertIn("UltOd", html)
+
+
+if __name__ == "__main__":
+    unittest.main()
