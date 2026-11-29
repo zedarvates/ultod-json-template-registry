@@ -14,11 +14,25 @@ def generate():
         f"Recettes de l’éditeur, captures réelles et états de revue — mise à jour du {data['updated']}.",
         'Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. '
         'Les JSON conservent les paramètres et les références de dépendances ; les générateurs, '
-        'pièces et modèles ne sont pas distribués dans ce dépôt. Aucun modèle présenté ici '
+        'pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici '
         'n’est déclaré prêt pour le jeu ni photoréaliste final.',
         '[Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json)',
     ]
     for row in rows:
+        if 'registry_template' in row:
+            template_path = ROOT / row['registry_template']
+            spec = json.loads(template_path.read_text(encoding='utf8'))['spec']
+            fiche = template_path.with_name('README.md').relative_to(ROOT).as_posix()
+            for path in (fiche, spec['preview_file'], spec['source_recipe_file']):
+                if not (ROOT / path).is_file():
+                    raise ValueError(f'Missing registry dependency: {path}')
+            blocks.extend([
+                f"## {row['name']}",
+                f"![{row['name']} — {row['preview_kind']}](../../{spec['preview_file']})",
+                f"[Fiche {row['version'][1:]}](../../{fiche}) · [Recette JSON](../../{spec['source_recipe_file']})",
+                row['summary'], row['scope'],
+            ])
+            continue
         base = f"{row['id']}/{row['version']}"
         for file in ('README.md', 'recipe.json', 'preview.png'):
             if not (DOC / base / file).is_file():

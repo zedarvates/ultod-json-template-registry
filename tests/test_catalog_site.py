@@ -54,7 +54,7 @@ class CatalogSiteTest(unittest.TestCase):
                 html.split('<script id="data" type="application/json">')[1]
                 .split("</script>")[0]
             )
-            self.assertEqual(len(data["entries"]), 7457)
+            self.assertEqual(len(data["entries"]), len(json.loads((REPO / "templates/catalog.json").read_text(encoding="utf-8"))["entries"]))
             self.assertIn("UltOd", html)
 
 

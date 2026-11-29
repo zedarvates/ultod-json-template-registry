@@ -6,6 +6,10 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Corbeau géant | 0.1.1 | [Fiche et capture](../../templates/xeno-editor/giant-raven-original/v0.1.1/README.md) |
+| Griffon | 0.1.1 | [Fiche et capture](../../templates/xeno-editor/griffon-original/v0.1.1/README.md) |
+| Mante religieuse géante | 0.1.1 | [Fiche et capture](../../templates/xeno-editor/giant-mantis-original/v0.1.1/README.md) |
+| Oni cornu | 0.1.1 | [Fiche et capture](../../templates/xeno-editor/horned-oni-original/v0.1.1/README.md) |
 | Chauve-souris géante | 0.1.0 | [Fiche](bat-original/v0.1.0/README.md) |
 | Araignée géante — huit pattes | 0.1.0 | [Génome et marche](spider-original/v0.1.0/README.md) |
 | Crocodilien — nuque affinée, yeux et UV régularisés | 0.10.0 | [Recette, tête et marche Godot](crocodile-original/v0.10.0/README.md) · [Version0.9 conservée](crocodile-original/v0.9.0/README.md) |

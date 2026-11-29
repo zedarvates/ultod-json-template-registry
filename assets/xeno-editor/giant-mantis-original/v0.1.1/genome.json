@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_review_original_giant_mantis",
+  "species_name": "Mante religieuse géante",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.9
+  },
+  "spine": [],
+  "procedural_locomotion": {
+    "appendices": {
+      "appendix_type": "leg4",
+      "body": {
+        "balance_mode": "dynamic",
+        "balance_threshold": 0.18,
+        "body_clearance": 0.82,
+        "hip_offset": 0.5,
+        "pelvis_stabilizer": 0.75,
+        "shoulder_offset": 0.5,
+        "slope_compensation": 0.9,
+        "torque_compensation": 0.65
+      },
+      "count": 4,
+      "ik_profile": "quadruped",
+      "step": {
+        "step_duration": 0.35,
+        "step_height": 0.045,
+        "step_length": 0.22,
+        "step_threshold": 0.04
+      },
+      "visual": {
+        "material_template": "chitin_green",
+        "mesh_template": "mantis_body_01",
+        "scale": 1
+      }
+    },
+    "gait": {
+      "frequency": 0.7142857142857143,
+      "pattern": "alternating4",
+      "phase_offset": 0.5,
+      "stability_mode": "stable"
+    },
+    "schema_version": 1,
+    "variants": {}
+  },
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "server:giant_mantis",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "efdbfb3523827bf35c37e73e7e2ff2b4db460115e2395a3fc8ba8bb1ce6c54e1",
+    "server_sources": [],
+    "scope": "Static editor example, inspected in the viewport; no rig or animation claim"
+  },
+  "parts": [
+    {
+      "part_id": "mantis_body_01",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        -0.2322956973515452,
+        0.48499998450279236
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_head_01",
+      "attach_point": "Head",
+      "position": [
+        0.0,
+        -0.49598455371484174,
+        -0.7599999904632568
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_antenna_r_01",
+      "attach_point": "Head",
+      "position": [
+        0.08647523354738951,
+        -0.28549048246964825,
+        -1.0370445847511292
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_antenna_l_01",
+      "attach_point": "Head",
+      "position": [
+        -0.08647523354738951,
+        -0.28549048246964825,
+        -1.0370445847511292
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_claw_r_01",
+      "attach_point": "Chest",
+      "position": [
+        0.2097034715116024,
+        -0.0975145453415811,
+        -0.5827773660421371
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_claw_l_01",
+      "attach_point": "Chest",
+      "position": [
+        -0.2097034715116024,
+        -0.0975145453415811,
+        -0.5827773660421371
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_tegmen_r_01",
+      "attach_point": "Chest",
+      "position": [
+        0.08656683005392551,
+        -0.1462179178200662,
+        0.9081505984067917
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_tegmen_l_01",
+      "attach_point": "Chest",
+      "position": [
+        -0.08656683005392551,
+        -0.1462179178200662,
+        0.9081505984067917
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_leg_mid_l_01",
+      "attach_point": "Hips",
+      "position": [
+        -0.5182127506148417,
+        -0.28633999879350547,
+        -0.23294481685661747
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_leg_rear_l_01",
+      "attach_point": "Hips",
+      "position": [
+        -0.5168120332234613,
+        -0.28569387457528395,
+        0.8979794015387024
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_leg_mid_r_01",
+      "attach_point": "Hips",
+      "position": [
+        0.5182127506148417,
+        -0.28633999879350547,
+        -0.23294481685661747
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mantis_leg_rear_r_01",
+      "attach_point": "Hips",
+      "position": [
+        0.5168120332234613,
+        -0.28569387457528395,
+        0.8979794015387024
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

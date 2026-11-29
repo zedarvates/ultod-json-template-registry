@@ -15,10 +15,15 @@ SLUGS = (
 
 class OriginalCreaturesAssetsTest(unittest.TestCase):
     def test_catalogued_assets_and_registration(self):
+        for version in ("0.1.0", "0.1.1"):
+            with self.subTest(version=version):
+                self.check_version(version)
+
+    def check_version(self, version):
         catalog = json.loads((ROOT / 'templates/catalog.json').read_text(encoding='utf8'))
         for slug in SLUGS:
             with self.subTest(slug=slug):
-                entries = [x for x in catalog['entries'] if x.get('id') == f'xeno-editor:{slug}' and x.get('version') == '0.1.0']
+                entries = [x for x in catalog['entries'] if x.get('id') == f'xeno-editor:{slug}' and x.get('version') == version]
                 self.assertEqual(len(entries), 1)
                 self.assertEqual(entries[0]['schema_file'], 'templates/schemas/xeno-editor/v1.3.0/schema.json')
                 spec = json.loads((ROOT / entries[0]['file']).read_text(encoding='utf8'))['spec']
