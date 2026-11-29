@@ -69,6 +69,7 @@ button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-
   <div class="sub">Surface de navigation générée depuis la projection Obolune et le sidecar
   lifecycle. Source de vérité : le dépôt GitHub. La présence ici ne certifie aucune
   intégration en jeu ; « non prouvé » ne signifie jamais « compatible ».</div>
+  <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/docs/creature-editor/GALERIE.md">Galerie des créatures en images</a>
 </header>
 <div class="stats" id="stats"></div>
 <div class="controls">

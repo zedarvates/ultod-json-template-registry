@@ -1,10 +1,50 @@
 # Galerie des créatures originales
 
-Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-11-05.
+Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-11-29.
 
-Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles ne sont pas distribués dans ce dépôt. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
+Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json)
+
+## Corbeau géant
+
+![Corbeau géant — capture de l’éditeur](../../assets/xeno-editor/giant-raven-original/v0.1.1/preview.png)
+
+[Fiche 0.1.1](../../templates/xeno-editor/giant-raven-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/giant-raven-original/v0.1.1/source-recipe.json)
+
+Le plumage du tronc retrouve ses nuances noires. Les deux ailes repliées et les deux pattes sont montées autour du corps.
+
+Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
+
+## Griffon
+
+![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.1/preview.png)
+
+[Fiche 0.1.1](../../templates/xeno-editor/griffon-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.1/source-recipe.json)
+
+Les ailes sont à demi déployées au-dessus du torse fauve. Les oreilles sont intégrées à la tête et la touffe à la queue, chacune en un seul exemplaire par emplacement.
+
+Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
+
+## Mante religieuse géante
+
+![Mante religieuse géante — capture de l’éditeur](../../assets/xeno-editor/giant-mantis-original/v0.1.1/preview.png)
+
+[Fiche 0.1.1](../../templates/xeno-editor/giant-mantis-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/giant-mantis-original/v0.1.1/source-recipe.json)
+
+Les quatre pattes de marche disposent chacune de leur pièce et de leur point de montage. Les deux pattes ravisseuses restent distinctes.
+
+Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
+
+## Oni cornu
+
+![Oni cornu — capture de l’éditeur](../../assets/xeno-editor/horned-oni-original/v0.1.1/preview.png)
+
+[Fiche 0.1.1](../../templates/xeno-editor/horned-oni-original/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/horned-oni-original/v0.1.1/source-recipe.json)
+
+Le torse rouge présente une surface fermée orientée vers l’extérieur. La fourrure suit le haut du dos.
+
+Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
 ## Araignée géante — huit pattes
 
@@ -277,7 +317,6 @@ Relief facial repris, couronnes différenciées et pivot mandibulaire corrigé. 
 Revue locale encore stylisée. Crâne, bassin et proportions restent à affiner avant approbation photoréaliste. Contrôles de marche sur sol plat et séparation verticale des deux arcades sur les ouvertures échantillonnées ; pas de collisions dentaires/craniales exhaustives, forces, terrain, attaque, équipement, monde principal, serveur/réseau, VR ou FPS qualifiés.
 
 La version statique du [scorpion 0.1.0](scorpion-original/v0.1.0/README.md) et le [génome d’araignée déjà catalogué](../../templates/xeno-editor/giant-spider-eight-legs/v0.2.0/README.md) restent conservés. L’inventaire et la recréation des autres familles se poursuivent.
-
 
 ## Gobelin des forêts — revue locale
 

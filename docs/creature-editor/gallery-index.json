@@ -1,15 +1,52 @@
 {
   "schema": "uo.creature-documentary-gallery/v1",
-  "updated": "2026-11-05",
+  "updated": "2026-11-29",
   "delivery": "review_only",
   "entries": [
+    {
+      "id": "giant-raven-original",
+      "name": "Corbeau géant",
+      "version": "v0.1.1",
+      "summary": "Le plumage du tronc retrouve ses nuances noires. Les deux ailes repliées et les deux pattes sont montées autour du corps.",
+      "scope": "Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.",
+      "preview_kind": "capture de l’éditeur",
+      "registry_template": "templates/xeno-editor/giant-raven-original/v0.1.1/template.json"
+    },
+    {
+      "id": "griffon-original",
+      "name": "Griffon",
+      "version": "v0.1.1",
+      "summary": "Les ailes sont à demi déployées au-dessus du torse fauve. Les oreilles sont intégrées à la tête et la touffe à la queue, chacune en un seul exemplaire par emplacement.",
+      "scope": "Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.",
+      "preview_kind": "capture de l’éditeur",
+      "registry_template": "templates/xeno-editor/griffon-original/v0.1.1/template.json"
+    },
+    {
+      "id": "giant-mantis-original",
+      "name": "Mante religieuse géante",
+      "version": "v0.1.1",
+      "summary": "Les quatre pattes de marche disposent chacune de leur pièce et de leur point de montage. Les deux pattes ravisseuses restent distinctes.",
+      "scope": "Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.",
+      "preview_kind": "capture de l’éditeur",
+      "registry_template": "templates/xeno-editor/giant-mantis-original/v0.1.1/template.json"
+    },
+    {
+      "id": "horned-oni-original",
+      "name": "Oni cornu",
+      "version": "v0.1.1",
+      "summary": "Le torse rouge présente une surface fermée orientée vers l’extérieur. La fourrure suit le haut du dos.",
+      "scope": "Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.",
+      "preview_kind": "capture de l’éditeur",
+      "registry_template": "templates/xeno-editor/horned-oni-original/v0.1.1/template.json"
+    },
     {
       "id": "spider-original",
       "name": "Araignée géante — huit pattes",
       "version": "v0.1.0",
       "summary": "Génome natif de revue : 8 pattes locomotrices et tête crânienne dédiée, sans torse dupliqué. Orientation locale du composant de tête : 90° autour de Y. Le lien de marche référence un clip précalculé lié au SHA du modèle ; les modifications de forme demandent une nouvelle revue.",
       "scope": "CPU, éditeur central et Godot Compatibility/Forward+ : quatre cycles rectilignes sur sol plat, au moins 4 appuis. Terrain, virages, forces, collisions complètes, gameplay, VR et finition artistique non qualifiés.",
-      "preview_kind": "capture Godot du clip de marche local"
+      "preview_kind": "capture Godot du clip de marche local",
+      "revalidation_link": "[Vérification du 7 novembre : éditeur et Godot](spider-original/revalidation-20261107/README.md)"
     },
     {
       "id": "bat-original",
@@ -145,7 +182,8 @@
       "version": "v0.1.0",
       "summary": "Génome natif de revue : 6 pattes locomotrices et tête crânienne dédiée, sans torse dupliqué. Orientation locale du composant de tête : 180° autour de Y. Le lien de marche référence un clip précalculé lié au SHA du modèle ; les modifications de forme demandent une nouvelle revue.",
       "scope": "CPU, éditeur central et Godot Compatibility/Forward+ : quatre cycles rectilignes sur sol plat, au moins 3 appuis. Terrain, virages, forces, collisions complètes, gameplay, VR et finition artistique non qualifiés.",
-      "preview_kind": "capture Godot du clip de marche local"
+      "preview_kind": "capture Godot du clip de marche local",
+      "revalidation_link": "[Vérification du 8 novembre : éditeur et Godot](beetle-original/revalidation-20261108/README.md)"
     },
     {
       "id": "scorpion-original",

@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_review_original_horned_oni",
+  "species_name": "Oni cornu",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.95
+  },
+  "spine": [],
+  "procedural_locomotion": {
+    "appendices": {
+      "appendix_type": "leg2",
+      "body": {
+        "balance_mode": "dynamic",
+        "balance_threshold": 0.18,
+        "body_clearance": 0.82,
+        "hip_offset": 0.5,
+        "pelvis_stabilizer": 0.75,
+        "shoulder_offset": 0.5,
+        "slope_compensation": 0.9,
+        "torque_compensation": 0.65
+      },
+      "count": 2,
+      "ik_profile": "bipod",
+      "step": {
+        "step_duration": 0.35,
+        "step_height": 0.045,
+        "step_length": 0.31,
+        "step_threshold": 0.04
+      },
+      "visual": {
+        "material_template": "hide_crimson",
+        "mesh_template": "oni_body_01",
+        "scale": 1
+      }
+    },
+    "gait": {
+      "frequency": 0.47619047619047616,
+      "pattern": "bipod",
+      "phase_offset": 0.5,
+      "stability_mode": "stable"
+    },
+    "schema_version": 1,
+    "variants": {}
+  },
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "server:horned_oni",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "75bad45fe8af1154730c37869e33ef2ef74daecec94da35b61fc13b572f5b8f1",
+    "server_sources": [],
+    "scope": "Static editor example, inspected in the viewport; no rig or animation claim"
+  },
+  "parts": [
+    {
+      "part_id": "oni_body_01",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        0.19931449964642534,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_head_01",
+      "attach_point": "Head",
+      "position": [
+        0.0,
+        0.32369176648737996,
+        -0.22000000113621354
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_arm_r_01",
+      "attach_point": "Chest",
+      "position": [
+        0.4724999889731407,
+        -0.3306855471804737,
+        0.05749998986721039
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_arm_l_01",
+      "attach_point": "Chest",
+      "position": [
+        -0.4724999889731407,
+        -0.3306855471804737,
+        0.05749998986721039
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_leg_r_01",
+      "attach_point": "Hips",
+      "position": [
+        0.18300408497452736,
+        -0.27332533262670045,
+        0.12004194408655167
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_leg_l_01",
+      "attach_point": "Hips",
+      "position": [
+        -0.18300408497452736,
+        -0.27332533262670045,
+        0.12004194408655167
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_horn_r_01",
+      "attach_point": "Chest",
+      "position": [
+        0.1383519577793777,
+        0.8640530057251454,
+        -0.4114585220813751
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_horn_l_01",
+      "attach_point": "Chest",
+      "position": [
+        -0.1383519577793777,
+        0.8640530057251454,
+        -0.4114585220813751
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_tail_01",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        -0.41172306761145583,
+        0.5374408215284348
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oni_back_fur_01",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        0.5484258169458576,
+        0.44699714236132926
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

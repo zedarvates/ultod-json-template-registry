@@ -14,11 +14,25 @@ def generate():
         f"Recettes de l’éditeur, captures réelles et états de revue — mise à jour du {data['updated']}.",
         'Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. '
         'Les JSON conservent les paramètres et les références de dépendances ; les générateurs, '
-        'pièces et modèles ne sont pas distribués dans ce dépôt. Aucun modèle présenté ici '
+        'pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici '
         'n’est déclaré prêt pour le jeu ni photoréaliste final.',
         '[Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json)',
     ]
     for row in rows:
+        if 'registry_template' in row:
+            template_path = ROOT / row['registry_template']
+            spec = json.loads(template_path.read_text(encoding='utf8'))['spec']
+            fiche = template_path.with_name('README.md').relative_to(ROOT).as_posix()
+            for path in (fiche, spec['preview_file'], spec['source_recipe_file']):
+                if not (ROOT / path).is_file():
+                    raise ValueError(f'Missing registry dependency: {path}')
+            blocks.extend([
+                f"## {row['name']}",
+                f"![{row['name']} — {row['preview_kind']}](../../{spec['preview_file']})",
+                f"[Fiche {row['version'][1:]}](../../{fiche}) · [Recette JSON](../../{spec['source_recipe_file']})",
+                row['summary'], row['scope'],
+            ])
+            continue
         base = f"{row['id']}/{row['version']}"
         for file in ('README.md', 'recipe.json', 'preview.png'):
             if not (DOC / base / file).is_file():
@@ -26,13 +40,15 @@ def generate():
         blocks.extend([
             f"## {row['name']}",
             f"![{row['name']} — {row['preview_kind']}]({base}/preview.png)",
-            f"[Fiche {row['version'][1:]}]({base}/README.md) · [Recette JSON]({base}/recipe.json)",
+            f"[Fiche {row['version'][1:]}]({base}/README.md) · [Recette JSON]({base}/recipe.json)"
+            + (" · " + row["revalidation_link"] if row.get("revalidation_link") else ""),
             row['summary'], row['scope'],
         ])
     blocks.append('La version statique du [scorpion 0.1.0](scorpion-original/v0.1.0/README.md) '
                   'et le [génome d’araignée déjà catalogué](../../templates/xeno-editor/giant-spider-eight-legs/v0.2.0/README.md) '
                   'restent conservés. L’inventaire et la recréation des autres familles se poursuivent.')
-    return '\n\n'.join(blocks) + '\n'
+    supplement = (DOC / 'revues-complementaires.md').read_text(encoding='utf8').rstrip()
+    return '\n\n'.join(blocks) + '\n\n' + supplement + '\n'
 
 
 if __name__ == '__main__':
