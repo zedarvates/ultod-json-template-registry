@@ -23,6 +23,7 @@
 | Architecture moderne | [Galerie moderne et recettes](assets/architecture-editor/architecture-moderne-contemporaine/README.md) |
 | Pièces d’architecture | [Pièces de l’éditeur](assets/architecture-editor/parts/editor-selection-v1/README.md) · [Kit proxy et schéma](assets/architecture-editor/parts/base-modulaire-v1/README.md) |
 | Créatures | [Galerie des créatures](docs/creature-editor/GALERIE.md) · [Pièces publiées Xeno](assets/xeno-editor/) |
+| Catalogue complet | [Galerie web du catalogue](https://zedarvates.github.io/ultod-json-template-registry/) — recherche, filtres et liens vers la source de vérité |
 
 [Guide de réutilisation pour éditeurs, Codex et serveur](docs/editor-reuse.md). Ces éléments sont des bases de création ; leur présence ne certifie pas leur intégration en jeu.
 
@@ -38,7 +39,7 @@ Central versioned registry for JSON templates and schemas used across the Ultima
 
 The registry now accounts for all 4,047 legacy JSON sources exactly once. Migration reports classify 2,706 sources as strict-v1 replacements, 1,271 as legacy-only authoritative runtime data, 9 as legacy-only narrative material, and 61 historical manual-review cases. `MANUAL-REVIEW-RESOLUTIONS-V1.json` closes all 61 manual cases without guessing identities or inventing strict compatibility.
 
-Strict-v1 publication is not runtime compatibility evidence. Compatibility remains empty until a specific consumer adapter passes its own typed parsing, link-closure, and isolated load proofs. Hash-only and ordinal placeholder identities are never promoted to strict-v1.
+Strict-v1 publication is not runtime compatibility evidence. Compatibility records stay empty until a specific consumer adapter passes its own typed parsing, link-closure, and isolated load proofs; the first such records are now published (see the 2026-11-29 update below). Hash-only and ordinal placeholder identities are never promoted to strict-v1.
 
 The current Zig candidate-link audit is intentionally non-authoritative: 219 exact source paths, 5 unique basenames, 1 unique ID, 3 ambiguous spell names, and 2,085 missing mappings. The three ambiguous names (`chain-lightning`, `fireball`, and `frost-nova`) occur under multiple server class directories and are not guessed. See `ZIG-LINK-CANDIDATES-V1.json`; it explicitly sets `compatibility_claimed` to `false`.
 
@@ -58,6 +59,14 @@ and three specialization chains of 12 talents. The 57 new templates have exact
 catalog references and empty compatibility records. This is an experimental
 content pack; in-game unlocking, balance, effects and assets remain unverified.
 Optional spells/classes schemas 1.1.0 retain all published 1.0.0 contracts.
+
+### Registry update — BS-expt pack, Obolune surfaces and first compatibility proofs (2026-11-29)
+
+- **Pack material-instance BS-expt** : [253 instances de matériaux](templates/material-instance/README.md) converties depuis l'export Unreal Engine du projet WoO2 *World of Oldcraft: Broken Sky*, avec schéma de famille `strict-schema-v1` et traçabilité complète ([fiche de pack](docs/packs/brokensky-bs-expt.md)) — chaque instance étant publiée en v1.0.0 puis republiée en v1.0.1 avec sa preuve.
+- **Surfaces Obolune (issues #18 et #19)** : projection catalogue générée en lecture seule ([`projections/obolune/`](docs/consumers/obolune-catalog-projection.md)) et sidecar de cycle de vie généré ([`lifecycle/`](docs/consumers/lifecycle-sidecar.md)) — draft/experimental/stable/deprecated, supersession, preuves consommateur et notes de version opt-in. Des tests de fraîcheur CI garantissent leur synchronisation.
+- **Premières preuves de compatibilité réelles** : le consommateur typé [`python-strict-loader`](docs/consumers/python-strict-loader-v1.md) a vérifié 253/253 templates material-instance (enveloppe, schéma, checksum, fermeture des liens) ; chaque template est republié en v1.0.1 avec l'enregistrement `compatibility` rempli, la v1.0.0 immuable restant `superseded_by`. Validation de données uniquement : aucun rendu ni gameplay n'est revendiqué.
+- **Galerie web** : [catalogue consultable en ligne](https://zedarvates.github.io/ultod-json-template-registry/), générée à chaque push et déployée par GitHub Actions.
+- **Durcissement** : entrées du catalogue triées par référence (verrouillé par test), gardes binaires `*.glb`/`*.png`/`*.jpg`, actions CI épinglées par SHA, Dependabot hebdomadaire, et guides [`AGENTS.md`](AGENTS.md) / [`llms.txt`](llms.txt) pour les agents IA.
 
 ### Validation profiles
 
@@ -265,6 +274,8 @@ Exhaustive coverage and audit status by family are tracked in [AUDIT-COVERAGE.md
 - [Ultimate Odycer website](https://ultimateodycer.com)
 - [Discord](https://discord.gg/Mdcdjb6bU)
 - [YouTube](https://www.youtube.com/@ProUltimateServeur)
+- [Catalog gallery (GitHub Pages)](https://zedarvates.github.io/ultod-json-template-registry/)
+- [AI agent guide (AGENTS.md)](AGENTS.md) · [LLM index (llms.txt)](llms.txt)
 - [Template specification](TEMPLATE-SPEC.md)
 - [Versioning policy](VERSIONING.md)
 
