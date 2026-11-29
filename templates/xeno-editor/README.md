@@ -21,3 +21,7 @@ Les entrées décrivent des génomes conservés pour revue. Les assets et géné
 - [Ours brun original v0.1.0](brown-bear-original/v0.1.0/README.md)
 - [Biche originale v0.1.0](doe-original/v0.1.0/README.md)
 - [Cerf original v0.1.0](stag-original/v0.1.0/README.md)
+- [Mante religieuse géante originale v0.1.0 — construction procédurale](giant-mantis-original/v0.1.0/README.md)
+- [Corbeau géant original v0.1.0 — construction procédurale](giant-raven-original/v0.1.0/README.md)
+- [Griffon original v0.1.0 — construction procédurale](griffon-original/v0.1.0/README.md)
+- [Oni cornu original v0.1.0 — construction procédurale](horned-oni-original/v0.1.0/README.md)

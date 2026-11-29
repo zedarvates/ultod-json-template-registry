@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.3.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:horned-oni-original",
+  "slug": "horned-oni-original",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:7224fb964a51d0934943de8833f17dc69b4b8e57dde9eda0f88cc0e74aa98942",
+  "spec": {
+    "display_name": "Oni cornu",
+    "genome_file": "assets/xeno-editor/horned-oni-original/v0.1.0/genome.json",
+    "source_recipe_file": "assets/xeno-editor/horned-oni-original/v0.1.0/source-recipe.json",
+    "preview_file": "assets/xeno-editor/horned-oni-original/v0.1.0/preview.png",
+    "registration_file": "assets/xeno-editor/horned-oni-original/v0.1.0/registration.json",
+    "genome_sha256": "16699589afee049354ba7afe382b070a6f1e9da1ca452c3824fd352a6b627b8f",
+    "source_recipe_sha256": "7de49ea8619deac05e7b7598c45ff6d1ef5fb5691e665fba2bbd277f821edd85",
+    "preview_sha256": "c739266e57362177b4bf334ea3441dd775f4db1794a5a2ac2017f19bf1e8cdc3",
+    "registration_sha256": "5dc6cb928f6a888799b73fa250c33940557f20c8ddf7b90d8dc6e35c42cd0ceb",
+    "reviewed_model_sha256": "88850ee13356c865969755892d02f559d8e8ee4ac446007c32a5825e769b5df1",
+    "review_status": "review-only",
+    "evidence_scope": "procedural-build-and-static-render",
+    "parts": [
+      {
+        "id": "oni_body_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_body_01.glb",
+        "sha256": "784d2f080f53d888979ecfacd385dd1256cd0bd763bfaefb248d6c9ae6f7d6a7"
+      },
+      {
+        "id": "oni_head_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_head_01.glb",
+        "sha256": "971a71c21d61fa456f8519655ebabd7ebc6ffcb81d0bb6d0090156b17e999c32"
+      },
+      {
+        "id": "oni_arm_r_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_arm_r_01.glb",
+        "sha256": "05e51e61015a41eb323681803142f5b9e47cf50d47a7706a0d2c8e224f1d00b9"
+      },
+      {
+        "id": "oni_arm_l_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_arm_l_01.glb",
+        "sha256": "cc991f109a76e38c67f67568f3535423709ade8ed7fe6490c154222a30b6cf11"
+      },
+      {
+        "id": "oni_leg_r_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_leg_r_01.glb",
+        "sha256": "5ad076957a312d82777064108baf48654c2c3ecb07582a86c2964bf4d093ae6b"
+      },
+      {
+        "id": "oni_leg_l_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_leg_l_01.glb",
+        "sha256": "cfd0fd8151c1c237e177c6df6f0cfd57ee85401405e4556c8dfac25ab3f09123"
+      },
+      {
+        "id": "oni_horn_r_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_horn_r_01.glb",
+        "sha256": "ac5288e24be96ff12f344fced8686309db8ecd50c9248c8171ff4c695f1415f8"
+      },
+      {
+        "id": "oni_horn_l_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_horn_l_01.glb",
+        "sha256": "c1db2b1f736c44c79929914e7153a455b7d09ff07fd49f5fa99a81876837a887"
+      },
+      {
+        "id": "oni_tail_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_tail_01.glb",
+        "sha256": "f2dc44358787cabfef76ec0a138eb1b5de0c2eeb3cc886b79f7c75bfa1dd90f2"
+      },
+      {
+        "id": "oni_back_fur_01",
+        "file": "assets/xeno-editor/horned-oni-original/v0.1.0/parts/oni_back_fur_01.glb",
+        "sha256": "82567446a2e2f350c696d5328f2e1440753ff545f7b6a518d261887f68b3beb1"
+      }
+    ]
+  }
+}
