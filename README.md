@@ -243,6 +243,19 @@ templates/
 
 </details>
 
+### Dossiers racine
+
+| Dossier | Statut |
+| --- | --- |
+| `templates/` | Catalogue, familles de templates et schémas — source de vérité, validée par la CI |
+| `assets/` | Assets d’éditeur (GLB, PNG, manifestes) référencés par les recettes publiées |
+| `docs/` | Documentation, galeries et preuves de revue |
+| `projections/` | Projections générées en lecture seule (Obolune) — fraîcheur vérifiée par la CI |
+| `lifecycle/` | Sidecar de cycle de vie généré et entrée curatoriale — fraîcheur vérifiée par la CI |
+| `scripts/` | Outils de génération, migration et validation |
+| `tests/` | Tests unitaires exécutés par la CI |
+| `atelier/` | Ancien emplacement de l’architecture moderne : redirection conservée vers `assets/architecture-editor/`, non catalogué |
+
 The initial selection details and exclusions are documented in [SOURCE_AUDIT.md](SOURCE_AUDIT.md).
 
 Exhaustive coverage and audit status by family are tracked in [AUDIT-COVERAGE.md](AUDIT-COVERAGE.md) and [AUDIT-COVERAGE.json](AUDIT-COVERAGE.json).
