@@ -1403,7 +1403,7 @@ rtk python -m unittest discover -s tests -v
 rtk python scripts/migrate_catalog_v2.py --check
 rtk python scripts/validate_registry.py --report validation-report.json
 rtk git diff --check
-rtk powershell -NoProfile -Command '$env:PYTHONPATH="C:/Users/redga/botte-secrete"; python -m skills.checkup.cli .'
+rtk powershell -NoProfile -Command '$env:PYTHONPATH="./botte-secrete"; python -m skills.checkup.cli .'
 ```
 
 Expected:

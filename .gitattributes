@@ -11,3 +11,8 @@ docs/creature-editor/**/*.png binary
 # Preserve Xeno recipe and genome byte hashes on Windows.
 assets/xeno-editor/**/*.json text eol=lf
 assets/xeno-editor/**/*.png binary
+
+# Protect every binary asset from line-ending normalization and corruption.
+*.glb binary
+*.png binary
+*.jpg binary
