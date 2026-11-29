@@ -1,0 +1,36 @@
+# UltOd JSON Template Registry
+
+> Registre central versionné des templates et schémas JSON expérimentaux de l'écosystème Ultimate Odycer : fondations déclaratives, production-ready, pour le client MMORPG VR Godot, le client Classic 3D Godot, le client web Three.js 2.5D et FoveaCore. Local-first, serveur-autoritaire. La présence dans le registre ne certifie aucune intégration en jeu ; `compatibility` vide signifie non prouvé.
+
+## Contrats et spécifications
+
+- [TEMPLATE-SPEC.md](TEMPLATE-SPEC.md): contrat public strict-v1, profils de validation, checksums, règles de nommage
+- [VERSIONING.md](VERSIONING.md): politique de versionnement des familles et schémas
+- [templates/schemas/template-contract/v1.0.0/schema.json](templates/schemas/template-contract/v1.0.0/schema.json): contrat commun JSON Schema Draft 2020-12
+- [templates/schemas/README.md](templates/schemas/README.md): familles de schémas actives et archives legacy
+
+## Surfaces de données
+
+- [templates/catalog.json](templates/catalog.json): source de vérité, 7 199 entrées, SHA-256 intégral
+- [projections/obolune/catalog-v1.json](projections/obolune/catalog-v1.json): projection catalogue générée, lecture seule, pour Obolune
+- [lifecycle/sidecar-v1.json](lifecycle/sidecar-v1.json): sidecar de cycle de vie généré (draft/experimental/stable/deprecated, supersession, preuves consommateur)
+- [lifecycle/release-notes-v1.json](lifecycle/release-notes-v1.json): entrée curatoriale opt-in (notes de version, promotions de stage)
+
+## Documentation consommateurs et guides
+
+- [docs/consumers/obolune-catalog-projection.md](docs/consumers/obolune-catalog-projection.md): format et régénération de la projection Obolune
+- [docs/consumers/lifecycle-sidecar.md](docs/consumers/lifecycle-sidecar.md): modèle de cycle de vie et dérivation
+- [docs/editor-reuse.md](docs/editor-reuse.md): guide de réutilisation pour éditeurs, Codex et serveur
+- [AGENTS.md](AGENTS.md): guide complet pour agents IA (invariants, commandes, flux de contribution)
+
+## Galeries et packs
+
+- [templates/architecture-editor/GALERIE.md](templates/architecture-editor/GALERIE.md): galerie des architectures Old School MMORPG
+- [docs/creature-editor/GALERIE.md](docs/creature-editor/GALERIE.md): galerie des créatures originales
+- [docs/packs/the-duke.md](docs/packs/the-duke.md): pack Action Hero The Duke
+- [docs/packs/brokensky-bs-expt.md](docs/packs/brokensky-bs-expt.md): pack d'instances de matériaux Broken Sky (BS-expt)
+
+## Validation
+
+- [scripts/validate_registry.py](scripts/validate_registry.py): validateur du registre (JSON, politique publique, catalogue, checksums, schémas, graphe de références)
+- [requirements-dev.txt](requirements-dev.txt): dépendance unique épinglée (jsonschema)
