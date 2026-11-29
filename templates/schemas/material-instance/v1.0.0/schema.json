@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ultimateodycer.com/schemas/material-instance/1.0.0",
+  "title": "Ultimate Odycer material-instance Template v1",
+  "allOf": [
+    {
+      "$ref": "https://ultimateodycer.com/schemas/template-contract/1.0.0"
+    },
+    {
+      "properties": {
+        "spec": {
+          "type": "object",
+          "required": [
+            "display_name",
+            "category_tag"
+          ],
+          "properties": {
+            "display_name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "category_tag": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "maxLength": 64
+            },
+            "subcategory_tag": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "maxLength": 64
+            },
+            "unreal_asset": {
+              "type": "string",
+              "pattern": "^/Game/[A-Za-z0-9_/.]+$",
+              "maxLength": 512
+            },
+            "blend_mode": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 15
+            },
+            "shading_model": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 31
+            },
+            "textures": {
+              "type": "object",
+              "maxProperties": 32,
+              "propertyNames": {
+                "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$",
+                "maxLength": 128
+              },
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "^/Game/[A-Za-z0-9_/.]+$",
+                "maxLength": 512
+              }
+            },
+            "colors": {
+              "type": "object",
+              "maxProperties": 64,
+              "propertyNames": {
+                "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$",
+                "maxLength": 128
+              },
+              "additionalProperties": {
+                "$ref": "#/$defs/color"
+              }
+            },
+            "scalars": {
+              "type": "object",
+              "maxProperties": 128,
+              "propertyNames": {
+                "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$",
+                "maxLength": 128
+              },
+              "additionalProperties": {
+                "type": "number",
+                "minimum": -1000000,
+                "maximum": 1000000
+              }
+            },
+            "switches": {
+              "type": "object",
+              "maxProperties": 32,
+              "propertyNames": {
+                "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$",
+                "maxLength": 128
+              },
+              "additionalProperties": {
+                "type": "boolean"
+              }
+            },
+            "properties": {
+              "type": "object",
+              "maxProperties": 16,
+              "additionalProperties": false,
+              "properties": {
+                "base_property_overrides": {
+                  "type": "object",
+                  "maxProperties": 16,
+                  "additionalProperties": false,
+                  "properties": {
+                    "opacity_mask_clip_value": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "usage_flags": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4294967295
+                    },
+                    "max_world_position_offset_displacement": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1000000
+                    },
+                    "two_sided": {
+                      "type": "boolean"
+                    },
+                    "shading_model": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z][A-Za-z0-9_:]{0,127}$",
+                      "maxLength": 128
+                    },
+                    "blend_mode": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z][A-Za-z0-9_:]{0,127}$",
+                      "maxLength": 128
+                    },
+                    "override_usage_flags": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4294967295
+                    }
+                  }
+                },
+                "included_in_base_game": {
+                  "type": "boolean"
+                },
+                "phys_material": {
+                  "type": "object",
+                  "maxProperties": 8,
+                  "additionalProperties": false,
+                  "properties": {
+                    "object_name": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z][A-Za-z0-9_']{0,127}$",
+                      "maxLength": 128
+                    },
+                    "object_path": {
+                      "type": "string",
+                      "pattern": "^/Game/[A-Za-z0-9_/.]+$",
+                      "maxLength": 512
+                    }
+                  },
+                  "required": [
+                    "object_name",
+                    "object_path"
+                  ]
+                },
+                "override_phys_material": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "has_top_diffuse": {
+              "type": "boolean"
+            },
+            "has_top_normals": {
+              "type": "boolean"
+            },
+            "has_top_specular_masks": {
+              "type": "boolean"
+            },
+            "has_top_emissive": {
+              "type": "boolean"
+            },
+            "is_translucent": {
+              "type": "boolean"
+            },
+            "is_null": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "color": {
+      "type": "object",
+      "required": [
+        "r",
+        "g",
+        "b",
+        "a"
+      ],
+      "maxProperties": 8,
+      "additionalProperties": false,
+      "properties": {
+        "r": {
+          "type": "number",
+          "minimum": -32,
+          "maximum": 32
+        },
+        "g": {
+          "type": "number",
+          "minimum": -32,
+          "maximum": 32
+        },
+        "b": {
+          "type": "number",
+          "minimum": -32,
+          "maximum": 32
+        },
+        "a": {
+          "type": "number",
+          "minimum": -32,
+          "maximum": 32
+        },
+        "hex": {
+          "type": "string",
+          "pattern": "^[0-9A-Fa-f]{6}$"
+        }
+      }
+    }
+  }
+}

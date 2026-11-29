@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-dawnglade-inn",
+  "slug": "environment-dawnglade-inn",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:88af309d11ccf02b3a247bbb60060a73f986982a3b108d87c9b28ba074e1e7ab",
+  "spec": {
+    "display_name": "Dawnglade_Inn",
+    "category_tag": "environment",
+    "subcategory_tag": "village-buildings",
+    "unreal_asset": "/Game/BrokenSky/Environment/Village/Buildings/MI_Dawnglade_Inn.MI_Dawnglade_Inn",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_BC.T_Dawnglade_Inn_BC",
+      "t_dawnglade_inn_bc": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_BC.T_Dawnglade_Inn_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_N.T_Dawnglade_Inn_N",
+      "normal": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_N.T_Dawnglade_Inn_N",
+      "packed": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_ORM.T_Dawnglade_Inn_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_ORM.T_Dawnglade_Inn_ORM",
+      "t_dawnglade_inn_orm": "/Game/BrokenSky/Environment/Village/Buildings/T_Dawnglade_Inn_ORM.T_Dawnglade_Inn_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "override_usage_flags": 262144
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

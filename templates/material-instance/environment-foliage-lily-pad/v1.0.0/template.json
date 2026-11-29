@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-lily-pad",
+  "slug": "environment-foliage-lily-pad",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:f7ff034acf5f801b30292861f2296daf6a67de003ded72618aa4961b0fa33918",
+  "spec": {
+    "display_name": "Foliage_LilyPad",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_LilyPad.MI_Foliage_LilyPad",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.010329823,
+        "g": 0.045186203,
+        "b": 0.015996294,
+        "a": 1.0,
+        "hex": "1A3C22"
+      },
+      "lit_colour": {
+        "r": 0.061246052,
+        "g": 0.1746474,
+        "b": 0.039546236,
+        "a": 1.0,
+        "hex": "467438"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.0,
+      "clump_variation": 0.12,
+      "roughness": 0.4,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 0.0,
+      "flutter_cm": 0.6,
+      "flutter_speed": 1.5,
+      "wind_reach": 2500.0,
+      "normal_strength": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

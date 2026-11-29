@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-signpost",
+  "slug": "environment-highcrown-signpost",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:10287494be7dda22acccbc872d8faa705801d0f7cf330037d0de7e27884b5334",
+  "spec": {
+    "display_name": "Highcrown_Signpost",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_Signpost.MI_Highcrown_Signpost",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Signpost_BC.T_Highcrown_Signpost_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Signpost_BC.T_Highcrown_Signpost_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Signpost_N.T_Highcrown_Signpost_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Signpost_N.T_Highcrown_Signpost_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Signpost_ORM.T_Highcrown_Signpost_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Signpost_ORM.T_Highcrown_Signpost_ORM"
+    },
+    "scalars": {
+      "variation": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Wood'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Wood.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

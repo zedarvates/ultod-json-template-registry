@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-warden-human-m",
+  "slug": "characters-town-warden-human-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:ba758b29025b5a0a96c01e982055d0046d9632d058155dfe3a0f432377e397e2",
+  "spec": {
+    "display_name": "TownWardenHumanM",
+    "category_tag": "characters",
+    "subcategory_tag": "town-warden-human-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownWardenHumanM/MI_TownWardenHumanM.MI_TownWardenHumanM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_BC.T_TownWardenHumanM_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_BC.T_TownWardenHumanM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_N.T_TownWardenHumanM_N",
+      "normal": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_N.T_TownWardenHumanM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_ORM.T_TownWardenHumanM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_ORM.T_TownWardenHumanM_ORM",
+      "t_town_warden_human_m_orm": "/Game/BrokenSky/Characters/TownWardenHumanM/Textures/T_TownWardenHumanM_ORM.T_TownWardenHumanM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-fall2-veil",
+  "slug": "environment-fall2-veil",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:1ee0b0336238726452d81cbf9f44268db061f30f0b86760f8d7b0096bdc6435c",
+  "spec": {
+    "display_name": "Fall2Veil",
+    "category_tag": "environment",
+    "subcategory_tag": "water",
+    "unreal_asset": "/Game/BrokenSky/Environment/Water/MI_Fall2Veil.MI_Fall2Veil",
+    "blend_mode": 1,
+    "shading_model": 0,
+    "colors": {
+      "deep_colour": {
+        "r": 0.22,
+        "g": 0.56,
+        "b": 0.68,
+        "a": 1.0,
+        "hex": "81C6D7"
+      },
+      "foam_colour": {
+        "r": 0.94,
+        "g": 0.96,
+        "b": 0.97,
+        "a": 1.0,
+        "hex": "F9FBFC"
+      },
+      "shade_colour": {
+        "r": 0.36,
+        "g": 0.56,
+        "b": 0.68,
+        "a": 1.0,
+        "hex": "A2C6D7"
+      }
+    },
+    "scalars": {
+      "torn": 0.5,
+      "streaks_across": 3.0,
+      "edge_width": 0.12,
+      "glow": 0.72,
+      "drops": 0.16,
+      "sheet_length": 265.9,
+      "detail": 0.38,
+      "inset": 0.11
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.5,
+        "usage_flags": 4194304,
+        "two_sided": true,
+        "blend_mode": "EBlendMode::BLEND_Masked"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

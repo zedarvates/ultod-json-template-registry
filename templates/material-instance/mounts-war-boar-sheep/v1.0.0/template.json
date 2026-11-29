@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:mounts-war-boar-sheep",
+  "slug": "mounts-war-boar-sheep",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:92527298e4fa5fa7b848ff842c7f109e74d59d13b134df7f6f587800fa0d3420",
+  "spec": {
+    "display_name": "WarBoar_Sheep",
+    "category_tag": "mounts",
+    "subcategory_tag": "war-boar",
+    "unreal_asset": "/Game/BrokenSky/Mounts/WarBoar/MI_WarBoar_Sheep.MI_WarBoar_Sheep",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_BC.T_WarBoar_Sheep_BC",
+      "base_color": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_BC.T_WarBoar_Sheep_BC",
+      "pm_normals": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_N.T_WarBoar_Sheep_N",
+      "normal": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_N.T_WarBoar_Sheep_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_ORM.T_WarBoar_Sheep_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_ORM.T_WarBoar_Sheep_ORM",
+      "t_war_boar_sheep_orm": "/Game/BrokenSky/Mounts/WarBoar/Textures/T_WarBoar_Sheep_ORM.T_WarBoar_Sheep_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

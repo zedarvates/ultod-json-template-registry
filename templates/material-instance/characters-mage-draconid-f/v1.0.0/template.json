@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mage-draconid-f",
+  "slug": "characters-mage-draconid-f",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:b1e227544ae54e7ff73a52ed903ad930764dac86b98fbc01443624e6054eb963",
+  "spec": {
+    "display_name": "MageDraconidF",
+    "category_tag": "characters",
+    "subcategory_tag": "mage-draconid-f",
+    "unreal_asset": "/Game/BrokenSky/Characters/MageDraconidF/MI_MageDraconidF.MI_MageDraconidF",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_BC.T_MageDraconidF_BC",
+      "base_color": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_BC.T_MageDraconidF_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_N.T_MageDraconidF_N",
+      "normal": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_N.T_MageDraconidF_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_ORM.T_MageDraconidF_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_ORM.T_MageDraconidF_ORM",
+      "t_mage_draconid_f_orm": "/Game/BrokenSky/Characters/MageDraconidF/Textures/T_MageDraconidF_ORM.T_MageDraconidF_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

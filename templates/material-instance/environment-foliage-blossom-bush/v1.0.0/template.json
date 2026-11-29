@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-blossom-bush",
+  "slug": "environment-foliage-blossom-bush",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:b6cf9ec8e7239daf07feba9ca39c6757d74458e0bfb3f4fa55625618ab6478a8",
+  "spec": {
+    "display_name": "Foliage_BlossomBush",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_BlossomBush.MI_Foliage_BlossomBush",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.43415365,
+        "g": 0.43415365,
+        "b": 0.3712377,
+        "a": 1.0,
+        "hex": "B0B0A4"
+      },
+      "lit_colour": {
+        "r": 0.8549926,
+        "g": 0.838799,
+        "b": 0.7454042,
+        "a": 1.0,
+        "hex": "EEECE0"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.0,
+      "clump_variation": 0.04,
+      "roughness": 0.7,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 6.0,
+      "flutter_cm": 3.5,
+      "flutter_speed": 2.2,
+      "wind_reach": 5000.0,
+      "normal_strength": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-highcrown-gatehouse",
+  "slug": "environment-highcrown-gatehouse",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:7acb2a68a57ea16c58c1011694b800d2c2f75adf14996800ffceb68616a7c78f",
+  "spec": {
+    "display_name": "Highcrown_Gatehouse",
+    "category_tag": "environment",
+    "subcategory_tag": "highcrown-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Highcrown/Materials/MI_Highcrown_Gatehouse.MI_Highcrown_Gatehouse",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Gatehouse_BC.T_Highcrown_Gatehouse_BC",
+      "base_color": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Gatehouse_BC.T_Highcrown_Gatehouse_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Gatehouse_N.T_Highcrown_Gatehouse_N",
+      "normal": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Gatehouse_N.T_Highcrown_Gatehouse_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Gatehouse_ORM.T_Highcrown_Gatehouse_ORM",
+      "orm": "/Game/BrokenSky/Environment/Highcrown/Textures/T_Highcrown_Gatehouse_ORM.T_Highcrown_Gatehouse_ORM"
+    },
+    "scalars": {
+      "variation": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true,
+      "phys_material": {
+        "object_name": "PhysicalMaterial'PM_Stone'",
+        "object_path": "/Game/BrokenSky/Audio/Surfaces/PM_Stone.0"
+      },
+      "override_phys_material": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-foliage-grass",
+  "slug": "environment-foliage-grass",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:5a6599237ad7d02dd66a32120caa3ee59bb7da5ae53ef3fe1cd0100dec2e3331",
+  "spec": {
+    "display_name": "Foliage_Grass",
+    "category_tag": "environment",
+    "subcategory_tag": "flora-materials",
+    "unreal_asset": "/Game/BrokenSky/Environment/Flora/Materials/MI_Foliage_Grass.MI_Foliage_Grass",
+    "blend_mode": 0,
+    "shading_model": 6,
+    "colors": {
+      "shadow_colour": {
+        "r": 0.0129830325,
+        "g": 0.064803265,
+        "b": 0.017641954,
+        "a": 1.0,
+        "hex": "1E4824"
+      },
+      "lit_colour": {
+        "r": 0.20155625,
+        "g": 0.3515326,
+        "b": 0.07227185,
+        "a": 1.0,
+        "hex": "7CA04C"
+      },
+      "dry_shadow_colour": {
+        "r": 0.21223076,
+        "g": 0.122138776,
+        "b": 0.02121901,
+        "a": 1.0,
+        "hex": "7F6228"
+      },
+      "dry_lit_colour": {
+        "r": 0.63759685,
+        "g": 0.462077,
+        "b": 0.13013647,
+        "a": 1.0,
+        "hex": "D1B565"
+      },
+      "petal_a_shadow_colour": {
+        "r": 0.5149177,
+        "g": 0.5028865,
+        "b": 0.4125426,
+        "a": 1.0,
+        "hex": "BEBCAC"
+      },
+      "petal_a_lit_colour": {
+        "r": 0.838799,
+        "g": 0.8148466,
+        "b": 0.6866853,
+        "a": 1.0,
+        "hex": "ECE9D8"
+      },
+      "petal_b_shadow_colour": {
+        "r": 0.43965718,
+        "g": 0.22322796,
+        "b": 0.00303527,
+        "a": 1.0,
+        "hex": "B1820A"
+      },
+      "petal_b_lit_colour": {
+        "r": 0.8962694,
+        "g": 0.6239604,
+        "b": 0.030713445,
+        "a": 1.0,
+        "hex": "F3CF31"
+      },
+      "petal_c_shadow_colour": {
+        "r": 0.12743768,
+        "g": 0.05612849,
+        "b": 0.31398872,
+        "a": 1.0,
+        "hex": "644398"
+      },
+      "petal_c_lit_colour": {
+        "r": 0.42326766,
+        "g": 0.20863687,
+        "b": 0.7605245,
+        "a": 1.0,
+        "hex": "AE7EE2"
+      },
+      "petal_d_shadow_colour": {
+        "r": 0.061246052,
+        "g": 0.12743768,
+        "b": 0.55201143,
+        "a": 1.0,
+        "hex": "4664C4"
+      },
+      "petal_d_lit_colour": {
+        "r": 0.13843161,
+        "g": 0.2541521,
+        "b": 0.7605245,
+        "a": 1.0,
+        "hex": "688AE2"
+      },
+      "warm_shadow_colour": {
+        "r": 0.02121901,
+        "g": 0.07618538,
+        "b": 0.014443844,
+        "a": 1.0,
+        "hex": "284E20"
+      },
+      "warm_lit_colour": {
+        "r": 0.31398872,
+        "g": 0.40197778,
+        "b": 0.08021982,
+        "a": 1.0,
+        "hex": "98AA50"
+      },
+      "cool_shadow_colour": {
+        "r": 0.00699541,
+        "g": 0.04231141,
+        "b": 0.017641954,
+        "a": 1.0,
+        "hex": "143A24"
+      },
+      "cool_lit_colour": {
+        "r": 0.07618538,
+        "g": 0.23839757,
+        "b": 0.064803265,
+        "a": 1.0,
+        "hex": "4E8648"
+      },
+      "petal_e_shadow_colour": {
+        "r": 0.4452012,
+        "g": 0.015996294,
+        "b": 0.010329823,
+        "a": 1.0,
+        "hex": "B2221A"
+      },
+      "petal_e_lit_colour": {
+        "r": 0.7454042,
+        "g": 0.034339808,
+        "b": 0.019382361,
+        "a": 1.0,
+        "hex": "E03426"
+      }
+    },
+    "scalars": {
+      "shade_power": 1.15,
+      "clump_variation": 0.1,
+      "roughness": 0.85,
+      "texture_amount": 0.0,
+      "glow": 0.0,
+      "bend_cm": 9.0,
+      "flutter_cm": 3.0,
+      "flutter_speed": 3.0,
+      "wind_reach": 4000.0,
+      "normal_strength": 0.0,
+      "instance_variation": 0.14,
+      "instance_warmth": 0.05,
+      "patch_variation": 0.14,
+      "patch_warmth": 0.03,
+      "instance_hue": 0.6,
+      "patch_hue": 0.55,
+      "hue_spread": 1.0,
+      "hue_patch_size": 5600.0,
+      "sun_hue": 0.0,
+      "patch_spread": 0.25,
+      "bloom_pairs": 4.0,
+      "bloom_patch_size": 4400.0,
+      "field_bloom_size": 3800.0,
+      "field_bloom_from": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "max_world_position_offset_displacement": 60.0,
+        "two_sided": true,
+        "shading_model": "EMaterialShadingModel::MSM_TwoSidedFoliage"
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": false,
+    "has_top_normals": false,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": true
+  }
+}

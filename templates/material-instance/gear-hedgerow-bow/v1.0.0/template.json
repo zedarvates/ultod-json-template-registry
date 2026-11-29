@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:gear-hedgerow-bow",
+  "slug": "gear-hedgerow-bow",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:6aa18ee916695c951c51cde73f86c68046cc51bbabd8517b1af955464acda54f",
+  "spec": {
+    "display_name": "HedgerowBow",
+    "category_tag": "gear",
+    "subcategory_tag": "archer",
+    "unreal_asset": "/Game/BrokenSky/Gear/Archer/MI_HedgerowBow.MI_HedgerowBow",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_BC.T_HedgerowBow_BC",
+      "t_hedgerow_bow_bc": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_BC.T_HedgerowBow_BC",
+      "pm_normals": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_N.T_HedgerowBow_N",
+      "normal": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_N.T_HedgerowBow_N",
+      "packed": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_ORM.T_HedgerowBow_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_ORM.T_HedgerowBow_ORM",
+      "t_hedgerow_bow_orm": "/Game/BrokenSky/Gear/Archer/T_HedgerowBow_ORM.T_HedgerowBow_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

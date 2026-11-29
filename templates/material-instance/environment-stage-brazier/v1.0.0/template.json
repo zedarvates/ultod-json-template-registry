@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-stage-brazier",
+  "slug": "environment-stage-brazier",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:07913b5ae38c41f3a6b32b73908c64fb489bb05ab92b0af5265eef87091af74f",
+  "spec": {
+    "display_name": "Stage_Brazier",
+    "category_tag": "environment",
+    "subcategory_tag": "stage",
+    "unreal_asset": "/Game/BrokenSky/Environment/Stage/MI_Stage_Brazier.MI_Stage_Brazier",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Environment/Stage/T_Stage_Brazier_BC.T_Stage_Brazier_BC",
+      "base_color": "/Game/BrokenSky/Environment/Stage/T_Stage_Brazier_BC.T_Stage_Brazier_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Stage/T_Stage_Brazier_N.T_Stage_Brazier_N",
+      "normal": "/Game/BrokenSky/Environment/Stage/T_Stage_Brazier_N.T_Stage_Brazier_N",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Stage/T_Stage_Brazier_ORM.T_Stage_Brazier_ORM",
+      "orm": "/Game/BrokenSky/Environment/Stage/T_Stage_Brazier_ORM.T_Stage_Brazier_ORM"
+    },
+    "scalars": {
+      "variation": 0.0
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": true,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

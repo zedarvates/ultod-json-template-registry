@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mender-orc-m",
+  "slug": "characters-mender-orc-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:54eb32ff65365409a036e3c04c3f42e312735cfc202f2a335e41d19127b8b6ec",
+  "spec": {
+    "display_name": "MenderOrcM",
+    "category_tag": "characters",
+    "subcategory_tag": "mender-orc-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/MenderOrcM/MI_MenderOrcM.MI_MenderOrcM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_BC.T_MenderOrcM_BC",
+      "base_color": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_BC.T_MenderOrcM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_N.T_MenderOrcM_N",
+      "normal": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_N.T_MenderOrcM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_ORM.T_MenderOrcM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_ORM.T_MenderOrcM_ORM",
+      "t_mender_orc_m_orm": "/Game/BrokenSky/Characters/MenderOrcM/Textures/T_MenderOrcM_ORM.T_MenderOrcM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

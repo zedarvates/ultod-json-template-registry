@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-town-man-light-elf-m",
+  "slug": "characters-town-man-light-elf-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:fe065de9995a005d73330d23dc6261739ab7f2a2f84b001dd69abad3b133ecbd",
+  "spec": {
+    "display_name": "TownManLightElfM",
+    "category_tag": "characters",
+    "subcategory_tag": "town-man-light-elf-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/TownManLightElfM/MI_TownManLightElfM.MI_TownManLightElfM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_BC.T_TownManLightElfM_BC",
+      "base_color": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_BC.T_TownManLightElfM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_N.T_TownManLightElfM_N",
+      "normal": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_N.T_TownManLightElfM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_ORM.T_TownManLightElfM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_ORM.T_TownManLightElfM_ORM",
+      "t_town_man_light_elf_m_orm": "/Game/BrokenSky/Characters/TownManLightElfM/Textures/T_TownManLightElfM_ORM.T_TownManLightElfM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

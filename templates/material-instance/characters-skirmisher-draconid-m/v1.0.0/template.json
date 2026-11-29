@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-skirmisher-draconid-m",
+  "slug": "characters-skirmisher-draconid-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:52271f888bb61ab389bb186612c34d24a538d045b275bc8eedc3289ab0a5c370",
+  "spec": {
+    "display_name": "SkirmisherDraconidM",
+    "category_tag": "characters",
+    "subcategory_tag": "skirmisher-draconid-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/SkirmisherDraconidM/MI_SkirmisherDraconidM.MI_SkirmisherDraconidM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_BC.T_SkirmisherDraconidM_BC",
+      "base_color": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_BC.T_SkirmisherDraconidM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_N.T_SkirmisherDraconidM_N",
+      "normal": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_N.T_SkirmisherDraconidM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_ORM.T_SkirmisherDraconidM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_ORM.T_SkirmisherDraconidM_ORM",
+      "t_skirmisher_draconid_m_orm": "/Game/BrokenSky/Characters/SkirmisherDraconidM/Textures/T_SkirmisherDraconidM_ORM.T_SkirmisherDraconidM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

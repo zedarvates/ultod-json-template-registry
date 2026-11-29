@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:characters-mender-human-m",
+  "slug": "characters-mender-human-m",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:ed69696a43511be951bc9436cff592abf8e53762f6a64e1e67c677c1d4b49e47",
+  "spec": {
+    "display_name": "MenderHumanM",
+    "category_tag": "characters",
+    "subcategory_tag": "mender-human-m",
+    "unreal_asset": "/Game/BrokenSky/Characters/MenderHumanM/MI_MenderHumanM.MI_MenderHumanM",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "pm_diffuse": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_BC.T_MenderHumanM_BC",
+      "base_color": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_BC.T_MenderHumanM_BC",
+      "pm_normals": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_N.T_MenderHumanM_N",
+      "normal": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_N.T_MenderHumanM_N",
+      "occlusion_roughness_metallic": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_ORM.T_MenderHumanM_ORM",
+      "pm_specular_masks": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_ORM.T_MenderHumanM_ORM",
+      "t_mender_human_m_orm": "/Game/BrokenSky/Characters/MenderHumanM/Textures/T_MenderHumanM_ORM.T_MenderHumanM_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4194305
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}

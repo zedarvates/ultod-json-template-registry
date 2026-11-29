@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/material-instance/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "material-instance:environment-dawnglade-water-mill",
+  "slug": "environment-dawnglade-water-mill",
+  "family": "material-instance",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:b96d37f0e230871c829880eb620ae91655bbd7b7564c5b9baa7c05c784d06b60",
+  "spec": {
+    "display_name": "Dawnglade_WaterMill",
+    "category_tag": "environment",
+    "subcategory_tag": "village-mills",
+    "unreal_asset": "/Game/BrokenSky/Environment/Village/Mills/MI_Dawnglade_WaterMill.MI_Dawnglade_WaterMill",
+    "blend_mode": 0,
+    "shading_model": 0,
+    "textures": {
+      "base_colour": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_BC.T_Dawnglade_WaterMill_BC",
+      "pm_specular_masks": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_ORM.T_Dawnglade_WaterMill_ORM",
+      "t_dawnglade_water_mill_bc": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_BC.T_Dawnglade_WaterMill_BC",
+      "pm_normals": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_N.T_Dawnglade_WaterMill_N",
+      "normal": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_N.T_Dawnglade_WaterMill_N",
+      "packed": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_ORM.T_Dawnglade_WaterMill_ORM",
+      "t_dawnglade_water_mill_orm": "/Game/BrokenSky/Environment/Village/Mills/T_Dawnglade_WaterMill_ORM.T_Dawnglade_WaterMill_ORM"
+    },
+    "properties": {
+      "base_property_overrides": {
+        "opacity_mask_clip_value": 0.3333,
+        "usage_flags": 4456576,
+        "override_usage_flags": 262144
+      },
+      "included_in_base_game": true
+    },
+    "has_top_diffuse": true,
+    "has_top_normals": true,
+    "has_top_specular_masks": false,
+    "has_top_emissive": false,
+    "is_translucent": false,
+    "is_null": false
+  }
+}
