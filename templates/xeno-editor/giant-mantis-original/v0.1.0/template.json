@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.3.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:giant-mantis-original",
+  "slug": "giant-mantis-original",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:01837a072c121874ac2976c629b7a774f391d0324303c7f568cd5075bdce7289",
+  "spec": {
+    "display_name": "Mante religieuse géante",
+    "genome_file": "assets/xeno-editor/giant-mantis-original/v0.1.0/genome.json",
+    "source_recipe_file": "assets/xeno-editor/giant-mantis-original/v0.1.0/source-recipe.json",
+    "preview_file": "assets/xeno-editor/giant-mantis-original/v0.1.0/preview.png",
+    "registration_file": "assets/xeno-editor/giant-mantis-original/v0.1.0/registration.json",
+    "genome_sha256": "31a5200d725d7c85089a47c708eda9d34caab89b122f1eb7c3b2d6a78c87e4f8",
+    "source_recipe_sha256": "4715d0cfb6161dfda2aa521be73159068bd1631cd16becac6a10b0011d5f7c2d",
+    "preview_sha256": "e4566ae47ff6232e3eb033deead379393a4b53feeecf63087108d0f26f64d8d2",
+    "registration_sha256": "9727f226b9bcb9884f302db0b2382e399d5dc9fb81f4599757a843019919a427",
+    "reviewed_model_sha256": "95accf4e4679dec435a2e1b12b54d06d302637039ea3bae945238c4adfdbf079",
+    "review_status": "review-only",
+    "evidence_scope": "procedural-build-and-static-render",
+    "parts": [
+      {
+        "id": "mantis_body_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_body_01.glb",
+        "sha256": "c94a668e0b116a58efc44688293e61ac0d16c9840ace9c4e4bd9331dda47d629"
+      },
+      {
+        "id": "mantis_head_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_head_01.glb",
+        "sha256": "f89e72a9d0e8543ed6b52b9e7d7acee3d649869aa7430cb79daf1b623a26ad4f"
+      },
+      {
+        "id": "mantis_antenna_r_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_antenna_r_01.glb",
+        "sha256": "0368f6be3b737fa79ce8d867b96435c7cd678175b273153a1d7c258fa2804e49"
+      },
+      {
+        "id": "mantis_antenna_l_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_antenna_l_01.glb",
+        "sha256": "4605ab882add1c66ad5eb5841a142d159652340ad6f1f2322231a8ed8cfab4ae"
+      },
+      {
+        "id": "mantis_claw_r_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_claw_r_01.glb",
+        "sha256": "b1f718b8501a86c035654ad6f49aa06137257fffff254b186c2a9e6a5adb9b77"
+      },
+      {
+        "id": "mantis_claw_l_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_claw_l_01.glb",
+        "sha256": "ab4513a2c130688eded48340ab818db3b32bd833a115aae6ae377a2df63e15ff"
+      },
+      {
+        "id": "mantis_tegmen_r_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_tegmen_r_01.glb",
+        "sha256": "5d956e1db95989a1c2a36f6984ff900d9b73d03971c37f3e189e9d10ea5fa0ca"
+      },
+      {
+        "id": "mantis_tegmen_l_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_tegmen_l_01.glb",
+        "sha256": "87b9d897d9c589c6c2af735fe542d08e48263ff303143055aed4b63b626a16dc"
+      },
+      {
+        "id": "mantis_leg_01",
+        "file": "assets/xeno-editor/giant-mantis-original/v0.1.0/parts/mantis_leg_01.glb",
+        "sha256": "a2e9163e832bd1d7951444a4b67bd49b904a88068c3ef61f5fffd90a1161b528"
+      }
+    ]
+  }
+}

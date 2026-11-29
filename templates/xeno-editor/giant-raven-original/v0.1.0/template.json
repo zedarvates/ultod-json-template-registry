@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.3.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:giant-raven-original",
+  "slug": "giant-raven-original",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:8fb36ccca8bb536a7eaec6102a77036b1c8a20a248d9a3e76d36bbdd0658c014",
+  "spec": {
+    "display_name": "Corbeau géant",
+    "genome_file": "assets/xeno-editor/giant-raven-original/v0.1.0/genome.json",
+    "source_recipe_file": "assets/xeno-editor/giant-raven-original/v0.1.0/source-recipe.json",
+    "preview_file": "assets/xeno-editor/giant-raven-original/v0.1.0/preview.png",
+    "registration_file": "assets/xeno-editor/giant-raven-original/v0.1.0/registration.json",
+    "genome_sha256": "d0ac1558d301bfab590344aae4a6c2195ac8457dee16ce5d33ccfdb3e6aa89e0",
+    "source_recipe_sha256": "c4715d45edc2806e673a72bd4d223120b7dc7f1fe369b526913c561d3bd6f5b1",
+    "preview_sha256": "de907de695788366ab5bb05c89334a1a01ad72c1af2aaeac6c407b819081cff7",
+    "registration_sha256": "220bf89e8ebe7270c1753555537d7a60436c9c1a5f065df3127b0c14d7be4990",
+    "reviewed_model_sha256": "5ba197184a430cfba357570f12b1a5eb6d93702162e3b7465768d41bc6131f39",
+    "review_status": "review-only",
+    "evidence_scope": "procedural-build-and-static-render",
+    "parts": [
+      {
+        "id": "raven_body_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_body_01.glb",
+        "sha256": "d92df4cd8835877a16b1f53e6e556c8520e6daf06735dc00b3c512444f57415d"
+      },
+      {
+        "id": "raven_head_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_head_01.glb",
+        "sha256": "e2ad92a01b0f847a7be6769248b8c255b9b6545f799aabfc18ae9fddea052a31"
+      },
+      {
+        "id": "raven_wing_r_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_wing_r_01.glb",
+        "sha256": "6fd181a8de772f44b21f9d28045c8ba45358c1231080a83f628ab3355548a71b"
+      },
+      {
+        "id": "raven_wing_l_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_wing_l_01.glb",
+        "sha256": "c8668224434cee6133a90715522622163517ae2f939a308fc03c4e7d3f8a308f"
+      },
+      {
+        "id": "raven_tail_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_tail_01.glb",
+        "sha256": "5d1d9f3eece8d3bf90cc2d041d26fec887da8066dd3f65c3cb1594646d41a7b2"
+      },
+      {
+        "id": "raven_leg_r_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_leg_r_01.glb",
+        "sha256": "71d72268c1e49cebb6e1d05e8ef64a8b370a556c29f1d45bf971d5e3320cabb2"
+      },
+      {
+        "id": "raven_leg_l_01",
+        "file": "assets/xeno-editor/giant-raven-original/v0.1.0/parts/raven_leg_l_01.glb",
+        "sha256": "456a5e474e681796852d5fb3d6ea78650861d38f0b015354c714afbbb85fef39"
+      }
+    ]
+  }
+}
