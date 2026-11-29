@@ -24,4 +24,4 @@ Les entrées décrivent des génomes conservés pour revue. Les assets et géné
 - [Mante religieuse géante v0.1.2 — capture dans l’éditeur](giant-mantis-original/v0.1.2/README.md)
 - [Corbeau géant v0.1.2 — capture dans l’éditeur](giant-raven-original/v0.1.2/README.md)
 - [Griffon v0.1.2 — capture dans l’éditeur](griffon-original/v0.1.2/README.md)
-- [Oni cornu v0.1.2 — capture dans l’éditeur](horned-oni-original/v0.1.2/README.md)
+- [Oni cornu v0.1.3 — capture dans l’éditeur](horned-oni-original/v0.1.3/README.md)
