@@ -78,13 +78,13 @@ Revue locale sur sol plat dans l’éditeur et Godot isolé. Coutures du corps, 
 
 ## Cheval brun — silhouette et marche
 
-![Cheval brun — silhouette et marche — capture Godot de la recette reconstruite](horse-original/v0.1.0/preview.png)
+![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.1.1/preview.png)
 
-[Fiche 0.1.0](horse-original/v0.1.0/README.md) · [Recette JSON](horse-original/v0.1.0/recipe.json)
+[Fiche 0.1.1](horse-original/v0.1.1/README.md) · [Recette JSON](horse-original/v0.1.1/recipe.json)
 
-Première revue équine : pièces originales de l’éditeur, oreilles raccordées, crinière visible et membres reconstruits avec sections mesurées. Recette reconstruite, appuis et coût de 64 instances contrôlés ; finition encore stylisée.
+Museau élargi et arrondi, avec deux naseaux creusés. La fiche montre le cheval entier et le détail de la tête.
 
-Première revue équine encore stylisée sur sol plat, dans l’éditeur et Godot isolés. Tête, naseaux, crinière et queue restent à affiner. Aucun photoréalisme final, terrain, virage, force, collision exhaustive, monde principal, réseau ou VR qualifié.
+Revue locale dans la visionneuse équine. Les appuis ont été échantillonnés aux trois niveaux de détail.
 
 ## Rapace — peau continue et écailles
 
