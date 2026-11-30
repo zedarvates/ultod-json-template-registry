@@ -18,11 +18,11 @@ Pose statique chargée dans l’éditeur de créatures. Animation et intégratio
 
 ## Griffon
 
-![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.7/preview.png)
+![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.8/preview.png)
 
-[Fiche 0.1.7](../../templates/xeno-editor/griffon-original/v0.1.7/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.7/source-recipe.json)
+[Fiche 0.1.8](../../templates/xeno-editor/griffon-original/v0.1.8/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.8/source-recipe.json)
 
-Le pelage fauve doré rejoint une collerette plus claire. Les ailes brun châtain étagent trois rangées de plumes, avec des rémiges plus sombres au bord de l’éventail.
+Les quatre pattes portent chacune quatre doigts distincts. Les griffes brun sombre se recourbent vers le sol et ressortent sur les doigts fauves.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
