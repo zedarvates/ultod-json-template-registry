@@ -78,11 +78,11 @@ Revue locale sur sol plat dans l’éditeur et Godot isolé. Coutures du corps, 
 
 ## Cheval brun — silhouette et marche
 
-![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.1.8/preview.png)
+![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.1.9/preview.png)
 
-[Fiche 0.1.8](horse-original/v0.1.8/README.md) · [Recette JSON](horse-original/v0.1.8/recipe.json)
+[Fiche 0.1.9](horse-original/v0.1.9/README.md) · [Recette JSON](horse-original/v0.1.9/recipe.json)
 
-Ganache et museau remodelés, épaules raccordées au poitrail et postérieurs reprofilés. La fiche compare les deux silhouettes et montre la tête en détail.
+Jarrets reconstruits et yeux redessinés. Deux comparaisons au même cadrage montrent le changement au pas et le détail des paupières.
 
 225 observations sur sol plat dans la visionneuse locale. Les équipements exportés correspondent aux emplacements du serveur.
 
