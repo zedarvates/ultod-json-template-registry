@@ -18,11 +18,11 @@ Pose statique chargée dans l’éditeur de créatures. Animation et intégratio
 
 ## Griffon
 
-![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.4/preview.png)
+![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.5/preview.png)
 
-[Fiche 0.1.4](../../templates/xeno-editor/griffon-original/v0.1.4/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.4/source-recipe.json)
+[Fiche 0.1.5](../../templates/xeno-editor/griffon-original/v0.1.5/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.5/source-recipe.json)
 
-Un poitrail large et profond rejoint un ventre relevé. Les cuisses galbées se replient vers les jarrets et les quatre pattes portent de larges pieds à quatre doigts.
+La queue fauve descend derrière le jarret et remonte en crochet. Trois mèches brun sombre dessinent la touffe terminale. La recette utilise la pièce de queue griffon_tail_05.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
