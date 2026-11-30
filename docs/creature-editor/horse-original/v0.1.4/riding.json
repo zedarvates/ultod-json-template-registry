@@ -1,0 +1,26 @@
+{
+  "schema": "uo.horse-project/v1",
+  "generator": "uo.horse-original/v1",
+  "delivery": "review_only",
+  "equipment": {
+    "saddle": "riding",
+    "bit": "bridle_reins"
+  },
+  "source_sha256": "ce09bcaf69c49c02e18212e2f24a7853e3ef85c497fbfec445683673a591088c",
+  "visual_revision": {
+    "base_sha256": "d24e0953178c948713ed9b27f1b48d048c09f19813f3a6a840711ecafb4627fe",
+    "profile": "full-layered-tail",
+    "scope": "postprocess-build-13",
+    "model_sha256": "ce09bcaf69c49c02e18212e2f24a7853e3ef85c497fbfec445683673a591088c"
+  },
+  "recipe": {
+    "schema": "uo.horse-shape/v1",
+    "delivery": "review_only",
+    "body_length_m": 1.8,
+    "stride_m": 0.28,
+    "lift_m": 0.12,
+    "period_s": 1.9,
+    "tail_sway_rad": 0.02,
+    "mane_sway_rad": 0.012
+  }
+}
