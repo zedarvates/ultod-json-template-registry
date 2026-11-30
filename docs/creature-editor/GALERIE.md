@@ -18,11 +18,11 @@ Pose statique chargée dans l’éditeur de créatures. Animation et intégratio
 
 ## Griffon
 
-![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.6/preview.png)
+![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.7/preview.png)
 
-[Fiche 0.1.6](../../templates/xeno-editor/griffon-original/v0.1.6/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.6/source-recipe.json)
+[Fiche 0.1.7](../../templates/xeno-editor/griffon-original/v0.1.7/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.7/source-recipe.json)
 
-Les ailes se redressent depuis les épaules. Deux rangées de couvertures ocre chevauchent les longues rémiges brunes disposées en éventail.
+Le pelage fauve doré rejoint une collerette plus claire. Les ailes brun châtain étagent trois rangées de plumes, avec des rémiges plus sombres au bord de l’éventail.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
