@@ -78,11 +78,11 @@ Revue locale sur sol plat dans l’éditeur et Godot isolé. Coutures du corps, 
 
 ## Cheval brun — silhouette et marche
 
-![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.1.4/preview.png)
+![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.1.5/preview.png)
 
-[Fiche 0.1.4](horse-original/v0.1.4/README.md) · [Recette JSON](horse-original/v0.1.4/recipe.json)
+[Fiche 0.1.5](horse-original/v0.1.5/README.md) · [Recette JSON](horse-original/v0.1.5/recipe.json)
 
-Queue plus fournie et pointes étagées. La fiche montre le cheval entier et la queue de trois quarts arrière.
+Pince inclinée, talons abaissés et raccord au paturon ajusté. La fiche montre le cheval entier et les sabots.
 
 Revue locale dans la visionneuse équine. Les appuis ont été échantillonnés aux trois niveaux de détail.
 
