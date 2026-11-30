@@ -1,0 +1,39 @@
+{
+  "name": "Brebis bise",
+  "skin": "laine-bise",
+  "material": "OriginalIvoryWool",
+  "linear_multiplier": [
+    0.83,
+    0.77,
+    0.71
+  ],
+  "base_sha256": "151ed0873e4bd44ef0bcb5dfa110f69fd6d3319cdecb82c6bd31f1d64eceb4ff",
+  "editor_project": {
+    "schema": "uo.sheep-project/v1",
+    "delivery": "review_only",
+    "generator": "uo.sheep-original/v1",
+    "source_static_sha256": "3ea3434f41a3d5a6abb8763a092ce363cd42d852f412a363af1a1f06a8233ce5",
+    "source_walk_sha256": "151ed0873e4bd44ef0bcb5dfa110f69fd6d3319cdecb82c6bd31f1d64eceb4ff",
+    "shape": {
+      "schema": "uo.sheep-shape/v1",
+      "delivery": "review_only",
+      "identity": "sheep",
+      "body_length_m": 1.15,
+      "body_width_m": 0.5,
+      "body_height_m": 0.57,
+      "leg_count": 4,
+      "hoof_cloves_each": 2,
+      "head_profile": "ewe-head-original-v1",
+      "wool_source": "assets/sheep-wool-original.png",
+      "wool_source_sha256": "629c0a9086f0fcc9812e9d4775ae90ead1dbd02aa4975d8c5dd8f15f3d7b8cff"
+    },
+    "gait": {
+      "schema": "uo.sheep-walk-shape/v1",
+      "delivery": "review_only",
+      "body_length_m": 1.15,
+      "stride_m": 0.1,
+      "lift_m": 0.08,
+      "period_s": 1.6
+    }
+  }
+}

@@ -10,21 +10,45 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ![Ronge-braise — capture de l’atelier équin équipé](ronge-braise/v0.1.0/preview.png)
 
-[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json)
+[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json) · [Marche et attaches](ronge-braise/v0.1.0/nethercore/README.md)
 
 Deux cornes de basalte aux pointes orangées encadrent sa tête. Sa robe sombre et ses crins cuivrés accompagnent un bât à paniers, des fers et une barde acajou tournée de −28°.
 
-Prototype sur le rig équin de l’atelier. La capture montre la parure attachée à HorseHead et le harnachement dans la vue trois quarts au repos. Comportement en jeu à qualifier.
+Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
+
+![Ronge-braise dans Le refuge des veilleurs](ronge-braise/v0.1.0/nethercore/jeu-1.png)
 
 ## Coursier des aurores
 
 ![Coursier des aurores — capture de l’atelier équin équipé](coursier-des-aurores/v0.1.0/preview.png)
 
-[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json)
+[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json) · [Marche et attaches](coursier-des-aurores/v0.1.0/nethercore/README.md)
 
 Sa corne de prisme est flanquée de deux aigrettes. Sa robe turquoise et ses crins violets accompagnent une selle de monte, une bride, des fers et une barde ardoise tournée de +115°.
 
-Prototype sur le rig équin de l’atelier. La capture montre la parure attachée à HorseHead et le harnachement dans la vue trois quarts au repos. Comportement en jeu à qualifier.
+Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
+
+![Coursier des aurores dans Le refuge des veilleurs](coursier-des-aurores/v0.1.0/nethercore/jeu-1.png)
+
+## Brebis bise
+
+![Brebis bise — capture en jeu dans Nethercore](brebis-bise/v0.1.0/preview.png)
+
+[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json)
+
+Variante à laine beige grisée, avec la démarche SheepWalkReview du modèle de l’éditeur.
+
+Captures dans la partie locale du Refuge des veilleurs. La recette conserve le projet de base, son empreinte et le multiplicateur de couleur linéaire.
+
+## Lapin de garenne
+
+![Lapin de garenne — capture en jeu dans Nethercore](lapin-de-garenne/v0.1.0/preview.png)
+
+[Fiche 0.1.0](lapin-de-garenne/v0.1.0/README.md) · [Recette JSON](lapin-de-garenne/v0.1.0/recipe.json)
+
+Variante à pelage brun agouti, avec la démarche RabbitWalk du modèle de l’éditeur.
+
+Captures dans la partie locale du Refuge des veilleurs. La recette conserve le projet de base, son empreinte et le multiplicateur de couleur linéaire.
 
 ## Corbeau géant
 

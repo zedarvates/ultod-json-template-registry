@@ -11,3 +11,5 @@ Prototype sur le rig équin de l’atelier. La capture montre la parure attaché
 Pour reproduire la vue, ouvrir le modèle équin build 19 indiqué par la recette, appliquer la palette sélectionnée et son équipement, puis placer la parure à la transformation identité dans le repère local de HorseHead. La rotation de teinte porte sur la barde de cuir.
 
 Dans l’atelier équin, le champ **Importer la recette de la galerie** accepte directement le [fichier d’apparence de la barde](barde.appearance.json).
+
+[Captures en jeu et mesures des attaches](nethercore/README.md)
