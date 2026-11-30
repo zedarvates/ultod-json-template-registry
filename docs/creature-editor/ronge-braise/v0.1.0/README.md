@@ -6,7 +6,7 @@ Deux cornes de basalte aux pointes orangées encadrent sa tête. Sa robe sombre 
 
 Prototype sur le rig équin de l’atelier. La capture montre la parure attachée à HorseHead et le harnachement dans la vue trois quarts au repos. Comportement en jeu à qualifier.
 
-[Recette équine](recipe.json) · [Parure originale GLB](crest.glb) · [Attache et empreinte](attachment.json) · [Template du monstre](../../../../templates/monsters/ronge-braise/v0.1.0/template.json)
+[Recette équine](recipe.json) · [Parure originale GLB](crest.glb) · [Attache et empreinte](attachment.json) · [Template du monstre](../../../../templates/monsters/ronge-braise/v1.0.0/template.json)
 
 Pour reproduire la vue, ouvrir le modèle équin build 19 indiqué par la recette, appliquer la palette sélectionnée et son équipement, puis placer la parure à la transformation identité dans le repère local de HorseHead. La rotation de teinte porte sur la barde de cuir.
 
