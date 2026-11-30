@@ -9810,6 +9810,25 @@
       "contract_version": null
     },
     {
+      "kind": "creature-template",
+      "family": "creatures",
+      "contract_version": "1.0.0",
+      "schema_file": "templates/schemas/creatures/v1.0.0/schema.json",
+      "validation_profile": "strict-v1",
+      "id": "creatures:brebis-bise",
+      "slug": "brebis-bise",
+      "name": "brebis-bise",
+      "version": "1.0.0",
+      "status": "experimental",
+      "spec_checksum": "sha256:b209794f8ddef032cd71b76d35ae84b663d16065631377915c1285813aae0561",
+      "compatibility": [],
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "file": "templates/creatures/brebis-bise/v1.0.0/template.json",
+      "sha256": "48b7e957470a45f0fc5669cbdc1212538b2cbf4168ed9690d1129424442109ff"
+    },
+    {
       "name": "celt-banshee",
       "kind": "creature-template",
       "version": "0.1.0",
@@ -10682,6 +10701,25 @@
       "supersedes": [
         "creatures:fant-med-unicorn@0.1.0"
       ]
+    },
+    {
+      "kind": "creature-template",
+      "family": "creatures",
+      "contract_version": "1.0.0",
+      "schema_file": "templates/schemas/creatures/v1.0.0/schema.json",
+      "validation_profile": "strict-v1",
+      "id": "creatures:lapin-de-garenne",
+      "slug": "lapin-de-garenne",
+      "name": "lapin-de-garenne",
+      "version": "1.0.0",
+      "status": "experimental",
+      "spec_checksum": "sha256:7295c96a3b20cfc55e4adb2739beb787dd28269a916fbfa9c3d70e589406a977",
+      "compatibility": [],
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "file": "templates/creatures/lapin-de-garenne/v1.0.0/template.json",
+      "sha256": "e73bc2cd304aa14f4e530cc2b48c5c40fe4a1455a2c829dd2715fb9aa8274194"
     },
     {
       "name": "lunar-training-drone",
