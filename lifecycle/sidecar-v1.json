@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "f753cc2edcafc6de9e8afd5003d05b2596509e2b927ee4a6b3e102dce0cf6b94",
+    "catalog_sha256": "a97caa5ff46c502ab61618b8ce143f9307396aff1eb2acdb916ade4a12bd0fce",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -89788,6 +89788,17 @@
     },
     {
       "ref": "xeno-editor:griffon-original@0.1.5",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:griffon-original@0.1.6",
       "kind": "xeno-editor-template",
       "stage": "experimental",
       "status_source": "catalog-status",

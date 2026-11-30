@@ -18,11 +18,11 @@ Pose statique chargée dans l’éditeur de créatures. Animation et intégratio
 
 ## Griffon
 
-![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.5/preview.png)
+![Griffon — capture de l’éditeur](../../assets/xeno-editor/griffon-original/v0.1.6/preview.png)
 
-[Fiche 0.1.5](../../templates/xeno-editor/griffon-original/v0.1.5/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.5/source-recipe.json)
+[Fiche 0.1.6](../../templates/xeno-editor/griffon-original/v0.1.6/README.md) · [Recette JSON](../../assets/xeno-editor/griffon-original/v0.1.6/source-recipe.json)
 
-La queue fauve descend derrière le jarret et remonte en crochet. Trois mèches brun sombre dessinent la touffe terminale. La recette utilise la pièce de queue griffon_tail_05.
+Les ailes se redressent depuis les épaules. Deux rangées de couvertures ocre chevauchent les longues rémiges brunes disposées en éventail.
 
 Pose statique chargée dans l’éditeur de créatures. Animation et intégration en jeu à qualifier.
 
