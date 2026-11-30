@@ -50,7 +50,7 @@ def generate():
             capture = row['game_capture']
             if not (DOC / capture).is_file():
                 raise ValueError(f'Missing game capture: {capture}')
-            blocks.append(f"![{row['name']} dans Le refuge des veilleurs]({capture})")
+            blocks.append(f"![{row['name']} — {row.get('game_caption', 'Capture en jeu')}]({capture})")
     blocks.append('La version statique du [scorpion 0.1.0](scorpion-original/v0.1.0/README.md) '
                   'et le [génome d’araignée déjà catalogué](../../templates/xeno-editor/giant-spider-eight-legs/v0.2.0/README.md) '
                   'restent conservés. L’inventaire et la recréation des autres familles se poursuivent.')

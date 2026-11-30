@@ -10,29 +10,35 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ![Ronge-braise — capture de l’atelier équin équipé](ronge-braise/v0.1.0/preview.png)
 
-[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json) · [Marche et attaches](ronge-braise/v0.1.0/nethercore/README.md)
+[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json) · [Essai à deux joueurs](ronge-braise/v0.1.0/multijoueur-godot/README.md)
 
 Deux cornes de basalte aux pointes orangées encadrent sa tête. Sa robe sombre et ses crins cuivrés accompagnent un bât à paniers, des fers et une barde acajou tournée de −28°.
 
-Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
+Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients, hôte physique autoritaire et registre de monte Zig privé. Ce parcours couvre le sol et la traverse de cet enclos.
+
+![Ronge-braise — Vue du joueur 2 dans Ultimate Odycer](ronge-braise/v0.1.0/multijoueur-godot/marche.png)
 
 ## Coursier des aurores
 
 ![Coursier des aurores — capture de l’atelier équin équipé](coursier-des-aurores/v0.1.0/preview.png)
 
-[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json) · [Marche et attaches](coursier-des-aurores/v0.1.0/nethercore/README.md)
+[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json) · [Essai à deux joueurs](coursier-des-aurores/v0.1.0/multijoueur-godot/README.md)
 
 Sa corne de prisme est flanquée de deux aigrettes. Sa robe turquoise et ses crins violets accompagnent une selle de monte, une bride, des fers et une barde ardoise tournée de +115°.
 
-Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
+Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients, hôte physique autoritaire et registre de monte Zig privé. Ce parcours couvre le sol et la traverse de cet enclos.
+
+![Coursier des aurores — Vue du joueur 2 dans Ultimate Odycer](coursier-des-aurores/v0.1.0/multijoueur-godot/marche.png)
 
 ## Brebis bise
 
-[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json)
+[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json) · [Essai à deux joueurs](brebis-bise/v0.1.0/multijoueur-godot/README.md)
 
 Variante à laine beige grisée, avec la démarche SheepWalkReview du modèle de l’éditeur.
 
-Essai de marche en partie locale. La fiche conserve la recette, les mesures et la teinte.
+Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients, hôte physique autoritaire et registre de monte Zig privé. Ce parcours couvre le sol et la traverse de cet enclos.
+
+![Brebis bise — Vue du joueur 2 dans Ultimate Odycer](brebis-bise/v0.1.0/multijoueur-godot/troupeau.png)
 
 ## Lapin de garenne
 

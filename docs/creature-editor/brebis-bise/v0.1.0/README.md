@@ -7,3 +7,5 @@ Essai dans la partie locale du Refuge des veilleurs. La recette conserve le proj
 [Mesures et configuration du test](validation.json)
 
 [Recette de la variante](recipe.json)
+
+[Essai multijoueur Godot et captures du joueur 2](multijoueur-godot/README.md)
