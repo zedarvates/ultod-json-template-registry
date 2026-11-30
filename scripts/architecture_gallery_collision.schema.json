@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "model_sha256",
+    "solid_meshes",
+    "entry_ramps",
+    "ladder_faces"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "model_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "solid_meshes": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "enum": [
+          "corner_returns",
+          "deck_rims",
+          "rail_corner_posts",
+          "rail_completion",
+          "balusters"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "entry_ramps": {
+      "type": "array",
+      "maxItems": 16,
+      "items": {
+        "type": "array",
+        "minItems": 6,
+        "maxItems": 6,
+        "prefixItems": [
+          {
+            "type": "number",
+            "minimum": -128,
+            "maximum": 128
+          },
+          {
+            "type": "number",
+            "minimum": -128,
+            "maximum": 128
+          },
+          {
+            "type": "number",
+            "minimum": -128,
+            "maximum": 128
+          },
+          {
+            "type": "number",
+            "minimum": -128,
+            "maximum": 128
+          },
+          {
+            "type": "number",
+            "minimum": -128,
+            "maximum": 128
+          },
+          {
+            "type": "number",
+            "minimum": -128,
+            "maximum": 128
+          }
+        ],
+        "items": false
+      }
+    },
+    "ladder_faces": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "prefixItems": [
+          {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 7
+          },
+          {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          },
+          {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          },
+          {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          }
+        ],
+        "items": false
+      }
+    },
+    "assembly_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}
