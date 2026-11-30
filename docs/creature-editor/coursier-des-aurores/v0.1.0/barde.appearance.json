@@ -1,0 +1,56 @@
+{
+  "schema": "uo.appearance-recipe/v1",
+  "source_path": "templates/items/leather-armor/v1.0.0/template.json",
+  "source_sha256": "19348c0b1cd1b1df317717edbb6f9769e07763f99fc25ee04f19d325ce983422",
+  "source_recipe": {
+    "$schema": "../../../schemas/items/v1.0.0/schema.json",
+    "contract_version": "1.0.0",
+    "id": "items:leather-armor",
+    "slug": "leather-armor",
+    "family": "items",
+    "version": "1.0.0",
+    "authority": "declarative",
+    "intended_consumers": [
+      "llm-pipeline",
+      "zig-server-v2"
+    ],
+    "compatibility": [],
+    "dependencies": [],
+    "spec_checksum": "sha256:4a62f6290051872cab819ccdb7a536f2239318b65b6856335b1de4919aa92a1f",
+    "spec": {
+      "display_name": "Armure de Cuir",
+      "category": "armor",
+      "rarity": "common",
+      "item_kind": "armor",
+      "subtype": "chest"
+    }
+  },
+  "appearance": {
+    "skin_variant": "ardoise",
+    "skin_variants": {
+      "original": {
+        "dominant_rgb_multiplier": [
+          1,
+          1,
+          1
+        ]
+      },
+      "acajou": {
+        "dominant_rgb_multiplier": [
+          1.21,
+          0.74,
+          0.6
+        ]
+      },
+      "ardoise": {
+        "dominant_rgb_multiplier": [
+          0.68,
+          0.82,
+          0.96
+        ]
+      }
+    },
+    "hue_degrees": 115,
+    "target": "dominant_material"
+  }
+}

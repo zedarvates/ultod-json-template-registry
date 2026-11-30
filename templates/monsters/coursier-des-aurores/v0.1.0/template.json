@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/monsters/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "monsters:coursier-des-aurores",
+  "slug": "coursier-des-aurores",
+  "family": "monsters",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "llm-pipeline"
+  ],
+  "compatibility": [],
+  "dependencies": [
+    "items:leather-armor@1.0.0"
+  ],
+  "spec_checksum": "sha256:1b15e1b3b83c8c14708d653ed8d6f16a4829084dac0df662f6403d65c487c211",
+  "spec": {
+    "display_name": "Coursier des aurores",
+    "category": "fey",
+    "rarity": "rare"
+  }
+}

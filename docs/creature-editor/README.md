@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Ronge-braise | 0.1.0 | [Recette, équipement et capture](ronge-braise/v0.1.0/README.md) |
+| Coursier des aurores | 0.1.0 | [Recette, équipement et capture](coursier-des-aurores/v0.1.0/README.md) |
 | Corbeau géant | 0.1.2 | [Fiche et capture](../../templates/xeno-editor/giant-raven-original/v0.1.2/README.md) |
 | Griffon | 0.1.9 | [Fiche et capture](../../templates/xeno-editor/griffon-original/v0.1.9/README.md) |
 | Mante religieuse géante | 0.1.2 | [Fiche et capture](../../templates/xeno-editor/giant-mantis-original/v0.1.2/README.md) |

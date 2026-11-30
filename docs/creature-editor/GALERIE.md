@@ -1,10 +1,30 @@
 # Galerie des créatures originales
 
-Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-11-29.
+Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-11-30.
 
 Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
+
+## Ronge-braise
+
+![Ronge-braise — capture de l’atelier équin équipé](ronge-braise/v0.1.0/preview.png)
+
+[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json)
+
+Deux cornes de basalte aux pointes orangées encadrent sa tête. Sa robe sombre et ses crins cuivrés accompagnent un bât à paniers, des fers et une barde acajou tournée de −28°.
+
+Prototype sur le rig équin de l’atelier. La capture montre la parure attachée à HorseHead et le harnachement dans la vue trois quarts au repos. Comportement en jeu à qualifier.
+
+## Coursier des aurores
+
+![Coursier des aurores — capture de l’atelier équin équipé](coursier-des-aurores/v0.1.0/preview.png)
+
+[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json)
+
+Sa corne de prisme est flanquée de deux aigrettes. Sa robe turquoise et ses crins violets accompagnent une selle de monte, une bride, des fers et une barde ardoise tournée de +115°.
+
+Prototype sur le rig équin de l’atelier. La capture montre la parure attachée à HorseHead et le harnachement dans la vue trois quarts au repos. Comportement en jeu à qualifier.
 
 ## Corbeau géant
 
