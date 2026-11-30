@@ -16,8 +16,6 @@ Deux cornes de basalte aux pointes orangées encadrent sa tête. Sa robe sombre 
 
 Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
 
-![Ronge-braise dans Le refuge des veilleurs](ronge-braise/v0.1.0/nethercore/jeu-1.png)
-
 ## Coursier des aurores
 
 ![Coursier des aurores — capture de l’atelier équin équipé](coursier-des-aurores/v0.1.0/preview.png)
@@ -28,27 +26,21 @@ Sa corne de prisme est flanquée de deux aigrettes. Sa robe turquoise et ses cri
 
 Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
 
-![Coursier des aurores dans Le refuge des veilleurs](coursier-des-aurores/v0.1.0/nethercore/jeu-1.png)
-
 ## Brebis bise
-
-![Brebis bise — capture en jeu dans Nethercore](brebis-bise/v0.1.0/preview.png)
 
 [Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json)
 
 Variante à laine beige grisée, avec la démarche SheepWalkReview du modèle de l’éditeur.
 
-Captures dans la partie locale du Refuge des veilleurs. La recette conserve le projet de base, son empreinte et le multiplicateur de couleur linéaire.
+Essai de marche en partie locale. La fiche conserve la recette, les mesures et la teinte.
 
 ## Lapin de garenne
-
-![Lapin de garenne — capture en jeu dans Nethercore](lapin-de-garenne/v0.1.0/preview.png)
 
 [Fiche 0.1.0](lapin-de-garenne/v0.1.0/README.md) · [Recette JSON](lapin-de-garenne/v0.1.0/recipe.json)
 
 Variante à pelage brun agouti, avec la démarche RabbitWalk du modèle de l’éditeur.
 
-Captures dans la partie locale du Refuge des veilleurs. La recette conserve le projet de base, son empreinte et le multiplicateur de couleur linéaire.
+Essai de marche en partie locale. La fiche conserve la recette, les mesures et la teinte.
 
 ## Corbeau géant
 

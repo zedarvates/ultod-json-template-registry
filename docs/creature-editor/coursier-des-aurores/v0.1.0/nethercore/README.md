@@ -4,8 +4,4 @@ Sur 65 poses de HorseWalk, les huit attaches rigides suivent leur os avec un éc
 
 Partie locale de Nethercore, dans Le refuge des veilleurs. Chargement de test dans la scène du client et marche sur place. Le pilotage des montures, leurs collisions et le multijoueur restent à tester.
 
-![Marche à 9 % du clip](jeu-1.png)
-
-![Marche à 20,5 % du clip](jeu-2.png)
-
 [Mesures et configuration du test](validation.json)
