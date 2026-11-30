@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_review_original_griffon",
+  "species_name": "Griffon",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.7
+  },
+  "spine": [],
+  "procedural_locomotion": {
+    "appendices": {
+      "appendix_type": "leg4",
+      "body": {
+        "balance_mode": "dynamic",
+        "balance_threshold": 0.18,
+        "body_clearance": 0.82,
+        "hip_offset": 0.5,
+        "pelvis_stabilizer": 0.75,
+        "shoulder_offset": 0.5,
+        "slope_compensation": 0.9,
+        "torque_compensation": 0.65
+      },
+      "count": 4,
+      "ik_profile": "quadruped",
+      "step": {
+        "step_duration": 0.35,
+        "step_height": 0.045,
+        "step_length": 0.27,
+        "step_threshold": 0.04
+      },
+      "visual": {
+        "material_template": "fur_tawny",
+        "mesh_template": "griffon_body_01",
+        "scale": 1
+      }
+    },
+    "gait": {
+      "frequency": 0.5263157894736842,
+      "pattern": "alternating4",
+      "phase_offset": 0.5,
+      "stability_mode": "stable"
+    },
+    "schema_version": 1,
+    "variants": {}
+  },
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "server:griffon",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "6a3547f093ddd727bb06896f47d5a7065d70d6a9baa945545b00494362be0e8a",
+    "server_sources": [],
+    "scope": "Static editor example, inspected in the viewport; no rig or animation claim"
+  },
+  "parts": [
+    {
+      "part_id": "griffon_body_07",
+      "attach_point": "Chest",
+      "position": [
+        0.0,
+        -0.11880687249762922,
+        0.02857240200042721
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_head_09",
+      "attach_point": "Head",
+      "position": [
+        3.1809910410712794e-05,
+        -0.2529004460818147,
+        -0.7480976762616477
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_foreleg_r_08",
+      "attach_point": "Hips",
+      "position": [
+        0.279,
+        -0.2354540296097689,
+        -0.4574136000728723
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_foreleg_l_08",
+      "attach_point": "Hips",
+      "position": [
+        -0.279,
+        -0.2354540296097689,
+        -0.4574136000728723
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_hindleg_r_08",
+      "attach_point": "Hips",
+      "position": [
+        0.243,
+        -0.2519540296097691,
+        0.6994544231282409
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_hindleg_l_08",
+      "attach_point": "Hips",
+      "position": [
+        -0.243,
+        -0.2519540296097691,
+        0.6994544231282409
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_wing_r_07",
+      "attach_point": "Chest",
+      "position": [
+        0.7914235692880859,
+        0.8169977016348395,
+        0.580731832870324
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_wing_l_07",
+      "attach_point": "Chest",
+      "position": [
+        -0.7914235692880859,
+        0.8169977016348395,
+        0.580731832870324
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "griffon_tail_07",
+      "attach_point": "TailBase",
+      "position": [
+        0.09159758740311219,
+        -0.16975451434609412,
+        1.5064541970582266
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

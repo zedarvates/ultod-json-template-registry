@@ -7,7 +7,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
 | Corbeau géant | 0.1.2 | [Fiche et capture](../../templates/xeno-editor/giant-raven-original/v0.1.2/README.md) |
-| Griffon | 0.1.8 | [Fiche et capture](../../templates/xeno-editor/griffon-original/v0.1.8/README.md) |
+| Griffon | 0.1.9 | [Fiche et capture](../../templates/xeno-editor/griffon-original/v0.1.9/README.md) |
 | Mante religieuse géante | 0.1.2 | [Fiche et capture](../../templates/xeno-editor/giant-mantis-original/v0.1.2/README.md) |
 | Oni cornu | 0.1.3 | [Fiche et capture](../../templates/xeno-editor/horned-oni-original/v0.1.3/README.md) |
 | Chauve-souris géante | 0.1.0 | [Fiche](bat-original/v0.1.0/README.md) |
