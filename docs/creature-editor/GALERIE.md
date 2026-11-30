@@ -78,13 +78,13 @@ Revue locale sur sol plat dans l’éditeur et Godot isolé. Coutures du corps, 
 
 ## Cheval brun — silhouette et marche
 
-![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.2.1/preview.png)
+![Cheval brun — silhouette et marche — capture de la visionneuse équine](horse-original/v0.2.2/preview.png)
 
-[Fiche 0.2.1](horse-original/v0.2.1/README.md) · [Recette JSON](horse-original/v0.2.1/recipe.json)
+[Fiche 0.2.2](horse-original/v0.2.2/README.md) · [Recette JSON](horse-original/v0.2.2/recipe.json)
 
-Six robes et dix-huit configurations exportées à partir du même modèle équin.
+Pelage et crins réglables indépendamment pour les robes blanche et grise.
 
-1 350 observations locales sur sol plat et comparaison du rendu de neuf chevaux.
+21 combinaisons exportées et contrôlées dans la visionneuse aux trois niveaux de détail.
 
 ## Rapace — peau continue et écailles
 

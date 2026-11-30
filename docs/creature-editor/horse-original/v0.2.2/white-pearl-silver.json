@@ -1,0 +1,225 @@
+{
+  "schema": "uo.horse-project/v1",
+  "generator": "uo.horse-original/v1",
+  "delivery": "review_only",
+  "skin_variant": "white",
+  "skin_variants": {
+    "bay": {
+      "label": "Bai",
+      "coat": [
+        1,
+        1,
+        1
+      ],
+      "hair": [
+        1,
+        1,
+        1
+      ]
+    },
+    "chestnut": {
+      "label": "Alezan",
+      "coat": [
+        2.3,
+        1.45,
+        0.92
+      ],
+      "hair": [
+        10.5,
+        4.1,
+        1.65
+      ]
+    },
+    "black": {
+      "label": "Noir",
+      "coat": [
+        0.112,
+        0.26,
+        0.59
+      ],
+      "hair": [
+        0.65,
+        0.85,
+        1.04
+      ]
+    },
+    "white": {
+      "label": "Blanc",
+      "coat": [
+        11,
+        34,
+        128
+      ],
+      "hair": [
+        63,
+        92,
+        142
+      ],
+      "neutral_coat": true,
+      "tints": {
+        "coat_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "ivory": {
+            "label": "Ivoire",
+            "rgb": [
+              1.08,
+              0.8,
+              0.5
+            ]
+          },
+          "pearl": {
+            "label": "Perle",
+            "rgb": [
+              0.83,
+              0.83,
+              1.04
+            ]
+          }
+        },
+        "mane_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "ivory": {
+            "label": "Ivoire",
+            "rgb": [
+              1.08,
+              0.8,
+              0.5
+            ]
+          },
+          "pearl": {
+            "label": "Perle",
+            "rgb": [
+              0.83,
+              0.83,
+              1.04
+            ]
+          },
+          "silver": {
+            "label": "Argent",
+            "rgb": [
+              0.47,
+              0.56,
+              0.7
+            ]
+          }
+        }
+      }
+    },
+    "gray": {
+      "label": "Gris",
+      "coat": [
+        2.5,
+        8.1,
+        33
+      ],
+      "hair": [
+        5,
+        8,
+        14
+      ],
+      "neutral_coat": true,
+      "tints": {
+        "coat_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "silver": {
+            "label": "Argent",
+            "rgb": [
+              1.52,
+              1.63,
+              1.74
+            ]
+          },
+          "slate": {
+            "label": "Ardoise",
+            "rgb": [
+              0.46,
+              0.57,
+              0.72
+            ]
+          }
+        },
+        "mane_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "silver": {
+            "label": "Argent",
+            "rgb": [
+              5.8,
+              6.4,
+              7.1
+            ]
+          },
+          "slate": {
+            "label": "Ardoise",
+            "rgb": [
+              0.46,
+              0.57,
+              0.72
+            ]
+          }
+        }
+      }
+    },
+    "beige": {
+      "label": "Beige",
+      "coat": [
+        8,
+        15,
+        28
+      ],
+      "hair": [
+        27,
+        31,
+        33
+      ],
+      "neutral_coat": true
+    }
+  },
+  "coat_tint": "pearl",
+  "mane_tint": "silver",
+  "equipment": {},
+  "source_sha256": "72a06ac84088a63c7873956e4908783c213ce98391f6b828c2d4ecbd5f3044ce",
+  "visual_revision": {
+    "base_sha256": "6b3a14c99a3b3646665371a0d17d005a69e08d4e6e354f5c4d447b47c48ec7a1",
+    "model_sha256": "72a06ac84088a63c7873956e4908783c213ce98391f6b828c2d4ecbd5f3044ce",
+    "profile": "orbital-lids-and-rounded-hocks",
+    "scope": "postprocess-build-18"
+  },
+  "recipe": {
+    "schema": "uo.horse-shape/v1",
+    "delivery": "review_only",
+    "body_length_m": 1.8,
+    "stride_m": 0.28,
+    "lift_m": 0.12,
+    "period_s": 1.9,
+    "tail_sway_rad": 0.02,
+    "mane_sway_rad": 0.012
+  }
+}
