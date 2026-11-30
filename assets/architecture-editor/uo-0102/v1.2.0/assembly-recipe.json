@@ -1,0 +1,54 @@
+{
+  "schema": "uo.architecture-assembly-fit/v1",
+  "source_model_sha256": "d6c391a6d9647e508e149cac866207044877a43ff71ad2abbf6ea197e6dd6c28",
+  "result_model_sha256": "32d7488b50368ed7ba826424b358a9b0663d000dd4f1c78fdd0bcfd5f951d2c6",
+  "blueprint_id": "uo_regen_multi_0102_v1",
+  "source_multi_id": 102,
+  "additional_materials": [
+    {
+      "name": "UO_brass_sign",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.62,
+          0.38,
+          0.12,
+          1.0
+        ],
+        "metallicFactor": 0.52,
+        "roughnessFactor": 0.42
+      }
+    }
+  ],
+  "operations": [
+    {
+      "op": "box",
+      "group": [
+        "sign_post",
+        0
+      ],
+      "bounds": [
+        0.955,
+        1.045,
+        -0.48500001430511475,
+        2.47,
+        4.455,
+        4.545
+      ]
+    },
+    {
+      "op": "box",
+      "group": [
+        "sign_board",
+        6
+      ],
+      "bounds": [
+        0.966,
+        1.034,
+        1.76,
+        2.2,
+        4.525,
+        5.14
+      ]
+    }
+  ]
+}

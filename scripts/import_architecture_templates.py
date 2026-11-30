@@ -130,8 +130,20 @@ def generate_gallery(entries, documents, root=ROOT):
         assets=Path(spec['recipe_file']).parent
         if (root/assets/'surface-recipe.json').is_file():
             links+=f' · [Profil de surfaces](../../{assets.as_posix()}/surface-recipe.json)'
+        if (root/assets/'assembly-recipe.json').is_file():
+            links+=f' · [Assemblage](../../{assets.as_posix()}/assembly-recipe.json)'
         cards.append(f'[![{name}]({preview})]({preview})<br>'
                      f"**[{name}]({folder}/README.md)**<br>v{entry['version']} · {links}")
+        # Display the last native capture with its own version and review record.
+        native_entry=entry
+        for candidate in sorted((e for e in entries if e['slug']==entry['slug']),
+                                key=lambda e:tuple(map(int,e['version'].split('.'))),reverse=True):
+            candidate_assets=Path(documents[candidate['file']]['spec']['recipe_file']).parent
+            if any((root/candidate_assets/f).is_file() for f in ('native-near-parallax.jpg','native-interior-daylight.jpg')):
+                assets=candidate_assets
+                native_entry=candidate
+                folder=Path(candidate['file']).parent.relative_to(f'templates/{FAMILY}').as_posix()
+                break
         native=[]
         for filename,label in (('native-near-parallax.jpg','Parallax de proximité'),
                                ('native-interior-daylight.jpg','Intérieur sous éclairage de revue')):
@@ -140,7 +152,7 @@ def generate_gallery(entries, documents, root=ROOT):
                 url='../../'+path.as_posix()
                 native.append((label,f'[![{label}]({url})]({url})<br>{label}'))
         if native:
-            extra.extend(['',f"## {name} — vues dans Trammel privé, v{entry['version']}",'',
+            extra.extend(['',f"## {name} — vues dans Trammel privé, v{native_entry['version']}",'',
                           'Captures complémentaires du client privé. La vue intérieure utilise un profil temporaire de lumière de revue. '
                           f'[Détails des vérifications]({folder}/README.md).','',
                           '| '+' | '.join(label for label,_ in native)+' |',
