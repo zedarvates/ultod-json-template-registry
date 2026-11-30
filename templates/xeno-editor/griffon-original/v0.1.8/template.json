@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.3.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:griffon-original",
+  "slug": "griffon-original",
+  "family": "xeno-editor",
+  "version": "0.1.8",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:e05fa4f6f86dbcb891c0357255077677526e26e21b2e5769cba5e31b74ef24bf",
+  "spec": {
+    "display_name": "Griffon",
+    "genome_file": "assets/xeno-editor/griffon-original/v0.1.8/genome.json",
+    "source_recipe_file": "assets/xeno-editor/griffon-original/v0.1.8/source-recipe.json",
+    "preview_file": "assets/xeno-editor/griffon-original/v0.1.8/preview.png",
+    "registration_file": "assets/xeno-editor/griffon-original/v0.1.8/registration.json",
+    "genome_sha256": "eaef7594f13e758090a0629ffeeec155b652cb64ec52167137c64038e6abf8f1",
+    "source_recipe_sha256": "ccb675aaea2139e36d5207a72417f6e3158937e1e69517d5a0e261cf04aad1f0",
+    "preview_sha256": "c9e2b0d940cdf78926e858c06eab53ac54f393653d7652ed2c17c08d1a532654",
+    "registration_sha256": "38953b818c0fa8fe526318e85de1283068e3ff828da148c512c2ce9d067ba0b5",
+    "reviewed_model_sha256": "5d2032ca598174825904d51cfb97672f16060c884f4327c911742cdb767c23e8",
+    "review_status": "review-only",
+    "evidence_scope": "procedural-build-and-static-render",
+    "parts": [
+      {
+        "id": "griffon_body_07",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_body_07.glb",
+        "sha256": "b16216b5b08479cd90ee235f707245772e98b0333c605c2b1c632f9f3b386e3a"
+      },
+      {
+        "id": "griffon_head_07",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_head_07.glb",
+        "sha256": "c027573b13d9ed23dbce7789df479d10df5e7796fa42403786582657537c6012"
+      },
+      {
+        "id": "griffon_foreleg_r_08",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_foreleg_r_08.glb",
+        "sha256": "491da289f1c374cdca97a598c07a58cbc6ec9f2e9f185f003abde43853344635"
+      },
+      {
+        "id": "griffon_foreleg_l_08",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_foreleg_l_08.glb",
+        "sha256": "d94e3241c0280cd147bd0459c3ff17af5d4ea55823aa1216a71986b105734ab0"
+      },
+      {
+        "id": "griffon_hindleg_r_08",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_hindleg_r_08.glb",
+        "sha256": "c10be62abd86276a86c755d10db1eac0fe213cc23e64ad9b72dbc60d06bafddd"
+      },
+      {
+        "id": "griffon_hindleg_l_08",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_hindleg_l_08.glb",
+        "sha256": "2d72ec01758d5b1f7b5455530592456748368d74a3f3187acacfb37c962f0220"
+      },
+      {
+        "id": "griffon_wing_r_07",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_wing_r_07.glb",
+        "sha256": "19b579c2ea60e7d5874103906722d871fae8276fdd809071573b89f72c29b01b"
+      },
+      {
+        "id": "griffon_wing_l_07",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_wing_l_07.glb",
+        "sha256": "f7052c3205fa7436f60ce414063669c8ed1c34c866d21e5b08b758da1473c292"
+      },
+      {
+        "id": "griffon_tail_07",
+        "file": "assets/xeno-editor/griffon-original/v0.1.8/parts/griffon_tail_07.glb",
+        "sha256": "8046740cbec6089bbe77e4d996a98a853356bb1cc2c17ea3ac94938703d596f4"
+      }
+    ]
+  }
+}
