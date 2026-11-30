@@ -38,7 +38,7 @@ FIELDS = {
     'sub_basement': 'enabled height',
     'building_params': 'roof_pitch_deg flat_parapet_enabled flat_parapet_height flat_crenellation_enabled',
     'decor_options': 'charpente cheminee_auto cache_moineaux crete_coq lambrequins gouttieres soupirails',
-    'runtime_profile': 'budget_class collision_enabled collide_props collision_layer collision_mask hlod_scene',
+    'runtime_profile': 'budget_class collision_enabled collide_props collision_layer collision_mask hlod_scene gallery_collision',
     'medieval_profile': 'version enabled seed wear timberDepth roof shutters braces',
 }
 CHILDREN = {'root': {'lot':'lot','floors':['floor'],'roof':['roof'],'props':['props'],
@@ -66,6 +66,12 @@ def verify_recipe(value, group='root'):
         raise ValueError(f'unsupported fields in {group}; review before public import')
     for key, field in value.items():
         child=CHILDREN.get(group,{}).get(key)
+        if group == 'runtime_profile' and key == 'gallery_collision':
+            from jsonschema import Draft202012Validator
+            schema = read(Path(__file__).with_name('architecture_gallery_collision.schema.json'))
+            if not Draft202012Validator(schema).is_valid(field):
+                raise ValueError('invalid gallery collision recipe')
+            continue
         if isinstance(child,list):
             if not isinstance(field,list):
                 raise ValueError(f'{key} must be an array')
