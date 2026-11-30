@@ -1,0 +1,314 @@
+{
+  "schema": "uo.horse-project/v1",
+  "generator": "uo.horse-original/v1",
+  "delivery": "review_only",
+  "skin_variant": "coursier-des-aurores",
+  "skin_variants": {
+    "bay": {
+      "label": "Bai",
+      "coat": [
+        1,
+        1,
+        1
+      ],
+      "hair": [
+        1,
+        1,
+        1
+      ]
+    },
+    "chestnut": {
+      "label": "Alezan",
+      "coat": [
+        2.3,
+        1.45,
+        0.92
+      ],
+      "hair": [
+        10.5,
+        4.1,
+        1.65
+      ]
+    },
+    "black": {
+      "label": "Noir",
+      "coat": [
+        0.112,
+        0.26,
+        0.59
+      ],
+      "hair": [
+        0.65,
+        0.85,
+        1.04
+      ]
+    },
+    "white": {
+      "label": "Blanc",
+      "coat": [
+        11,
+        34,
+        128
+      ],
+      "hair": [
+        63,
+        92,
+        142
+      ],
+      "neutral_coat": true,
+      "tints": {
+        "coat_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "ivory": {
+            "label": "Ivoire",
+            "rgb": [
+              1.08,
+              0.8,
+              0.5
+            ]
+          },
+          "pearl": {
+            "label": "Perle",
+            "rgb": [
+              0.83,
+              0.83,
+              1.04
+            ]
+          }
+        },
+        "mane_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "ivory": {
+            "label": "Ivoire",
+            "rgb": [
+              1.08,
+              0.8,
+              0.5
+            ]
+          },
+          "pearl": {
+            "label": "Perle",
+            "rgb": [
+              0.83,
+              0.83,
+              1.04
+            ]
+          },
+          "silver": {
+            "label": "Argent",
+            "rgb": [
+              0.47,
+              0.56,
+              0.7
+            ]
+          }
+        }
+      }
+    },
+    "gray": {
+      "label": "Gris",
+      "coat": [
+        2.5,
+        8.1,
+        33
+      ],
+      "hair": [
+        5,
+        8,
+        14
+      ],
+      "neutral_coat": true,
+      "tints": {
+        "coat_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "silver": {
+            "label": "Argent",
+            "rgb": [
+              1.52,
+              1.63,
+              1.74
+            ]
+          },
+          "slate": {
+            "label": "Ardoise",
+            "rgb": [
+              0.46,
+              0.57,
+              0.72
+            ]
+          }
+        },
+        "mane_tint": {
+          "neutral": {
+            "label": "Neutre",
+            "rgb": [
+              1,
+              1,
+              1
+            ]
+          },
+          "silver": {
+            "label": "Argent",
+            "rgb": [
+              5.8,
+              6.4,
+              7.1
+            ]
+          },
+          "slate": {
+            "label": "Ardoise",
+            "rgb": [
+              0.46,
+              0.57,
+              0.72
+            ]
+          }
+        }
+      }
+    },
+    "beige": {
+      "label": "Beige",
+      "coat": [
+        8,
+        15,
+        28
+      ],
+      "hair": [
+        27,
+        31,
+        33
+      ],
+      "neutral_coat": true
+    },
+    "coursier-des-aurores": {
+      "label": "Coursier des aurores",
+      "coat": [
+        1.4,
+        17,
+        47
+      ],
+      "hair": [
+        35,
+        18,
+        98
+      ],
+      "neutral_coat": true
+    },
+    "ronge-braise": {
+      "label": "Ronge-braise",
+      "coat": [
+        2.4,
+        0.58,
+        1.8
+      ],
+      "hair": [
+        48,
+        5,
+        0.5
+      ],
+      "neutral_coat": true
+    }
+  },
+  "equipment": {
+    "saddle": "riding",
+    "bit": "bridle_reins",
+    "barding": "leather",
+    "shoes": "iron"
+  },
+  "equipment_appearances": {
+    "barding": {
+      "schema": "uo.appearance-recipe/v1",
+      "source_path": "templates/items/leather-armor/v1.0.0/template.json",
+      "source_sha256": "19348c0b1cd1b1df317717edbb6f9769e07763f99fc25ee04f19d325ce983422",
+      "source_recipe": {
+        "$schema": "../../../schemas/items/v1.0.0/schema.json",
+        "contract_version": "1.0.0",
+        "id": "items:leather-armor",
+        "slug": "leather-armor",
+        "family": "items",
+        "version": "1.0.0",
+        "authority": "declarative",
+        "intended_consumers": [
+          "llm-pipeline",
+          "zig-server-v2"
+        ],
+        "compatibility": [],
+        "dependencies": [],
+        "spec_checksum": "sha256:4a62f6290051872cab819ccdb7a536f2239318b65b6856335b1de4919aa92a1f",
+        "spec": {
+          "display_name": "Armure de Cuir",
+          "category": "armor",
+          "rarity": "common",
+          "item_kind": "armor",
+          "subtype": "chest"
+        }
+      },
+      "appearance": {
+        "skin_variant": "ardoise",
+        "skin_variants": {
+          "original": {
+            "dominant_rgb_multiplier": [
+              1,
+              1,
+              1
+            ]
+          },
+          "acajou": {
+            "dominant_rgb_multiplier": [
+              1.21,
+              0.74,
+              0.6
+            ]
+          },
+          "ardoise": {
+            "dominant_rgb_multiplier": [
+              0.68,
+              0.82,
+              0.96
+            ]
+          }
+        },
+        "hue_degrees": 115,
+        "target": "dominant_material"
+      }
+    }
+  },
+  "source_sha256": "72a06ac84088a63c7873956e4908783c213ce98391f6b828c2d4ecbd5f3044ce",
+  "visual_revision": {
+    "base_sha256": "6b3a14c99a3b3646665371a0d17d005a69e08d4e6e354f5c4d447b47c48ec7a1",
+    "model_sha256": "72a06ac84088a63c7873956e4908783c213ce98391f6b828c2d4ecbd5f3044ce",
+    "profile": "orbital-lids-and-rounded-hocks",
+    "scope": "postprocess-build-18"
+  },
+  "recipe": {
+    "schema": "uo.horse-shape/v1",
+    "delivery": "review_only",
+    "body_length_m": 1.8,
+    "stride_m": 0.28,
+    "lift_m": 0.12,
+    "period_s": 1.9,
+    "tail_sway_rad": 0.02,
+    "mane_sway_rad": 0.012
+  }
+}
