@@ -25,6 +25,9 @@ class OriginalCreaturesAssetsTest(unittest.TestCase):
     def test_oni_face(self):
         self.check_version("0.1.3", ("horned-oni-original",))
 
+    def test_griffon_wings(self):
+        self.check_version("0.1.6", ("griffon-original",))
+
     def test_griffon_tail(self):
         self.check_version("0.1.5", ("griffon-original",))
 
