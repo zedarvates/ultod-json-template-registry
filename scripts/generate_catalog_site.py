@@ -13,6 +13,8 @@ source of truth. No compatibility claim is invented here.
 """
 from __future__ import annotations
 
+import shutil
+from zipfile import ZipFile
 import argparse
 import json
 from pathlib import Path
@@ -70,6 +72,7 @@ button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-
   lifecycle. Source de vérité : le dépôt GitHub. La présence ici ne certifie aucune
   intégration en jeu ; « non prouvé » ne signifie jamais « compatible ».</div>
   <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/docs/creature-editor/GALERIE.md">Galerie des créatures en images</a>
+  · <a href="./appearance/">Recettes avec skins et teintes</a>
 </header>
 <div class="stats" id="stats"></div>
 <div class="controls">
@@ -221,6 +224,14 @@ def main() -> int:
     )
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "index.html").write_text(html, encoding="utf-8")
+    appearance = args.output / "appearance"
+    appearance.mkdir(exist_ok=True)
+    edition = args.root / "docs/appearance-recipes/v1"
+    archive = appearance / "appearance-recipes-v1.zip"
+    shutil.copyfile(edition / archive.name, archive)
+    with ZipFile(archive) as bundle:
+        bundle.extractall(appearance)
+    shutil.copyfile(edition / "viewer.html", appearance / "index.html")
     print(
         f"wrote {args.output / 'index.html'}: {data['total']} entries, "
         f"{len(data['families'])} families, {data['proven']} proven, {data['deprecated']} deprecated"

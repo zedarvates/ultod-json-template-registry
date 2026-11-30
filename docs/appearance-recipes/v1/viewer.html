@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recettes d’apparence · Ultimate Odycer</title>
+<style>
+[hidden]{display:none}:root{color-scheme:dark;font:16px/1.5 system-ui;background:#151b20;color:#ecf1ee}body{max-width:58rem;margin:auto;padding:2rem 1rem}a{color:#a7d9b8}label{display:block;margin:.8rem 0}input,select,button{box-sizing:border-box;max-width:100%;font:inherit;padding:.35rem .6rem}select{width:100%}fieldset{margin:1.2rem 0;border:1px solid #55645d}button{cursor:pointer}p{overflow-wrap:anywhere}
+</style>
+<main>
+<a href="../">Retour au catalogue</a>
+<h1>Recettes d’apparence</h1>
+<p><a href="appearance-recipes-v1.zip" download>Tout télécharger (ZIP)</a></p>
+<label>Rechercher une créature, un objet ou une version <input type="search" id="search"></label>
+<label>Recette <select id="recipe"></select></label>
+<p id="status" role="status"></p>
+<fieldset id="settings" disabled><legend>Apparence à exporter</legend>
+<label>Variante <select id="skin"></select></label>
+<label hidden>Teinte de robe <select id="coat_tint"></select></label>
+<label hidden>Teinte de crinière <select id="mane_tint"></select></label>
+<label>Rotation de teinte en degrés <input id="hue" type="number" min="-180" max="180" step="1" value="0" required></label>
+<button id="save">Télécharger la recette personnalisée</button>
+</fieldset>
+</main>
+<script type="module">
+const el = id => document.getElementById(id);
+let entries = [], current, generation = 0;
+async function json(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw Error('HTTP ' + response.status);
+  return response.json();
+}
+function options(select, pairs) {
+  select.replaceChildren(...pairs.map(([key, label]) => new Option(label, key)));
+}
+function tints() {
+  const a = current.appearance;
+  const palettes = a.skin_variants[el('skin').value].tints || {};
+  for (const key of ['coat_tint', 'mane_tint']) {
+    const select = el(key), palette = palettes[key] || {};
+    options(select, Object.entries(palette).map(([id, value]) => [id, value.label || id]));
+    select.parentElement.hidden = !select.length;
+    if (select.length) select.value = el('skin').value === a.skin_variant && a[key] in palette ? a[key] : 'neutral';
+  }
+}
+async function load() {
+  const request = ++generation;
+  current = null;
+  el('settings').disabled = true;
+  if (!el('recipe').value) { el('status').textContent = 'Aucune recette trouvée.'; return; }
+  try {
+    const edition = await json(el('recipe').value);
+    if (request !== generation) return;
+    current = edition;
+    const a = current.appearance;
+    options(el('skin'), Object.entries(a.skin_variants).map(([key, v]) => [key, v.label || key]));
+    el('skin').value = a.skin_variant;
+    el('hue').value = a.hue_degrees;
+    tints();
+    el('status').textContent = current.source_path;
+    el('settings').disabled = false;
+  } catch (error) { if (request === generation) el('status').textContent = String(error); }
+}
+function filter() {
+  const words = el('search').value.toLowerCase().trim().split(/\s+/);
+  const matches = entries.filter(row => words.every(word => row.source.toLowerCase().includes(word)));
+  options(el('recipe'), matches.map(row => [row.file, row.source]));
+  load();
+}
+el('search').oninput = filter;
+el('recipe').onchange = load;
+el('skin').onchange = tints;
+el('save').onclick = () => {
+  if (!current || !el('hue').reportValidity()) return;
+  const edition = structuredClone(current), a = edition.appearance;
+  a.skin_variant = el('skin').value;
+  a.hue_degrees = el('hue').valueAsNumber;
+  for (const key of ['coat_tint', 'mane_tint']) {
+    if (el(key).value) a[key] = el(key).value;
+    else delete a[key];
+  }
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(edition, null, 2)], {type:'application/json'}));
+  link.download = edition.source_path.split('/').slice(-3).join('-').replace(/\.json$/, '') + '-' + a.skin_variant + '.json';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+};
+try {
+  entries = (await json('index.json')).entries;
+  el('search').value = new URLSearchParams(location.search).get('q') || '';
+  filter();
+} catch (error) { el('status').textContent = String(error); }
+</script></html>

@@ -16,7 +16,7 @@ def generate():
         'Les JSON conservent les paramètres et les références de dépendances ; les générateurs, '
         'pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici '
         'n’est déclaré prêt pour le jeu ni photoréaliste final.',
-        '[Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json)',
+        '[Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)',
     ]
     for row in rows:
         if 'registry_template' in row:
