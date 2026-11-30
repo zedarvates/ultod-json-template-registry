@@ -25,7 +25,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 | Dragon — ailes repliables et marche de revue | 0.2.0 | [Recette et captures Godot — repli de revue](dragon-wings-original/v0.2.0/README.md) |
 | Biche — silhouette et marche | 0.1.0 | [Recette et captures Godot](deer-doe-original/v0.1.0/README.md) |
 | Cerf à bois — silhouette et marche | 0.1.0 | [Recette et captures Godot](deer-stag-original/v0.1.0/README.md) |
-| Cheval brun — silhouette et marche | 0.1.4 | [Recette et captures de l’éditeur](horse-original/v0.1.4/README.md) |
+| Cheval brun — silhouette et marche | 0.1.5 | [Recette et captures de l’éditeur](horse-original/v0.1.5/README.md) |
 | Vache brune — crâne, oreilles et fanon | 0.2.0 | [Recette et captures Godot](bovine-original/v0.2.0/README.md) · [Première revue conservée](bovine-original/v0.1.0/README.md) |
 | Puma — tête continue et pelage nuancé | 0.2.0 | [Recette et captures Godot](cougar-original/v0.2.0/README.md) · [Première base conservée](cougar-original/v0.1.0/README.md) |
 | Loup — oreilles et marche | 0.1.0 | [Recette reconstruite](wolf-original/v0.1.0/README.md) |
