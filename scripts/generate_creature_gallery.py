@@ -34,12 +34,14 @@ def generate():
             ])
             continue
         base = f"{row['id']}/{row['version']}"
-        for file in ('README.md', 'recipe.json', 'preview.png'):
+        preview = row.get('preview_kind')
+        required = ['README.md', 'recipe.json'] + (['preview.png'] if preview else [])
+        for file in required:
             if not (DOC / base / file).is_file():
                 raise ValueError(f'Missing gallery dependency: {base}/{file}')
         blocks.extend([
             f"## {row['name']}",
-            f"![{row['name']} — {row['preview_kind']}]({base}/preview.png)",
+            *([f"![{row['name']} — {preview}]({base}/preview.png)"] if preview else []),
             f"[Fiche {row['version'][1:]}]({base}/README.md) · [Recette JSON]({base}/recipe.json)"
             + (" · " + row["revalidation_link"] if row.get("revalidation_link") else ""),
             row['summary'], row['scope'],

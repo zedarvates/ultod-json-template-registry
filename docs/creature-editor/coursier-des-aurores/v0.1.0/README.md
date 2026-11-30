@@ -12,4 +12,4 @@ Pour reproduire la vue, ouvrir le modèle équin build 19 indiqué par la recett
 
 Dans l’atelier équin, le champ **Importer la recette de la galerie** accepte directement le [fichier d’apparence de la barde](barde.appearance.json).
 
-[Captures en jeu et mesures des attaches](nethercore/README.md)
+[Mesures des attaches](nethercore/README.md)
