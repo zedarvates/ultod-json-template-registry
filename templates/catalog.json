@@ -51569,6 +51569,44 @@
       ]
     },
     {
+      "kind": "mount-template",
+      "family": "mount",
+      "contract_version": "1.0.0",
+      "schema_file": "templates/schemas/mount/v1.0.0/schema.json",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "id": "mount:lama-de-bat",
+      "slug": "lama-de-bat",
+      "name": "lama-de-bat",
+      "version": "1.0.0",
+      "status": "experimental",
+      "spec_checksum": "sha256:2723cbdfe9fd93845b42f9d7b636ab46f09eb3f195e4fdf0e3031d6abe5b28a3",
+      "file": "templates/mount/lama-de-bat/v1.0.0/template.json",
+      "sha256": "cfabf032c21a86c414e99cea963440c8049b1ec19b662cb80e102441bb285862"
+    },
+    {
+      "kind": "mount-template",
+      "family": "mount",
+      "contract_version": "1.0.0",
+      "schema_file": "templates/schemas/mount/v1.0.0/schema.json",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "id": "mount:lama-des-hauts-pres",
+      "slug": "lama-des-hauts-pres",
+      "name": "lama-des-hauts-pres",
+      "version": "1.0.0",
+      "status": "experimental",
+      "spec_checksum": "sha256:65825bb4d04f7793c95cb41e91f2de1e0a0dfbb3e2c08bc91fecb74d813e260e",
+      "file": "templates/mount/lama-des-hauts-pres/v1.0.0/template.json",
+      "sha256": "8b8fa530c57ffdcb5a655bd50cb640c71f4390eeeb82f11b35d7b39e08c5e933"
+    },
+    {
       "name": "mount",
       "kind": "json-schema",
       "version": "1.0.0",

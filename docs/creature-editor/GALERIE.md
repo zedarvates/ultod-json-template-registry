@@ -1,10 +1,30 @@
 # Galerie des créatures originales
 
-Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-11-30.
+Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-01.
 
 Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
+
+## Lama de bât
+
+![Lama de bât — capture du joueur observateur dans Ultimate Odycer](lama-de-bat/v0.1.0/preview.png)
+
+[Fiche 0.1.0](lama-de-bat/v0.1.0/README.md) · [Recette JSON](lama-de-bat/v0.1.0/recipe.json)
+
+Lama fauve équipé d’un licol, d’un bât et de deux sacoches en cuir. Le tissage bleu-vert porte une rotation de +24°. Le joueur 2 voit le chargement de 6 kg sur une capacité de 12 kg.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
+
+## Lama des hauts prés
+
+![Lama des hauts prés — capture du joueur observateur dans Ultimate Odycer](lama-des-hauts-pres/v0.1.0/preview.png)
+
+[Fiche 0.1.0](lama-des-hauts-pres/v0.1.0/README.md) · [Recette JSON](lama-des-hauts-pres/v0.1.0/recipe.json)
+
+Lama ivoire équipé d’un licol et d’un tapis tissé. La teinte du tapis est tournée de −18°.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
 
 ## Ronge-braise
 
