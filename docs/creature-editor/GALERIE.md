@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Âne de bât
+
+![Âne de bât — capture du joueur observateur dans Ultimate Odycer](ane-de-bat/v0.1.0/preview.png)
+
+[Fiche 0.1.0](ane-de-bat/v0.1.0/README.md) · [Recette JSON](ane-de-bat/v0.1.0/recipe.json)
+
+Âne brun souris équipé d’un licol, d’un bât et de deux sacoches en cuir. La teinte du tapis est tournée de +35°. Le joueur 2 voit le chargement de 6 kg sur une capacité de 12 kg.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
+
+## Âne des prés
+
+![Âne des prés — capture du joueur observateur dans Ultimate Odycer](ane-des-pres/v0.1.0/preview.png)
+
+[Fiche 0.1.0](ane-des-pres/v0.1.0/README.md) · [Recette JSON](ane-des-pres/v0.1.0/recipe.json)
+
+Âne gris cendré équipé d’un licol et d’un tapis tissé. La teinte du tapis est tournée de −25°.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
+
 ## Lama de bât
 
 ![Lama de bât — capture du joueur observateur dans Ultimate Odycer](lama-de-bat/v0.1.0/preview.png)
