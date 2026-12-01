@@ -1,0 +1,11 @@
+# Lama des hauts prés
+
+Lama ivoire équipé d’un licol et d’un tapis tissé. La teinte du tapis est tournée de −18°.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
+
+![Marche vue par le joueur 2](preview.png)
+
+![Contact avec la traverse](barriere.png)
+
+[Modèle animé GLB](lama.glb) · [Recette](recipe.json) · [Mesures](validation.json) · [Template de monture](../../../../templates/mount/lama-des-hauts-pres/v1.0.0/template.json)
