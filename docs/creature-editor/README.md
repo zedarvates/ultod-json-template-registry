@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Âne de bât | 0.1.0 | [Recette et modèle animé](ane-de-bat/v0.1.0/README.md) |
+| Âne des prés | 0.1.0 | [Recette et modèle animé](ane-des-pres/v0.1.0/README.md) |
 | Lama de bât | 0.1.0 | [Recette et modèle animé](lama-de-bat/v0.1.0/README.md) |
 | Lama des hauts prés | 0.1.0 | [Recette et modèle animé](lama-des-hauts-pres/v0.1.0/README.md) |
 | Brebis bise | 0.1.0 | [Recette et marche en jeu](brebis-bise/v0.1.0/README.md) |

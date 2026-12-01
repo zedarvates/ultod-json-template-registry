@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "1dad5b655720c993fda46eae1d62aac1d7a246ea7dd52c7dd750aa92cc37622b",
+    "catalog_sha256": "1138c6eea2b09d398717ef122c5b36f308ac38d41cdcaa7d6e7ed662fccbd767",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -52285,6 +52285,46 @@
       "source": {
         "file": "templates/blueprints/moon-sanctuary/v0.1.0/template.json",
         "sha256": "b4aa521d04e7a8e90609d649a6fdf8eecf48a028cc8aacd03a9cd03c01926d1f"
+      }
+    },
+    {
+      "ref": "mount:ane-de-bat@1.0.0",
+      "kind": "mount-template",
+      "family": "mount",
+      "slug": "ane-de-bat",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/mount/ane-de-bat/v1.0.0/template.json",
+      "source": {
+        "file": "templates/mount/ane-de-bat/v1.0.0/template.json",
+        "sha256": "6836e6f2f2652c0bb45495f0efa7d271e80a07dc226f8fd9b818fa7bf7eff488"
+      }
+    },
+    {
+      "ref": "mount:ane-des-pres@1.0.0",
+      "kind": "mount-template",
+      "family": "mount",
+      "slug": "ane-des-pres",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/mount/ane-des-pres/v1.0.0/template.json",
+      "source": {
+        "file": "templates/mount/ane-des-pres/v1.0.0/template.json",
+        "sha256": "ee1063be12390a040fdbc4683c94899eea4623b19be65318e923913090a03a7b"
       }
     },
     {

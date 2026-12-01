@@ -1,0 +1,11 @@
+# Âne de bât
+
+Âne brun souris équipé d’un licol, d’un bât et de deux sacoches en cuir. La teinte du tapis est tournée de +35°. Le joueur 2 voit le chargement de 6 kg sur une capacité de 12 kg.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
+
+![Marche vue par le joueur 2](preview.png)
+
+![Contact avec la traverse](barriere.png)
+
+[Modèle animé GLB](ane.glb) · [Recette](recipe.json) · [Mesures](validation.json) · [Template de monture](../../../../templates/mount/ane-de-bat/v1.0.0/template.json)
