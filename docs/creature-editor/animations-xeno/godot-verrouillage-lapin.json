@@ -1,0 +1,448 @@
+{
+  "schema": "uo.rabbit-godot-foot-lock-review/v1",
+  "engine": "4.8-beta3 (official)",
+  "clip": "RabbitWalkInPlace",
+  "model_sha256": "d00eec1e586f1226dde9545e01965a65ecd6a54e60377155c3bac29003726b62",
+  "fps": 60,
+  "speed_m_s": 0.05,
+  "contact_band_m": 0.01,
+  "release_s": 0.2,
+  "threshold_m": 0.01,
+  "trace_sha256": "35d6f6aa36c62a29b98531e05cad10cd26618c9a323572b1255d4f314e479a84",
+  "trials": [
+    {
+      "direction": 0,
+      "distance_m": 0.360000252723694,
+      "grounded_frames": 432,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 0.0,
+      "yaw_deg": 0.0,
+      "frames": 432,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.0041834
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.0041834
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.003238
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.0032374
+        }
+      },
+      "max_contact_slip_m": 0.0041834,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": -1,
+      "distance_m": 0.549775240477175,
+      "grounded_frames": 660,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 0.35,
+      "yaw_deg": -90.0000025044782,
+      "frames": 660,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0978254
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0898652
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0966377
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0854382
+        }
+      },
+      "max_contact_slip_m": 0.0978254,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": 1,
+      "distance_m": 0.549775240477175,
+      "grounded_frames": 660,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 0.35,
+      "yaw_deg": 90.0000025044782,
+      "frames": 660,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0939797
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0926914
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.092778
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0883241
+        }
+      },
+      "max_contact_slip_m": 0.0939797,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": -1,
+      "distance_m": 0.942470678070094,
+      "grounded_frames": 1131,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 0.6,
+      "yaw_deg": -90.0000025044782,
+      "frames": 1131,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0579414
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0520599
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0571883
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 12,
+          "max_contact_slip_m": 0.0494389
+        }
+      },
+      "max_contact_slip_m": 0.0579414,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": 1,
+      "distance_m": 0.942470678070094,
+      "grounded_frames": 1131,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 0.6,
+      "yaw_deg": 90.0000025044782,
+      "frames": 1131,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0543877
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0547653
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0535362
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 12,
+          "max_contact_slip_m": 0.0521687
+        }
+      },
+      "max_contact_slip_m": 0.0547653,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": -1,
+      "distance_m": 1.5707564628683,
+      "grounded_frames": 1885,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 1.0,
+      "yaw_deg": -90.0000025044782,
+      "frames": 1885,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.03562
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0309908
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0350924
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 19,
+          "max_contact_slip_m": 0.0292523
+        }
+      },
+      "max_contact_slip_m": 0.03562,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": 1,
+      "distance_m": 1.5707564628683,
+      "grounded_frames": 1885,
+      "locking": false,
+      "max_length_error_m": 0.0,
+      "radius_m": 1.0,
+      "yaw_deg": 90.0000025044782,
+      "frames": 1885,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0324656
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0335476
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0317067
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 19,
+          "max_contact_slip_m": 0.0319245
+        }
+      },
+      "max_contact_slip_m": 0.0335476,
+      "max_sole_height_change_m": 0.0,
+      "lowest_sole_m": 0.0011402
+    },
+    {
+      "direction": 0,
+      "distance_m": 0.360000252723694,
+      "grounded_frames": 432,
+      "locking": true,
+      "max_length_error_m": 9.42432194506182e-08,
+      "radius_m": 0.0,
+      "yaw_deg": 0.0,
+      "frames": 432,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.0002426
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.0002385
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 2.22e-05
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 1.87e-05
+        }
+      },
+      "max_contact_slip_m": 0.0002426,
+      "max_sole_height_change_m": 6.19e-05,
+      "lowest_sole_m": 0.0011403
+    },
+    {
+      "direction": -1,
+      "distance_m": 0.549775240477175,
+      "grounded_frames": 660,
+      "locking": true,
+      "max_length_error_m": 9.42432194506182e-08,
+      "radius_m": 0.35,
+      "yaw_deg": -90.0000025044782,
+      "frames": 660,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 5e-07
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0001051
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 3e-07
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0001819
+        }
+      },
+      "max_contact_slip_m": 0.0001819,
+      "max_sole_height_change_m": 0.0001272,
+      "lowest_sole_m": 0.0011403
+    },
+    {
+      "direction": 1,
+      "distance_m": 0.549775240477175,
+      "grounded_frames": 660,
+      "locking": true,
+      "max_length_error_m": 9.42432194506182e-08,
+      "radius_m": 0.35,
+      "yaw_deg": 90.0000025044782,
+      "frames": 660,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 5.55e-05
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 5e-07
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 0.0001202
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 7,
+          "max_contact_slip_m": 3e-07
+        }
+      },
+      "max_contact_slip_m": 0.0001202,
+      "max_sole_height_change_m": 9.73e-05,
+      "lowest_sole_m": 0.0011403
+    },
+    {
+      "direction": -1,
+      "distance_m": 0.942470678070094,
+      "grounded_frames": 1131,
+      "locking": true,
+      "max_length_error_m": 1.19209289550781e-07,
+      "radius_m": 0.6,
+      "yaw_deg": -90.0000025044782,
+      "frames": 1131,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 7e-07
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 0.0001473
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 5e-07
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 12,
+          "max_contact_slip_m": 3.16e-05
+        }
+      },
+      "max_contact_slip_m": 0.0001473,
+      "max_sole_height_change_m": 7.73e-05,
+      "lowest_sole_m": 0.0011151
+    },
+    {
+      "direction": 1,
+      "distance_m": 0.942470678070094,
+      "grounded_frames": 1131,
+      "locking": true,
+      "max_length_error_m": 9.42432194506182e-08,
+      "radius_m": 0.6,
+      "yaw_deg": 90.0000025044782,
+      "frames": 1131,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 5.6e-05
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 7e-07
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 11,
+          "max_contact_slip_m": 9.5e-06
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 12,
+          "max_contact_slip_m": 0.0001261
+        }
+      },
+      "max_contact_slip_m": 0.0001261,
+      "max_sole_height_change_m": 0.000158,
+      "lowest_sole_m": 0.0011018
+    },
+    {
+      "direction": -1,
+      "distance_m": 1.5707564628683,
+      "grounded_frames": 1885,
+      "locking": true,
+      "max_length_error_m": 1.33280039449346e-07,
+      "radius_m": 1.0,
+      "yaw_deg": -90.0000025044782,
+      "frames": 1885,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 9e-07
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0001752
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 1e-06
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 19,
+          "max_contact_slip_m": 0.0001862
+        }
+      },
+      "max_contact_slip_m": 0.0001862,
+      "max_sole_height_change_m": 0.0001704,
+      "lowest_sole_m": 0.0010476
+    },
+    {
+      "direction": 1,
+      "distance_m": 1.5707564628683,
+      "grounded_frames": 1885,
+      "locking": true,
+      "max_length_error_m": 1.2287812012346e-07,
+      "radius_m": 1.0,
+      "yaw_deg": 90.0000025044782,
+      "frames": 1885,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0001185
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 7.61e-05
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 18,
+          "max_contact_slip_m": 0.0001678
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 19,
+          "max_contact_slip_m": 0.0001856
+        }
+      },
+      "max_contact_slip_m": 0.0001856,
+      "max_sole_height_change_m": 0.0001593,
+      "lowest_sole_m": 0.0010762
+    }
+  ]
+}
