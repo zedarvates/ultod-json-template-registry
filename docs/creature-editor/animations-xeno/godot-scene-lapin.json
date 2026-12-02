@@ -1,0 +1,109 @@
+{
+  "schema": "uo.rabbit-godot-stance-review/v1",
+  "engine": "4.8-beta3 (official)",
+  "model_sha256": "d00eec1e586f1226dde9545e01965a65ecd6a54e60377155c3bac29003726b62",
+  "clip": "RabbitWalkInPlace",
+  "fps": 60,
+  "speed_m_s": 0.05,
+  "contact_band_m": 0.01,
+  "method": "12 sommets bas de la surface par pied, pondérés par les os. Un appui contient au moins six poses dans la bande proche du sol.",
+  "trace_sha256": "5c8a449de509ec412cf6466f83deda186388976101fda783fa758b3b21b42aa1",
+  "runs": {
+    "stationary": {
+      "blocked_probes": 0,
+      "contacts": 0,
+      "end_z": 0.0,
+      "first_wall_frame": -1,
+      "grounded_frames": 432,
+      "min_forward_edge_z": -0.65,
+      "post_contact_phase_s": 0,
+      "frames": 432,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.074055,
+          "lowest_sample_m": 0.000303
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.074055,
+          "lowest_sample_m": 0.000303
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.073617,
+          "lowest_sample_m": 0.000303
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.073617,
+          "lowest_sample_m": 0.000303
+        }
+      }
+    },
+    "free": {
+      "blocked_probes": 0,
+      "contacts": 0,
+      "end_z": -0.360000252723694,
+      "first_wall_frame": -1,
+      "grounded_frames": 432,
+      "min_forward_edge_z": -1.01000025272369,
+      "post_contact_phase_s": 0,
+      "frames": 432,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.004183,
+          "lowest_sample_m": 0.00114
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.004183,
+          "lowest_sample_m": 0.00114
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.003238,
+          "lowest_sample_m": 0.00114
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 5,
+          "max_contact_slip_m": 0.003237,
+          "lowest_sample_m": 0.00114
+        }
+      }
+    },
+    "wall": {
+      "blocked_probes": 97,
+      "contacts": 1,
+      "end_z": -0.249167010188103,
+      "first_wall_frame": 298,
+      "grounded_frames": 390,
+      "min_forward_edge_z": -0.899167010188103,
+      "post_contact_phase_s": 0.0,
+      "frames": 390,
+      "feet": {
+        "RabbitFrontLFoot": {
+          "contact_runs": 3,
+          "max_contact_slip_m": 0.004183,
+          "lowest_sample_m": 0.00114
+        },
+        "RabbitFrontRFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.004183,
+          "lowest_sample_m": 0.00114
+        },
+        "RabbitHindLFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.003238,
+          "lowest_sample_m": 0.00114
+        },
+        "RabbitHindRFoot": {
+          "contact_runs": 4,
+          "max_contact_slip_m": 0.003237,
+          "lowest_sample_m": 0.00114
+        }
+      }
+    }
+  }
+}

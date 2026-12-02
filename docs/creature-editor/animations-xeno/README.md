@@ -8,6 +8,8 @@ Le clip `RabbitWalk` avance la racine de 36 cm vers l’avant pendant les 7,2 se
 
 [Modèle animé avec marche sur place](lapin-de-garenne-sur-place.glb) · [Mesures et empreintes](godot-motion.json)
 
+[Essai en scène du lapin · appuis et clôture](lapin-en-scene.md)
+
 ## Mesures
 
 | Créature | Clip | Durée | Écart maximal du pied par rapport à la première pose dans le repère de la racine | Translation de la racine sur le cycle |
