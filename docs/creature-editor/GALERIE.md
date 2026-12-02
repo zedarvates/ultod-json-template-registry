@@ -152,11 +152,15 @@ Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients
 
 ## Brebis bise
 
-[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json) · [Essai à deux joueurs](brebis-bise/v0.1.0/multijoueur-godot/README.md) · [Recette Xéno](../../assets/xeno-editor/brebis-bise/v0.1.0/genome.json)
+[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json) · [Essai à deux joueurs](brebis-bise/v0.1.0/multijoueur-godot/README.md) · [Recette Xéno](../../assets/xeno-editor/brebis-bise/v0.1.0/genome.json) · [Virages et mesures à deux joueurs](brebis-bise/v0.1.0/virages-godot/README.md)
 
-Variante à laine beige grisée, avec la démarche SheepWalkReview du modèle de l’éditeur.
+Variante à laine beige grisée, avec la démarche SheepWalkReview du modèle de l’éditeur. À 35 cm de rayon, les deux clients mesurent 0,05 mm de glissement maximal à droite et 0,06 mm à gauche.
 
 Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients, hôte physique autoritaire et registre de monte Zig privé. Ce parcours couvre le sol et la traverse de cet enclos.
+
+![Brebis bise — Joueur 2 dans Godot · virage à droite · rayon de 35 cm](brebis-bise/v0.1.0/virages-godot/brebis-virage-droite.png)
+
+![Brebis bise — Joueur 2 dans Godot · virage à gauche · rayon de 35 cm](brebis-bise/v0.1.0/virages-godot/brebis-virage-gauche.png)
 
 ![Brebis bise — Vue du joueur 2 dans Ultimate Odycer](brebis-bise/v0.1.0/multijoueur-godot/troupeau.png)
 
