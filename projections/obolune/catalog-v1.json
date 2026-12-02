@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "1138c6eea2b09d398717ef122c5b36f308ac38d41cdcaa7d6e7ed662fccbd767",
+    "catalog_sha256": "92a1c3a8bb81287caa5b63b6f767ad4b3d713793ccdef0a8e2e159d47daee99a",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -52403,6 +52403,46 @@
       "source": {
         "file": "templates/mount/lama-des-hauts-pres/v1.0.0/template.json",
         "sha256": "8b8fa530c57ffdcb5a655bd50cb640c71f4390eeeb82f11b35d7b39e08c5e933"
+      }
+    },
+    {
+      "ref": "mount:mule-de-bat@1.0.0",
+      "kind": "mount-template",
+      "family": "mount",
+      "slug": "mule-de-bat",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/mount/mule-de-bat/v1.0.0/template.json",
+      "source": {
+        "file": "templates/mount/mule-de-bat/v1.0.0/template.json",
+        "sha256": "4553cc5d006b7b5f13b527d8683f5ab8ba0035fd01069e6070d9dae01761f32f"
+      }
+    },
+    {
+      "ref": "mount:mule-des-cols@1.0.0",
+      "kind": "mount-template",
+      "family": "mount",
+      "slug": "mule-des-cols",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/mount/mule-des-cols/v1.0.0/template.json",
+      "source": {
+        "file": "templates/mount/mule-des-cols/v1.0.0/template.json",
+        "sha256": "345646fb1a0ca66a892abf82c737bf594f88a2282133c15fb6ec78c4ff48fb0c"
       }
     },
     {

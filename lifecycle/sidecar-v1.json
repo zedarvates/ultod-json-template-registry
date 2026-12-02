@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "1138c6eea2b09d398717ef122c5b36f308ac38d41cdcaa7d6e7ed662fccbd767",
+    "catalog_sha256": "92a1c3a8bb81287caa5b63b6f767ad4b3d713793ccdef0a8e2e159d47daee99a",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -32811,6 +32811,28 @@
     },
     {
       "ref": "mount:lama-des-hauts-pres@1.0.0",
+      "kind": "mount-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "mount:mule-de-bat@1.0.0",
+      "kind": "mount-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "mount:mule-des-cols@1.0.0",
       "kind": "mount-template",
       "stage": "experimental",
       "status_source": "catalog-status",
