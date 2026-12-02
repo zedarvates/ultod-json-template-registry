@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Bouc des roches | 0.1.0 | [Recette et modèle animé](bouc-des-roches/v0.1.0/README.md) |
+| Chèvre des haies | 0.1.0 | [Recette et modèle animé](chevre-des-haies/v0.1.0/README.md) |
 | Taureau roux | 0.1.0 | [Recette et modèle animé](taureau-roux/v0.1.0/README.md) |
 | Vache pie | 0.1.0 | [Recette et modèle animé](vache-pie/v0.1.0/README.md) |
 | Mule de bât | 0.1.0 | [Recette et modèle animé](mule-de-bat/v0.1.0/README.md) |
