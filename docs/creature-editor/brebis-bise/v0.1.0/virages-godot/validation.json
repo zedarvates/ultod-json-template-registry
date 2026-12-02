@@ -1,0 +1,301 @@
+{
+  "engine": "Godot Engine v4.8.beta3.mono.official.c51ff06e8 - https://godotengine.org",
+  "source": "Ultimate Odycer Godot · Enclos · Joueur 2",
+  "model_sha256": "f68b8707e88a0677ba7be926a29cc19533a5adc4cc2fb8e4a4fbec6676e84b36",
+  "radius_m": 0.35,
+  "speed_m_s": 0.05,
+  "contact_band_m": 0.01,
+  "slip_threshold_m": 0.01,
+  "clip": "SheepWalkReview",
+  "horizontal_root_translation": "held at first key",
+  "server_turns": [
+    {
+      "direction": -1.0,
+      "distance_m": 0.549774613697082,
+      "frames": 660,
+      "grounded_frames": 660,
+      "lateral_contacts": 0,
+      "yaw_deg": -90.0000025044782
+    },
+    {
+      "direction": 1.0,
+      "distance_m": 0.549775338266045,
+      "frames": 660,
+      "grounded_frames": 660,
+      "lateral_contacts": 0,
+      "yaw_deg": 90.0000025044782
+    }
+  ],
+  "clients": {
+    "rider": {
+      "peer": 549097575,
+      "trace_sha256": "65e1b0687975877981b0e4d72d0532c26df56838e60a3d39eb8afb802f38a0f1",
+      "turns": {
+        "droite": {
+          "frames": 660,
+          "slip_m": 5.19e-05,
+          "feet_slip_m": {
+            "SheepFrontLFoot": 5.19e-05,
+            "SheepFrontRFoot": 4.13e-05,
+            "SheepHindLFoot": 3.77e-05,
+            "SheepHindRFoot": 2.41e-05
+          },
+          "raw_slip_m": 0.0887735,
+          "raw_feet_slip_m": {
+            "SheepFrontLFoot": 0.0693984,
+            "SheepFrontRFoot": 0.0786692,
+            "SheepHindLFoot": 0.0814239,
+            "SheepHindRFoot": 0.0887735
+          },
+          "support_frames_by_hoof": {
+            "SheepFrontLFoot": [
+              79,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82
+            ],
+            "SheepFrontRFoot": [
+              31,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              39
+            ],
+            "SheepHindLFoot": [
+              55,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              15
+            ],
+            "SheepHindRFoot": [
+              7,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              63
+            ]
+          },
+          "lowest_sole_m": 0.0007729
+        },
+        "gauche": {
+          "frames": 660,
+          "slip_m": 6.41e-05,
+          "feet_slip_m": {
+            "SheepFrontLFoot": 4.18e-05,
+            "SheepFrontRFoot": 4.49e-05,
+            "SheepHindLFoot": 4.54e-05,
+            "SheepHindRFoot": 6.41e-05
+          },
+          "raw_slip_m": 0.0942909,
+          "raw_feet_slip_m": {
+            "SheepFrontLFoot": 0.0841434,
+            "SheepFrontRFoot": 0.0666709,
+            "SheepHindLFoot": 0.0942909,
+            "SheepHindRFoot": 0.0783607
+          },
+          "support_frames_by_hoof": {
+            "SheepFrontLFoot": [
+              79,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82
+            ],
+            "SheepFrontRFoot": [
+              31,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              39
+            ],
+            "SheepHindLFoot": [
+              55,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              15
+            ],
+            "SheepHindRFoot": [
+              7,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              63
+            ]
+          },
+          "lowest_sole_m": 0.000742
+        }
+      }
+    },
+    "observer": {
+      "peer": 1196165838,
+      "trace_sha256": "7b609488620229dabb2702ccc274957f89b5a1a04e86526b0c7c6877c0a5f86f",
+      "turns": {
+        "droite": {
+          "frames": 660,
+          "slip_m": 5.19e-05,
+          "feet_slip_m": {
+            "SheepFrontLFoot": 5.19e-05,
+            "SheepFrontRFoot": 4.13e-05,
+            "SheepHindLFoot": 3.77e-05,
+            "SheepHindRFoot": 2.41e-05
+          },
+          "raw_slip_m": 0.0887735,
+          "raw_feet_slip_m": {
+            "SheepFrontLFoot": 0.0693984,
+            "SheepFrontRFoot": 0.0786692,
+            "SheepHindLFoot": 0.0814239,
+            "SheepHindRFoot": 0.0887735
+          },
+          "support_frames_by_hoof": {
+            "SheepFrontLFoot": [
+              79,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82
+            ],
+            "SheepFrontRFoot": [
+              31,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              39
+            ],
+            "SheepHindLFoot": [
+              55,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              15
+            ],
+            "SheepHindRFoot": [
+              7,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              63
+            ]
+          },
+          "lowest_sole_m": 0.0007729
+        },
+        "gauche": {
+          "frames": 660,
+          "slip_m": 6.41e-05,
+          "feet_slip_m": {
+            "SheepFrontLFoot": 4.18e-05,
+            "SheepFrontRFoot": 4.49e-05,
+            "SheepHindLFoot": 4.54e-05,
+            "SheepHindRFoot": 6.41e-05
+          },
+          "raw_slip_m": 0.0942909,
+          "raw_feet_slip_m": {
+            "SheepFrontLFoot": 0.0841434,
+            "SheepFrontRFoot": 0.0666709,
+            "SheepHindLFoot": 0.0942909,
+            "SheepHindRFoot": 0.0783607
+          },
+          "support_frames_by_hoof": {
+            "SheepFrontLFoot": [
+              79,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82
+            ],
+            "SheepFrontRFoot": [
+              31,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              39
+            ],
+            "SheepHindLFoot": [
+              55,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              15
+            ],
+            "SheepHindRFoot": [
+              7,
+              82,
+              82,
+              82,
+              82,
+              82,
+              82,
+              63
+            ]
+          },
+          "lowest_sole_m": 0.000742
+        }
+      }
+    }
+  },
+  "captures": {
+    "droite": {
+      "file": "brebis-virage-droite.png",
+      "sequence": 330,
+      "turn": 0,
+      "yaw_deg": -45.0183027441201,
+      "peer": 1196165838,
+      "sha256": "5531d42ecdd7600b90ee0cd62edab53a93f56be6370eefe114111112989b40f3",
+      "width_px": 1100,
+      "height_px": 710
+    },
+    "gauche": {
+      "file": "brebis-virage-gauche.png",
+      "sequence": 990,
+      "turn": 1,
+      "yaw_deg": 45.0183027441201,
+      "peer": 1196165838,
+      "sha256": "48df7fe3ca5b0e73567ea6cd09e0ff6d6310a73a92cff7fd2db6aa404c5529fd",
+      "width_px": 1100,
+      "height_px": 710
+    }
+  }
+}
