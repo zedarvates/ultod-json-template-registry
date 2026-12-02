@@ -15,3 +15,5 @@ Dans l’atelier équin, le champ **Importer la recette de la galerie** accepte 
 [Mesures des attaches](nethercore/README.md)
 
 [Essai multijoueur Godot et captures du joueur 2](multijoueur-godot/README.md)
+
+[Recette Xéno](../../../../assets/xeno-editor/ronge-braise/v0.1.0/genome.json) · [Pièces enregistrées](../../../../assets/xeno-editor/ronge-braise/v0.1.0/registration.json) · [Modèle assemblé](../../../../assets/xeno-editor/ronge-braise/v0.1.0/assembled.glb) · [Import statique dans Godot](../../../../assets/xeno-editor/ronge-braise/v0.1.0/godot-preview.png)

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:lapin-de-garenne",
+  "slug": "lapin-de-garenne",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:f3074ce3dc6699c13c4c0fce8e2f8916600b8512aeac4c8a09021158bc97717f",
+  "spec": {
+    "display_name": "Lapin de garenne",
+    "reviewed_model_sha256": "878160faf9b0c26b09076dd0dc57698a95220ce35b1cbb21d9d8e730a4674148",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/genome.json",
+    "genome_sha256": "bfdb3bc7983edad927d0e06c988e34b32a9661101189472804b3a9a50788f0d4",
+    "source_recipe_file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "00dc3353c0b4231aa76fb4b1ef5a3c0ff7f80b2a038bb2ef93a7ba0e9a36fb16",
+    "registration_file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/registration.json",
+    "registration_sha256": "3453cbb044ef2bb7abea4e43cd188c7d9531617ce46e4f9463bf9f041b51fc8a",
+    "preview_file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/preview.png",
+    "preview_sha256": "c16f6aeeb5a6a597e02fa5a1e8ac31831455fad0278e8febf0dc3b48af4b167f",
+    "godot_preview_file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "c53451cfe9343e521f78e6b8e9d606bd0e62cfae8f314282770e53267f8d0d92",
+    "parts": [
+      {
+        "id": "lapin_de_garenne_corps_01",
+        "file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/parts/lapin_de_garenne_corps_01.glb",
+        "sha256": "8ff302cae6763eef34c669d85e6505873b236a08f44dec3410745232da0dbf48"
+      },
+      {
+        "id": "lapin_de_garenne_truffe_01",
+        "file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/parts/lapin_de_garenne_truffe_01.glb",
+        "sha256": "26e24a8b8cab60e042b9d49388ec118d1fd1d182e52924fac27cb2c7a4fdc735"
+      },
+      {
+        "id": "lapin_de_garenne_yeux_01",
+        "file": "assets/xeno-editor/lapin-de-garenne/v0.1.0/parts/lapin_de_garenne_yeux_01.glb",
+        "sha256": "5045de7e4904bbdd20a54cb6a6ac0be758c25e6ebcc49211d20d0659e2cee953"
+      }
+    ]
+  }
+}

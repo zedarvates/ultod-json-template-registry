@@ -1,0 +1,194 @@
+{
+  "species_id": "uo_ronge_braise",
+  "species_name": "Ronge-braise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        0.906
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        0.56794
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        0.22988
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        -0.10818
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        -0.44624
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        -0.7843
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "ronge_braise_barde_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.14267,
+        -0.68988
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronge_braise_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.003021,
+        2e-06,
+        -0.297491
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronge_braise_fers_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -1.09433,
+        -0.179833
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronge_braise_parure_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.001447,
+        1.09267,
+        -0.378943
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronge_braise_sacoches_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.175836,
+        0.00012
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronge_braise_selle_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.34517,
+        -0.18988
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:ronge-braise",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "f2c9d37d5a8ce35051a28f66c9e678772f97b30ef90fc5de9f9b023063e01d48",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}

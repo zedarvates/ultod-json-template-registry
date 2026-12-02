@@ -9,3 +9,5 @@ Essai dans la partie locale du Refuge des veilleurs. La recette conserve le proj
 [Recette de la variante](recipe.json)
 
 [Essai multijoueur Godot et captures du joueur 2](multijoueur-godot/README.md)
+
+[Recette Xéno](../../../../assets/xeno-editor/brebis-bise/v0.1.0/genome.json) · [Pièces enregistrées](../../../../assets/xeno-editor/brebis-bise/v0.1.0/registration.json) · [Modèle assemblé](../../../../assets/xeno-editor/brebis-bise/v0.1.0/assembled.glb) · [Import statique dans Godot](../../../../assets/xeno-editor/brebis-bise/v0.1.0/godot-preview.png)

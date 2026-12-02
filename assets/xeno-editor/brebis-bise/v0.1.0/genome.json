@@ -1,0 +1,213 @@
+{
+  "species_id": "uo_brebis_bise",
+  "species_name": "Brebis bise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.44513,
+        0.41621
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.44513,
+        0.24825
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.44513,
+        0.08029
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.44513,
+        -0.08767
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.44513,
+        -0.25563
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.44513,
+        -0.42359
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "brebis_bise_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.133736,
+        -0.231643
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brebis_bise_patte_fl_01",
+      "attach_point": "spine:4",
+      "position": [
+        -0.152321,
+        0.263907,
+        -0.049373
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brebis_bise_patte_fr_01",
+      "attach_point": "spine:4",
+      "position": [
+        0.152321,
+        0.263907,
+        -0.049373
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brebis_bise_patte_hl_01",
+      "attach_point": "spine:1",
+      "position": [
+        -0.152321,
+        0.263907,
+        0.161754
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brebis_bise_patte_hr_01",
+      "attach_point": "spine:1",
+      "position": [
+        0.152321,
+        0.263907,
+        0.161754
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brebis_bise_queue_01",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.14487,
+        0.21379
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brebis_bise_tete_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.254641,
+        -0.33241
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:brebis-bise",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "8992cea428f4e1eef123ce827118014d331aed74a0a780daf2d6e94b337c9d2f",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}

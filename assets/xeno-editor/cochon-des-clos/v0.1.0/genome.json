@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_cochon_des_clos",
+  "species_name": "Cochon des clos",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.4405,
+        0.3949
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.4405,
+        0.23813
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.4405,
+        0.08136
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.4405,
+        -0.07542
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.4405,
+        -0.23219
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.4405,
+        -0.38896
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "cochon_des_clos_boucle_01",
+      "attach_point": "spine:5",
+      "position": [
+        -0.184,
+        0.3195,
+        -0.14604
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.1295,
+        -0.08136
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_patte_ad_01",
+      "attach_point": "spine:4",
+      "position": [
+        0.16,
+        0.047,
+        -0.08181
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_patte_ag_01",
+      "attach_point": "spine:4",
+      "position": [
+        -0.16,
+        0.047,
+        -0.08181
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_patte_pd_01",
+      "attach_point": "spine:1",
+      "position": [
+        0.16,
+        0.047,
+        0.06787
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_patte_pg_01",
+      "attach_point": "spine:1",
+      "position": [
+        -0.16,
+        0.047,
+        0.06787
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_queue_01",
+      "attach_point": "spine:0",
+      "position": [
+        0.04557,
+        0.313595,
+        0.234807
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cochon_des_clos_tete_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.1645,
+        -0.17804
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:cochon-des-clos",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "3c19a8d97285a2b85ec2789442d2db3b3fcf351f47a73abf9f6456303e328187",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}
