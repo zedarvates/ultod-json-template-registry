@@ -162,11 +162,15 @@ Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients
 
 ## Lapin de garenne
 
-[Fiche 0.1.0](lapin-de-garenne/v0.1.0/README.md) · [Recette JSON](lapin-de-garenne/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/lapin-de-garenne/v0.1.0/genome.json)
+[Fiche 0.1.0](lapin-de-garenne/v0.1.0/README.md) · [Recette JSON](lapin-de-garenne/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/lapin-de-garenne/v0.1.0/genome.json) · [Virages et mesures à deux joueurs](lapin-de-garenne/v0.1.0/multijoueur-godot/README.md)
 
-Variante à pelage brun agouti, avec la démarche RabbitWalk du modèle de l’éditeur.
+À 35 cm de rayon, les deux clients mesurent 0,18 mm de glissement maximal à droite et 0,13 mm à gauche.
 
-Essai de marche en partie locale. La fiche conserve la recette, les mesures et la teinte.
+Essai de la version Godot dans l’enclos d’Ultimate Odycer. Les deux clients mesurent les appuis sur des virages à 90° de 35 cm de rayon, à 5 cm/s.
+
+![Lapin de garenne — Joueur 2 dans Godot · virage à droite · rayon de 35 cm](lapin-de-garenne/v0.1.0/multijoueur-godot/lapin-virage-droite.png)
+
+![Lapin de garenne — Joueur 2 dans Godot · virage à gauche · rayon de 35 cm](lapin-de-garenne/v0.1.0/multijoueur-godot/lapin-virage-gauche.png)
 
 ## Corbeau géant
 

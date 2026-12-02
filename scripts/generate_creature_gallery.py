@@ -46,6 +46,11 @@ def generate():
             + (" · " + row["revalidation_link"] if row.get("revalidation_link") else ""),
             row['summary'], row['scope'],
         ])
+        for game_view in row.get('game_captures', []):
+            capture = game_view['file']
+            if not (DOC / capture).is_file():
+                raise ValueError(f'Missing game capture: {capture}')
+            blocks.append(f"![{row['name']} — {game_view['caption']}]({capture})")
         if row.get('game_capture'):
             capture = row['game_capture']
             if not (DOC / capture).is_file():
