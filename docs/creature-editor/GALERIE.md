@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Taureau roux
+
+![Taureau roux — capture du joueur observateur dans Ultimate Odycer](taureau-roux/v0.1.0/preview.png)
+
+[Fiche 0.1.0](taureau-roux/v0.1.0/README.md) · [Recette JSON](taureau-roux/v0.1.0/recipe.json)
+
+Robe roux à extrémités sombres, avec une rotation de teinte de +16° sur la couleur de base.
+
+Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arrêt contre la clôture.
+
+## Vache pie
+
+![Vache pie — capture du joueur observateur dans Ultimate Odycer](vache-pie/v0.1.0/preview.png)
+
+[Fiche 0.1.0](vache-pie/v0.1.0/README.md) · [Recette JSON](vache-pie/v0.1.0/recipe.json)
+
+Robe pie crème et cacao, avec une rotation de teinte de -12° sur la couleur de base.
+
+Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arrêt contre la clôture.
+
 ## Mule de bât
 
 ![Mule de bât — capture du joueur observateur dans Ultimate Odycer](mule-de-bat/v0.1.0/preview.png)
