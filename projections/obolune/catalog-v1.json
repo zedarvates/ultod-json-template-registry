@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "92a1c3a8bb81287caa5b63b6f767ad4b3d713793ccdef0a8e2e159d47daee99a",
+    "catalog_sha256": "11e2254fa01bbc40613375460a8f136f985ff77cbe51a390ac4bf0984d2425a8",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -11704,6 +11704,46 @@
       "source": {
         "file": "templates/creatures/lunar-training-drone/v1.0.0/template.json",
         "sha256": "1751b4c64e63672f12c2dac1ffe1764d0f7ffb78378b7bf64fc219f49ee7dbcc"
+      }
+    },
+    {
+      "ref": "creatures:taureau-roux@1.0.0",
+      "kind": "creature-template",
+      "family": "creatures",
+      "slug": "taureau-roux",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/creatures/taureau-roux/v1.0.0/template.json",
+      "source": {
+        "file": "templates/creatures/taureau-roux/v1.0.0/template.json",
+        "sha256": "57fc11681b4b4c3f0e67e135313b53a996a3e09475b393e8aeab0a7b543c08cf"
+      }
+    },
+    {
+      "ref": "creatures:vache-pie@1.0.0",
+      "kind": "creature-template",
+      "family": "creatures",
+      "slug": "vache-pie",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/creatures/vache-pie/v1.0.0/template.json",
+      "source": {
+        "file": "templates/creatures/vache-pie/v1.0.0/template.json",
+        "sha256": "4e7a8c8aa93bc88616f7a341593802f4df0ce6e64cc6e27ac2f503d27f36a950"
       }
     },
     {
