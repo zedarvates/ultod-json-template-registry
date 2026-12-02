@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Truie des vergers
+
+![Truie des vergers — capture du joueur observateur dans Ultimate Odycer](truie-des-vergers/v0.1.0/preview.png)
+
+[Fiche 0.1.0](truie-des-vergers/v0.1.0/README.md) · [Recette JSON](truie-des-vergers/v0.1.0/recipe.json)
+
+Robe rose à taches rousses, avec une rotation de teinte de +17° sur la couleur de base. La boucle auriculaire teintée suit la tête pendant la marche.
+
+Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arrêt contre la clôture.
+
+## Cochon des clos
+
+![Cochon des clos — capture du joueur observateur dans Ultimate Odycer](cochon-des-clos/v0.1.0/preview.png)
+
+[Fiche 0.1.0](cochon-des-clos/v0.1.0/README.md) · [Recette JSON](cochon-des-clos/v0.1.0/recipe.json)
+
+Robe noir à ceinture crème, avec une rotation de teinte de -11° sur la couleur de base. La boucle auriculaire teintée suit la tête pendant la marche.
+
+Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arrêt contre la clôture.
+
 ## Bouc des roches
 
 ![Bouc des roches — capture du joueur observateur dans Ultimate Odycer](bouc-des-roches/v0.1.0/preview.png)
