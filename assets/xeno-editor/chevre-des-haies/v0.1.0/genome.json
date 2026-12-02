@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_chevre_des_haies",
+  "species_name": "Chèvre des haies",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.707,
+        0.38672
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.707,
+        0.22578
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.707,
+        0.06483
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.707,
+        -0.09611
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.707,
+        -0.25706
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.707,
+        -0.418
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "chevre_des_haies_clochette_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.126094,
+        -0.221339
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_collier_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.254,
+        -0.028
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_cornes_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.59177,
+        -0.120999
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.123209,
+        -0.078442
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_patte_ad_01",
+      "attach_point": "spine:4",
+      "position": [
+        0.16,
+        0.013,
+        -0.08294
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_patte_ag_01",
+      "attach_point": "spine:4",
+      "position": [
+        -0.16,
+        0.013,
+        -0.08294
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_patte_pd_01",
+      "attach_point": "spine:1",
+      "position": [
+        0.16,
+        0.013,
+        0.15422
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_patte_pg_01",
+      "attach_point": "spine:1",
+      "position": [
+        -0.16,
+        0.013,
+        0.15422
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_queue_01",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.268,
+        0.20328
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chevre_des_haies_tete_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.373,
+        -0.247
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:chevre-des-haies",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "444b5f6a5594e3e1f12d72502cb2e0e7e30e95fe1afbbdcf5e2d95c216bdef4b",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}

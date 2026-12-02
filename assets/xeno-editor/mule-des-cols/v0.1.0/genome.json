@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_mule_des_cols",
+  "species_name": "Mule des cols",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.096,
+        0.5555
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.096,
+        0.33422
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.096,
+        0.11295
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.096,
+        -0.10833
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.096,
+        -0.3296
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.096,
+        -0.55088
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "mule_des_cols_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.2688,
+        -0.079448
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_licol_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.594,
+        -0.414475
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_patte_ad_01",
+      "attach_point": "spine:4",
+      "position": [
+        0.19,
+        -0.006,
+        -0.09915
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_patte_ag_01",
+      "attach_point": "spine:4",
+      "position": [
+        -0.19,
+        -0.006,
+        -0.09915
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_patte_pd_01",
+      "attach_point": "spine:1",
+      "position": [
+        0.19,
+        -0.006,
+        0.12703
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_patte_pg_01",
+      "attach_point": "spine:1",
+      "position": [
+        -0.19,
+        -0.006,
+        0.12703
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_queue_01",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.096,
+        0.3095
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_selle_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.260497,
+        -0.07795
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mule_des_cols_tete_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.239,
+        0.42988
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:mule-des-cols",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "30039cada39be620f0e9f6016c13df10763d5fa2da7bc66c1c44100106296190",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}

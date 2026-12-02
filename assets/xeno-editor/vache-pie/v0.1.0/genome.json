@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_vache_pie",
+  "species_name": "Vache pie",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.9205,
+        0.64075
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.9205,
+        0.37884
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.9205,
+        0.11693
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.9205,
+        -0.14498
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.9205,
+        -0.40689
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        0.9205,
+        -0.6688
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "vache_pie_cornes_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.763594,
+        -0.329156
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.1775,
+        -0.13693
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_patte_ad_01",
+      "attach_point": "spine:4",
+      "position": [
+        0.29,
+        0.1145,
+        -0.17561
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_patte_ag_01",
+      "attach_point": "spine:4",
+      "position": [
+        -0.29,
+        0.1145,
+        -0.17561
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_patte_pd_01",
+      "attach_point": "spine:1",
+      "position": [
+        0.29,
+        0.1145,
+        0.23866
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_patte_pg_01",
+      "attach_point": "spine:1",
+      "position": [
+        -0.29,
+        0.1145,
+        0.23866
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_queue_01",
+      "attach_point": "spine:0",
+      "position": [
+        0.025914,
+        -0.063156,
+        0.365506
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vache_pie_tete_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.4755,
+        -0.4012
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:vache-pie",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "80aa9108def156c669a810d21df2147fed724f14aac10296d9d98ab65ac4b145",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}

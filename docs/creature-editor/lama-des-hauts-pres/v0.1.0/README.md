@@ -9,3 +9,5 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 ![Contact avec la traverse](barriere.png)
 
 [Modèle animé GLB](lama.glb) · [Recette](recipe.json) · [Mesures](validation.json) · [Template de monture](../../../../templates/mount/lama-des-hauts-pres/v1.0.0/template.json)
+
+[Recette Xéno](../../../../assets/xeno-editor/lama-des-hauts-pres/v0.1.0/genome.json) · [Pièces enregistrées](../../../../assets/xeno-editor/lama-des-hauts-pres/v0.1.0/registration.json) · [Modèle assemblé](../../../../assets/xeno-editor/lama-des-hauts-pres/v0.1.0/assembled.glb) · [Import statique dans Godot](../../../../assets/xeno-editor/lama-des-hauts-pres/v0.1.0/godot-preview.png)

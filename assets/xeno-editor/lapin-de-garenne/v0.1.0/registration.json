@@ -1,0 +1,183 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "lapin_de_garenne_corps_01",
+      "name": "Corps",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "lapin_de_garenne_truffe_01",
+      "name": "Truffe",
+      "category": "head",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "lapin_de_garenne_yeux_01",
+      "name": "Yeux",
+      "category": "head",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "lapin_de_garenne_corps_01",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/lapin_de_garenne_corps_01.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "8ff302cae6763eef34c669d85e6505873b236a08f44dec3410745232da0dbf48",
+      "bytes": 797408,
+      "triangles": 9364,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive",
+        "source": "Modèle original Ultimate Odycer lapin-de-garenne"
+      }
+    },
+    {
+      "id": "lapin_de_garenne_truffe_01",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/lapin_de_garenne_truffe_01.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "26e24a8b8cab60e042b9d49388ec118d1fd1d182e52924fac27cb2c7a4fdc735",
+      "bytes": 17632,
+      "triangles": 448,
+      "metadata": {
+        "category": "head",
+        "part_role": "primitive",
+        "source": "Modèle original Ultimate Odycer lapin-de-garenne"
+      }
+    },
+    {
+      "id": "lapin_de_garenne_yeux_01",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/lapin_de_garenne_yeux_01.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "5045de7e4904bbdd20a54cb6a6ac0be758c25e6ebcc49211d20d0659e2cee953",
+      "bytes": 34752,
+      "triangles": 1440,
+      "metadata": {
+        "category": "head",
+        "part_role": "primitive",
+        "source": "Modèle original Ultimate Odycer lapin-de-garenne"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "lapin_de_garenne_corps_01": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "Pièce éditable. Rôle anatomique ou équipement corps."
+      },
+      "lapin_de_garenne_truffe_01": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "head",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "Pièce éditable. Rôle anatomique ou équipement truffe."
+      },
+      "lapin_de_garenne_yeux_01": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "head",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "Pièce éditable. Rôle anatomique ou équipement yeux."
+      }
+    }
+  }
+}

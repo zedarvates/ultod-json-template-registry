@@ -11,3 +11,5 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 [Modèle animé GLB](mule.glb) · [Recette](recipe.json) · [Mesures](validation.json) · [Template de monture](../../../../templates/mount/mule-de-bat/v1.0.0/template.json)
 
 ![Sacoches déchargées, vue du joueur 2](decharge.png)
+
+[Recette Xéno](../../../../assets/xeno-editor/mule-de-bat/v0.1.0/genome.json) · [Pièces enregistrées](../../../../assets/xeno-editor/mule-de-bat/v0.1.0/registration.json) · [Modèle assemblé](../../../../assets/xeno-editor/mule-de-bat/v0.1.0/assembled.glb) · [Import statique dans Godot](../../../../assets/xeno-editor/mule-de-bat/v0.1.0/godot-preview.png)

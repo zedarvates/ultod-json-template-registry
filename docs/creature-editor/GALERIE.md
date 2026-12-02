@@ -10,7 +10,7 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ![Truie des vergers — capture du joueur observateur dans Ultimate Odycer](truie-des-vergers/v0.1.0/preview.png)
 
-[Fiche 0.1.0](truie-des-vergers/v0.1.0/README.md) · [Recette JSON](truie-des-vergers/v0.1.0/recipe.json)
+[Fiche 0.1.0](truie-des-vergers/v0.1.0/README.md) · [Recette JSON](truie-des-vergers/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/truie-des-vergers/v0.1.0/genome.json)
 
 Robe rose à taches rousses, avec une rotation de teinte de +17° sur la couleur de base. La boucle auriculaire teintée suit la tête pendant la marche.
 
@@ -20,7 +20,7 @@ Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arr�
 
 ![Cochon des clos — capture du joueur observateur dans Ultimate Odycer](cochon-des-clos/v0.1.0/preview.png)
 
-[Fiche 0.1.0](cochon-des-clos/v0.1.0/README.md) · [Recette JSON](cochon-des-clos/v0.1.0/recipe.json)
+[Fiche 0.1.0](cochon-des-clos/v0.1.0/README.md) · [Recette JSON](cochon-des-clos/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/cochon-des-clos/v0.1.0/genome.json)
 
 Robe noir à ceinture crème, avec une rotation de teinte de -11° sur la couleur de base. La boucle auriculaire teintée suit la tête pendant la marche.
 
@@ -30,7 +30,7 @@ Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arr�
 
 ![Bouc des roches — capture du joueur observateur dans Ultimate Odycer](bouc-des-roches/v0.1.0/preview.png)
 
-[Fiche 0.1.0](bouc-des-roches/v0.1.0/README.md) · [Recette JSON](bouc-des-roches/v0.1.0/recipe.json)
+[Fiche 0.1.0](bouc-des-roches/v0.1.0/README.md) · [Recette JSON](bouc-des-roches/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/bouc-des-roches/v0.1.0/genome.json)
 
 Robe ardoise à poitrail noir, avec une rotation de teinte de +22° sur la couleur de base. Le collier teinté et la clochette suivent la tête pendant la marche.
 
@@ -40,7 +40,7 @@ Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arr�
 
 ![Chèvre des haies — capture du joueur observateur dans Ultimate Odycer](chevre-des-haies/v0.1.0/preview.png)
 
-[Fiche 0.1.0](chevre-des-haies/v0.1.0/README.md) · [Recette JSON](chevre-des-haies/v0.1.0/recipe.json)
+[Fiche 0.1.0](chevre-des-haies/v0.1.0/README.md) · [Recette JSON](chevre-des-haies/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/chevre-des-haies/v0.1.0/genome.json)
 
 Robe fauve à raie dorsale, avec une rotation de teinte de -16° sur la couleur de base. Le collier teinté et la clochette suivent la tête pendant la marche.
 
@@ -50,7 +50,7 @@ Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arr�
 
 ![Taureau roux — capture du joueur observateur dans Ultimate Odycer](taureau-roux/v0.1.0/preview.png)
 
-[Fiche 0.1.0](taureau-roux/v0.1.0/README.md) · [Recette JSON](taureau-roux/v0.1.0/recipe.json)
+[Fiche 0.1.0](taureau-roux/v0.1.0/README.md) · [Recette JSON](taureau-roux/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/taureau-roux/v0.1.0/genome.json)
 
 Robe roux à extrémités sombres, avec une rotation de teinte de +16° sur la couleur de base.
 
@@ -60,7 +60,7 @@ Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arr�
 
 ![Vache pie — capture du joueur observateur dans Ultimate Odycer](vache-pie/v0.1.0/preview.png)
 
-[Fiche 0.1.0](vache-pie/v0.1.0/README.md) · [Recette JSON](vache-pie/v0.1.0/recipe.json)
+[Fiche 0.1.0](vache-pie/v0.1.0/README.md) · [Recette JSON](vache-pie/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/vache-pie/v0.1.0/genome.json)
 
 Robe pie crème et cacao, avec une rotation de teinte de -12° sur la couleur de base.
 
@@ -70,7 +70,7 @@ Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arr�
 
 ![Mule de bât — capture du joueur observateur dans Ultimate Odycer](mule-de-bat/v0.1.0/preview.png)
 
-[Fiche 0.1.0](mule-de-bat/v0.1.0/README.md) · [Recette JSON](mule-de-bat/v0.1.0/recipe.json)
+[Fiche 0.1.0](mule-de-bat/v0.1.0/README.md) · [Recette JSON](mule-de-bat/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/mule-de-bat/v0.1.0/genome.json)
 
 Mule baie à crins noirs équipée d’un licol, d’un bât et de deux sacoches en cuir. La teinte du tapis est tournée de −32°. Le joueur 2 voit les quatre lots de 3 kg remplir les sacoches puis leur déchargement complet.
 
@@ -80,7 +80,7 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 
 ![Mule des cols — capture du joueur observateur dans Ultimate Odycer](mule-des-cols/v0.1.0/preview.png)
 
-[Fiche 0.1.0](mule-des-cols/v0.1.0/README.md) · [Recette JSON](mule-des-cols/v0.1.0/recipe.json)
+[Fiche 0.1.0](mule-des-cols/v0.1.0/README.md) · [Recette JSON](mule-des-cols/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/mule-des-cols/v0.1.0/genome.json)
 
 Mule alezane équipée d’un licol et d’un tapis tissé. La teinte du tapis est tournée de +18°.
 
@@ -90,7 +90,7 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 
 ![Âne de bât — capture du joueur observateur dans Ultimate Odycer](ane-de-bat/v0.1.0/preview.png)
 
-[Fiche 0.1.0](ane-de-bat/v0.1.0/README.md) · [Recette JSON](ane-de-bat/v0.1.0/recipe.json)
+[Fiche 0.1.0](ane-de-bat/v0.1.0/README.md) · [Recette JSON](ane-de-bat/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/ane-de-bat/v0.1.0/genome.json)
 
 Âne brun souris équipé d’un licol, d’un bât et de deux sacoches en cuir. La teinte du tapis est tournée de +35°. Le joueur 2 voit le chargement de 6 kg sur une capacité de 12 kg.
 
@@ -100,7 +100,7 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 
 ![Âne des prés — capture du joueur observateur dans Ultimate Odycer](ane-des-pres/v0.1.0/preview.png)
 
-[Fiche 0.1.0](ane-des-pres/v0.1.0/README.md) · [Recette JSON](ane-des-pres/v0.1.0/recipe.json)
+[Fiche 0.1.0](ane-des-pres/v0.1.0/README.md) · [Recette JSON](ane-des-pres/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/ane-des-pres/v0.1.0/genome.json)
 
 Âne gris cendré équipé d’un licol et d’un tapis tissé. La teinte du tapis est tournée de −25°.
 
@@ -110,7 +110,7 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 
 ![Lama de bât — capture du joueur observateur dans Ultimate Odycer](lama-de-bat/v0.1.0/preview.png)
 
-[Fiche 0.1.0](lama-de-bat/v0.1.0/README.md) · [Recette JSON](lama-de-bat/v0.1.0/recipe.json)
+[Fiche 0.1.0](lama-de-bat/v0.1.0/README.md) · [Recette JSON](lama-de-bat/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/lama-de-bat/v0.1.0/genome.json)
 
 Lama fauve équipé d’un licol, d’un bât et de deux sacoches en cuir. Le tissage bleu-vert porte une rotation de +24°. Le joueur 2 voit le chargement de 6 kg sur une capacité de 12 kg.
 
@@ -120,7 +120,7 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 
 ![Lama des hauts prés — capture du joueur observateur dans Ultimate Odycer](lama-des-hauts-pres/v0.1.0/preview.png)
 
-[Fiche 0.1.0](lama-des-hauts-pres/v0.1.0/README.md) · [Recette JSON](lama-des-hauts-pres/v0.1.0/recipe.json)
+[Fiche 0.1.0](lama-des-hauts-pres/v0.1.0/README.md) · [Recette JSON](lama-des-hauts-pres/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/lama-des-hauts-pres/v0.1.0/genome.json)
 
 Lama ivoire équipé d’un licol et d’un tapis tissé. La teinte du tapis est tournée de −18°.
 
@@ -130,7 +130,7 @@ Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, a
 
 ![Ronge-braise — capture de l’atelier équin équipé](ronge-braise/v0.1.0/preview.png)
 
-[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json) · [Essai à deux joueurs](ronge-braise/v0.1.0/multijoueur-godot/README.md)
+[Fiche 0.1.0](ronge-braise/v0.1.0/README.md) · [Recette JSON](ronge-braise/v0.1.0/recipe.json) · [Essai à deux joueurs](ronge-braise/v0.1.0/multijoueur-godot/README.md) · [Recette Xéno](../../assets/xeno-editor/ronge-braise/v0.1.0/genome.json)
 
 Deux cornes de basalte aux pointes orangées encadrent sa tête. Sa robe sombre et ses crins cuivrés accompagnent un bât à paniers, des fers et une barde acajou tournée de −28°.
 
@@ -142,7 +142,7 @@ Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients
 
 ![Coursier des aurores — capture de l’atelier équin équipé](coursier-des-aurores/v0.1.0/preview.png)
 
-[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json) · [Essai à deux joueurs](coursier-des-aurores/v0.1.0/multijoueur-godot/README.md)
+[Fiche 0.1.0](coursier-des-aurores/v0.1.0/README.md) · [Recette JSON](coursier-des-aurores/v0.1.0/recipe.json) · [Essai à deux joueurs](coursier-des-aurores/v0.1.0/multijoueur-godot/README.md) · [Recette Xéno](../../assets/xeno-editor/coursier-des-aurores/v0.1.0/genome.json)
 
 Sa corne de prisme est flanquée de deux aigrettes. Sa robe turquoise et ses crins violets accompagnent une selle de monte, une bride, des fers et une barde ardoise tournée de +115°.
 
@@ -152,7 +152,7 @@ Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients
 
 ## Brebis bise
 
-[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json) · [Essai à deux joueurs](brebis-bise/v0.1.0/multijoueur-godot/README.md)
+[Fiche 0.1.0](brebis-bise/v0.1.0/README.md) · [Recette JSON](brebis-bise/v0.1.0/recipe.json) · [Essai à deux joueurs](brebis-bise/v0.1.0/multijoueur-godot/README.md) · [Recette Xéno](../../assets/xeno-editor/brebis-bise/v0.1.0/genome.json)
 
 Variante à laine beige grisée, avec la démarche SheepWalkReview du modèle de l’éditeur.
 
@@ -162,7 +162,7 @@ Scène d’essai du projet Ultimate Odycer Godot sur boucle locale. Deux clients
 
 ## Lapin de garenne
 
-[Fiche 0.1.0](lapin-de-garenne/v0.1.0/README.md) · [Recette JSON](lapin-de-garenne/v0.1.0/recipe.json)
+[Fiche 0.1.0](lapin-de-garenne/v0.1.0/README.md) · [Recette JSON](lapin-de-garenne/v0.1.0/recipe.json) · [Recette Xéno](../../assets/xeno-editor/lapin-de-garenne/v0.1.0/genome.json)
 
 Variante à pelage brun agouti, avec la démarche RabbitWalk du modèle de l’éditeur.
 

@@ -1,0 +1,213 @@
+{
+  "species_id": "uo_coursier_des_aurores",
+  "species_name": "Coursier des aurores",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.15
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        0.906
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        0.56794
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        0.22988
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        -0.10818
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        -0.44624
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0.0,
+        1.10733,
+        -0.7843
+      ],
+      "radius": 0.012,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "coursier_des_aurores_barde_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.14267,
+        -0.68988
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coursier_des_aurores_corps_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.003021,
+        2e-06,
+        -0.297491
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coursier_des_aurores_fers_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -1.09433,
+        -0.179833
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coursier_des_aurores_licol_01",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.75503,
+        -0.733092
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coursier_des_aurores_parure_01",
+      "attach_point": "spine:5",
+      "position": [
+        4.6e-05,
+        1.17767,
+        -0.550694
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coursier_des_aurores_renes_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.44103,
+        -1.174433
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coursier_des_aurores_selle_01",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.32517,
+        -0.18988
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "mobile:coursier-des-aurores",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "37c4343742e1ebcf58e40709aa41788fb01269382e3e99b9832d5d64822ce452",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue. La recette source identifie le modèle animé distinct utilisé dans Ultimate Odycer."
+  }
+}
