@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Bouc des roches
+
+![Bouc des roches — capture du joueur observateur dans Ultimate Odycer](bouc-des-roches/v0.1.0/preview.png)
+
+[Fiche 0.1.0](bouc-des-roches/v0.1.0/README.md) · [Recette JSON](bouc-des-roches/v0.1.0/recipe.json)
+
+Robe ardoise à poitrail noir, avec une rotation de teinte de +22° sur la couleur de base. Le collier teinté et la clochette suivent la tête pendant la marche.
+
+Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arrêt contre la clôture.
+
+## Chèvre des haies
+
+![Chèvre des haies — capture du joueur observateur dans Ultimate Odycer](chevre-des-haies/v0.1.0/preview.png)
+
+[Fiche 0.1.0](chevre-des-haies/v0.1.0/README.md) · [Recette JSON](chevre-des-haies/v0.1.0/recipe.json)
+
+Robe fauve à raie dorsale, avec une rotation de teinte de -16° sur la couleur de base. Le collier teinté et la clochette suivent la tête pendant la marche.
+
+Animal du troupeau dans l’enclos Godot. Le joueur 2 voit la marche et l’arrêt contre la clôture.
+
 ## Taureau roux
 
 ![Taureau roux — capture du joueur observateur dans Ultimate Odycer](taureau-roux/v0.1.0/preview.png)
