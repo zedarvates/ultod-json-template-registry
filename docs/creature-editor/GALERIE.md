@@ -1,10 +1,30 @@
 # Galerie des créatures originales
 
-Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-01.
+Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-02.
 
 Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
+
+## Mule de bât
+
+![Mule de bât — capture du joueur observateur dans Ultimate Odycer](mule-de-bat/v0.1.0/preview.png)
+
+[Fiche 0.1.0](mule-de-bat/v0.1.0/README.md) · [Recette JSON](mule-de-bat/v0.1.0/recipe.json)
+
+Mule baie à crins noirs équipée d’un licol, d’un bât et de deux sacoches en cuir. La teinte du tapis est tournée de −32°. Le joueur 2 voit les quatre lots de 3 kg remplir les sacoches puis leur déchargement complet.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
+
+## Mule des cols
+
+![Mule des cols — capture du joueur observateur dans Ultimate Odycer](mule-des-cols/v0.1.0/preview.png)
+
+[Fiche 0.1.0](mule-des-cols/v0.1.0/README.md) · [Recette JSON](mule-des-cols/v0.1.0/recipe.json)
+
+Mule alezane équipée d’un licol et d’un tapis tissé. La teinte du tapis est tournée de +18°.
+
+Marche montée et contact avec la barrière contrôlés dans l’enclos Godot, avec un cavalier et un observateur sur deux clients locaux.
 
 ## Âne de bât
 

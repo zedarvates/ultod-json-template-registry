@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Mule de bât | 0.1.0 | [Recette et modèle animé](mule-de-bat/v0.1.0/README.md) |
+| Mule des cols | 0.1.0 | [Recette et modèle animé](mule-des-cols/v0.1.0/README.md) |
 | Âne de bât | 0.1.0 | [Recette et modèle animé](ane-de-bat/v0.1.0/README.md) |
 | Âne des prés | 0.1.0 | [Recette et modèle animé](ane-des-pres/v0.1.0/README.md) |
 | Lama de bât | 0.1.0 | [Recette et modèle animé](lama-de-bat/v0.1.0/README.md) |
