@@ -59,3 +59,5 @@ La galerie est régénérable avec `python scripts/generate_creature_gallery.py`
 Les versions documentaires sont propres à ces fiches ; elles ne remplacent pas les versions du catalogue Xeno. Le [génome d’araignée déjà catalogué en 0.2.0](../../templates/xeno-editor/giant-spider-eight-legs/v0.2.0/README.md) reste inchangé.
 
 L’inventaire des autres créatures et leur qualification restent en cours.
+
+[Animations des modèles sources Xéno et marche sur place du lapin](animations-xeno/README.md)
