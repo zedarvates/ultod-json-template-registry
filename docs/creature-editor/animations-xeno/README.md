@@ -10,6 +10,8 @@ Le clip `RabbitWalk` avance la racine de 36 cm vers l’avant pendant les 7,2 se
 
 [Essai en scène du lapin · appuis et clôture](lapin-en-scene.md)
 
+[Essai du lapin en virage](lapin-en-virage.md)
+
 ## Mesures
 
 | Créature | Clip | Durée | Écart maximal du pied par rapport à la première pose dans le repère de la racine | Translation de la racine sur le cycle |
