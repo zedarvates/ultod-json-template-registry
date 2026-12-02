@@ -1,0 +1,103 @@
+{
+  "engine": "Godot Engine v4.8.beta3.mono.official.c51ff06e8 - https://godotengine.org",
+  "source": "Ultimate Odycer Godot · Enclos · Joueur 2",
+  "model_sha256": "d00eec1e586f1226dde9545e01965a65ecd6a54e60377155c3bac29003726b62",
+  "radius_m": 0.35,
+  "speed_m_s": 0.05,
+  "contact_band_m": 0.01,
+  "slip_threshold_m": 0.01,
+  "server_turns": [
+    {
+      "direction": -1.0,
+      "distance_m": 0.549769526463933,
+      "frames": 660,
+      "grounded_frames": 660,
+      "lateral_contacts": 0,
+      "yaw_deg": -90.0000025044782
+    },
+    {
+      "direction": 1.0,
+      "distance_m": 0.549771010468248,
+      "frames": 660,
+      "grounded_frames": 660,
+      "lateral_contacts": 0,
+      "yaw_deg": 90.0000025044782
+    }
+  ],
+  "clients": {
+    "rider": {
+      "peer": 946153905,
+      "trace_sha256": "4d12712f4199e30eaccd081fa4e264f985eadc0d5372ce0e8913b62b4768e5f7",
+      "turns": {
+        "droite": {
+          "frames": 660,
+          "slip_m": 0.0001804,
+          "feet_slip_m": {
+            "RabbitFrontLFoot": 3.5e-06,
+            "RabbitFrontRFoot": 0.0001034,
+            "RabbitHindLFoot": 3.8e-06,
+            "RabbitHindRFoot": 0.0001804
+          }
+        },
+        "gauche": {
+          "frames": 660,
+          "slip_m": 0.0001296,
+          "feet_slip_m": {
+            "RabbitFrontLFoot": 5.54e-05,
+            "RabbitFrontRFoot": 3.5e-06,
+            "RabbitHindLFoot": 0.0001296,
+            "RabbitHindRFoot": 3.8e-06
+          }
+        }
+      }
+    },
+    "observer": {
+      "peer": 1300623598,
+      "trace_sha256": "d73757feea346c15c71b82082fa844809102d2aab006150dda84a8b61127e871",
+      "turns": {
+        "droite": {
+          "frames": 660,
+          "slip_m": 0.0001804,
+          "feet_slip_m": {
+            "RabbitFrontLFoot": 3.5e-06,
+            "RabbitFrontRFoot": 0.0001034,
+            "RabbitHindLFoot": 3.8e-06,
+            "RabbitHindRFoot": 0.0001804
+          }
+        },
+        "gauche": {
+          "frames": 660,
+          "slip_m": 0.0001296,
+          "feet_slip_m": {
+            "RabbitFrontLFoot": 5.54e-05,
+            "RabbitFrontRFoot": 3.5e-06,
+            "RabbitHindLFoot": 0.0001296,
+            "RabbitHindRFoot": 3.8e-06
+          }
+        }
+      }
+    }
+  },
+  "captures": {
+    "droite": {
+      "file": "lapin-virage-droite.png",
+      "sequence": 330,
+      "turn": 0,
+      "yaw_deg": -45.0183027441201,
+      "peer": 1300623598,
+      "sha256": "89df5931328a8e0c81fe1e591236cd32fb03c97197cb6504e5732fe675f0fec4",
+      "width_px": 1100,
+      "height_px": 710
+    },
+    "gauche": {
+      "file": "lapin-virage-gauche.png",
+      "sequence": 990,
+      "turn": 1,
+      "yaw_deg": 45.0183027441201,
+      "peer": 1300623598,
+      "sha256": "a869e46338ee2bde354e632928e5597b7a197bfec16b8c1b2a1bd8b9030756c1",
+      "width_px": 1100,
+      "height_px": 710
+    }
+  }
+}
