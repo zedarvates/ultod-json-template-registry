@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_faucon_des_falaises_ardoise",
+  "species_name": "Faucon des Falaises · Ardoise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.25434,
+        0.116339
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.25434,
+        0.069838
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.25434,
+        0.023337
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.25434,
+        -0.023164
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.25434,
+        -0.069665
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.25434,
+        -0.116166
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "faucon_ard_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.067406,
+        0.01458,
+        0.092131
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.067406,
+        0.01458,
+        0.092131
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.010879
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.052149,
+        -0.023307
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0567,
+        -0.203775,
+        0.100792
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.052337,
+        -0.091522,
+        0.084773
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.052337,
+        -0.091522,
+        0.054317
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.010271,
+        0.068816
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faucon_ard_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.120045,
+        -0.03765
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:faucon-des-falaises",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "57abc41d6e3ed8782fb7ecb6f87137a3956d4bad084a175b6bc18a4349cd69fc",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "aigle-des-cimes",
+  "variant": "tete-claire",
+  "display_name": "Aigle des Cimes",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Tête claire",
+    "palette": "Tête ivoire, manteau chocolat et queue claire",
+    "equipment": {
+      "name": "Bague de patte à deux rivets",
+      "editable_part": "aigle_tet_harnachement",
+      "hue_deg": -30,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "aigle_tet_aile_d",
+      "role": "aile_d",
+      "source_sha256": "813151b9fd755cf1641fcdf830246433423e63736c8d00ed77e83abc393652e4",
+      "sha256": "8d602678c01f6e08c274373ede4b954cd1fb28bf28dd97c1fb376c78abe771d6"
+    },
+    {
+      "id": "aigle_tet_aile_g",
+      "role": "aile_g",
+      "source_sha256": "edee18a5f9e3705ff2f250a8432ed1c66e76c01b7be21c5a1a697b086a4f834b",
+      "sha256": "e05d72beee80825ecd2e0bada6af0113340b8748ad5676c44d5e3202c0be69a3"
+    },
+    {
+      "id": "aigle_tet_corps",
+      "role": "corps",
+      "source_sha256": "2ca464ebb82618e4bfdab514e4c28dd1f311090f195ed8beb384c71cf2a8ea3c",
+      "sha256": "9da35d026e1fdbf842ba841eddff2de7f51e37b512f4a65c4e79c17694a8820c"
+    },
+    {
+      "id": "aigle_tet_cou",
+      "role": "cou",
+      "source_sha256": "1017b94af6f90bb51b2e84b4b9a920ed88ec1b946647515e3360d6e96669a47e",
+      "sha256": "80064cde325dfb63cb073886557e7120c0587e7e6f3a139fee88818b120425a1"
+    },
+    {
+      "id": "aigle_tet_harnachement",
+      "role": "harnachement",
+      "source_sha256": "d04d597a1fc60f65b99ddf86c8a724c6291f229ba29d9d9a09c0e9e238acc637",
+      "sha256": "1051c76a7cf56392780519bde759fcab19956c2251c175f44dfda53402668267"
+    },
+    {
+      "id": "aigle_tet_patte_d",
+      "role": "patte_d",
+      "source_sha256": "4b8dafe083a70bd362944f27fa9bd4fac684a2d600493ac38577a6a71c5c5488",
+      "sha256": "d5e16ea289787aaa1b9f0bace12181bb3f2e8d2a99d918d9c016d8388c38380e"
+    },
+    {
+      "id": "aigle_tet_patte_g",
+      "role": "patte_g",
+      "source_sha256": "03d6290a920c3b2445028f93cfa52c1fea11f92f46448c5f71bd7e3c57c4f820",
+      "sha256": "1c9881c7ef1da322608cc9b6291161ec337f3508488c2eccbb2b0609c1bd1a9f"
+    },
+    {
+      "id": "aigle_tet_queue",
+      "role": "queue",
+      "source_sha256": "12a0cf52b16c9a07e9401ddcd26f5a889c93cb1c71791d07187ab220bd618bd7",
+      "sha256": "e70d2d52ee99741e6163ee5b4b1c293f96da637a7888ae53962a85f418453c34"
+    },
+    {
+      "id": "aigle_tet_tete",
+      "role": "tete",
+      "source_sha256": "54b36534023c4f777bc8a5fe3a9d972f0e51b2a300f75a6321026c759b997500",
+      "sha256": "d339befd1371a55bad8adb1b27daeff1da85e9a5578a9fedd6f38e8986c57f6d"
+    }
+  ]
+}

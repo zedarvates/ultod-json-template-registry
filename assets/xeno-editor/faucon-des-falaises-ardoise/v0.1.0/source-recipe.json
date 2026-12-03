@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "faucon-des-falaises",
+  "variant": "ardoise",
+  "display_name": "Faucon des Falaises",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ardoise",
+    "palette": "Plumage gris bleuté et poitrine crème barrée",
+    "equipment": {
+      "name": "Bracelet de fauconnerie en cuir à grelot",
+      "editable_part": "faucon_ard_harnachement",
+      "hue_deg": 19,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "faucon_ard_aile_d",
+      "role": "aile_d",
+      "source_sha256": "aaad125d90d50f2a212c0a87c1f1df95893cba6deddf5607d014657ee2f82ff6",
+      "sha256": "512a96c1c5d5aae6ad0f3cc96ca873b2a3a3cc8d61ac4326f8379a862fc677df"
+    },
+    {
+      "id": "faucon_ard_aile_g",
+      "role": "aile_g",
+      "source_sha256": "4faa0ec0a8edc8eabb6467cba16670783df2cdbcd20265798c8cd48872d4adf0",
+      "sha256": "7e427d231af2cdca60976813896c0327a31a79abeab7bb0d4a0458fbad792970"
+    },
+    {
+      "id": "faucon_ard_corps",
+      "role": "corps",
+      "source_sha256": "004c427e4b65620698cfa06b1ff8bf4a3d421c9b4236de83c6ccb56c50218cbc",
+      "sha256": "05ed69434774eda1c54d60529ed7b223f4dd9721ed39db856fd5c491f62bb2fe"
+    },
+    {
+      "id": "faucon_ard_cou",
+      "role": "cou",
+      "source_sha256": "8889d824d12bcf399800e6b8446b414b5d9247c71676075de6628255798e1091",
+      "sha256": "3648fa671e108fb2f02726f2d6af5891a9ec7965c45698493b60427e31a85f4c"
+    },
+    {
+      "id": "faucon_ard_harnachement",
+      "role": "harnachement",
+      "source_sha256": "f821ccee5fc2490fa1522f1a997efa08b94052640dc00d668de268983883a53a",
+      "sha256": "6e943183cbd2520ca1b176f3b133cd69540c20f6d43f00c41ad01d7f92310fa1"
+    },
+    {
+      "id": "faucon_ard_patte_d",
+      "role": "patte_d",
+      "source_sha256": "7933e0ab442848dadb245bace8b720e2c6aaa9c2ff9e5fdd19d3952f47f28dec",
+      "sha256": "edae905ec59315d0d7b5035a0033864ac3759fa341ac4969da9e84fefccf2771"
+    },
+    {
+      "id": "faucon_ard_patte_g",
+      "role": "patte_g",
+      "source_sha256": "9a94a35ecf855c10db40d087dcaf87d6fdcdcde8841559c19a0602885a94c0dd",
+      "sha256": "d29b0e2cf30d5b2fe472e2906674d12e9c197992ae51955b2cef1519bcbd88ea"
+    },
+    {
+      "id": "faucon_ard_queue",
+      "role": "queue",
+      "source_sha256": "551b7e401018a79be7651a89b81735036f51feaae47bb02f77cb01f46dfcddf4",
+      "sha256": "2c69400503716168c6bde1472af4ff82dd4f3ca5f927516a064387b3304589af"
+    },
+    {
+      "id": "faucon_ard_tete",
+      "role": "tete",
+      "source_sha256": "089f745b44b8a0f47df5f8ed28d8cfa846b94fc700f447ded63bae93f1e23deb",
+      "sha256": "d4a3921762c66464a47578cc930a2f842b88a80713d8e722eb658411b6dda06a"
+    }
+  ]
+}

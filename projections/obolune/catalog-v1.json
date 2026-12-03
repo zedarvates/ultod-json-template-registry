@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "e3c3d72873878f647905673ac82e998c8607ccb51183ddeaa0831f09954689d9",
+    "catalog_sha256": "e1c2b908885ddc0e097b8497c6d2c63684f88ccb1998ea53ea23c3c684a7f30c",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -36086,6 +36086,26 @@
       }
     },
     {
+      "ref": "monsters:aigle-des-cimes@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "aigle-des-cimes",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/aigle-des-cimes/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/aigle-des-cimes/v1.0.0/template.json",
+        "sha256": "20cb6e2c87c53b9ce9ee75b6474b984740190613c5d31137b99a9a003f462590"
+      }
+    },
+    {
       "ref": "monsters:animal-creature-0094@0.1.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -43873,6 +43893,26 @@
       "source": {
         "file": "templates/monsters/faisan-des-lisieres/v1.0.0/template.json",
         "sha256": "471f76afac598983e129a3ddc5b37264cd033988c95cb06143845f0f9f1d0e80"
+      }
+    },
+    {
+      "ref": "monsters:faucon-des-falaises@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "faucon-des-falaises",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/faucon-des-falaises/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/faucon-des-falaises/v1.0.0/template.json",
+        "sha256": "e6d53a18764ca86c5f11c6f1051381c5e84765b13a1fce334d50de83eb786b85"
       }
     },
     {
@@ -146636,6 +146676,46 @@
       }
     },
     {
+      "ref": "xeno-editor:aigle-des-cimes-brun-dore@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "aigle-des-cimes-brun-dore",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/template.json",
+        "sha256": "436c0e673e346bbc4ac7d15e72f95faf6081c0139021506b247a865921c62a2f"
+      }
+    },
+    {
+      "ref": "xeno-editor:aigle-des-cimes-tete-claire@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "aigle-des-cimes-tete-claire",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/aigle-des-cimes-tete-claire/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/aigle-des-cimes-tete-claire/v0.1.0/template.json",
+        "sha256": "017e38a0bbca2a32029a5b4be2003922508e784d6c7eb80c0035e7fa4a9ffade"
+      }
+    },
+    {
       "ref": "xeno-editor:ancient-golem-original@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -147413,6 +147493,46 @@
       "source": {
         "file": "templates/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/template.json",
         "sha256": "4e1d8b560aa63c8c4e87fd91b5dc9d5fbe82c40a71ccff0d55d345504b0b200e"
+      }
+    },
+    {
+      "ref": "xeno-editor:faucon-des-falaises-ardoise@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "faucon-des-falaises-ardoise",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/template.json",
+        "sha256": "7f82738e34760051a1202c341ec5c850a8d81ba8b5c88b0b70f8b3578f0fc00b"
+      }
+    },
+    {
+      "ref": "xeno-editor:faucon-des-falaises-sable@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "faucon-des-falaises-sable",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/faucon-des-falaises-sable/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/faucon-des-falaises-sable/v0.1.0/template.json",
+        "sha256": "c256c2cde62b86e7e2759a3178d07003b8ad197e0263fbcf7c9a0c8e68f6a450"
       }
     },
     {

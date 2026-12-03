@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_aigle_des_cimes_brun_dore",
+  "species_name": "Aigle des Cimes · Brun doré",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.36946,
+        0.193816
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.36946,
+        0.11797
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.36946,
+        0.042124
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.36946,
+        -0.033722
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.36946,
+        -0.109568
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.36946,
+        -0.185414
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "aigle_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.170064,
+        0.017214,
+        0.124708
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.170064,
+        0.017214,
+        0.124708
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.016596
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.091467,
+        -0.008607
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.097597,
+        -0.29393,
+        0.152793
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.090207,
+        -0.140812,
+        0.130784
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.090207,
+        -0.140812,
+        0.088014
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.014323,
+        0.057875
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "aigle_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.21385,
+        -0.063665
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:aigle-des-cimes",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "74de2cc86ed85cbe82db4a18a42058c41011cc9e03f828fb73c57e2aa214012c",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

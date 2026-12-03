@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Faucon des Falaises
+
+![Faucon des Falaises — capture de l’éditeur Xéno](../../assets/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/source-recipe.json)
+
+Faucon à moustaches sombres, ailes pointues et poitrine barrée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Aigle des Cimes
+
+![Aigle des Cimes — capture de l’éditeur Xéno](../../assets/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/source-recipe.json)
+
+Aigle au bec crochu, aux serres larges et aux ailes entrouvertes en pose de revue.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Chouette des Granges
 
 ![Chouette des Granges — capture de l’éditeur Xéno](../../assets/xeno-editor/chouette-des-granges-doree/v0.1.0/preview.png)
