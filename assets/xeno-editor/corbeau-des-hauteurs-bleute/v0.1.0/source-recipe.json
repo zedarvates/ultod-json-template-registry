@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "corbeau-des-hauteurs",
+  "variant": "bleute",
+  "display_name": "Corbeau des Hauteurs",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Noir bleuté",
+    "palette": "Plumage noir aux reflets bleu acier",
+    "equipment": {
+      "name": "Bague de patte à rivet",
+      "editable_part": "corbeau_ble_harnachement",
+      "hue_deg": 33,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "corbeau_ble_aile_d",
+      "role": "aile_d",
+      "source_sha256": "cede25cedf403ba226638a7295992cd6d06c7d478a495fb9e259bfa416763f18",
+      "sha256": "d8e9eb122cc9a29f3cee79b40b569800a7cf8b828348553999dca9d36c7aada7"
+    },
+    {
+      "id": "corbeau_ble_aile_g",
+      "role": "aile_g",
+      "source_sha256": "47a274fdb84fd4b455e9d23a628564ac08cb1b55aa456bb5cae5ce61c4020f7d",
+      "sha256": "995688374b2fc8038a2d5e76c56a10baef3d0f356c39c0427fee28991ea9ae0b"
+    },
+    {
+      "id": "corbeau_ble_corps",
+      "role": "corps",
+      "source_sha256": "8d839f1a70c1c8c2b5b994a0fdebc3e8754ddffb562b6855c386535bfe42a332",
+      "sha256": "6c21738af007dbc3dda68aa8eaa6aa6a8a4015188e3ae4c1a5d896d82a05562a"
+    },
+    {
+      "id": "corbeau_ble_cou",
+      "role": "cou",
+      "source_sha256": "ac8bd65eb2d728ed0c9d26b079acef207272f35431a92a06165aad0e354e0089",
+      "sha256": "6e590307478fb15a9b04d71950d6c9a9062be40a9f6b6b3480697bf9a6e9835e"
+    },
+    {
+      "id": "corbeau_ble_harnachement",
+      "role": "harnachement",
+      "source_sha256": "87f205ef52a5aed881382b3065d4a62a0ed3b144d22333404530be4c360251ff",
+      "sha256": "eba69be8a6ea26b9b5699da8ddb2eff145d883c37e66f31799ad122d8a31f4ea"
+    },
+    {
+      "id": "corbeau_ble_patte_d",
+      "role": "patte_d",
+      "source_sha256": "a41c708e8aea6bc40207312dc5957333eaebf7e7cc679df8d0d3c6934b349055",
+      "sha256": "a5c772da3d0d72538493c26cb356debb6d510955097c7f595d2e3ea2dc31f7d0"
+    },
+    {
+      "id": "corbeau_ble_patte_g",
+      "role": "patte_g",
+      "source_sha256": "b29cc651f7acbf893e8fd3fa757d6594ee0c343d5b6a8ee65b566861cf7695b6",
+      "sha256": "30dbf6d5704e86ddc8e3fc320ff4f62c08b611a7cba870c221b8d8de41554714"
+    },
+    {
+      "id": "corbeau_ble_queue",
+      "role": "queue",
+      "source_sha256": "cad98fef4777f744ff31af08078f48521b257b02ebccf1bb1b02cb9e1903736c",
+      "sha256": "aad86176a5eae83765ef2628d4c5f02f0c54c43e754f55ca1d8d881574efd5aa"
+    },
+    {
+      "id": "corbeau_ble_tete",
+      "role": "tete",
+      "source_sha256": "319d0becd7a34c0c5e09f53f479ff88609364ccca447b4164690469e25496470",
+      "sha256": "e4fbf706d0a65256fc514865cbaa2b48f6ebc1fd65631c049bdbfff52c439526"
+    }
+  ]
+}

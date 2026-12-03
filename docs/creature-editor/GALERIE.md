@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Pie des Haies
+
+![Pie des Haies — capture de l’éditeur Xéno](../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/source-recipe.json)
+
+Pie aux épaules claires, au bec fin et à longue queue étagée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Corbeau des Hauteurs
+
+![Corbeau des Hauteurs — capture de l’éditeur Xéno](../../assets/xeno-editor/corbeau-des-hauteurs-bleute/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/corbeau-des-hauteurs-bleute/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/corbeau-des-hauteurs-bleute/v0.1.0/source-recipe.json)
+
+Corbeau au bec épais, à gorge ébouriffée et à queue cunéiforme.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Paonne des Jardins
 
 ![Paonne des Jardins — capture de l’éditeur Xéno](../../assets/xeno-editor/paonne-des-jardins-brune/v0.1.0/preview.png)

@@ -40785,6 +40785,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:corbeau-des-hauteurs",
+      "slug": "corbeau-des-hauteurs",
+      "family": "monsters",
+      "name": "corbeau-des-hauteurs",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/corbeau-des-hauteurs/v1.0.0/template.json",
+      "sha256": "f4216b8f039a1a090528df55faead177af096720bedd4851814971307371654a",
+      "spec_checksum": "sha256:8425ba9bdbe5d541bf51fe8d3d8365a3df3caa8da49c9c746b9c98ec22733a8e",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:coursier-des-aurores",
       "slug": "coursier-des-aurores",
       "family": "monsters",
@@ -49645,6 +49664,25 @@
       "file": "templates/monsters/phalene-des-verrieres/v1.0.0/template.json",
       "sha256": "b943b6dadca3470f1f0d389ea7a85e971a3783d92f2ea167a9e7de94baad2a98",
       "spec_checksum": "sha256:445b6ab22df23df27d81920adf6cf27e280c341c5c8da2ffe25afa8a6165ce96",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:pie-des-haies",
+      "slug": "pie-des-haies",
+      "family": "monsters",
+      "name": "pie-des-haies",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/pie-des-haies/v1.0.0/template.json",
+      "sha256": "ce874edc429ecb64fb9686f85151477aa53069633f241912f229862479d77f83",
+      "spec_checksum": "sha256:903ad1e2926d63236e175484dda3f106a2508bd3d20eb20630437e587448a178",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -139350,6 +139388,44 @@
       "sha256": "a84fa8b5d3596479546f8af7ca5408c547d2ab50c18b747d003f1c30cc87712c"
     },
     {
+      "id": "xeno-editor:corbeau-des-hauteurs-bleute",
+      "slug": "corbeau-des-hauteurs-bleute",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:5925b015f8eba817982b2263a1247b1f15fdc76af9b3ba5d50d7a2c7b24a3541",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "corbeau-des-hauteurs-bleute",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/corbeau-des-hauteurs-bleute/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "2325d37bf22d3652acbb430eb5b1b1657fb25b1ee1c002d5feb9b69eade2b607"
+    },
+    {
+      "id": "xeno-editor:corbeau-des-hauteurs-cendre",
+      "slug": "corbeau-des-hauteurs-cendre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:8686560d2eaa62e337110b55ccb47df65bb668e8f848151792b2d58cfa7d0e5e",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "corbeau-des-hauteurs-cendre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "faafc32d4d036c51f36fdd67f3dd0bbb9860d7c03dbf6ece95a33f75f607d145"
+    },
+    {
       "id": "xeno-editor:coursier-des-aurores",
       "slug": "coursier-des-aurores",
       "family": "xeno-editor",
@@ -140548,6 +140624,44 @@
       "file": "templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "cbb15cdd8df00bb7a3b4b949fb6f7aeebece523c04b77d7ba106adefe2e5ce42"
+    },
+    {
+      "id": "xeno-editor:pie-des-haies-brune-ivoire",
+      "slug": "pie-des-haies-brune-ivoire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:c97b7a507e6ac5b9e0ac1a1c2a1c16e6ece8bef9ff802f9d1bbdd3bb50777d6a",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "pie-des-haies-brune-ivoire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/pie-des-haies-brune-ivoire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "0f44486752c662b49cd3f6fa2ae35555069545ec24ff18fbf3039efd958ee820"
+    },
+    {
+      "id": "xeno-editor:pie-des-haies-noir-et-blanc",
+      "slug": "pie-des-haies-noir-et-blanc",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:a2f2cf0a359c7fdd13a4172fb1cc8861a8d6a327f1ab2f67afb518b3e23e0a46",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "pie-des-haies-noir-et-blanc",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "f3ff89e73716b15a6038f76bb0bba677806117d633bc51ce1af72d44303b2d94"
     },
     {
       "id": "xeno-editor:pigeon-des-toits-bleu-barre",
