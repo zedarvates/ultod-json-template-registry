@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "6ae9255ba0fa5147fcf966865bc59732c379c538c3ee4e7e233287966ff63a0a",
+    "catalog_sha256": "32625dc56275e31ea01bcee562ad6efd8cd1471450cf0df552b0f25b5c05d706",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -41449,6 +41449,26 @@
       "source": {
         "file": "templates/monsters/coursier-des-aurores/v1.0.0/template.json",
         "sha256": "73c84cb0e1f58d806f944f74f46f1a56317852a935ad0f82d8c638e43df13fb3"
+      }
+    },
+    {
+      "ref": "monsters:crapaud-des-orgues@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "crapaud-des-orgues",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/crapaud-des-orgues/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/crapaud-des-orgues/v1.0.0/template.json",
+        "sha256": "3c0c73d0e9553b7e9452fc5062775b221f51ff95ee303ff69564fcceda3a3d58"
       }
     },
     {
@@ -146373,6 +146393,46 @@
       "source": {
         "file": "templates/xeno-editor/coursier-des-aurores/v0.1.0/template.json",
         "sha256": "0e836e1f03fb90300451edf8b6ad8db65215327377e537f15cffccccdacd5090"
+      }
+    },
+    {
+      "ref": "xeno-editor:crapaud-des-orgues-soufre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "crapaud-des-orgues-soufre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/crapaud-des-orgues-soufre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/crapaud-des-orgues-soufre/v0.1.0/template.json",
+        "sha256": "0f30a9db8ae199449bf5503cfbffc84b5be9c086b6a11b21b7aa0739d7556d2b"
+      }
+    },
+    {
+      "ref": "xeno-editor:crapaud-des-orgues-tourbe@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "crapaud-des-orgues-tourbe",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/template.json",
+        "sha256": "e19ad834796b9e3a754d6efa8692621e4858e63cf2a0ac042e218af5fce30da7"
       }
     },
     {

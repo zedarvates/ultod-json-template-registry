@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_crapaud_des_orgues_soufre",
+  "species_name": "Crapaud des Orgues · Soufre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "jumping",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.671057,
+        0.752101
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.671057,
+        0.473092
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.671057,
+        0.194083
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.671057,
+        -0.084926
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.671057,
+        -0.363935
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.671057,
+        -0.642944
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "orgues_sou_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.049993
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.07804,
+        -0.921395
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.783,
+        0.15055,
+        -0.015562
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.783,
+        0.15055,
+        -0.015562
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.648723,
+        0.113923,
+        -0.415802
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.648723,
+        0.113923,
+        -0.415802
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.203003,
+        -0.009353
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "orgues_sou_tubes",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000781,
+        0.696306,
+        0.166999
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:crapaud-des-orgues",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "24078308a2b3b9dde7fb88e3e0dc03956d164f3768c32677a6bfb0f084ec1f2e",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

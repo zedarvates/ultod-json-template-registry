@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "crapaud-des-orgues",
+  "variant": "soufre",
+  "display_name": "Crapaud des Orgues",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Soufre",
+    "palette": "Peau jaune de soufre, rebords des tubes mauves",
+    "equipment": {
+      "name": "Harnais de cuir à résonateur",
+      "editable_part": "orgues_sou_harnachement",
+      "hue_deg": -48,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "orgues_sou_corps",
+      "role": "corps",
+      "source_sha256": "db0c75baf98157c8f9fdb738557450284065719269a1a9ad142f98104b845dc4",
+      "sha256": "56c81a41701cc1cfab389cf6120f87d9939feb8bf43304e467d038815cd89675"
+    },
+    {
+      "id": "orgues_sou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "69a67d2ff6864d1a7049014dfdb17ca036a2bd2bbfb3c6982a49c0444aa8ce4a",
+      "sha256": "6c7f52650465ed5177492a2a40bc704ef459981f35deceab51c4682e097b8d8f"
+    },
+    {
+      "id": "orgues_sou_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "12e9c561f56e864d9856341fb07fb7b292db86bf3acc03161b5e343d9daed4fb",
+      "sha256": "855faf46e42ad9ab99738da8bec31ef63a1a9148b683e310140a35b58599a076"
+    },
+    {
+      "id": "orgues_sou_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "0d8964fa45e5c398645b9908bd7bcb7d77c77c3c68d43e99469973a1fa1261c3",
+      "sha256": "1ce3e551daa465a869b60d3899903a0a65f6fa56e625d11b93f5e68dd6571b79"
+    },
+    {
+      "id": "orgues_sou_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "29d8d318cb1e4ac30e2ca8344ce6dbe13aa272b35be4c8f6fea5064967a5454b",
+      "sha256": "58c1ce271bb9268b2a9f0fec68d0f8ab76ae7a9778344f365f20275f25f67319"
+    },
+    {
+      "id": "orgues_sou_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "e0143681c9950942247b9af5730f8d0c14a2f6c6ee461053973f46675f8aa4b8",
+      "sha256": "7fa0210317572717fb4fe21f3a561f0c23879dc507def637d127184599ea4ab2"
+    },
+    {
+      "id": "orgues_sou_tete",
+      "role": "tete",
+      "source_sha256": "54223ba7de64405fe9828034790e0ad75c7b33d9e6506d3c3478ec1a4c5e9432",
+      "sha256": "ccbf6c8dac9169bd29cbc1eaa0c18c418808f621822393d77d982e84e3d94c4a"
+    },
+    {
+      "id": "orgues_sou_tubes",
+      "role": "tubes",
+      "source_sha256": "7195450836c9275baa3c3c9052b0036d81e7faf2ff147b19c41bf1eeb67dce7c",
+      "sha256": "2b92453b50cefc83b7f7c4a7d219a778c334f51c1d5226b448b82007bd23dea6"
+    }
+  ]
+}

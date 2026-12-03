@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "crapaud-des-orgues",
+  "variant": "tourbe",
+  "display_name": "Crapaud des Orgues",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Tourbe",
+    "palette": "Peau vert tourbe, yeux turquoise",
+    "equipment": {
+      "name": "Harnais de cuir à résonateur",
+      "editable_part": "orgues_tou_harnachement",
+      "hue_deg": 34,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "orgues_tou_corps",
+      "role": "corps",
+      "source_sha256": "bf5d7bcf60d48a307d767dcbdf2a88025d0f8e2bd3ffdf64425c173bc9922a87",
+      "sha256": "40a91d7513ec1f9dcb7919d3b9b64310aa334d035ed421d732ced5c861019e2e"
+    },
+    {
+      "id": "orgues_tou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "d0c6c731efeb11f8fa7c00da161186c3754364908a4609cbb44ff80c7bd8e68d",
+      "sha256": "d430e5598e31cdb4275a79db01c84b44664a03093980ec88cb2caf10c7f3983c"
+    },
+    {
+      "id": "orgues_tou_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "0534cf5de88cd1e941a4ba873e8f048bfd928188d98f93159048834cb42813b4",
+      "sha256": "a935e96a28d489fde4459b7639b09223a6bcb50e3b873c57e4c9f3191c2148ec"
+    },
+    {
+      "id": "orgues_tou_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "c0ca01300bbba55047cd4b1d91e689b96f11fd2e17b745799882a21f84bf6bbe",
+      "sha256": "1137c6177a8c474683bd86742f463e237f4b7f76e6785109fb39354f405ac823"
+    },
+    {
+      "id": "orgues_tou_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "ac88464c33afca35e85a09497a63dc247f0f13d04512c57258fe41f82161c1ba",
+      "sha256": "2a0d8d21f7939b575a6c23aa9627d4c42622d1bf4cf16dc249fe7914564229b4"
+    },
+    {
+      "id": "orgues_tou_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "e2eb90aab593f9e65cba3047d573088e7c0f84793c91ffe7070323b062b548b4",
+      "sha256": "70e2e38c21f4bd14ac77913a9bca034d7c8d3a0aac47441e66457e84364cc314"
+    },
+    {
+      "id": "orgues_tou_tete",
+      "role": "tete",
+      "source_sha256": "a41124e375fdf8db2cc2f4e885c31a3798cda0187b1e0de948bccf95558a7635",
+      "sha256": "c529c6bcb3d3198bb247e6863d7f27a864d9d99d57555225eb48847931fa07a3"
+    },
+    {
+      "id": "orgues_tou_tubes",
+      "role": "tubes",
+      "source_sha256": "113fc1cf0433245ab05321561f337eb4b1b22638915782dfab4650db2a2674ce",
+      "sha256": "3e85c2a9a1e5b989c3786c0dba1ef8cc8e7cbbe6bed978c38072d36549bc59d0"
+    }
+  ]
+}
