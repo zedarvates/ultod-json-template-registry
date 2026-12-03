@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "tourterelle-des-jardins",
+  "variant": "perle",
+  "display_name": "Tourterelle des Jardins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Perle",
+    "palette": "Plumage gris clair et demi-collier ardoise",
+    "equipment": {
+      "name": "Bague de patte gravée",
+      "editable_part": "tourterelle_per_harnachement",
+      "hue_deg": -42,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "tourterelle_per_aile_d",
+      "role": "aile_d",
+      "source_sha256": "a03c4915471effd61ed333a61590d9dc8daea204ab779a44fc3853a755363abf",
+      "sha256": "9473d33c2ca029b6522fb6aaca18b0a57084a5448c4e593e137595fd251f76e3"
+    },
+    {
+      "id": "tourterelle_per_aile_g",
+      "role": "aile_g",
+      "source_sha256": "773d4eefbb7e9c8811fc6b8c24bba9668bd80663b4fdba08bc06ffd6b3b42090",
+      "sha256": "b64ad5895b207edf79415549a045b5ac32f9f5435344f4dd56e7f7e30cca3126"
+    },
+    {
+      "id": "tourterelle_per_corps",
+      "role": "corps",
+      "source_sha256": "99a6f0a92d91e33f9bed4114af5cdd240756e16df85a1f53f24a3fb69a1d85d2",
+      "sha256": "60db1e72ac35d042eeaf323da05d49548bacaec869e65b721e589e85bba77e5b"
+    },
+    {
+      "id": "tourterelle_per_cou",
+      "role": "cou",
+      "source_sha256": "5c0f909e266ecd122fa9acebf47ce490a9e5e7e90962352ffc619f36e28cfb56",
+      "sha256": "a979e9cd17f4817fbf9b80973c7196c03f320f3e66d89dc64ba3704b7c46ffb2"
+    },
+    {
+      "id": "tourterelle_per_harnachement",
+      "role": "harnachement",
+      "source_sha256": "932cf49382588947eb67d8c2e888da1cbc9269bad42ec49a9ddf56eb84ef6d7d",
+      "sha256": "ab3689a86d06539485fbb057c89853817dbc827deb1141e4bff5877372a5ad75"
+    },
+    {
+      "id": "tourterelle_per_patte_d",
+      "role": "patte_d",
+      "source_sha256": "69d48a463e02ffe022e51d9afd52d9b9cf968674aa0dfcef7cc1588d33039543",
+      "sha256": "554e15f5df34f26c4a4fd92cbb56eb21f0e9087119409f6e57e9b9c0abe39488"
+    },
+    {
+      "id": "tourterelle_per_patte_g",
+      "role": "patte_g",
+      "source_sha256": "838addfc7a7e0e86729410f3b268dfa1800d2aa7d53c2930e0d18cf94b99d6bb",
+      "sha256": "5bdd06dab6aaab0c250dcdc26e0021ac56c8374a123d4190b5514f28a0616592"
+    },
+    {
+      "id": "tourterelle_per_queue",
+      "role": "queue",
+      "source_sha256": "aee1b93bbd8152efdbb30245a8d3a9f2cd4519e13c165ceaf36b08f245114ef9",
+      "sha256": "d27550872d03e18c82dc820833a71bd8a96818168cae42ded8e77246efa86142"
+    },
+    {
+      "id": "tourterelle_per_tete",
+      "role": "tete",
+      "source_sha256": "938ecdca73c4475f6428c113b0e86323647c31f7d9fbc52abf7d5f10f7f13d04",
+      "sha256": "f174ca17491f78d10544fbbc7fe392e4eb90aa985a74f8cb1a204f5f04ddb197"
+    }
+  ]
+}

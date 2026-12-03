@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "a831f6ba612d582d0a4c929f6c70dee6e95acdedbac8f702d4d7fa748b3d9107",
+    "catalog_sha256": "171614be8e2d94e900f87903699e35e498698078c34a66b4f7d51a3c7818be21",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -50331,6 +50331,26 @@
       }
     },
     {
+      "ref": "monsters:pigeon-des-toits@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "pigeon-des-toits",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/pigeon-des-toits/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/pigeon-des-toits/v1.0.0/template.json",
+        "sha256": "7b29d657813919591e506b11bfbec59f976d09830060bf8f7bd4618ae3f03822"
+      }
+    },
+    {
       "ref": "monsters:pintade-de-basse-cour@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -52168,6 +52188,26 @@
       "source": {
         "file": "templates/monsters/temporal-undead-creature-0367/v1.0.0/template.json",
         "sha256": "cc562864c0454d89781dd59b1ea493b8f10adeebfa2ec003d09e34f16c1750b9"
+      }
+    },
+    {
+      "ref": "monsters:tourterelle-des-jardins@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "tourterelle-des-jardins",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/tourterelle-des-jardins/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/tourterelle-des-jardins/v1.0.0/template.json",
+        "sha256": "9da1a64627c8b44ee3bf1ae8a97ded4f39cbd3d42e5c4f777567f668c0820571"
       }
     },
     {
@@ -147976,6 +148016,46 @@
       }
     },
     {
+      "ref": "xeno-editor:pigeon-des-toits-bleu-barre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "pigeon-des-toits-bleu-barre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/template.json",
+        "sha256": "09e69697f7e97bcf652951cb9aaff21593639adc2bc8b6f685c44116b35d10f5"
+      }
+    },
+    {
+      "ref": "xeno-editor:pigeon-des-toits-roux@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "pigeon-des-toits-roux",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/pigeon-des-toits-roux/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/pigeon-des-toits-roux/v0.1.0/template.json",
+        "sha256": "8018df2fe45a7ccef4854fcfc03412df2bbb755e6f6fa2ddc9c38c8846cd42cd"
+      }
+    },
+    {
       "ref": "xeno-editor:pintade-de-basse-cour-lavande@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -148453,6 +148533,46 @@
       "source": {
         "file": "templates/xeno-editor/taureau-roux/v0.1.0/template.json",
         "sha256": "6fa069eef8737c980bf25ab25c5e886541d12b482ff7e3738b2b3a29e27b9e1f"
+      }
+    },
+    {
+      "ref": "xeno-editor:tourterelle-des-jardins-perle@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "tourterelle-des-jardins-perle",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/tourterelle-des-jardins-perle/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/tourterelle-des-jardins-perle/v0.1.0/template.json",
+        "sha256": "f4d51b37de6b5bc4ea0a6f426f0558bb3821e1af873e757e155adb2039413e5c"
+      }
+    },
+    {
+      "ref": "xeno-editor:tourterelle-des-jardins-sable@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "tourterelle-des-jardins-sable",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/template.json",
+        "sha256": "70c2d7e55bd8f5b5bcb34b3ec35d5517374f304a4cad9c706b129fed96af3231"
       }
     },
     {

@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_tourterelle_des_jardins_perle",
+  "species_name": "Tourterelle des Jardins · Perle",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.178979,
+        0.112666
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.178979,
+        0.067497
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.178979,
+        0.022327
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.178979,
+        -0.022842
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.178979,
+        -0.068011
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.178979,
+        -0.113181
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "tourterelle_per_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.056105,
+        0.010081,
+        0.055724
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.056105,
+        0.010081,
+        0.055724
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.010664
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.052309,
+        -0.044873
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.041814,
+        -0.129851,
+        0.092299
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.037841,
+        -0.039759,
+        0.082383
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.037841,
+        -0.039759,
+        0.058647
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.006834,
+        0.072179
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "tourterelle_per_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.113029,
+        -0.056667
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:tourterelle-des-jardins",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "007691d8d5b98bb9c61a463ab080c241add6b8ca5d48645fa400531f56614113",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

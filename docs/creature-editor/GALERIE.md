@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Tourterelle des Jardins
+
+![Tourterelle des Jardins — capture de l’éditeur Xéno](../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/source-recipe.json)
+
+Tourterelle élancée à longue queue et demi-collier sombre.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Pigeon des Toits
+
+![Pigeon des Toits — capture de l’éditeur Xéno](../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/source-recipe.json)
+
+Pigeon au cou irisé, aux ailes barrées et à la queue droite.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Caille des Chaumes
 
 ![Caille des Chaumes — capture de l’éditeur Xéno](../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/preview.png)
