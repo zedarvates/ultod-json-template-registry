@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "buse-des-pres",
+  "variant": "brune",
+  "display_name": "Buse des Prés",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brune",
+    "palette": "Plumage brun, poitrine ocre mouchetée",
+    "equipment": {
+      "name": "Bague de patte à médaillon",
+      "editable_part": "buse_bru_harnachement",
+      "hue_deg": 24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "buse_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "fe5c025d5ab6a9e8122d2d5c54ccb12ce481631541c3171322d8d5d3a3b3d3d0",
+      "sha256": "9f2f57c36a6573c8bdced3a763509f23cd58547ccb3964efaa1755e65f51dec6"
+    },
+    {
+      "id": "buse_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "b00ec270fe21c90359e870c0852b43b9556a794c72f5fd973fddd35e8f772dad",
+      "sha256": "66a0a35ce9310681b7a8427f1a07ebeda980948f86584621f2781a02c43f2c07"
+    },
+    {
+      "id": "buse_bru_corps",
+      "role": "corps",
+      "source_sha256": "ddc5ef2f4208c5b84304694490bbcb7b58bc6dd48869687b7b808e3cf79d2130",
+      "sha256": "0ea285fc70784e676333ba4d4e2fd06288072a50706ccc74ca9027ccee6bf774"
+    },
+    {
+      "id": "buse_bru_cou",
+      "role": "cou",
+      "source_sha256": "7a7da0bceb52229b428f1198b2501f9d4f25409491e90f84d0f02b1d6d598410",
+      "sha256": "f22c2948f3d1400c82229e2f96d7832d0f03824376afb57e6e5870d6286108fd"
+    },
+    {
+      "id": "buse_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "78c1eee055fd64f437fedf78dc61eccb45d9f8a88cef4241d55d0de6cc300471",
+      "sha256": "ec450bd784901d213924a75ce07ebfbb5ce86bd66354b03ac89d96a6b54d0b0b"
+    },
+    {
+      "id": "buse_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "e644e2b729ed655a98b714e26ac4346c0a83b203c165f1fb40971b519bfe341b",
+      "sha256": "95e91493aa4cff71e103089cbf34d01d94b7db5a556444fcd5b98041fd80f7de"
+    },
+    {
+      "id": "buse_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "716ba447cc4c49e50c224bf9cbcfa1e0bb832a42210d5a2dd2d90d27ed1fc1a3",
+      "sha256": "3a80f6838da9208380e0691d08af40ab090c2601314614ae8a8fa64f2e466ae3"
+    },
+    {
+      "id": "buse_bru_queue",
+      "role": "queue",
+      "source_sha256": "dae78e685df111b6a980ca496879fadb0fa9ce78fafb4838d6a9e9f1416df522",
+      "sha256": "85151653acdac00b7168c341ef779fc41ad41934ecb8d5a66d8fad7cc87429f1"
+    },
+    {
+      "id": "buse_bru_tete",
+      "role": "tete",
+      "source_sha256": "366baf68e59d94822b5c5ebc735bf576216d4e61c0237f5bd5ab4329702a6e5d",
+      "sha256": "3ef5d96e7d19efbcf5c0e7b056242ecf1396fe5db72e2cdc0978a98adcd7b8d3"
+    }
+  ]
+}

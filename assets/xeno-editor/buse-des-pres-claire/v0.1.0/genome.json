@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_buse_des_pres_claire",
+  "species_name": "Buse des Prés · Claire",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.277947,
+        0.136424
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277947,
+        0.081914
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277947,
+        0.027404
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277947,
+        -0.027106
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277947,
+        -0.081616
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277947,
+        -0.136125
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "buse_cla_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.094007,
+        0.011003,
+        0.095669
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.094007,
+        0.011003,
+        0.095669
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.012739
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.069373,
+        -0.025036
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.071438,
+        -0.212434,
+        0.115232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.060804,
+        -0.092037,
+        0.100707
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.060804,
+        -0.092037,
+        0.064035
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.013945,
+        0.05986
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buse_cla_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.153331,
+        -0.049201
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:buse-des-pres",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "4ed995d2ee1e1a05d4826b0e9403bf546f376f31c425a855be59b7a6907ecbf8",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

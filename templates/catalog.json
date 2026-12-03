@@ -40143,6 +40143,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:buse-des-pres",
+      "slug": "buse-des-pres",
+      "family": "monsters",
+      "name": "buse-des-pres",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/buse-des-pres/v1.0.0/template.json",
+      "sha256": "1ba0398b815882c550866aa49e1805b4c407f599f60be3bbf30f3dd0d45c325b",
+      "spec_checksum": "sha256:0238d41d05d9e2de9e06d70035b240d4b4662a23c0c5dd2025698661e379b84a",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:caille-des-chaumes",
       "slug": "caille-des-chaumes",
       "family": "monsters",
@@ -46428,6 +46447,25 @@
       "file": "templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
       "sha256": "85d2ab0023ab35a735ab8a0695080acb39587cfb0a150197f41938436a8d787d",
       "spec_checksum": "sha256:f3bc094bd0e5467c7e176239f234b4d0f7e627f20e94ca19fa1436bf35c36ea5",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:milan-des-vallees",
+      "slug": "milan-des-vallees",
+      "family": "monsters",
+      "name": "milan-des-vallees",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/milan-des-vallees/v1.0.0/template.json",
+      "sha256": "f761e63fcd14673ddfa8b9dc4b6764cd4a7e2792ed9e3b4322d991096c793798",
+      "spec_checksum": "sha256:5625ee3fc1f1dad23a97dd35278602da4fe7f6d994b42e6851a74a8f6d5f39f6",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -139312,6 +139350,44 @@
       "sha256": "b5719ef446c15d0b2fece0dfa8090491d63c9f693b589b7f10ff5159bcb0a40a"
     },
     {
+      "id": "xeno-editor:buse-des-pres-brune",
+      "slug": "buse-des-pres-brune",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:7bf21e7251c3ab7596073dba94fe6fd88eb997e3746ebd1aaa10674c8fb5684f",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "buse-des-pres-brune",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/buse-des-pres-brune/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "c3434ab2d15d1e865c6ae1b540216bb00abb0678c2aecac41c1a3de7e023bbde"
+    },
+    {
+      "id": "xeno-editor:buse-des-pres-claire",
+      "slug": "buse-des-pres-claire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:9b5dea3d1e019d80a5d5c2fd48cd97ddae92204411f1ec7af83dbe311a6c9897",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "buse-des-pres-claire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/buse-des-pres-claire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "fae7bd998fbe1409e2bb81a986c66fc6009b3b25c28432d1ca780835d65d87db"
+    },
+    {
       "id": "xeno-editor:caille-des-chaumes-isabelle",
       "slug": "caille-des-chaumes-isabelle",
       "family": "xeno-editor",
@@ -140586,6 +140662,44 @@
       "file": "templates/xeno-editor/lapin-de-garenne/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "0d67fac4adbf5b6f2f649732ebda3bc77f3c2c94597fa0074105f20b7d4095e9"
+    },
+    {
+      "id": "xeno-editor:milan-des-vallees-noir",
+      "slug": "milan-des-vallees-noir",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:a2d78ca9e721ccb3f844981f2b9156e37bafe3b96a496f6db421e55de70895cd",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "milan-des-vallees-noir",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/milan-des-vallees-noir/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "cbe100b1ec561a58f93ef1e6e3eb9297a0786e65e31d2aaac12124322a307e54"
+    },
+    {
+      "id": "xeno-editor:milan-des-vallees-royal",
+      "slug": "milan-des-vallees-royal",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:4e88dbe7c520b94eda7c3b53408a78b2ef9849ac850bc48f2d6f94485950749f",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "milan-des-vallees-royal",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/milan-des-vallees-royal/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "e0d791e26fb0e3adab2665950f0ccf05684173b8ae3fbdd1fb850430291b1384"
     },
     {
       "id": "xeno-editor:mule-de-bat",

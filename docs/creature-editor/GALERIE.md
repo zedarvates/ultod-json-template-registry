@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Milan des Vallées
+
+![Milan des Vallées — capture de l’éditeur Xéno](../../assets/xeno-editor/milan-des-vallees-royal/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/milan-des-vallees-royal/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/milan-des-vallees-royal/v0.1.0/source-recipe.json)
+
+Milan élancé aux ailes entrouvertes, à tête claire ou sombre et à queue fourchue.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Buse des Prés
+
+![Buse des Prés — capture de l’éditeur Xéno](../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/buse-des-pres-brune/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/source-recipe.json)
+
+Buse trapue aux ailes larges, à la poitrine mouchetée et à la queue arrondie.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Faucon des Falaises
 
 ![Faucon des Falaises — capture de l’éditeur Xéno](../../assets/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/preview.png)
