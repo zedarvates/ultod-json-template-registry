@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "bac01d69e951201a2f0135b2445a9d55f137155e17d163570e803df9af664ba9",
+    "catalog_sha256": "25a9abbfeb1d303093595d55700e4f216abfc7d7eb3b10f73a620a2a843221e5",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -49893,6 +49893,26 @@
       "source": {
         "file": "templates/monsters/mythical-creature-0290/v1.0.0/template.json",
         "sha256": "534fbf856e69de716d9d4613a918de5e4fa67fd1a615127f534dc65440d3b999"
+      }
+    },
+    {
+      "ref": "monsters:nacrelume-des-gouffres@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "nacrelume-des-gouffres",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/nacrelume-des-gouffres/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/nacrelume-des-gouffres/v1.0.0/template.json",
+        "sha256": "3561d8d4438d8a20811acf3b9b908cc82d41c7b8a57510213132a8cbbf957db2"
       }
     },
     {
@@ -147133,6 +147153,46 @@
       "source": {
         "file": "templates/xeno-editor/mule-des-cols/v0.1.0/template.json",
         "sha256": "b7060a413b3c04398ba756d11f05a3e48f32c3142354f4486a588c57a09358c9"
+      }
+    },
+    {
+      "ref": "xeno-editor:nacrelume-des-gouffres-nocturne@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "nacrelume-des-gouffres-nocturne",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/nacrelume-des-gouffres-nocturne/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/nacrelume-des-gouffres-nocturne/v0.1.0/template.json",
+        "sha256": "5b2166f654d042c32efa37e9a93211bbe7fb8a3f351572c10e888547bfa4c2d2"
+      }
+    },
+    {
+      "ref": "xeno-editor:nacrelume-des-gouffres-opaline@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "nacrelume-des-gouffres-opaline",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/template.json",
+        "sha256": "0bc1f604ed14d59738d4a9176f8edc1dbea17dfb21fa7da9122aaf1006cc5a26"
       }
     },
     {

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:nacrelume-des-gouffres-opaline",
+  "slug": "nacrelume-des-gouffres-opaline",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:99e6e4da5eeb5cf2582137c0f5d73c29c909760ea9fcc810efc2f42cb1cbc803",
+  "spec": {
+    "display_name": "Nacrelume des Gouffres · Opaline",
+    "reviewed_model_sha256": "6d680daf4b973a639eb8ff52d8b135617b3849b0b1186463c8a4ffa8660ef357",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/genome.json",
+    "genome_sha256": "2f0b6e8401225c8c783e2a5b4ad72b5c0a703035e5f6cd0063bf06773837f62e",
+    "source_recipe_file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "2c3bd78af7de150671197b042193ac4a15e5354e08fa831b8d668cf249370104",
+    "registration_file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/registration.json",
+    "registration_sha256": "89fa6e88c27823e299c9fb2c6d55bc2bf1fc3dce8ab5f0f44d9b53b293969c16",
+    "preview_file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/preview.png",
+    "preview_sha256": "11ac1ff0b83c9b734151c89e73da50def0d5ee778b5d0a8858ea1a2788e981f6",
+    "godot_preview_file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "a26e3a0f5e063282e8e45b56ebbc974866b51c6a0896177aa91e23e0cefdcd09",
+    "parts": [
+      {
+        "id": "nacre_opa_corps",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_corps.glb",
+        "sha256": "bd5654ff93c468595aec90147db588f147801cb85b402f6b60ff8f51a59ebc94"
+      },
+      {
+        "id": "nacre_opa_harnachement",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_harnachement.glb",
+        "sha256": "f288c08e243519107eb620e980e6f85bbbc474faaf45e5d769fd96bdcd9f182e"
+      },
+      {
+        "id": "nacre_opa_liseret",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_liseret.glb",
+        "sha256": "d4ece49f0c315dd56c907fc099f5506e0e17de2725c4fe069be77ac63a54d8ad"
+      },
+      {
+        "id": "nacre_opa_tentacule_1",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tentacule_1.glb",
+        "sha256": "87f2f651638d976a3f3a8f5a3640b33f0f399780d68007656fc61cce59bf2ecc"
+      },
+      {
+        "id": "nacre_opa_tentacule_2",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tentacule_2.glb",
+        "sha256": "f8478b0609c5c295244ba623ad2b01e7248373212f535816d476baea1f45ea4e"
+      },
+      {
+        "id": "nacre_opa_tentacule_3",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tentacule_3.glb",
+        "sha256": "355390dd7f14d5d35f590bc670b13d9d5a5b0ecade9f16e794789ddbeeeaf3f5"
+      },
+      {
+        "id": "nacre_opa_tentacule_4",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tentacule_4.glb",
+        "sha256": "a74292e3b79a66d1f853d5e12fe79200a03415bfc7bf50924f57ff3e43d738f7"
+      },
+      {
+        "id": "nacre_opa_tentacule_5",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tentacule_5.glb",
+        "sha256": "6d0734191703cbe5138de6797aaf0ee3029635201bc1fffe4988232db2bedd40"
+      },
+      {
+        "id": "nacre_opa_tentacule_6",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tentacule_6.glb",
+        "sha256": "8ef1df3595e55f2895d3e1a9fb7053b3bd2590c83e07e11c5c7d47db24fda9b0"
+      },
+      {
+        "id": "nacre_opa_tete",
+        "file": "assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/parts/nacre_opa_tete.glb",
+        "sha256": "a29c0d9359bf0338bff4583d8da48d037eb9eababf6f7e67fbc7541c29bbfb6f"
+      }
+    ]
+  }
+}

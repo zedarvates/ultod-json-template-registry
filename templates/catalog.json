@@ -49152,6 +49152,25 @@
       ]
     },
     {
+      "id": "monsters:nacrelume-des-gouffres",
+      "slug": "nacrelume-des-gouffres",
+      "family": "monsters",
+      "name": "nacrelume-des-gouffres",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/nacrelume-des-gouffres/v1.0.0/template.json",
+      "sha256": "3561d8d4438d8a20811acf3b9b908cc82d41c7b8a57510213132a8cbbf957db2",
+      "spec_checksum": "sha256:5be8e4fd75bb5f198b699fe5696131efea71504b60a3fe25a9df73e53f0539e3",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "ooze-creature-0056",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -139484,6 +139503,44 @@
       "file": "templates/xeno-editor/mule-des-cols/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "b7060a413b3c04398ba756d11f05a3e48f32c3142354f4486a588c57a09358c9"
+    },
+    {
+      "id": "xeno-editor:nacrelume-des-gouffres-nocturne",
+      "slug": "nacrelume-des-gouffres-nocturne",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:8aa8142ed4fc93720bb574ab9176cada102fd665de06bafd87f6310740d43af2",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "nacrelume-des-gouffres-nocturne",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/nacrelume-des-gouffres-nocturne/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "5b2166f654d042c32efa37e9a93211bbe7fb8a3f351572c10e888547bfa4c2d2"
+    },
+    {
+      "id": "xeno-editor:nacrelume-des-gouffres-opaline",
+      "slug": "nacrelume-des-gouffres-opaline",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:99e6e4da5eeb5cf2582137c0f5d73c29c909760ea9fcc810efc2f42cb1cbc803",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "nacrelume-des-gouffres-opaline",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "0bc1f604ed14d59738d4a9176f8edc1dbea17dfb21fa7da9122aaf1006cc5a26"
     },
     {
       "id": "xeno-editor:rabbit-original",

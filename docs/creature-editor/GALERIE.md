@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Nacrelume des Gouffres
+
+![Nacrelume des Gouffres — capture de l’éditeur Xéno](../../assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/source-recipe.json)
+
+Créature à ombrelle nacrée, entourée d’ocelles et munie de six tentacules à franges. Un cerclage orné de pendentifs se détache de son ombrelle.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Roncepelage
 
 ![Roncepelage — capture de l’éditeur Xéno](../../assets/xeno-editor/roncepelage-lierre/v0.1.0/preview.png)
