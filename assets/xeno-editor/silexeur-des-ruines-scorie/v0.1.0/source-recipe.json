@@ -1,0 +1,61 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "silexeur-des-ruines",
+  "variant": "scorie",
+  "display_name": "Silexeur des Ruines",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Scorie",
+    "palette": "Pierre violacée, veines corail",
+    "equipment": {
+      "name": "Ceinture de cuir et sceau gravé",
+      "editable_part": "silex_sco_harnachement",
+      "hue_deg": -42,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "silex_sco_bras_d",
+      "role": "bras_d",
+      "source_sha256": "f77ffe6937d9e9848ab94a067bf87b1e7ee8e956206f88440c2be9150f9439c9",
+      "sha256": "6af552409e778f41734fec74eb6810492ed434cf5f9bbdff88374c46f7f9217a"
+    },
+    {
+      "id": "silex_sco_bras_g",
+      "role": "bras_g",
+      "source_sha256": "f065a22208d5a8db0f7b6df798059078cd51a41a7b06b45a6e198df133ab6afd",
+      "sha256": "9596847d0c2cacc369894051624808d5f76a6b23721c8e773cd4d1f55c789f35"
+    },
+    {
+      "id": "silex_sco_corps",
+      "role": "corps",
+      "source_sha256": "a1c8f94daf488e11c2b087ef89f180dc87a7bf247872b8a165aaee83dab4edfa",
+      "sha256": "6a68313b0c6f49c755b6e7b984d0df779168f9e7b51b2cfc8d2af87c2420f83e"
+    },
+    {
+      "id": "silex_sco_harnachement",
+      "role": "harnachement",
+      "source_sha256": "cc46c2dda5f188ff939a003c666df6c9bbaa2ba56a79bf044f2dcefd250ce166",
+      "sha256": "c1bd346636b66529e89c59071f7add405e4bc5aa9d59bd7031e3fe0128829257"
+    },
+    {
+      "id": "silex_sco_patte_d",
+      "role": "patte_d",
+      "source_sha256": "9d9fd136ce55f9eb1648a550880563cf3925666506f99179067306edf5f8e55e",
+      "sha256": "8118bca4b0666fec37d04c3ef1e768fcfe356a5b10694793d06d7c5db64665c5"
+    },
+    {
+      "id": "silex_sco_patte_g",
+      "role": "patte_g",
+      "source_sha256": "9d6bc1f5e440d2797788794c84ffcdc861c1adf1e7218e3264dddaf733dc312f",
+      "sha256": "45062998d1adc63967dd5a2c780e8c0859bb5a2238a34a4598ebd8893b02c489"
+    },
+    {
+      "id": "silex_sco_tete",
+      "role": "tete",
+      "source_sha256": "dc74eb28f4c596232b16dc2180b32062487a915e9dcc000eeb8cb05cb85098c1",
+      "sha256": "0b96ca816f48efa6726b87f20868cadad116ea091dfec5e0919beed963ee37a3"
+    }
+  ]
+}
