@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_hibou_des_sapins_ardoise",
+  "species_name": "Hibou des Sapins · Ardoise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.319365,
+        0.140767
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.319365,
+        0.08229
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.319365,
+        0.023813
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.319365,
+        -0.034664
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.319365,
+        -0.093141
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.319365,
+        -0.151619
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "hibou_ard_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.121126,
+        -0.012311,
+        0.081385
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.121126,
+        -0.012311,
+        0.081385
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.015245
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_crete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.285732,
+        0.049745
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.075978,
+        -0.252108,
+        0.113022
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.063873,
+        -0.13029,
+        0.081186
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.063873,
+        -0.13029,
+        0.081186
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.055288,
+        0.043508
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hibou_ard_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.176814,
+        0.022941
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:hibou-des-sapins",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "39790957e8b2f9fbbab1bc662ffe68b67a2867bff5c9f5626ec44f2db45e38e0",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

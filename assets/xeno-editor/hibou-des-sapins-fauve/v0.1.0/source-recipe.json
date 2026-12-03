@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "hibou-des-sapins",
+  "variant": "fauve",
+  "display_name": "Hibou des Sapins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Fauve",
+    "palette": "Plumage fauve barré et masque brun chaud",
+    "equipment": {
+      "name": "Bague de patte à cabochon",
+      "editable_part": "hibou_fau_harnachement",
+      "hue_deg": 28,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "hibou_fau_aile_d",
+      "role": "aile_d",
+      "source_sha256": "477e997e19d4353908673702c6cda94540c1c7d6c9eb3554939944b7b329026e",
+      "sha256": "bb72537cd9e10c65d6f9f6ac0639efb67f015ea0c742bca5854ebf7e7c6ebcce"
+    },
+    {
+      "id": "hibou_fau_aile_g",
+      "role": "aile_g",
+      "source_sha256": "db0246538bc30a9bde29931fd57eafff1bd5d57e2fd8cf684fb42a28c281fcb3",
+      "sha256": "a429309c16bc5db67cddae2332c4268ca2c59c3a75c7a49d4e777638e301bcb3"
+    },
+    {
+      "id": "hibou_fau_corps",
+      "role": "corps",
+      "source_sha256": "ff433f11c09722d4b21b4d75c47924b7fd1d8bf57786ef7a08d6b912fd3a35b9",
+      "sha256": "ca93184718061cedd3d4e92ef0a25cf9a6f787d69b1466d6d78a473a7cdc9118"
+    },
+    {
+      "id": "hibou_fau_crete",
+      "role": "crete",
+      "source_sha256": "009073eddc56534c597f40fb44f740afd55c64af61b9d1fa05603682640d5e1e",
+      "sha256": "65e25b1cd714b0731186d6a72071502f42006a0b2f601830a890d875be9d3005"
+    },
+    {
+      "id": "hibou_fau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "3a56433422ea340e4366d6495d6781e5c76aa97ad9703a62ef05b71e2d0c5263",
+      "sha256": "c2222066fb02e0ac1dfcf9baacec75a547b7bb35d228c6a9de8bebf7039da328"
+    },
+    {
+      "id": "hibou_fau_patte_d",
+      "role": "patte_d",
+      "source_sha256": "ad84fb7fdc339dbc128a99264af1c234b1f3082cf689be470fe8af31fa274bc6",
+      "sha256": "5eff7beaafb241272456bcf749ef135c802e3d13c75f29bfba29de9d44d18e44"
+    },
+    {
+      "id": "hibou_fau_patte_g",
+      "role": "patte_g",
+      "source_sha256": "4bba54ae3b7dcf58c71ee3159ee85ae639cebdac279f738f38f0bbfe74608fc3",
+      "sha256": "07246644e939098812435a39ee62a162097f9143f3d22e04a046275ca8008541"
+    },
+    {
+      "id": "hibou_fau_queue",
+      "role": "queue",
+      "source_sha256": "24d963c5e6f984dfa7699dc80e0e9d4d76599d8b21146fefd9fc45c53bf91b91",
+      "sha256": "2be06d5d39f247797813cf3cffa725a6e3eb7b1660f8e38dd74aee767b8e72e7"
+    },
+    {
+      "id": "hibou_fau_tete",
+      "role": "tete",
+      "source_sha256": "4c79a6acd5998f662d1457f4e343f2cf9071dcfd8ce2af0c364ac315ecbb3209",
+      "sha256": "5704c75c5aad59afbb5b51b4605278408674935312ecf6ed1352e99f617aab42"
+    }
+  ]
+}

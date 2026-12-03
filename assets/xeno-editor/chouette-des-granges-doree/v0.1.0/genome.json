@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_chouette_des_granges_doree",
+  "species_name": "Chouette des Granges · Dorée",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.2272,
+        0.09645
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2272,
+        0.05422
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2272,
+        0.01199
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2272,
+        -0.03024
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2272,
+        -0.07247
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2272,
+        -0.1147
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "chouette_dor_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.076758,
+        -0.009241,
+        0.065585
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.076758,
+        -0.009241,
+        0.065585
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.012481
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.056517,
+        -0.17632,
+        0.08751
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.04832,
+        -0.084164,
+        0.063426
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.04832,
+        -0.084164,
+        0.063426
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.041825,
+        0.042955
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "chouette_dor_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.12544,
+        0.022155
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:chouette-des-granges",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "675d439922c3af430c4349d1997ba4687ea7d62a8845457fec55a0d8e8184dfb",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

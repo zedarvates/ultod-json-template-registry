@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "chouette-des-granges",
+  "variant": "ivoire",
+  "display_name": "Chouette des Granges",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ivoire",
+    "palette": "Dos gris perle et masque ivoire",
+    "equipment": {
+      "name": "Bague de patte à plaquette ovale",
+      "editable_part": "chouette_ivo_harnachement",
+      "hue_deg": -26,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "chouette_ivo_aile_d",
+      "role": "aile_d",
+      "source_sha256": "076bec45d10182d0e7e708a06efbb3f2fdf8a1f8f00c8d88ae80bc9bdb43ef20",
+      "sha256": "d1c21c1a24d7d362670d5298b5f6d5bee176d121de2da23204b4c5fa069ca3c6"
+    },
+    {
+      "id": "chouette_ivo_aile_g",
+      "role": "aile_g",
+      "source_sha256": "83278c15d1815838be8f59e6161db2e48a610ec76182e36fe38a6781949a2d94",
+      "sha256": "c30f2f404fd25466ad4dfe48b0e0942a0d82a800298e5707de557a5662aa056b"
+    },
+    {
+      "id": "chouette_ivo_corps",
+      "role": "corps",
+      "source_sha256": "3cd313282eaad87988d6379e85dfa448ae6d20ad637baa1ccf213a6ac161ea89",
+      "sha256": "8f50f15064ede906ad6d3ab6439d700d3a7e7bf39246d90f6dd99317a180a0f7"
+    },
+    {
+      "id": "chouette_ivo_harnachement",
+      "role": "harnachement",
+      "source_sha256": "b1a1ed9238cbbf32f13a65fd3d4cf76cd71f283d728db4210805a5689f6fb92b",
+      "sha256": "b8205fa7179c05648efedd306de7aca1091b6fb76e030952ec385e90820cebdc"
+    },
+    {
+      "id": "chouette_ivo_patte_d",
+      "role": "patte_d",
+      "source_sha256": "d0fb1fffceb01ad69ba3ce6aa6aaf54f62d334c55e5e8f46b7c225666fac52c7",
+      "sha256": "0ae65084ee19b63087f25e5d2c2dbab4f0d698494242f2d7e92f034ea2a2fa07"
+    },
+    {
+      "id": "chouette_ivo_patte_g",
+      "role": "patte_g",
+      "source_sha256": "ebc3831c360be1c5828f84d1fac55ac19e8979327fed34fdef49626074332316",
+      "sha256": "d7fdeb700aadc843f0b07d939a4573ebe92413918cebf00415cdbc233dc5d84b"
+    },
+    {
+      "id": "chouette_ivo_queue",
+      "role": "queue",
+      "source_sha256": "651f3cd28d513790bc4b7168c0adb390fee0ac3ca24332bc765cf29262f05815",
+      "sha256": "e1c97d5cf10acdbb7c79c6051bd34ec70812514df039ba483ffc56d1cd60b1e6"
+    },
+    {
+      "id": "chouette_ivo_tete",
+      "role": "tete",
+      "source_sha256": "9fce7404bcbfc263013c01811a4432be7ccc8e55bb835486436e18abf7fc529d",
+      "sha256": "61f52baa5763c209e849065e47077ad2eea801785f1d2688facdc58a3005fc03"
+    }
+  ]
+}
