@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "pie-des-haies",
+  "variant": "noir-et-blanc",
+  "display_name": "Pie des Haies",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Noir et blanc",
+    "palette": "Contraste noir et blanc, ailes vert pétrole",
+    "equipment": {
+      "name": "Bague de patte à cabochon",
+      "editable_part": "pie_noi_harnachement",
+      "hue_deg": 23,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pie_noi_aile_d",
+      "role": "aile_d",
+      "source_sha256": "de9a886b2fa01ec1dc598eb9d2025d3afe61f4c8d61305cb0edccf4c53d41c0a",
+      "sha256": "fe20538f64559034311df2130d5536b9e42689c420749458d48dfeb13e57b6a3"
+    },
+    {
+      "id": "pie_noi_aile_g",
+      "role": "aile_g",
+      "source_sha256": "0b02cc51ce0bddcd4ecb9d8eb20acb003cb2c284b796b132ad96d4dd923cdf9e",
+      "sha256": "77b70f60fbcbde74dcc4a227e803fdd02da72a52b1b1ba2be000a57da4dcf466"
+    },
+    {
+      "id": "pie_noi_corps",
+      "role": "corps",
+      "source_sha256": "c957bf454c7756cd8e9a06bc58804446cc976b03b15c397bd8ddf8c764569773",
+      "sha256": "18fe35d941fc96e1bdaaf870fe7bb5019d0cd58712051628f625a4b116d8fe1c"
+    },
+    {
+      "id": "pie_noi_cou",
+      "role": "cou",
+      "source_sha256": "6801a1316e22116ca68353bc09b6637d20275631694bc5e614e03353578219d4",
+      "sha256": "3380815833698c411bcf1add319f15354fc5a0494d5d78bbeeace8796e0490ff"
+    },
+    {
+      "id": "pie_noi_harnachement",
+      "role": "harnachement",
+      "source_sha256": "df205792951995b3e84d3e5e2f2e6032ffaf59eadf91601ef998f60ecb7ecc85",
+      "sha256": "c2ae20fa26655e8785eab1ca58d39a554d3b8fdf7577ba3f708f0056635f6a90"
+    },
+    {
+      "id": "pie_noi_patte_d",
+      "role": "patte_d",
+      "source_sha256": "db876449fecd404f4ccb49322ef1290614b0c998885f2fba3232e0126d8a5a33",
+      "sha256": "03e4841994a08d32ecbdef7a0e409d3874173fd122c003c102164cd1f9a5f326"
+    },
+    {
+      "id": "pie_noi_patte_g",
+      "role": "patte_g",
+      "source_sha256": "320d5f78471a41dbf45915a278b69e39fb088aeddcc863afd5562bb1fcc30e00",
+      "sha256": "fe6087cec34f11590e586d0df241eb04bb281914b51390b7fbec6ddecc2cffd4"
+    },
+    {
+      "id": "pie_noi_queue",
+      "role": "queue",
+      "source_sha256": "7fcdfe36c04e7e9e10e5b5f926bc802395c097b9b9fb1ae66df0221f87fc85ee",
+      "sha256": "328741f557a627daa9338b73a53e7083520a861fa02c293930dcbd1b2e3f7e22"
+    },
+    {
+      "id": "pie_noi_tete",
+      "role": "tete",
+      "source_sha256": "9da001b3f416861ecc6833e41eff035e4ea2f402c94ee0fc3c0362b25fb90567",
+      "sha256": "c181b4a1ceaad80bfcf36105d537b2ce4c6d9bc690cce8842f5e9dc21f0de899"
+    }
+  ]
+}

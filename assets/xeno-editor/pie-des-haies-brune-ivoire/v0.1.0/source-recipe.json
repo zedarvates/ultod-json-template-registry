@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "pie-des-haies",
+  "variant": "brune-ivoire",
+  "display_name": "Pie des Haies",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brune et ivoire",
+    "palette": "Plumage brun et ivoire, rémiges cuivrées",
+    "equipment": {
+      "name": "Bague de patte à cabochon",
+      "editable_part": "pie_bru_harnachement",
+      "hue_deg": -36,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pie_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "d1a3673863ac1ec5162ef2abd1b50ee81dbd4713c833d565e5f82f65616715fd",
+      "sha256": "93bf46730d267dbc51857feca4fc2bcb9b04c2bdbb832c3f21d55452b87a5cbc"
+    },
+    {
+      "id": "pie_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "9800b57436506d4d6d2be2ef2b51b28e6cfc1750f3ed2534016329ba3adc8506",
+      "sha256": "cbae573456e09632cdd036fc5e7fe8b5d5d86966e2bcdc5fe6336ca32baf05f3"
+    },
+    {
+      "id": "pie_bru_corps",
+      "role": "corps",
+      "source_sha256": "b40592b821bcb1dfd7a4c463ff3c80701ed976c3465c345113dbf5d2a9f681c7",
+      "sha256": "b2eda741727b8ffef30e359ee44ce61bffe458f144b2b1ba59534de99d068879"
+    },
+    {
+      "id": "pie_bru_cou",
+      "role": "cou",
+      "source_sha256": "790a2f2459139c424d062a76e4be1096aad5f2f3e13d479b0799214e968354fb",
+      "sha256": "64e28b2eb0cc9be6cfe0fc7322552bd41e3f96838a303e334a2dc7411f36f128"
+    },
+    {
+      "id": "pie_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "6ba78274ec5f742d5043c7279e5a37093732ccbda50d5582d7e62f5e4d42da7d",
+      "sha256": "594d349fc78c01dc9d60b18b23e15695ebb97d37e168b133b3a6e7e870d5c2ec"
+    },
+    {
+      "id": "pie_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "e2ee3e43658d5f72946c9ee184f0ffbd45cdd09d139dba82f20698db3cc80674",
+      "sha256": "88046f404a783d00aefb74017aa2b14ee333e110741e5ae8319a3ae4003a0764"
+    },
+    {
+      "id": "pie_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "a73ece77a616d208498d4f9a2b5dd057cbd1f71a89c76e89f122abf0ac058c99",
+      "sha256": "475d2081032915482b6a7fbdefb416d3fffc06567650ab6c8526fea74af60d6b"
+    },
+    {
+      "id": "pie_bru_queue",
+      "role": "queue",
+      "source_sha256": "5ae87efd1f1975ef588360aa0b8ced5dc00e233e60e683ed00b5e9fd7bcb3f6e",
+      "sha256": "aef633266f3624ffd5ec37817fd5101ffae3552124c6d32b428c18392a878d6b"
+    },
+    {
+      "id": "pie_bru_tete",
+      "role": "tete",
+      "source_sha256": "f1812d2a3a9e02f8ca125a446a1ea45ae50127cfebb66062c85c0d1e82ecbd79",
+      "sha256": "dbd1f100620805abcfa651ae583b1d01ee89f5659566ee6198ff70840568075d"
+    }
+  ]
+}

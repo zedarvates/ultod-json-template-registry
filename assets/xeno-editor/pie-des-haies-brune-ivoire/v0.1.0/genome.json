@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_pie_des_haies_brune_ivoire",
+  "species_name": "Pie des Haies · Brune et ivoire",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.207038,
+        0.120615
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.207038,
+        0.077637
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.207038,
+        0.034659
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.207038,
+        -0.008318
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.207038,
+        -0.051296
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.207038,
+        -0.094274
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "pie_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.059803,
+        0.01918,
+        0.056905
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.059803,
+        0.01918,
+        0.056905
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.006354
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.058186,
+        -0.042592
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0495,
+        -0.153842,
+        0.084615
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.043113,
+        -0.0392,
+        0.074185
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.043113,
+        -0.0392,
+        0.043297
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.034219,
+        0.170698
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pie_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.113568,
+        -0.086103
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:pie-des-haies",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "b76972c004cf5e07a777d400111bbefa050b84b3dd9419d9456a791f950037e5",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "corbeau-des-hauteurs",
+  "variant": "cendre",
+  "display_name": "Corbeau des Hauteurs",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Charbon cendré",
+    "palette": "Plumage gris charbon aux reflets violets",
+    "equipment": {
+      "name": "Bague de patte à rivet",
+      "editable_part": "corbeau_cen_harnachement",
+      "hue_deg": -31,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "corbeau_cen_aile_d",
+      "role": "aile_d",
+      "source_sha256": "6f2bf79f059b20317dc043848d0516bbda45159983f6ab6714556f91305ced67",
+      "sha256": "47014e7d44f75d87dc113bd11d5a4971c8a01e763068d677aa42142c50db7a75"
+    },
+    {
+      "id": "corbeau_cen_aile_g",
+      "role": "aile_g",
+      "source_sha256": "3d5e727f07fa1e3510d1a04c8f583744cc1d20bbbe86265be68d8b5c0fac6d59",
+      "sha256": "3fad01e02b7a7fe735e80afecc8f080b9ad6bdd31f79ecacebc4a1ea76798ee7"
+    },
+    {
+      "id": "corbeau_cen_corps",
+      "role": "corps",
+      "source_sha256": "d4c07c4bef8e62106a18e84ec9b3b1b7a8ce5b6c8841694d89634b3b647457d5",
+      "sha256": "b2580efdaade3abb3f813d1a2f207f99d78e3e42ff2f9d27b1e6fedc6208e028"
+    },
+    {
+      "id": "corbeau_cen_cou",
+      "role": "cou",
+      "source_sha256": "f094bac7102ebf2c9f2e784b479200ebba61fe88ea01c9ab828f5af09bd07a32",
+      "sha256": "eda4f0978c794b7562fbb436b52b3d8425ec909350ce0b29b69789a3fd5fb144"
+    },
+    {
+      "id": "corbeau_cen_harnachement",
+      "role": "harnachement",
+      "source_sha256": "9070634bb39ac62d0c582bb83509c7fbe57337416349b19b75aba14949bd0485",
+      "sha256": "11dd7d02233a72d5f471285e7b49e925ea0e0f569467a1b98a79772dbb43e3f8"
+    },
+    {
+      "id": "corbeau_cen_patte_d",
+      "role": "patte_d",
+      "source_sha256": "f8e5c50359fe7c2fef431c29e55c8b02dc54d9f5c0912f46cf1885fe75ce8118",
+      "sha256": "4e4e2c8ae2771b645bbf76976f18d8e392cf871a5ea55ae5e3cd57bb8fb7fe7c"
+    },
+    {
+      "id": "corbeau_cen_patte_g",
+      "role": "patte_g",
+      "source_sha256": "534266c423cf2a1e0ea85b95cb55ebf4822d98e6e494efff10f625e670001f47",
+      "sha256": "39d41cd1a268bba59c0d4b88ed59ea05033a6e16bfa93ccf1b754b47dadc1ec1"
+    },
+    {
+      "id": "corbeau_cen_queue",
+      "role": "queue",
+      "source_sha256": "f75d475ec241659104f897aac440ec72f15edf313750a729f7583bb4e6faddff",
+      "sha256": "e0d575e1e5220ab2c5f2a0145995605f93b2a2081c53f29b6f5b7f6024a58781"
+    },
+    {
+      "id": "corbeau_cen_tete",
+      "role": "tete",
+      "source_sha256": "80acb1513d8aca5d436d91329573fb9bfd8cc50266606c7ed9778fd5dfcb04e3",
+      "sha256": "5531658f85853dda4f31ae0aa7c41ede5a752832e53b4b41349db13631d9fa5b"
+    }
+  ]
+}
