@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "canard-des-bassins",
+  "variant": "colvert",
+  "display_name": "Canard des Bassins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Colvert",
+    "palette": "Tête verte, poitrine brune et corps gris",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "canard_col_harnachement",
+      "hue_deg": 24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "canard_col_aile_d",
+      "role": "aile_d",
+      "source_sha256": "bf01f80571945845095f2db919a45a3531dbb5fafb46f727480c1e436ec78f11",
+      "sha256": "cfacf964c1208beee2c07f6f18b90a7a09b6b25cec7968060a3571176049b886"
+    },
+    {
+      "id": "canard_col_aile_g",
+      "role": "aile_g",
+      "source_sha256": "556bb3b994ad509e206b750b08c90cebeb940b26fcb5fbd23ff7eebc3970e0b7",
+      "sha256": "1524f7e7887fe292a8fe30c2135ea63874239640343a46b6862eda9e16be7877"
+    },
+    {
+      "id": "canard_col_corps",
+      "role": "corps",
+      "source_sha256": "72cb17419ba5dd47f8690db98842a5f6c38217b069d88320c38b20b741d377db",
+      "sha256": "e770f9b93ba75c042c6112a223519e1a2c5e24e616cccb3784f5e604e2d0ff13"
+    },
+    {
+      "id": "canard_col_cou",
+      "role": "cou",
+      "source_sha256": "22560b96be9679244b13af42254a601592bc993da45c76a5922eb56e0ecab100",
+      "sha256": "2b03979a55c5d6425424f6f83d02f275ef661fd41ec631369630d5b628657781"
+    },
+    {
+      "id": "canard_col_harnachement",
+      "role": "harnachement",
+      "source_sha256": "3d4f1e05dc04bbf505b4369a5e4c0b19e0e2fd74642ace8861c95efc99720e37",
+      "sha256": "3884baa54f42292fe68ca1af31dc1afbf1822835d505f3a2da0798c545a50226"
+    },
+    {
+      "id": "canard_col_patte_d",
+      "role": "patte_d",
+      "source_sha256": "24a54c13d56c1671e128ca60467d2e88a0b84ab8757b75fb41259a26dd689f38",
+      "sha256": "b57746d29b60c6f23f382838d4291225741a8c6cfc88dfd267826a93b924a270"
+    },
+    {
+      "id": "canard_col_patte_g",
+      "role": "patte_g",
+      "source_sha256": "5341de7e37a49372b95154618bd6d60bb2292efa89144688202958273ef3bbb5",
+      "sha256": "b4a8ca06fbb5a52f014eefe31fbe908a2468227d550ebfa30472b6afcf93a2b2"
+    },
+    {
+      "id": "canard_col_queue",
+      "role": "queue",
+      "source_sha256": "64faba58251dd0c81cd1c4bc9772a013eec7bc13b0852fc599c78ed3626de6af",
+      "sha256": "a5df58a4f975afe640319bdd726fb1e27d0dcaa99e538955403eda4b3e981710"
+    },
+    {
+      "id": "canard_col_tete",
+      "role": "tete",
+      "source_sha256": "ea0fe6c9a5d382019ac6a67d0c086f0a78949d668a802daea5036418cecbacba",
+      "sha256": "22725c374e2603d8ffec8441153da8f0f4e83cbc93af3546149643facb3ef5e7"
+    }
+  ]
+}

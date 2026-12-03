@@ -40124,6 +40124,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:canard-des-bassins",
+      "slug": "canard-des-bassins",
+      "family": "monsters",
+      "name": "canard-des-bassins",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/canard-des-bassins/v1.0.0/template.json",
+      "sha256": "9b3a2d519c7f67a201f49844e0719d28a30bf6aff0cf47293daf514eaf31b1a8",
+      "spec_checksum": "sha256:2c63015bf806bbde631ee4cf3faed802bff00e66bb94921c28baf0e181f6e9ec",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "celestial-creature-0078",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -49843,6 +49862,25 @@
       "file": "templates/monsters/poule-de-basse-cour/v1.0.0/template.json",
       "sha256": "2c22cd0969b99e3ab132080df35584d4809cae75856cb4aa6ed270e792a3e352",
       "spec_checksum": "sha256:636e7dda8fc9f7eb94a916194ec390ab82614c38b320313d725a24f6330022e1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:poussin-de-basse-cour",
+      "slug": "poussin-de-basse-cour",
+      "family": "monsters",
+      "name": "poussin-de-basse-cour",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/poussin-de-basse-cour/v1.0.0/template.json",
+      "sha256": "1103f4801650f578772d38d98893614f0a3f6d1f3d54cc962fda25c998d89648",
+      "spec_checksum": "sha256:2749833ac184f03fc5786c6990d09a836cbb8808cf82012f974965023df0e100",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -138932,6 +138970,44 @@
       "sha256": "b5719ef446c15d0b2fece0dfa8090491d63c9f693b589b7f10ff5159bcb0a40a"
     },
     {
+      "id": "xeno-editor:canard-des-bassins-colvert",
+      "slug": "canard-des-bassins-colvert",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:78a3f85c96248465f2ea50e6b1c1aed5e50709dfe50e0952a136a94ac92001bb",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "canard-des-bassins-colvert",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/canard-des-bassins-colvert/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "60626bb482790d408f10908259ca24adc44e7727f25603c714af7889e940ca25"
+    },
+    {
+      "id": "xeno-editor:canard-des-bassins-rouen",
+      "slug": "canard-des-bassins-rouen",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:60e03e1f851b4d75ccb6de0f5e26d77adb31699ada659cbd5390fe67b9564f39",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "canard-des-bassins-rouen",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/canard-des-bassins-rouen/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "ac2b844908c3fb476458dcdb8900ddd3c6b6ff6ff4e392406a3a48b331caab81"
+    },
+    {
       "id": "xeno-editor:cendrecou-des-cretes-basalte",
       "slug": "cendrecou-des-cretes-basalte",
       "family": "xeno-editor",
@@ -140092,6 +140168,44 @@
       "file": "templates/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "f04d544a1bc42e5cca5f22130233a8c16477718d148d953eb56587f09683cb66"
+    },
+    {
+      "id": "xeno-editor:poussin-de-basse-cour-duvet-brun",
+      "slug": "poussin-de-basse-cour-duvet-brun",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:75eee64449b33eb0d2ee5ed35d1d1820a950cc52b76d57213c858f5518e6d5e5",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "poussin-de-basse-cour-duvet-brun",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "632c695021ae2ca4299893912e914e1c58ab420f9682abc0ce6143fc61a47462"
+    },
+    {
+      "id": "xeno-editor:poussin-de-basse-cour-duvet-jaune",
+      "slug": "poussin-de-basse-cour-duvet-jaune",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:9d5a6ba51adbdae09db65b2924e4994eed714b52fb41a763989755102fa7e217",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "poussin-de-basse-cour-duvet-jaune",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/poussin-de-basse-cour-duvet-jaune/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "c9b10cc4dae1da75a0557f9c07faca32bc73094d2029cde5bddd9307d61a152d"
     },
     {
       "id": "xeno-editor:rabbit-original",

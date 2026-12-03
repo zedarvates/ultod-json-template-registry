@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "poussin-de-basse-cour",
+  "variant": "duvet-brun",
+  "display_name": "Poussin de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Duvet brun",
+    "palette": "Duvet brun et ventre beige",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "poussin_bru_harnachement",
+      "hue_deg": -25,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "poussin_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "4bf4d57fc201ad60ef6db66b0df0aa07757048e38a965fce65e85c788a183451",
+      "sha256": "8e4c4d90ad351c1bc8ed922130db5f52fa9af78b2a2bb88321e36796714ddee9"
+    },
+    {
+      "id": "poussin_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "b1a971be59ffcc4127ec5c678773dc08f36d0e8fb6624e15c8803e9a7817720c",
+      "sha256": "22fe16066eaae1220e05bb75587e89f9a2b36b89b713679ef33790cdea1ca080"
+    },
+    {
+      "id": "poussin_bru_corps",
+      "role": "corps",
+      "source_sha256": "67b025962c3023adc08e6cd5dff784346896316126a3a75c62d79f875456efb2",
+      "sha256": "7218a74913876137d072e12052a9207fbd98f2cdb1161dcb1c183c3f95e3debd"
+    },
+    {
+      "id": "poussin_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "9d9091a4a40f96c4c7985ee274dd411b3cad99553adea844348a5db48f8efc8d",
+      "sha256": "77efd8d281d3da1d387e33097bd78c00db4a6b1b36881d6a94b03c545aa295b1"
+    },
+    {
+      "id": "poussin_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "d812dda0eac98d84415be1b268af9f60d92125cdc5576fe33c5f35cbd6812bd9",
+      "sha256": "057668da382b4fbf1d3e13403059c7d500f5606525c83d60d6794f1aa82a2cc8"
+    },
+    {
+      "id": "poussin_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "9aa6f862ddb2d8cde6c86519e698ffc46c0b208aee153b03dd578053ca07bdd3",
+      "sha256": "b5b2ca76a99e1360da926e7de76179c80f7906c00ff22348cde55f7c5efafdc1"
+    },
+    {
+      "id": "poussin_bru_queue",
+      "role": "queue",
+      "source_sha256": "41090e6a83c7629354df741930a41144c454cacf2a53f0dcda2c5c7203bb1050",
+      "sha256": "d2d8f668c55df3bfc0d9334f6168aae521864b72450c0c0809a3eb51822fa453"
+    },
+    {
+      "id": "poussin_bru_tete",
+      "role": "tete",
+      "source_sha256": "1fc759a4008cb794962a24571b6a14c5c75641398b0fe1c0cfe498de4845a971",
+      "sha256": "2fdc16f7f48fbf9a24f14894d0a3988a60f6a9786a3d3ba1721a1ec809ad0eca"
+    }
+  ]
+}
