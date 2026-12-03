@@ -40376,6 +40376,25 @@
       ]
     },
     {
+      "id": "monsters:chouette-des-granges",
+      "slug": "chouette-des-granges",
+      "family": "monsters",
+      "name": "chouette-des-granges",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/chouette-des-granges/v1.0.0/template.json",
+      "sha256": "94e1f76f7406cb2fc2a889eb98d904fdc787a8bebe109b410fd22b70626f4d18",
+      "spec_checksum": "sha256:ec2b5b97be52be59661c34fad2fa29ce82de74b7c6c2223a21a9a64fe9542bb5",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "construct-creature-0022",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -44465,6 +44484,25 @@
       "supersedes": [
         "monsters:giant-creature-0354@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:hibou-des-sapins",
+      "slug": "hibou-des-sapins",
+      "family": "monsters",
+      "name": "hibou-des-sapins",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/hibou-des-sapins/v1.0.0/template.json",
+      "sha256": "fcf8d749f76a7442b3b1f841932b4fa00a2f8fca45f854077b172b6dc53dc171",
+      "spec_checksum": "sha256:97415732f81647271b6ab1cae1674ea51dfd546691a8321a2a8c05c9dbfc556f",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "name": "humanoid-creature-0034",
@@ -139331,6 +139369,44 @@
       "sha256": "2dc195ac8e360cb01a9466cb67c8f5c3bb7159ba7f5b98df9f09ef086dc5f50a"
     },
     {
+      "id": "xeno-editor:chouette-des-granges-doree",
+      "slug": "chouette-des-granges-doree",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:b78dee6350c856cc82053555f1608bca598d9a0dcdb26563d0b52975d177df66",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "chouette-des-granges-doree",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/chouette-des-granges-doree/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "a28f33f84abe0f4da0ff8f39d600ae6015547f01a5169ddb08b17a049b8ac76c"
+    },
+    {
+      "id": "xeno-editor:chouette-des-granges-ivoire",
+      "slug": "chouette-des-granges-ivoire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:e796d84e09dba46dc7fe4eccfe0ae29f7c8c68f60b38ceb82e97fccec01085d2",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "chouette-des-granges-ivoire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/chouette-des-granges-ivoire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "2d5668d54fc092ef2f4fe8dcf95bce6a597709962d5f9f27dbdd3064633fa38a"
+    },
+    {
       "id": "xeno-editor:cochon-des-clos",
       "slug": "cochon-des-clos",
       "family": "xeno-editor",
@@ -140168,6 +140244,44 @@
       "file": "templates/xeno-editor/griffon-original/v0.1.9/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.3.0/schema.json",
       "sha256": "1e8ea4105298fc6fa90fa1384088c9124f6f3825d7ac7ca4b2f8c70f53e9ab4c"
+    },
+    {
+      "id": "xeno-editor:hibou-des-sapins-ardoise",
+      "slug": "hibou-des-sapins-ardoise",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:018e8a69346ef95f059b4e9fa00a417611b54d3ba9a126fe3718258e040a32a1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "hibou-des-sapins-ardoise",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "ff722233fdfffa1757562e2a0ee475797d38ed3cacb3db03dbaeb94ce3919c18"
+    },
+    {
+      "id": "xeno-editor:hibou-des-sapins-fauve",
+      "slug": "hibou-des-sapins-fauve",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:82d129260c4a9709b5748fd4613b4742aab68f3b314f96d2c7234b45adb22715",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "hibou-des-sapins-fauve",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/hibou-des-sapins-fauve/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "2d7091c98af4045f1cc84e03e4bc8bf48aac41e8ec4bd3d23ab1027b0da25cb3"
     },
     {
       "id": "xeno-editor:horned-oni-original",

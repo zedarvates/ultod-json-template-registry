@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Chouette des Granges
+
+![Chouette des Granges — capture de l’éditeur Xéno](../../assets/xeno-editor/chouette-des-granges-doree/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/chouette-des-granges-doree/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/chouette-des-granges-doree/v0.1.0/source-recipe.json)
+
+Chouette sans aigrettes, au masque en cœur et aux ailes ponctuées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Hibou des Sapins
+
+![Hibou des Sapins — capture de l’éditeur Xéno](../../assets/xeno-editor/hibou-des-sapins-fauve/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/hibou-des-sapins-fauve/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/hibou-des-sapins-fauve/v0.1.0/source-recipe.json)
+
+Hibou aux aigrettes hautes, aux disques faciaux ronds et aux yeux ambrés.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Pie des Haies
 
 ![Pie des Haies — capture de l’éditeur Xéno](../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/preview.png)

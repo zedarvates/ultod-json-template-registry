@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Chouette des Granges | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/chouette-des-granges/v1.0.0/README.md) |
+| Hibou des Sapins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/hibou-des-sapins/v1.0.0/README.md) |
 | Pie des Haies | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/pie-des-haies/v1.0.0/README.md) |
 | Corbeau des Hauteurs | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/corbeau-des-hauteurs/v1.0.0/README.md) |
 | Paonne des Jardins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/paonne-des-jardins/v1.0.0/README.md) |

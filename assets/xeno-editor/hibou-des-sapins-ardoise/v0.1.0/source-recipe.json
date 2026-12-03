@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "hibou-des-sapins",
+  "variant": "ardoise",
+  "display_name": "Hibou des Sapins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ardoise",
+    "palette": "Plumage gris froid et masque gris clair",
+    "equipment": {
+      "name": "Bague de patte à cabochon",
+      "editable_part": "hibou_ard_harnachement",
+      "hue_deg": -34,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "hibou_ard_aile_d",
+      "role": "aile_d",
+      "source_sha256": "dc61410e6c6df402f66f4f307bd98bb77f57ed325af5cdb2a70cc2c43827e91a",
+      "sha256": "bff9415035d080c3516fb4edddaca2544b721f2dd39eb2cbf351da9f29cd5afe"
+    },
+    {
+      "id": "hibou_ard_aile_g",
+      "role": "aile_g",
+      "source_sha256": "8e850f004a1c371b1f695eaa4f1ad4a58dabd59330157ac8dc791f0c391333bf",
+      "sha256": "edb02a84862874a07a7eed7553b35e2f18e28a679c9886f2d495d21237daf533"
+    },
+    {
+      "id": "hibou_ard_corps",
+      "role": "corps",
+      "source_sha256": "99fa5f36a4bad93d057e6dc8a6a53c5ac7f268b2a2a1419a65379b61f267f8c7",
+      "sha256": "7ab286ab6737e26a77e5e577e39dae9e53d18811f887ce0f23d5945a8950d67c"
+    },
+    {
+      "id": "hibou_ard_crete",
+      "role": "crete",
+      "source_sha256": "4c5a5c473b8bf6350627c9490c603418b12c746e1d5ad543a656d5e1de91e145",
+      "sha256": "7076b05c87c7e468d0089bdeb866dd584047c8f2d76308a1b0a08602fab99a03"
+    },
+    {
+      "id": "hibou_ard_harnachement",
+      "role": "harnachement",
+      "source_sha256": "e7cc3613dcd67117fa462d7bcb9e75830bcc5e3f77088453cda3254869257d2e",
+      "sha256": "24e00d3ff4cedb7beac74a4858d80c5647b20c62815e7cdfb3143de2069dc955"
+    },
+    {
+      "id": "hibou_ard_patte_d",
+      "role": "patte_d",
+      "source_sha256": "49297f95d5815722ce43de7891e2298c6625344218b5b1c151c8d1a93d54d553",
+      "sha256": "9905840827868cf704a160f0c561c724c710a9bd2a5788916c0e00d992c5683d"
+    },
+    {
+      "id": "hibou_ard_patte_g",
+      "role": "patte_g",
+      "source_sha256": "883c4b34884e5d5772e35a2348d4ee64b0344c8eeb84da359ac82e0da4169b0f",
+      "sha256": "8f4972f895c8324311de69155e6936b6f1097ecd6ac1eab54ecbebe15320a83b"
+    },
+    {
+      "id": "hibou_ard_queue",
+      "role": "queue",
+      "source_sha256": "84e3ece592de5c89dcda592da87eb13cb983dba890fc8a89e9576213ad4b03ce",
+      "sha256": "9f26b2154dcd604d9a9661f6c0f947306062d34f28403f61d8ff6335499bc519"
+    },
+    {
+      "id": "hibou_ard_tete",
+      "role": "tete",
+      "source_sha256": "7d1b501188bfe65599e5b2a507e89935c216cf3acb4bf8a140100c20e5ecd73f",
+      "sha256": "2e44da8d831b46bcdd2678fb4e50adc014bb5a21ff6ac0a3620a91eaed1a1ab2"
+    }
+  ]
+}

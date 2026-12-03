@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "chouette-des-granges",
+  "variant": "doree",
+  "display_name": "Chouette des Granges",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Dorée",
+    "palette": "Dos doré moucheté et masque crème",
+    "equipment": {
+      "name": "Bague de patte à plaquette ovale",
+      "editable_part": "chouette_dor_harnachement",
+      "hue_deg": 15,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "chouette_dor_aile_d",
+      "role": "aile_d",
+      "source_sha256": "449d21f3a571cefe3b52921df241c1d366a11cfef27c4c96e5fbc32af0b2be57",
+      "sha256": "07d2e45efe8974b3589a45fce3a56194bc1dc506bb9325629ba11d66f83f8380"
+    },
+    {
+      "id": "chouette_dor_aile_g",
+      "role": "aile_g",
+      "source_sha256": "d42feee1e1390c719e85c25f95373d18b8a74c291968e640c5578215662db282",
+      "sha256": "4c0da98343625b7a7d9ad50b1957e475e883ecd75413a73da03b1379806056ff"
+    },
+    {
+      "id": "chouette_dor_corps",
+      "role": "corps",
+      "source_sha256": "ca6a527272568384137ac1aa94302e372e56e1541f47dfd96f1b1c003d6cd276",
+      "sha256": "36dc8829c08a5e79bc014c01c003adef9fe8d94c20e180068c3ca3a8bd288991"
+    },
+    {
+      "id": "chouette_dor_harnachement",
+      "role": "harnachement",
+      "source_sha256": "776266da016b522dbedee8585dec91d3760824850c337ac54a8bcf76fa3ba20b",
+      "sha256": "382dde3b95c863b8c56ee8b2d45d6c89dceba5c6306252ddc788bf4c372d8a1a"
+    },
+    {
+      "id": "chouette_dor_patte_d",
+      "role": "patte_d",
+      "source_sha256": "2faf37e025e80fa43d9b7d5bba5224420691324ba377869e1fd961ca2c896345",
+      "sha256": "d76b2267104bf983508084ffaed3155c2ec078c174d1093d92ff585b64a4dd53"
+    },
+    {
+      "id": "chouette_dor_patte_g",
+      "role": "patte_g",
+      "source_sha256": "79a38600d95ed53a88d14733bb4016238de2fdb66eac726ceb988914185f99dc",
+      "sha256": "1ad75248ee921271597f4a7df4c11aaf3553e65d4228d4178e8ea027d6ea47f1"
+    },
+    {
+      "id": "chouette_dor_queue",
+      "role": "queue",
+      "source_sha256": "e72610fd097a773add2ab94326e9c69592890fcda6ec5b00f763b5d061b4f8e4",
+      "sha256": "8bafcbc1ecd152fc01cbf69d196c81f49259592aace9238d5faf161d1ed84180"
+    },
+    {
+      "id": "chouette_dor_tete",
+      "role": "tete",
+      "source_sha256": "105cc334c752dab08aaa1dbd1aa797890c9d0465eb68ec7e27e07502984a3ccc",
+      "sha256": "c7acfd3a282b75f0f3dddd79910458bbc9cecd4a2afaf14ce20eb28df0152467"
+    }
+  ]
+}
