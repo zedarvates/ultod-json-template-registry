@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "suaire-des-ruines",
+  "variant": "ivoire",
+  "display_name": "Suaire des Ruines",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ivoire",
+    "palette": "Manteau ivoire et indigo, lueurs turquoise",
+    "equipment": {
+      "name": "Broche à cabochon et cordon de cuir",
+      "editable_part": "suaire_ivo_harnachement",
+      "hue_deg": 29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "suaire_ivo_bras_d",
+      "role": "bras_d",
+      "source_sha256": "2ee3044f3d48650c61f0a54d9fe7e76ce0d93e8fee2609061e1e2182241abb15",
+      "sha256": "446f95ed38d3ae4a32c2ffa0542f153f169b319e155d4f276862af11dd55b2d4"
+    },
+    {
+      "id": "suaire_ivo_bras_g",
+      "role": "bras_g",
+      "source_sha256": "9f2ffe40c6f648680efa5a7645b7d74cdcb2e2fe43edef0cc6836da68645ede3",
+      "sha256": "551f5b53ad8699ce760c78b1f665c72fef6cdfeef14fac37e7873dbdfbfa35d4"
+    },
+    {
+      "id": "suaire_ivo_corps",
+      "role": "corps",
+      "source_sha256": "7ee4cd633f3a709cad1f2f5b5981c74c23e22324f39aef016028af90f5194720",
+      "sha256": "cac4d5fb449ec42774be511f1cbe76ad2e04385166790a7e5491e71eeb089791"
+    },
+    {
+      "id": "suaire_ivo_harnachement",
+      "role": "harnachement",
+      "source_sha256": "44360b426dcb715b6bdd0a921e2413fcefb3f88f50bcf2e3a9484a97e9d5cc37",
+      "sha256": "9f9ebf3f1ad933b73f9c701083d18ca939bcd8fcfce31c8ca49cb379c126e7c5"
+    },
+    {
+      "id": "suaire_ivo_pan_1",
+      "role": "pan_1",
+      "source_sha256": "156c7fe5f6287d4beaa323171edf5fcad01c72513eeb8a8d2266d01444cc1fc4",
+      "sha256": "ce5cfa9bea60be8416d880140430072561cbe1cd78004cc7b7b1826fde6f0773"
+    },
+    {
+      "id": "suaire_ivo_pan_2",
+      "role": "pan_2",
+      "source_sha256": "a6519611b06642f4a53d8af6de90866752a73021a3b7fc59ac4b03859598c80f",
+      "sha256": "1c146bf3848a18016b6ba39f788d7f4c477aaa7226cd369f91c915d8fca3af84"
+    },
+    {
+      "id": "suaire_ivo_pan_3",
+      "role": "pan_3",
+      "source_sha256": "e81571ae5e89c256d6b6a418da6e73bd1996295cbe8390d51c3c86af4bd18e5e",
+      "sha256": "b99dae7f1c2f014bf64984c25320b6fae313896baa6b48942163dec6c82fbc12"
+    },
+    {
+      "id": "suaire_ivo_tete",
+      "role": "tete",
+      "source_sha256": "9dae33a78224a9e96bc36cbd0a9f752c3c46f801a6a3c2b124add149d09fc32f",
+      "sha256": "b3c29ba044fd98274437ba6b4d6b4e2fd403123cb70032466558b3ca36494fe2"
+    }
+  ]
+}

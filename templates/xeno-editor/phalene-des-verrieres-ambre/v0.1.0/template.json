@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:phalene-des-verrieres-ambre",
+  "slug": "phalene-des-verrieres-ambre",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:8c799cc01fb78da9ed3e060228adc4d57e16faa85a7915010eac91b96bfa3f41",
+  "spec": {
+    "display_name": "Phalène des Verrières · Ambre",
+    "reviewed_model_sha256": "cab95b2d4d6abb5178354595916e1fc3f2b0ebe3cd6c9270baa3c5c8d685a283",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/genome.json",
+    "genome_sha256": "7e0d5f3ef0a6f9fa797ddd126843366baf4824a6198bb775a73a70855213d0a3",
+    "source_recipe_file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "c05b690c7636ce155b904cda26ae71ef1d4ee08aeba0a943c9e8747659f11ce8",
+    "registration_file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/registration.json",
+    "registration_sha256": "070c33c3f61937723151b3ccb03d69aa92496fc20969154f72285c72dde31eb1",
+    "preview_file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/preview.png",
+    "preview_sha256": "2cf61c3cd7a5d06db754acfde606ac822ad7b26951bafed9155f1305cc177643",
+    "godot_preview_file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "173cb4ad5ad7971bbf4c67b1a16a45e838d0cbc5a312465f9d4574375adb17bc",
+    "parts": [
+      {
+        "id": "phalene_amb_aile_arriere_d",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_aile_arriere_d.glb",
+        "sha256": "c66fa89adc550081c0f8a4ad96bbe764600ff1895ae6e1d075a99eeae2cf25d4"
+      },
+      {
+        "id": "phalene_amb_aile_arriere_g",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_aile_arriere_g.glb",
+        "sha256": "45bbc8729620f2eb5b3e008b697c6ffb6cc953579d2631ae11c67150f649df6b"
+      },
+      {
+        "id": "phalene_amb_aile_avant_d",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_aile_avant_d.glb",
+        "sha256": "1cf261f0e68d639fb98c56707ba657b60969c80af5d8e4cb1870d778c485ea7d"
+      },
+      {
+        "id": "phalene_amb_aile_avant_g",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_aile_avant_g.glb",
+        "sha256": "79ef338c6a6f2448a75846b8daf90da4e69cb19c291c73ed886513cf5688b2f1"
+      },
+      {
+        "id": "phalene_amb_antennes_d",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_antennes_d.glb",
+        "sha256": "28ff7d7f5e5e4aa1891adb2e35be77dd993b2a75592739937084fa85a45e471c"
+      },
+      {
+        "id": "phalene_amb_antennes_g",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_antennes_g.glb",
+        "sha256": "06b9580e9d18a7807e48b4802fa11eac4e083de3d97e4432305c2767db8b3a44"
+      },
+      {
+        "id": "phalene_amb_corps",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_corps.glb",
+        "sha256": "13e0eb581f75d171dfe7957d1535ae27d14d7ee6f58ec76d91d00169989bf5db"
+      },
+      {
+        "id": "phalene_amb_harnachement",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_harnachement.glb",
+        "sha256": "184c201c127e344cae1447c86691fb5fce5fcd8a2811d1d61c33ddf3acde49e3"
+      },
+      {
+        "id": "phalene_amb_patte_arriere_d",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_patte_arriere_d.glb",
+        "sha256": "98a5246d2c6ba8f9a79673e563075f2ba14468939834b67e0833864a38c90e1f"
+      },
+      {
+        "id": "phalene_amb_patte_arriere_g",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_patte_arriere_g.glb",
+        "sha256": "0d715847fbe62e8bc8a8977037396891da270afe6eeeb70ffb6d562fe0e56357"
+      },
+      {
+        "id": "phalene_amb_patte_avant_d",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_patte_avant_d.glb",
+        "sha256": "bfd2e3e86d367b39209cd68a15216db47b46e55396da50a1c9baf19327ce21a3"
+      },
+      {
+        "id": "phalene_amb_patte_avant_g",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_patte_avant_g.glb",
+        "sha256": "78f08490f8129d94faf1261e8c3c8f38b1625a2b62026856ea12a027026a3c17"
+      },
+      {
+        "id": "phalene_amb_patte_milieu_d",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_patte_milieu_d.glb",
+        "sha256": "2903c446c98bb93bf5849d394a3967651fe53d2e7b365c375f00e8e8365b6787"
+      },
+      {
+        "id": "phalene_amb_patte_milieu_g",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_patte_milieu_g.glb",
+        "sha256": "96517d26ec54b3650ff9aaf01e70f870e9e4198d348e159fa68e46207b13e5de"
+      },
+      {
+        "id": "phalene_amb_queue",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_queue.glb",
+        "sha256": "58ca378d2a32a871f307c26364eea55757e3abff22c5bfd57125748dfdb72bdf"
+      },
+      {
+        "id": "phalene_amb_tete",
+        "file": "assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/parts/phalene_amb_tete.glb",
+        "sha256": "7b057626eaa63464cc0626e81b4a0f34583b396dd58a47962f6589b19c34b1ab"
+      }
+    ]
+  }
+}

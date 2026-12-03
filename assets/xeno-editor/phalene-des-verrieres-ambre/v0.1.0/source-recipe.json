@@ -1,0 +1,115 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "phalene-des-verrieres",
+  "variant": "ambre",
+  "display_name": "Phalène des Verrières",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ambre",
+    "palette": "Ailes ambre et violet, points dorés",
+    "equipment": {
+      "name": "Collier à cabochons dorsal et ventral",
+      "editable_part": "phalene_amb_harnachement",
+      "hue_deg": -36,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "phalene_amb_aile_arriere_d",
+      "role": "aile_arriere_d",
+      "source_sha256": "28990b1db4a0fc2765fe2789e3d40a2a07ae30ca4aca8564eae18cc2f4edbbe1",
+      "sha256": "c66fa89adc550081c0f8a4ad96bbe764600ff1895ae6e1d075a99eeae2cf25d4"
+    },
+    {
+      "id": "phalene_amb_aile_arriere_g",
+      "role": "aile_arriere_g",
+      "source_sha256": "362d8e86fc67ea9585a1765cb6f51284a03390f118d04ff60dec0925c21a25d0",
+      "sha256": "45bbc8729620f2eb5b3e008b697c6ffb6cc953579d2631ae11c67150f649df6b"
+    },
+    {
+      "id": "phalene_amb_aile_avant_d",
+      "role": "aile_avant_d",
+      "source_sha256": "6a556fabe529a69269ca55a93f28eceb87476a87de29477021c23b775c54fd1b",
+      "sha256": "1cf261f0e68d639fb98c56707ba657b60969c80af5d8e4cb1870d778c485ea7d"
+    },
+    {
+      "id": "phalene_amb_aile_avant_g",
+      "role": "aile_avant_g",
+      "source_sha256": "49e4b9c7a41a89ff513224df6ba3217ee2ab165af797e8e40e601dbd8b6952ee",
+      "sha256": "79ef338c6a6f2448a75846b8daf90da4e69cb19c291c73ed886513cf5688b2f1"
+    },
+    {
+      "id": "phalene_amb_antennes_d",
+      "role": "antennes_d",
+      "source_sha256": "5fffb5d19fd14a2be575e8867a28c4ceb0df34065b38962dcf2301dbea1b860d",
+      "sha256": "28ff7d7f5e5e4aa1891adb2e35be77dd993b2a75592739937084fa85a45e471c"
+    },
+    {
+      "id": "phalene_amb_antennes_g",
+      "role": "antennes_g",
+      "source_sha256": "7012d7190e7c461c6007e15f8314ceb18b3abed9bd1ef77c8ef1dec244ccd45c",
+      "sha256": "06b9580e9d18a7807e48b4802fa11eac4e083de3d97e4432305c2767db8b3a44"
+    },
+    {
+      "id": "phalene_amb_corps",
+      "role": "corps",
+      "source_sha256": "70226cf273a78f5e40676006355075cd6b2b492786770cb28433d532f805b283",
+      "sha256": "13e0eb581f75d171dfe7957d1535ae27d14d7ee6f58ec76d91d00169989bf5db"
+    },
+    {
+      "id": "phalene_amb_harnachement",
+      "role": "harnachement",
+      "source_sha256": "0e3c693cf46e468227324a2d7778eb383ff81c703405d9f9edffe82ca1eb717c",
+      "sha256": "184c201c127e344cae1447c86691fb5fce5fcd8a2811d1d61c33ddf3acde49e3"
+    },
+    {
+      "id": "phalene_amb_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "2a604c79af8af441538ec6ecd50acf49127535f50608c843643695764cdf692c",
+      "sha256": "98a5246d2c6ba8f9a79673e563075f2ba14468939834b67e0833864a38c90e1f"
+    },
+    {
+      "id": "phalene_amb_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "01e7c70cd99118d82556236e3e6e8bbe001634e25984f084b6f0dedae21732cf",
+      "sha256": "0d715847fbe62e8bc8a8977037396891da270afe6eeeb70ffb6d562fe0e56357"
+    },
+    {
+      "id": "phalene_amb_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "901c430bf429706507a117751883e1af3ce36b4050e81c1aced2387b6b980c5f",
+      "sha256": "bfd2e3e86d367b39209cd68a15216db47b46e55396da50a1c9baf19327ce21a3"
+    },
+    {
+      "id": "phalene_amb_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "47454248a9d90148694cb23efdf5162262da4ebbd16fa43812aea5fa2262e5a3",
+      "sha256": "78f08490f8129d94faf1261e8c3c8f38b1625a2b62026856ea12a027026a3c17"
+    },
+    {
+      "id": "phalene_amb_patte_milieu_d",
+      "role": "patte_milieu_d",
+      "source_sha256": "667ff23e88413b27220901815911c6f103d531bca2f05f2931492da19ba27157",
+      "sha256": "2903c446c98bb93bf5849d394a3967651fe53d2e7b365c375f00e8e8365b6787"
+    },
+    {
+      "id": "phalene_amb_patte_milieu_g",
+      "role": "patte_milieu_g",
+      "source_sha256": "dd2223d226634c10063ef09f659cb82cb742723e01d1b940b6c8cefd54d7afb2",
+      "sha256": "96517d26ec54b3650ff9aaf01e70f870e9e4198d348e159fa68e46207b13e5de"
+    },
+    {
+      "id": "phalene_amb_queue",
+      "role": "queue",
+      "source_sha256": "150fbfa530b83e6f6fc9d34878af356ef7a9a79bd2c744fb31b3c60ec29fa6a9",
+      "sha256": "58ca378d2a32a871f307c26364eea55757e3abff22c5bfd57125748dfdb72bdf"
+    },
+    {
+      "id": "phalene_amb_tete",
+      "role": "tete",
+      "source_sha256": "958d63d5bd09c55f53d8d23092949722685024f3209f0ee0ee52cc71b1375837",
+      "sha256": "7b057626eaa63464cc0626e81b4a0f34583b396dd58a47962f6589b19c34b1ab"
+    }
+  ]
+}
