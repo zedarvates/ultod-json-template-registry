@@ -43064,6 +43064,25 @@
       ]
     },
     {
+      "id": "monsters:faisan-des-lisieres",
+      "slug": "faisan-des-lisieres",
+      "family": "monsters",
+      "name": "faisan-des-lisieres",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/faisan-des-lisieres/v1.0.0/template.json",
+      "sha256": "471f76afac598983e129a3ddc5b37264cd033988c95cb06143845f0f9f1d0e80",
+      "spec_checksum": "sha256:567284572c000fcc8c5d26b2252d852ca9c383132d62b55dbb468301dd9ac5a8",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "fey-creature-0140",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -49554,6 +49573,25 @@
       "supersedes": [
         "monsters:ooze-creature-0282@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:perdrix-des-haies",
+      "slug": "perdrix-des-haies",
+      "family": "monsters",
+      "name": "perdrix-des-haies",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/perdrix-des-haies/v1.0.0/template.json",
+      "sha256": "a595bc8eb28e699ba041e307d5a98a9fa6e0effc9f4b118362e3493cfbd72286",
+      "spec_checksum": "sha256:672594483d33c49d9fc375c84887a0d55f172eb157567381880a323d74829e6d",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "id": "monsters:phalene-des-verrieres",
@@ -139483,6 +139521,44 @@
       "sha256": "e2c92674cd87f7f55d91ea6a46d7c8d4d7af6475f3205d3fc514ebf837805eab"
     },
     {
+      "id": "xeno-editor:faisan-des-lisieres-cuivre",
+      "slug": "faisan-des-lisieres-cuivre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:36a0d5146e10400c1ab4c1b9d94210cc23c5fc6c59223e5af50f30a12b7df381",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "faisan-des-lisieres-cuivre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "46f0677bbd815fe307a03f747ce9b017ca69eaec003c7cba7015fd0e60523560"
+    },
+    {
+      "id": "xeno-editor:faisan-des-lisieres-sombre",
+      "slug": "faisan-des-lisieres-sombre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:62f7265759cc4afb2f0546570902701646c8f088f84dbc610763c51f1584d572",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "faisan-des-lisieres-sombre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "4e1d8b560aa63c8c4e87fd91b5dc9d5fbe82c40a71ccff0d55d345504b0b200e"
+    },
+    {
       "id": "xeno-editor:frog-original",
       "slug": "frog-original",
       "family": "xeno-editor",
@@ -140282,6 +140358,44 @@
       "file": "templates/xeno-editor/oie-de-basse-cour-cendree/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "e0d2d80c568e116e9c18493c480ad3d8bef32a00383c6c8ffdd70b7d876a15e7"
+    },
+    {
+      "id": "xeno-editor:perdrix-des-haies-grise",
+      "slug": "perdrix-des-haies-grise",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:2aed97939e4fc32412a370a353a673f30356828984b67978cea91e1e27ad4079",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "perdrix-des-haies-grise",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/perdrix-des-haies-grise/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "25019529921d714de6b53e6b9ed02cb0812ccceef012532a39ce2e6f4b306c2a"
+    },
+    {
+      "id": "xeno-editor:perdrix-des-haies-rousse",
+      "slug": "perdrix-des-haies-rousse",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:b8ca00c06bc9bf148c42eccd5fd9c3b686bcdf07c6b73a3ed3b8504e176b613b",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "perdrix-des-haies-rousse",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/perdrix-des-haies-rousse/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "6b20a6b02de4e0cc81fc5ffd0fda9cc384225d54d16f9ecf18234116ece71fbf"
     },
     {
       "id": "xeno-editor:phalene-des-verrieres-ambre",

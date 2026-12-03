@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_faisan_des_lisieres_cuivre",
+  "species_name": "Faisan des Lisières · Cuivré",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.255619,
+        0.146974
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.255619,
+        0.088708
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.255619,
+        0.030441
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.255619,
+        -0.027825
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.255619,
+        -0.086092
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.255619,
+        -0.144359
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "faisan_cui_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.080578,
+        0.018086,
+        0.067732
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.080578,
+        0.018086,
+        0.067732
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.013292
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.112516,
+        -0.036383
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.062192,
+        -0.197754,
+        0.115025
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.055025,
+        -0.04772,
+        0.109331
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.055025,
+        -0.04772,
+        0.077381
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.051529,
+        0.203257
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "faisan_cui_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.197043,
+        -0.051073
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:faisan-des-lisieres",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "e096572a034e49543a5028637e9889bf9803e4ea676f2810de79ac26e4d40f1c",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

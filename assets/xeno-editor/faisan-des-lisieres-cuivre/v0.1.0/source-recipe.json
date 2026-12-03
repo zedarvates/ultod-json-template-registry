@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "faisan-des-lisieres",
+  "variant": "cuivre",
+  "display_name": "Faisan des Lisières",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cuivré",
+    "palette": "Poitrine cuivrée, tête verte et col crème",
+    "equipment": {
+      "name": "Bague de patte à rivet de cuivre",
+      "editable_part": "faisan_cui_harnachement",
+      "hue_deg": 21,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "faisan_cui_aile_d",
+      "role": "aile_d",
+      "source_sha256": "54b675bfbee8798da89b1de50584d6136879bd2f36373cbb3e8ab9e4685041fb",
+      "sha256": "be54d70e3d5ae4f8ab3f560ac9713b365fae7faade7615f3fa9469945ca73153"
+    },
+    {
+      "id": "faisan_cui_aile_g",
+      "role": "aile_g",
+      "source_sha256": "e29175f5830e6847383e30f1172944f90c8cb93091a2983a8cb19b7f35295868",
+      "sha256": "cf06ef23292b49b02d17dff59b5ec9914f3021e09580058dc59eae224ceefb3a"
+    },
+    {
+      "id": "faisan_cui_corps",
+      "role": "corps",
+      "source_sha256": "28334ef59fee610b65594d573a158c2e3351a44dc15c702869d0136ade977fb0",
+      "sha256": "f3aa0aa2fe50e44c8d8adc428835682a7d75038d23b62ca48078bc26819c995e"
+    },
+    {
+      "id": "faisan_cui_cou",
+      "role": "cou",
+      "source_sha256": "5ef266eccc3235e7bc1f682578b0c665bd27211be4c6795b4eb0f5a715432d36",
+      "sha256": "d9ea310c18c1ce760a344e461bbee537c049220d95e2d95b981428ec8338f2ed"
+    },
+    {
+      "id": "faisan_cui_harnachement",
+      "role": "harnachement",
+      "source_sha256": "ba8dc7996c2e204d0d83680d8db6679e929aef70add414629c0ccccf6ce91fa1",
+      "sha256": "929c1ef8bd32429a905430785dbcad9f2b629353c459a660dadbbf12b8da6fba"
+    },
+    {
+      "id": "faisan_cui_patte_d",
+      "role": "patte_d",
+      "source_sha256": "3a79a92785aa0cd0279dd703be210721600cd103248c6c4ba6e4d63f4296557d",
+      "sha256": "cc03f785693e92a1ca0930e1d7f67cb74dcb26c6d2c0a613b4f4577d54721c2a"
+    },
+    {
+      "id": "faisan_cui_patte_g",
+      "role": "patte_g",
+      "source_sha256": "d41d2568fa1d357f99070fb34fbf39135c3e53ebfab37133bbb4af078846ec9a",
+      "sha256": "27fbfcbb129ca12e7a7e9366d3c3a121132625a98bbee520441ead374cfa4865"
+    },
+    {
+      "id": "faisan_cui_queue",
+      "role": "queue",
+      "source_sha256": "9ed17e1f40bb8343def1bba72f44b8b6482bd5dee55c82db447294acb83a176a",
+      "sha256": "8fc817452e41750772e6bb71d17dba906004a83fab9f7b7848753abe0e6bcf6a"
+    },
+    {
+      "id": "faisan_cui_tete",
+      "role": "tete",
+      "source_sha256": "8270e6b5f19cae032b142493e435eb869336337d42147d8351cb471d4968b14f",
+      "sha256": "7d4c04dc694bea8b06bd022b5561abe1cec0328fe9343eeba15e4c88d16d7ef1"
+    }
+  ]
+}
