@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Brisevasque | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/brisevasque/v1.0.0/README.md) |
+| Vespertil de la Brèche | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/vespertil-de-la-breche/v1.0.0/README.md) |
 | Truie des vergers | 0.1.0 | [Recette et modèle animé](truie-des-vergers/v0.1.0/README.md) |
 | Cochon des clos | 0.1.0 | [Recette et modèle animé](cochon-des-clos/v0.1.0/README.md) |
 | Bouc des roches | 0.1.0 | [Recette et modèle animé](bouc-des-roches/v0.1.0/README.md) |

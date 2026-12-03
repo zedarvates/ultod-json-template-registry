@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "brisevasque",
+  "variant": "rouille",
+  "display_name": "Brisevasque",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Rouille",
+    "palette": "Carapace ferrugineuse",
+    "equipment": {
+      "name": "Harnachement rituel à ornement de coquille",
+      "editable_part": "brisev_rou_harnachement",
+      "hue_deg": 32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "brisev_rou_corps",
+      "role": "corps",
+      "source_sha256": "47d1c2eca94e517d6d0571040d4587c3c330108cb13d4e9aa082a7d301b5007c",
+      "sha256": "62bdd88e32ab6b47007cb8b3c4a80a2fb029a9402bcc75f248f0d20a7961b354"
+    },
+    {
+      "id": "brisev_rou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "8b012103ade564196434481a07e824dcd807d005ed8ce9dff33b593c9743983b",
+      "sha256": "224bb5430d17db2b2964c8f74a21d95b8e698e2df6734da251915057e2037525"
+    },
+    {
+      "id": "brisev_rou_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "ca04d7bb41f1c726da2a26417e8f5ecb7387d09653223518812a799d5d58740a",
+      "sha256": "ddd5ea0b53bd82b59e56e12cc75ca1728e0d922ba0832f2bc7fad88024f4edd4"
+    },
+    {
+      "id": "brisev_rou_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "9ffdc42c563fd85f5a0d8402d725e3b19390744e513e3e2500558f3fc26f19e0",
+      "sha256": "8c6155ae5ae31e2ceb618280ebea836184f97e3694a6448d1e2a36ab0ac414fa"
+    },
+    {
+      "id": "brisev_rou_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "486f44379254b8ba0bc7353eef94be2e0c480a36d14359df0871f75d2703f825",
+      "sha256": "3d045c663061867883ee79effd2603cdf8eb57ca742519152b0a31f1e9ec8b8e"
+    },
+    {
+      "id": "brisev_rou_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "b02135372cd0cc1a78a35ddbfeb71872ee182873e75cf4a9c22984a77d558eb6",
+      "sha256": "df799cf54b483373ac46ba89b277bb3556ac6832d1e797fb0f0de7c3df6045f5"
+    },
+    {
+      "id": "brisev_rou_patte_milieu_d",
+      "role": "patte_milieu_d",
+      "source_sha256": "68eb8db97e5014942238cc49200f26584c92549e000d5fa2039be950df743179",
+      "sha256": "de6397a6eb3d196f2423258e06ff5db074111528207b6a4eb3cc023fe40e36c3"
+    },
+    {
+      "id": "brisev_rou_patte_milieu_g",
+      "role": "patte_milieu_g",
+      "source_sha256": "9149973e28b8d2949de4764e5ce29077ede6157c32034fe568f9d5a86015e540",
+      "sha256": "0f039e542394f49bade07a5a1c355e5a66ffad3632aa6cfda5ddd18046e2f06c"
+    },
+    {
+      "id": "brisev_rou_pince_d",
+      "role": "pince_d",
+      "source_sha256": "b62f9367e17899a81d3c5e66f410962a28144a1a77f9d54c0d1eecea2246eb9b",
+      "sha256": "2795f9b586b4faf999ece7c8cb6c669944381af9a1807c2f754c3d933ef07e78"
+    },
+    {
+      "id": "brisev_rou_pince_g",
+      "role": "pince_g",
+      "source_sha256": "f633636fae0c8ea9e602842c2c7073900761aa01b8b6d04a686d0d4e7390793e",
+      "sha256": "6a85503c2bc9668b6614978d17012164182d625bc1a9c4cfc5b842a3d642a0db"
+    },
+    {
+      "id": "brisev_rou_tete",
+      "role": "tete",
+      "source_sha256": "2ccd815d7a78d9f92141debbb27351b2382775bd33fa434bec7e300273c97e3d",
+      "sha256": "520a288ab532ff800a7dec63c1d8082d46769567cab660889b33192c84854bd7"
+    }
+  ]
+}

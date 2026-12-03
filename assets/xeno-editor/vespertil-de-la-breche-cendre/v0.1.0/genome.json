@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_vespertil_de_la_breche_cendre",
+  "species_name": "Vespertil de la Brèche · Cendre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.981396,
+        0.613059
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.981396,
+        0.350701
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.981396,
+        0.088342
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.981396,
+        -0.174016
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.981396,
+        -0.436374
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.981396,
+        -0.698733
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "vespertil_cen_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        1.008093,
+        0.18688,
+        0.399633
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -1.008093,
+        0.18688,
+        0.399633
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.901485,
+        0.187865
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.073626
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.101396,
+        -0.254499
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.218273,
+        -0.06597,
+        0.174211
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.218273,
+        -0.06597,
+        0.174211
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.400345,
+        -0.094037,
+        -0.008714
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.400345,
+        -0.094037,
+        -0.008714
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.103709,
+        -0.351476,
+        0.555807
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vespertil_cen_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.568604,
+        -0.153841
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:vespertil-de-la-breche",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "0ccf6e279d60ce6efb313a8522c65dff6838752093bd93711545d18c5e01fec7",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

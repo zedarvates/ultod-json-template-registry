@@ -1,10 +1,30 @@
 # Galerie des créatures originales
 
-Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-02.
+Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-03.
 
 Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
+
+## Brisevasque
+
+![Brisevasque — capture de l’éditeur Xéno](../../assets/xeno-editor/brisevasque-jade/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/brisevasque-jade/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/brisevasque-jade/v0.1.0/source-recipe.json)
+
+Crustacé des marais à six pattes et aux pinces asymétriques. Un harnachement rituel épouse sa carapace.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Vespertil de la Brèche
+
+![Vespertil de la Brèche — capture de l’éditeur Xéno](../../assets/xeno-editor/vespertil-de-la-breche-ardoise/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/vespertil-de-la-breche-ardoise/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/vespertil-de-la-breche-ardoise/v0.1.0/source-recipe.json)
+
+Gargouille ailée des falaises, au bec crochu et aux cornes d’ivoire. Son plastron à cabochon est une pièce d’équipement indépendante.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
 
 ## Truie des vergers
 

@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "brisevasque",
+  "variant": "jade",
+  "display_name": "Brisevasque",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Jade",
+    "palette": "Carapace jade",
+    "equipment": {
+      "name": "Harnachement rituel à ornement de coquille",
+      "editable_part": "brisev_jad_harnachement",
+      "hue_deg": -20,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "brisev_jad_corps",
+      "role": "corps",
+      "source_sha256": "c9de86d164305ecd13171d3a56e55002fbf813a945a5bc37935498bb359062c2",
+      "sha256": "20541168889f9d2fe7f8776ed9c59258cdc365b2b61e1f0bd2635282b4a269e5"
+    },
+    {
+      "id": "brisev_jad_harnachement",
+      "role": "harnachement",
+      "source_sha256": "c38e8c076221f31735794fda8f9984905b0a7d07ed1f7588dfcc0f22ab03ec11",
+      "sha256": "6ca6d5132eede29a457f15eb603317a2c60fd61031e7e77da1521402e0a428f4"
+    },
+    {
+      "id": "brisev_jad_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "dba935401e55693d6f633212f5b08e3a4e00754be5703c807d0b333157519401",
+      "sha256": "46fdb71a3b161605c775236d696885e99bc6f1512c419044ed04451f96c97bf9"
+    },
+    {
+      "id": "brisev_jad_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "c6551be9d25407613d0a375a8a71020669a2dcc9ef96114944f63bbaa18568fd",
+      "sha256": "c77456e566ebf17511c89735a6bbfb23213e567ff2dbf9d14d7eb29cddb640f1"
+    },
+    {
+      "id": "brisev_jad_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "822777de3cb22732a6a59dc17d1f2533ab47f18df81fbec97841b99a8b9b5e7c",
+      "sha256": "e370f5d352a8e93ae96d06c7c4fd6eb45e157a13942b866bdde3501245cd276f"
+    },
+    {
+      "id": "brisev_jad_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "634a383f9b010cac945b69a2f29789071135ee5383e8e035cdcdf273bd48caa3",
+      "sha256": "6271d923616b782a62476732888ae9a2a9fea3137a8d75deeb72d48f039c0dde"
+    },
+    {
+      "id": "brisev_jad_patte_milieu_d",
+      "role": "patte_milieu_d",
+      "source_sha256": "9402e602871d0ee5115e6ffd40004f40777a89fd3307af3cc244e9aa61078197",
+      "sha256": "19d82cf6af2ebfbbdf45e345902eea15a6045b8eb359032e0b0a5bd16f2d078d"
+    },
+    {
+      "id": "brisev_jad_patte_milieu_g",
+      "role": "patte_milieu_g",
+      "source_sha256": "b486408c098ef18c278fbebba412fd87e3e513ae4d614ae2c510b20706c83977",
+      "sha256": "8fdef45a0650f47e1549c12bb39265f6569b8c5fb82843cd91f80200b978db02"
+    },
+    {
+      "id": "brisev_jad_pince_d",
+      "role": "pince_d",
+      "source_sha256": "1812df5df7f2fd573fd751533425ccb42247fe9f7ef26af9c00ac72fd813db39",
+      "sha256": "5dfae3be6ff69b0e54e324d4639ffdbfc6ef5729b8e0da1be5ae9241c8df0b92"
+    },
+    {
+      "id": "brisev_jad_pince_g",
+      "role": "pince_g",
+      "source_sha256": "f60b68bb480a34e9e1492fb6d338cde1b156fb3ade2415f1c7ed95bfb56a42c5",
+      "sha256": "2f4ceb01b204c66b38cea200d9fc3818ec551561e214afd006a93a1020f6f3ed"
+    },
+    {
+      "id": "brisev_jad_tete",
+      "role": "tete",
+      "source_sha256": "dd3485ee13f9829851e569051609d0463ebce3a51507837d91c5a5634a61d0a0",
+      "sha256": "9176e5da35ffca9320366a0aefe464fa424a6d839c69ede121648cb9d9f4a08b"
+    }
+  ]
+}
