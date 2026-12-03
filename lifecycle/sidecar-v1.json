@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "12916bfc8385ba0552f7329d5ed467477e414ac6de404f990070ade29c5508a9",
+    "catalog_sha256": "e39fa00e79b12ffb66f024ac74fef1b01a007710cfc95f39fd37fdf5c4a53dac",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -32842,6 +32842,17 @@
     },
     {
       "ref": "monsters:vespertil-de-la-breche@1.0.0",
+      "kind": "monster-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "monsters:vrilleur-des-sables@1.0.0",
       "kind": "monster-template",
       "stage": "experimental",
       "status_source": "catalog-status",
@@ -91035,6 +91046,28 @@
     },
     {
       "ref": "xeno-editor:vespertil-de-la-breche-cendre@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:vrilleur-des-sables-dune@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:vrilleur-des-sables-mirage@0.1.0",
       "kind": "xeno-editor-template",
       "stage": "experimental",
       "status_source": "catalog-status",

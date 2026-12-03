@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Vrilleur des Sables
+
+![Vrilleur des Sables — capture de l’éditeur Xéno](../../assets/xeno-editor/vrilleur-des-sables-dune/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/vrilleur-des-sables-dune/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/vrilleur-des-sables-dune/v0.1.0/source-recipe.json)
+
+Créature fouisseuse au corps annelé, aux pattes avant en pelle et aux joues cuirassées. Une balise se détache avec son harnais.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Silexeur des Ruines
 
 ![Silexeur des Ruines — capture de l’éditeur Xéno](../../assets/xeno-editor/silexeur-des-ruines-calcaire/v0.1.0/preview.png)

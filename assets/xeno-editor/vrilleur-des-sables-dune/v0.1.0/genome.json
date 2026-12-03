@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_vrilleur_des_sables_dune",
+  "species_name": "Vrilleur des Sables · Dune",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "crawling",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.807699,
+        0.949022
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.807699,
+        0.527808
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.807699,
+        0.106594
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.807699,
+        -0.31462
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.807699,
+        -0.735834
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.807699,
+        -1.157048
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "vrill_dun_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.549,
+        0.179301,
+        -0.26638
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.549,
+        0.179301,
+        -0.26638
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.029296,
+        -0.0,
+        -0.128167
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000182,
+        -0.059706,
+        -0.241594
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.701632,
+        0.119699,
+        -0.251656
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.701632,
+        0.119699,
+        -0.251656
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_queue",
+      "attach_point": "spine:0",
+      "position": [
+        1.084426,
+        -0.4092,
+        0.318715
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "vrill_dun_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.311344,
+        -0.063842
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:vrilleur-des-sables",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "0b76cc4676c77364b2c00ec4dec618c45158a566357a36687904494cb3e3a19a",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

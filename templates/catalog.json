@@ -51724,6 +51724,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:vrilleur-des-sables",
+      "slug": "vrilleur-des-sables",
+      "family": "monsters",
+      "name": "vrilleur-des-sables",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/vrilleur-des-sables/v1.0.0/template.json",
+      "sha256": "882346f67cc05c14d097be821f774b04748bd06741ecb70bcbd5bab622ced2e7",
+      "spec_checksum": "sha256:067842b7b7574899fdbe356a9d29655ca509e2c1ac3a245ba120f886892f8fb9",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "monsters",
       "kind": "json-schema",
       "version": "1.0.0",
@@ -139712,6 +139731,44 @@
       "file": "templates/xeno-editor/vespertil-de-la-breche-cendre/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "c90b6d52184f41af641a86fc0468e73d80bd390e12f5a8c737e3a5129aa5c45c"
+    },
+    {
+      "id": "xeno-editor:vrilleur-des-sables-dune",
+      "slug": "vrilleur-des-sables-dune",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:996945e19a525d72f184818fc85b8dcfec1d9ffcf32594fda3edf4e383a4549e",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "vrilleur-des-sables-dune",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/vrilleur-des-sables-dune/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "8700c87515110a01cd43a7b4cd3f53891c11bd59add8235abb8a96ac4b321f7c"
+    },
+    {
+      "id": "xeno-editor:vrilleur-des-sables-mirage",
+      "slug": "vrilleur-des-sables-mirage",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:9b6f2c6ff203d7cbd649da6551bd0e5fe05ba00e6cc094f6aba18b6998a22cb0",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "vrilleur-des-sables-mirage",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/vrilleur-des-sables-mirage/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "c5d1de6c993cbf0aee593b189b31ed7cb034c13bd96edad1307aa8818ad170b1"
     },
     {
       "name": "xeno-editor",

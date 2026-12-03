@@ -6,6 +6,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Vrilleur des Sables | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/vrilleur-des-sables/v1.0.0/README.md) |
 | Silexeur des Ruines | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/silexeur-des-ruines/v1.0.0/README.md) |
 | Cendrecou des Crêtes | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/cendrecou-des-cretes/v1.0.0/README.md) |
 | Raie des Failles | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/raie-des-failles/v1.0.0/README.md) |

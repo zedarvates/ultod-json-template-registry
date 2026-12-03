@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "vrilleur-des-sables",
+  "variant": "dune",
+  "display_name": "Vrilleur des Sables",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Dune",
+    "palette": "Carapace sable et cuivre, lueurs turquoise",
+    "equipment": {
+      "name": "Harnais de cuir à balise lumineuse",
+      "editable_part": "vrill_dun_harnachement",
+      "hue_deg": 24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "vrill_dun_aile_d",
+      "role": "aile_d",
+      "source_sha256": "1e857937330aa0d99a9e390f9e0a69647a41275dd6e7cc919a39fd2c133025b3",
+      "sha256": "03692aab5857b876939700f1d2c3f8680fca36dcc54894e98254246b887b0722"
+    },
+    {
+      "id": "vrill_dun_aile_g",
+      "role": "aile_g",
+      "source_sha256": "64c2793175488fc641619fedb1f5c392f9ae43da53a9320a8ae9f8d13869129d",
+      "sha256": "ae700a1b6c29f8b78aec26a23f8aed095fbf5347bfbe81d0174c844d87d3d423"
+    },
+    {
+      "id": "vrill_dun_corps",
+      "role": "corps",
+      "source_sha256": "80d2780f6b1cd9ccda7ae900433e36b62366b6bdb6b3ca53d48638b66ac9c139",
+      "sha256": "9ed61dc96be9cd71f8be750aef4b6428a9342623ec7f13ebb38fbaeb24e04d48"
+    },
+    {
+      "id": "vrill_dun_harnachement",
+      "role": "harnachement",
+      "source_sha256": "d0addc508fa4adb1cfc01dace1466e008d6b0a2c87714e2c4177142afdd89a4f",
+      "sha256": "2d9e3e99e728f922a0605ece396a707c6c2403d693026ee1f23b9908dbaa89b6"
+    },
+    {
+      "id": "vrill_dun_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "1198c3c5637593e1318862f400556031ec58c4fb3ff0f2497afd037a1cac2ff1",
+      "sha256": "eb04d20d340356aec82ea3ea315e49c8143b17818049ab98b7f3c7f448520847"
+    },
+    {
+      "id": "vrill_dun_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "ce8fc4d9dd1e32886914c183fdcad91fc727ee2be1bf0158ca3ef1788fc4bb28",
+      "sha256": "61881e86d3826409060f1280dcff97d63c3c165c69da485d233b31efa3f16128"
+    },
+    {
+      "id": "vrill_dun_queue",
+      "role": "queue",
+      "source_sha256": "41e647d24b9eb7817e69a980fa7b9535b6da8ffb16124c421fca4b3f5e6c3906",
+      "sha256": "dd367cb6e504bcc5c92e4bc249814f9675bf7bbd214c5cc28684be678ea921b4"
+    },
+    {
+      "id": "vrill_dun_tete",
+      "role": "tete",
+      "source_sha256": "1b8a6b8da67a07478bff9fe55796a63fba8bd5677e2a120f522dba13706b289a",
+      "sha256": "f2283244d92c0ee0fb60444208f744b690832e0daa6be62709ec74a5764c3993"
+    }
+  ]
+}
