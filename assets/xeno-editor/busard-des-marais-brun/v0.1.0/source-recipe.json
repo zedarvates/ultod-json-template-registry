@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "busard-des-marais",
+  "variant": "brun",
+  "display_name": "Busard des Marais",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun",
+    "palette": "Plumage brun, tête chaude et croupion crème",
+    "equipment": {
+      "name": "Bague de patte à deux rivets",
+      "editable_part": "busard_bru_harnachement",
+      "hue_deg": -31,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "busard_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "41d795627a8fa1258fd54ec1c7ff8f432fead853858169f0edb891bf89c32b6c",
+      "sha256": "76e4464ec04fd2644f683f2af13a750625ec8877172bdd37536a5ef0e586ec49"
+    },
+    {
+      "id": "busard_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "4f9848168730ea5cbbde5f43d8ace56673803d0de170e7b646a6b20e63144eb3",
+      "sha256": "2a76416188587e098414fbdafc10767b4cf9193c40af2ff4b46d771c4f14506d"
+    },
+    {
+      "id": "busard_bru_corps",
+      "role": "corps",
+      "source_sha256": "38d797b0e971192cffad269baefb188b90db6752c41d02e0eb50578de281bd16",
+      "sha256": "5fdaf1c4b73ed2ca7fd312a7924b8e171c2fb2d138fc267346d68fc2b738772b"
+    },
+    {
+      "id": "busard_bru_cou",
+      "role": "cou",
+      "source_sha256": "5919a1cb5879f1e895fa639900df1a3fc4bb6c6bd8b01e2c2c4cd83a840566b5",
+      "sha256": "aadf122fa98806d88ddcfe1f030f42af933f0aea442612d872be25b4521e07f1"
+    },
+    {
+      "id": "busard_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "55b6df22ddfb1876193438f4b14422dac4256b32e97dcaf571773d7802353428",
+      "sha256": "48d5bc90d5b4333239090e763cb43ef4c111daf217bb2f4a9e4f581129354562"
+    },
+    {
+      "id": "busard_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "519d7967e51b9d27db45af61326b454e6e5d5acc2d40ebe44dcbe4ecd9050e0b",
+      "sha256": "5ecdcb99156b34d311a3fc3c445cc2ff8c5af3bddfd109e7a81a281b25140cf4"
+    },
+    {
+      "id": "busard_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "78e98d6c7b3fb23337d24a41316736e1d42255a558202408e15d8d9f534d6f9c",
+      "sha256": "255996e30c8213c57ca966df91988f3e439415d91d355d0c10103f369eb19951"
+    },
+    {
+      "id": "busard_bru_queue",
+      "role": "queue",
+      "source_sha256": "5011ef498a201d0c00b5b60e946498ccdcb1d0720a01c6a82221cce9715ff8f8",
+      "sha256": "47938d63ea2f60ca90af03205e7cd5068e807011af52a07ba6397c1bb8ba4f58"
+    },
+    {
+      "id": "busard_bru_tete",
+      "role": "tete",
+      "source_sha256": "93e4a5b860aebc07a67b4e23ac758225157fd6196659f48943abbca3fd5761d5",
+      "sha256": "476efdde99541e7a8226cdaf7795320b36b63577badd930d4c0ec0aa050464c5"
+    }
+  ]
+}

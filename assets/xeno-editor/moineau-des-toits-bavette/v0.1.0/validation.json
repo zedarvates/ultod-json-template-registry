@@ -1,0 +1,222 @@
+{
+  "editor_sha256": "b665dd4bdfc486cc5d086675e401c3b492ba9c93cf88aeed683afb3dcd9da4a9",
+  "godot": {
+    "bounds_m": [
+      0.0941760092973709,
+      0.147911995649338,
+      0.166854053735733
+    ],
+    "file_sha256": "b665dd4bdfc486cc5d086675e401c3b492ba9c93cf88aeed683afb3dcd9da4a9",
+    "meshes": 38,
+    "mode": "Godot Compatibility static import"
+  },
+  "parts": 8,
+  "editor_preview_sha256": "1e069f0ed50dff92b40ec28940a8df68062b290e7c3bb9278f86b7c950ed27f5",
+  "equipment_hue_deg": 16,
+  "material_factors": {
+    "body": [
+      [
+        "back",
+        [
+          0.556863,
+          0.403922,
+          0.305882,
+          1.0
+        ]
+      ],
+      [
+        "belly",
+        [
+          0.784314,
+          0.705882,
+          0.615686,
+          1.0
+        ]
+      ],
+      [
+        "bib",
+        [
+          0.321569,
+          0.27451,
+          0.254902,
+          1.0
+        ]
+      ]
+    ],
+    "equipment": [
+      [
+        "bronze teinte",
+        [
+          0.662745,
+          0.584314,
+          0.294118,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "equipment_edit": {
+    "harness_id": "moineau_bav_harnachement",
+    "original_y_m": -0.06448,
+    "edited_y_m": 0.01552
+  },
+  "plumage_texture_pixels": {
+    "moineau_bav_aile_d": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "9522d0e7f7e801e27aac12c7c5b3917934a979bf20341d7ea5500be5d914e436"
+      ]
+    ],
+    "moineau_bav_aile_g": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "9522d0e7f7e801e27aac12c7c5b3917934a979bf20341d7ea5500be5d914e436"
+      ]
+    ]
+  },
+  "editor_export_adjustment": {
+    "native_sha256": "dea20417d3883db8f25239eea7e9c733eed6df9c09c802591b997c8447952e57",
+    "removed_guide": "ContinuousBodySkin"
+  },
+  "editor_static_view": {
+    "volume": {
+      "loaded": true,
+      "name": "assembled.glb",
+      "sha256": "b665dd4bdfc486cc5d086675e401c3b492ba9c93cf88aeed683afb3dcd9da4a9",
+      "bytes": 493256,
+      "triangles": 7780,
+      "mesh_nodes": 38,
+      "dimensions_m_xyz": [
+        0.094176,
+        0.147912,
+        0.166854
+      ],
+      "delivery": "review_only",
+      "implementation_status": "scaffolding_proxy",
+      "server_authoritative": false,
+      "embedded_skeleton": false,
+      "skinned_meshes": 0,
+      "bone_count": 0,
+      "rig_overlay": null,
+      "material_mode": "source",
+      "vertex_colored_meshes": 0,
+      "textured_meshes": 0,
+      "uv0_meshes": 2,
+      "embedded_basecolor_meshes": 2,
+      "embedded_normal_meshes": 0,
+      "embedded_orm_meshes": 0,
+      "embedded_roughness_meshes": 0,
+      "pbr_complete": false,
+      "pbr_limitation": "basecolor_only_or_incomplete",
+      "appearance_status": "source_material_review"
+    },
+    "procedural_clearance": {
+      "ok": false,
+      "active": true,
+      "finite_bounds": true,
+      "volumes": 8,
+      "sampled_vertices": 985,
+      "floor_y": -0.005,
+      "body_exterior_minimum": 0.48,
+      "pair_overlap_maximum": 0.58,
+      "violations": [
+        {
+          "type": "body_intrusion",
+          "key": "33:source",
+          "uid": 33,
+          "part_id": "moineau_bav_aile_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.01894800043183565,
+              0.06808335070681572,
+              -0.02507242543494701
+            ],
+            "max": [
+              0.04708799956816435,
+              0.11228064929318428,
+              0.061170425434947016
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "34:source",
+          "uid": 34,
+          "part_id": "moineau_bav_aile_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.04708799956816435,
+              0.06808335070681572,
+              -0.02507242543494701
+            ],
+            "max": [
+              -0.01894800043183565,
+              0.11228064929318428,
+              0.061170425434947016
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "37:source",
+          "uid": 37,
+          "part_id": "moineau_bav_patte_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.008136845393329858,
+              0.0027647928840219826,
+              -0.01201191335767507
+            ],
+            "max": [
+              0.03113315460667014,
+              0.06745299999999999,
+              0.03256191335767508
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "38:source",
+          "uid": 38,
+          "part_id": "moineau_bav_patte_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.03113315460667014,
+              0.0027647928840219826,
+              -0.02407191335767507
+            ],
+            "max": [
+              -0.008136845393329858,
+              0.06745299999999999,
+              0.02050191335767508
+            ]
+          }
+        }
+      ],
+      "floor_penetrations": 0,
+      "body_intrusions": 4,
+      "mirror_collapses": 0,
+      "appendix_overlaps": 0
+    }
+  }
+}

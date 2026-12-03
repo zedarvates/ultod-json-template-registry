@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "rouge-gorge-des-haies",
+  "variant": "cuivre",
+  "display_name": "Rouge-gorge des Haies",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cuivre",
+    "palette": "Dos brun olive et plastron orange cuivré",
+    "equipment": {
+      "name": "Bague de patte à plaquette ovale",
+      "editable_part": "rougegorge_cui_harnachement",
+      "hue_deg": 22,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "rougegorge_cui_aile_d",
+      "role": "aile_d",
+      "source_sha256": "0bf1e82931c14b286675c0f67b7c25ec0412b339ea54693667d8936b6d998555",
+      "sha256": "ea3449e781dd0185db543598c23a413b5783f4548c6c1ded498b1b14d3909c89"
+    },
+    {
+      "id": "rougegorge_cui_aile_g",
+      "role": "aile_g",
+      "source_sha256": "da08bc005358a5092d99f2dc1c68875e99a743afa8c3f5fdfb802eda180d868d",
+      "sha256": "6a296df0abb6cbffd4779d67963510e7b61655ce9f5f1f8936b4617e98f607cb"
+    },
+    {
+      "id": "rougegorge_cui_corps",
+      "role": "corps",
+      "source_sha256": "d0eefd7ba1a3bca2502e322ca1974971b6aaa5b95a81f639a8e6384842d56dd5",
+      "sha256": "e6eb8bf121c6ec0de83af8465e0913ca88ac1faf641ceb1ab58c8d1704b79eda"
+    },
+    {
+      "id": "rougegorge_cui_harnachement",
+      "role": "harnachement",
+      "source_sha256": "2520b1969145d15fb3aa13161d7f1167abc5f1f0097aa0bbeb3af1de33ff3fd7",
+      "sha256": "8718930e7c5bd40b6a46aa9a2233b94c6de49ee44ac551e22869618921be910c"
+    },
+    {
+      "id": "rougegorge_cui_patte_d",
+      "role": "patte_d",
+      "source_sha256": "fbfc11bbf9a2a9af678db4d141bba5d7338c6880117eabc3a7599ee7303494a8",
+      "sha256": "3d681e71ae68d9754277039ac5f7598dc0cda3fd4cc320ce26a59bc1b19fd7e6"
+    },
+    {
+      "id": "rougegorge_cui_patte_g",
+      "role": "patte_g",
+      "source_sha256": "2f728734c676f8c3f4b87e15c4a6992bcf5ccbf07bb852d1559b9065d055e841",
+      "sha256": "236fed8f183e679851855cc726b36497e5ecae4843ebc810d64462a0909edd37"
+    },
+    {
+      "id": "rougegorge_cui_queue",
+      "role": "queue",
+      "source_sha256": "7e896334d2859f4cb3829bbedcfa63924dc8871a40d10d94f3fc041246c3b632",
+      "sha256": "173bf07d40cc3e50bfeb5f81c897c8c2affacfd649fd3d6b4b5f184d8c307b96"
+    },
+    {
+      "id": "rougegorge_cui_tete",
+      "role": "tete",
+      "source_sha256": "71990c09cb8f65382c73af2e879c678648bfdd3c63fd8b5ed23593e174c9e4d4",
+      "sha256": "f91f2f618d357a7af08a69d7feebe9e770a908df5746dbbe56395dd0cd48f50a"
+    }
+  ]
+}

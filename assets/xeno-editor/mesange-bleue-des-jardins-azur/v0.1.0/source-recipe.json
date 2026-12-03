@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "mesange-bleue-des-jardins",
+  "variant": "azur",
+  "display_name": "Mésange bleue des Jardins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Azur",
+    "palette": "Calotte bleu vif, dos vert et ventre jaune",
+    "equipment": {
+      "name": "Bague de patte fine à liseré",
+      "editable_part": "mesange_azu_harnachement",
+      "hue_deg": 18,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "mesange_azu_aile_d",
+      "role": "aile_d",
+      "source_sha256": "4d53075f44e11f0fbc8c2039f653d4286765a03a6a7f54177cb2476059c07cc9",
+      "sha256": "2283ce5c3bd223c8a1e8f972d50c45ac23585031f40032c1d41c4ce1f172e13b"
+    },
+    {
+      "id": "mesange_azu_aile_g",
+      "role": "aile_g",
+      "source_sha256": "dab844b5174baf642e53aa98668ed8e8f1b5f588b27a9c656aadb85e85b2cc93",
+      "sha256": "c740d06166949735ff36ec153a5d80ceb3853e6ccd15cf727cef7eb29a2eda47"
+    },
+    {
+      "id": "mesange_azu_corps",
+      "role": "corps",
+      "source_sha256": "9f37804ae700658ec152b41093367dd9c2eed9e89cf41fe529699f8e435dd2df",
+      "sha256": "e41940a53f2788abf5040261db8be9882657e2c440c5c18e30b1bee9ebbc3234"
+    },
+    {
+      "id": "mesange_azu_harnachement",
+      "role": "harnachement",
+      "source_sha256": "47726ec71e129ab93227776194a6b801fb0346ca487d1f1e3308b7cb2f4bd430",
+      "sha256": "56626f0eb7fd353241b47c31cedd10431dbd51294af9cd005c395a8c7c7e8814"
+    },
+    {
+      "id": "mesange_azu_patte_d",
+      "role": "patte_d",
+      "source_sha256": "1e4cffa7dc008b474b4181b706bcaf3f70bc64418018fb77d4d3b5372d9b3919",
+      "sha256": "73c34103028b360ccc745edcbff8ce997a5a8929b35f2bd940c13d2a3e703ba2"
+    },
+    {
+      "id": "mesange_azu_patte_g",
+      "role": "patte_g",
+      "source_sha256": "1724d0122302076bd4f6acfb8809ca9458006991019f79c082f163bcf6ffea5c",
+      "sha256": "57481ea9abeda2781a0def6a107905ce2c16b8732e32a75b30d058166a7c2334"
+    },
+    {
+      "id": "mesange_azu_queue",
+      "role": "queue",
+      "source_sha256": "ae0f5cfbd7c4465d2a7a741494ce4f04204fd397e313c5080270d191fb64478f",
+      "sha256": "57db99fde0dba60e073e7d52b97cf6173155ca230e6220a8b0b64619dd33db6c"
+    },
+    {
+      "id": "mesange_azu_tete",
+      "role": "tete",
+      "source_sha256": "1e951eb6119d97a57850e7c55cdffe7232f8e816d9b43ef9d37dc22c2a1bfc06",
+      "sha256": "c72f88c09889a47376cfc8101424688c21736e482e383c796a05791666b7949a"
+    }
+  ]
+}

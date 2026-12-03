@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "mesange-bleue-des-jardins",
+  "variant": "pastel",
+  "display_name": "Mésange bleue des Jardins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Pastel",
+    "palette": "Calotte bleu pâle, joues crème et ventre jaune doux",
+    "equipment": {
+      "name": "Bague de patte fine à liseré",
+      "editable_part": "mesange_pas_harnachement",
+      "hue_deg": -29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "mesange_pas_aile_d",
+      "role": "aile_d",
+      "source_sha256": "5800f88aebc86d72da52533aa3fffc9735db0579c0210c6af909f8aea727c1e0",
+      "sha256": "d4be7ac511f8ca5933aba14e1234dd7ad5271d7dca20068cda845a33d3ff858d"
+    },
+    {
+      "id": "mesange_pas_aile_g",
+      "role": "aile_g",
+      "source_sha256": "5a56b5cc7762eecb416bc198af6883ae2d55d536f239a09dbf7e3e71f44c644d",
+      "sha256": "7e36ff537e1a426d3d4dd470b25131893a973cb5577f908cb02a7877ee6cc493"
+    },
+    {
+      "id": "mesange_pas_corps",
+      "role": "corps",
+      "source_sha256": "62acc0a71931676387be0db9c8f1ef49dcd5734bfaa8ec7c3d51fa84bb114d8a",
+      "sha256": "1a0d3e053cb54da2dbabee5acbcb5ea9f81e485f4405442f70031438f6e7b7d1"
+    },
+    {
+      "id": "mesange_pas_harnachement",
+      "role": "harnachement",
+      "source_sha256": "157dd0b65cf44ea6429a721f4ba1bf8bb33b412271a2e9c4a5c54f458abef249",
+      "sha256": "50ac6a5871ea0286215abe5bb8ecf14541e76e97db4551d50b714e015824dc2c"
+    },
+    {
+      "id": "mesange_pas_patte_d",
+      "role": "patte_d",
+      "source_sha256": "5834a5fd0680aa3bad457923506b7d721776673469cd005d03521d971842fb02",
+      "sha256": "25fc1c9a901bc7f0910fa0349d2a0791f92090e49b874f0ead9d0dc81831e3f4"
+    },
+    {
+      "id": "mesange_pas_patte_g",
+      "role": "patte_g",
+      "source_sha256": "8ec7a8578cf741f75309e779c0d8af9cb9d280e0dd8de8f772a4bf8becdaf7d3",
+      "sha256": "2469b3b65a60cedd9fcf3c384fff123669a10b16db6b8d8ed08349e77a274f48"
+    },
+    {
+      "id": "mesange_pas_queue",
+      "role": "queue",
+      "source_sha256": "60068ef997fc9f908679e0820fdcc26284de77fd000466c397d931d68dea1e00",
+      "sha256": "81a2304129c9d08c76f61ae6ee623ac7709882dbe0da1ec62c2ed7510edd49f6"
+    },
+    {
+      "id": "mesange_pas_tete",
+      "role": "tete",
+      "source_sha256": "85a96f84b83f16c2f79bb94114cbe4a137a24fed961940bea3f3f2e3f0f4420b",
+      "sha256": "db689aef863260f8535a61b8df3e13d0458d40d4d1007ba2651d228bc440ed7b"
+    }
+  ]
+}

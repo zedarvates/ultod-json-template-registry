@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_rouge_gorge_des_haies_cuivre",
+  "species_name": "Rouge-gorge des Haies · Cuivre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.085133,
+        0.039976
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.085133,
+        0.022414
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.085133,
+        0.004853
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.085133,
+        -0.012709
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.085133,
+        -0.030271
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.085133,
+        -0.047832
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "rougegorge_cui_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.033686,
+        0.003703,
+        0.030489
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.033686,
+        0.003703,
+        0.030489
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.005228
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.021003,
+        -0.063551,
+        0.041425
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.019342,
+        -0.018687,
+        0.040393
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.019342,
+        -0.018687,
+        0.028513
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.007685,
+        0.021812
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougegorge_cui_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.044578,
+        -0.00483
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:rouge-gorge-des-haies",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "20113b5b415693fc84f840b6dece87bcec2039426d883b30dace950f9eec08ea",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

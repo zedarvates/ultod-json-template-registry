@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "balbuzard-des-rivages",
+  "variant": "ardoise",
+  "display_name": "Balbuzard des Rivages",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ardoise",
+    "palette": "Ailes gris ardoise, tête ivoire et bandeau sombre",
+    "equipment": {
+      "name": "Bracelet en cuir à boucle ovale",
+      "editable_part": "balbuzard_ard_harnachement",
+      "hue_deg": -34,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "balbuzard_ard_aile_d",
+      "role": "aile_d",
+      "source_sha256": "44c8bd66083b9ed7265c8bbacc94da9706413a068f44cb5f45ac251b54953c9f",
+      "sha256": "d30c30c1e56fd2eaee258869880be2c57756c294755d4ed48ed02d53511cfb12"
+    },
+    {
+      "id": "balbuzard_ard_aile_g",
+      "role": "aile_g",
+      "source_sha256": "1aa74e8d12c82b87e9797060dd0e48f5c7486eb250ea2aaf3adc662f621881eb",
+      "sha256": "544e1f6263d68d71cacd08389773c77d0eecf7548ffbdd040f8a8030f7437785"
+    },
+    {
+      "id": "balbuzard_ard_corps",
+      "role": "corps",
+      "source_sha256": "82fbae5abe133bc140462c8cdcc2de6d8dbf4488556bffdbfbe79add35e0455c",
+      "sha256": "7a4f937f71317b8e9ebfacae9301338b5dd39651ed2300998c0c2fed05b65e4d"
+    },
+    {
+      "id": "balbuzard_ard_cou",
+      "role": "cou",
+      "source_sha256": "5e8e33bf43aa2c1fcb2730f36db60df6210aeea7b37e7cb0b78e88bb200c7779",
+      "sha256": "7f39b3625c133953038850a1c514aea8bbc5af757016c0c431538f59bd14c9c6"
+    },
+    {
+      "id": "balbuzard_ard_harnachement",
+      "role": "harnachement",
+      "source_sha256": "c3e21bcb7f1b210d37a784876eb0a0c957f278283eb6624db33ff50b5dbd247b",
+      "sha256": "23ad49a2e8848ea0cb60ab0774c50acb01fb7adca2d33da0c334577cc308192b"
+    },
+    {
+      "id": "balbuzard_ard_patte_d",
+      "role": "patte_d",
+      "source_sha256": "71eed32d2ad001e77fc2c1195de45c6e05b750c1d594ae6838ae2f36d6e33e3b",
+      "sha256": "150c91424108dfae14e86008bb2b9019f3e11a4b8d8344fae24b97ce2a820f67"
+    },
+    {
+      "id": "balbuzard_ard_patte_g",
+      "role": "patte_g",
+      "source_sha256": "319896026d3c6bf6552dd32d8264c38d69b9b807e193e0ddcc7b32bf0fb68e31",
+      "sha256": "90ad9241ad19e7afe296ce84b54f171d4a393204e14bee8bf8ff43cd68d042e5"
+    },
+    {
+      "id": "balbuzard_ard_queue",
+      "role": "queue",
+      "source_sha256": "55b9dc930c71498d60cef2c175ea2b441946bbf02a9dc77ddf968670d1477675",
+      "sha256": "e5291a9d535b51b3a4fe9c4d41341b83c47bf51da16dd06815ef4a434f2f378a"
+    },
+    {
+      "id": "balbuzard_ard_tete",
+      "role": "tete",
+      "source_sha256": "2c526964faae8e6e1776ce5ce790c391277e02963d31bf8046fbccc68cd0e480",
+      "sha256": "01d2cbba2b22646241de64f15baa06423b28cf29287dda0b238a0a6800581e8b"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_moineau_des_toits_bavette",
+  "species_name": "Moineau des Toits · Bavette",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.086389,
+        0.041432
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.086389,
+        0.023381
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.086389,
+        0.00533
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.086389,
+        -0.012721
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.086389,
+        -0.030773
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.086389,
+        -0.048824
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "moineau_bav_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.033018,
+        0.003793,
+        0.03077
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.033018,
+        0.003793,
+        0.03077
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.005277
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.021322,
+        -0.06448,
+        0.042096
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.019635,
+        -0.018936,
+        0.041048
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.019635,
+        -0.018936,
+        0.028988
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.007826,
+        0.017394
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "moineau_bav_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.042943,
+        -0.005027
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:moineau-des-toits",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "e5048753ac35ca27f0c226384e8c23231e2007fa27eef01a5b34b316596f744b",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

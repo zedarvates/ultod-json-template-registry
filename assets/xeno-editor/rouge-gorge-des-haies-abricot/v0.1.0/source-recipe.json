@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "rouge-gorge-des-haies",
+  "variant": "abricot",
+  "display_name": "Rouge-gorge des Haies",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Abricot",
+    "palette": "Dos brun gris et plastron orange doux",
+    "equipment": {
+      "name": "Bague de patte à plaquette ovale",
+      "editable_part": "rougegorge_abr_harnachement",
+      "hue_deg": -24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "rougegorge_abr_aile_d",
+      "role": "aile_d",
+      "source_sha256": "c1b5d3b4680ee21d763e257d1701a8689457887ea3891cc45fa76f6261980d84",
+      "sha256": "bf5742fee85a0ade91643a327613084f6489e05519f290465bce892ed9a5f0d3"
+    },
+    {
+      "id": "rougegorge_abr_aile_g",
+      "role": "aile_g",
+      "source_sha256": "f8a023bc3d23a77c953435a5c3d71748fd6a845303abdabd20d85875c78339e3",
+      "sha256": "e6b77ff0ec0f2470d5067bd356d9c54ef8990dcabf33e4735ad60a84236994ee"
+    },
+    {
+      "id": "rougegorge_abr_corps",
+      "role": "corps",
+      "source_sha256": "be89b995f5c98b1bdc4b2fb0502546e93e3dcc240384290bacca2a782b037006",
+      "sha256": "3bca069c0177a0271fe9322ed1e3f8012fd006dec4d42093c069450e358d4bb4"
+    },
+    {
+      "id": "rougegorge_abr_harnachement",
+      "role": "harnachement",
+      "source_sha256": "5c56ce4ca8bec91ee04e094fc068dc2bae4c0afa2055530f17f8a7bdd2c8257f",
+      "sha256": "2ab2b89719bb61043fd7f0a5979e9d5ba34cfa6815472074a81d7467426b4724"
+    },
+    {
+      "id": "rougegorge_abr_patte_d",
+      "role": "patte_d",
+      "source_sha256": "7381552f97e4ab903acbd3295348596b15d1af460017568f5b2231d1231cddaa",
+      "sha256": "98547f0eef93bad5e0524855fdbe2bff006b79fa13edb3c26d1af92421897ad8"
+    },
+    {
+      "id": "rougegorge_abr_patte_g",
+      "role": "patte_g",
+      "source_sha256": "a5425a97eae6fa86746c27bc4564d8e28c1fda4a5d9b8e76361c729ca4d83235",
+      "sha256": "772629afa2652a10932b78165377b57b1cf2b7dd4605fcbad061499e38c44188"
+    },
+    {
+      "id": "rougegorge_abr_queue",
+      "role": "queue",
+      "source_sha256": "5a2ca34930ef49fb35c25c734cb14fb21d8faac04b7fedd8b4d276cf86b4894a",
+      "sha256": "240ed0fc51b3797384b1213c28aff85a97bd9f44b3b15a6aada75a949d754e84"
+    },
+    {
+      "id": "rougegorge_abr_tete",
+      "role": "tete",
+      "source_sha256": "291dfc84a055d71ee517ba44cfa3aba76fedecb438bbfeff45e4f6a39d31c499",
+      "sha256": "3bba1fa4cf91b6ff3a0e6287ad18ed69104790cca34ba87281fd92ed46adf8db"
+    }
+  ]
+}

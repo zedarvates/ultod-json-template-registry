@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "moineau-des-toits",
+  "variant": "sable",
+  "display_name": "Moineau des Toits",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Sable",
+    "palette": "Plumage beige rayé et sourcil clair",
+    "equipment": {
+      "name": "Bague de patte à rivet oblong",
+      "editable_part": "moineau_sab_harnachement",
+      "hue_deg": -35,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "moineau_sab_aile_d",
+      "role": "aile_d",
+      "source_sha256": "310e708c0ce492fefe3ab1b4ceb304ff4494d48a061d96066b2a1fc57780c1e6",
+      "sha256": "67f4016a462bc1bd48462534e91c238eda3a9c88310a02a113932ffa6c32f715"
+    },
+    {
+      "id": "moineau_sab_aile_g",
+      "role": "aile_g",
+      "source_sha256": "57e73a94b1358c72415051f5186c576f033a340a6027759c54ca18d50e5daf7b",
+      "sha256": "d17e2b82194a337759ec9aab024e0ce55ed74dd01af00657e396d3563ae7aa6b"
+    },
+    {
+      "id": "moineau_sab_corps",
+      "role": "corps",
+      "source_sha256": "01b83932958e9514fabdb59bceb00443827261acf19ca7130443b555d5572a84",
+      "sha256": "dbb01305cd936b6af4609f54bdb6a7a8b752a1cc65411c24e834e578f8320b0d"
+    },
+    {
+      "id": "moineau_sab_harnachement",
+      "role": "harnachement",
+      "source_sha256": "2ba6c59a653e2512bbf7d0a275ded62f74e8ac319bfa8b9b6f6410f21620de2f",
+      "sha256": "92a6621e73ffea2d07f1abe2df216a8fa4e2b4ab196ea4e987f5a65aa2eaa3b3"
+    },
+    {
+      "id": "moineau_sab_patte_d",
+      "role": "patte_d",
+      "source_sha256": "e11782dfdd91a75d1f6a59afa1b8d36ad0ae2b057c323ba65c588def674b9700",
+      "sha256": "5495949ec097982e1c8d87bca711b0a58b6a9715d532e8a7b68c538b2a7ba977"
+    },
+    {
+      "id": "moineau_sab_patte_g",
+      "role": "patte_g",
+      "source_sha256": "8814015ee4d96196bb875343c8031b91be85bee513c1847527513f197db81456",
+      "sha256": "2ce8c72078befaf32da41ccbd15fb706c9ca27209f82d0a40635d6b82d065e90"
+    },
+    {
+      "id": "moineau_sab_queue",
+      "role": "queue",
+      "source_sha256": "be8d83809d55c7f222426181311640be0112e2f929400fed44e84abbaa5b661c",
+      "sha256": "1f00052414f5e992a1d4e3e1e62f0619c4053ca0a0762496d02411bdfd4c2889"
+    },
+    {
+      "id": "moineau_sab_tete",
+      "role": "tete",
+      "source_sha256": "714e30ceaa0c798850c29c9f7f20df473dda9b27d8dc4781a738115e80cd0a4b",
+      "sha256": "9a4bc9218d92375a5637967b43cafce420453a88ca5029e205b3d431a60379b5"
+    }
+  ]
+}

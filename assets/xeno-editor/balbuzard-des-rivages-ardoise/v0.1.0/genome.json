@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_balbuzard_des_rivages_ardoise",
+  "species_name": "Balbuzard des Rivages · Ardoise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.357153,
+        0.181196
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.357153,
+        0.110303
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.357153,
+        0.03941
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.357153,
+        -0.031482
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.357153,
+        -0.102375
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.357153,
+        -0.173268
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "balbuzard_ard_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.169315,
+        0.033097,
+        0.116008
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.169315,
+        0.033097,
+        0.116008
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.015502
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.107877,
+        -0.020539
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.082471,
+        -0.281163,
+        0.14104
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.074202,
+        -0.130222,
+        0.121458
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.074202,
+        -0.130222,
+        0.07944
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.017135,
+        0.070006
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "balbuzard_ard_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.204726,
+        -0.054049
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:balbuzard-des-rivages",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "5a54ff53a62d8d3cb84f215f7dfc9a808e9e5f8876b4281d35bdfd7ff0d3e96a",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
