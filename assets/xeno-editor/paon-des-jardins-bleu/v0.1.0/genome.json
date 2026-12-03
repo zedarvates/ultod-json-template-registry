@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_paon_des_jardins_bleu",
+  "species_name": "Paon des Jardins · Bleu",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.34173,
+        0.241062
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.34173,
+        0.154938
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.34173,
+        0.068814
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.34173,
+        -0.01731
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.34173,
+        -0.103434
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.34173,
+        -0.189558
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "paon_ble_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.107625,
+        0.01818,
+        0.082558
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.107625,
+        0.01818,
+        0.082558
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.012914
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.170897,
+        -0.057749
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_crete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.447782,
+        -0.048876
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.083452,
+        -0.26175,
+        0.139554
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.069987,
+        -0.061325,
+        0.134046
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.069987,
+        -0.061325,
+        0.098786
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.442546,
+        0.054105
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paon_ble_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.35057,
+        -0.085099
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:paon-des-jardins",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "c9b674338e4691cb29c9caddea137234e50039a7894a449a34d1bac280548327",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

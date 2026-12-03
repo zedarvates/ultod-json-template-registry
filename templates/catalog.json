@@ -49575,6 +49575,44 @@
       ]
     },
     {
+      "id": "monsters:paon-des-jardins",
+      "slug": "paon-des-jardins",
+      "family": "monsters",
+      "name": "paon-des-jardins",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/paon-des-jardins/v1.0.0/template.json",
+      "sha256": "6f74a4c091bd519957f6249c03c1c769e8fd06f923e941745407a94abc414d18",
+      "spec_checksum": "sha256:dffb7125f9e39a4f369e377c384069f8a18544793727c0a7a63838e1da9a4d14",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:paonne-des-jardins",
+      "slug": "paonne-des-jardins",
+      "family": "monsters",
+      "name": "paonne-des-jardins",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/paonne-des-jardins/v1.0.0/template.json",
+      "sha256": "425dc292c35a88a70057779e40b53812abd88bab76635a161931b645f1c6117d",
+      "spec_checksum": "sha256:3ce2bff5e360931fe51749fd35088de53626238d53088d2b52b1430c6bf201ac",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:perdrix-des-haies",
       "slug": "perdrix-des-haies",
       "family": "monsters",
@@ -140358,6 +140396,82 @@
       "file": "templates/xeno-editor/oie-de-basse-cour-cendree/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "e0d2d80c568e116e9c18493c480ad3d8bef32a00383c6c8ffdd70b7d876a15e7"
+    },
+    {
+      "id": "xeno-editor:paon-des-jardins-bleu",
+      "slug": "paon-des-jardins-bleu",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:ef042cfb2f24ffa3781eaeeeb862d976be719577254219144d27bee7c18b2643",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "paon-des-jardins-bleu",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/paon-des-jardins-bleu/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "6aa1cce9f9f93c321fc175aca2856d816d4575d61e84824215393d999af66f43"
+    },
+    {
+      "id": "xeno-editor:paon-des-jardins-opale",
+      "slug": "paon-des-jardins-opale",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:93757032570fe5a5f71679291144b9ae50a1c2758d461b3b07776619633a1d02",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "paon-des-jardins-opale",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/paon-des-jardins-opale/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "fd468f87c7b0b32ad51b0bb271f70044de4efb812857bf53a2965bb913545ede"
+    },
+    {
+      "id": "xeno-editor:paonne-des-jardins-brune",
+      "slug": "paonne-des-jardins-brune",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:0de76067c06b431f408049d05c0305e794f24bcceab41415b90f1033070bbe16",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "paonne-des-jardins-brune",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/paonne-des-jardins-brune/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "e186dd270086a18bb5d9c8e66b24f78719d48cbdc801dc89f36f34f93fe9ec08"
+    },
+    {
+      "id": "xeno-editor:paonne-des-jardins-ivoire",
+      "slug": "paonne-des-jardins-ivoire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:55d32a0a2dddce709df068f1f37e19453ba9cc9312706d503274aad93e8ac7db",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "paonne-des-jardins-ivoire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/paonne-des-jardins-ivoire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "2a9f1eb1b14a2197175b0197e5ff4e0b0467f11abb4316154b819e72ba60db36"
     },
     {
       "id": "xeno-editor:perdrix-des-haies-grise",

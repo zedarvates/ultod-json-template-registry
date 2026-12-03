@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "paon-des-jardins",
+  "variant": "opale",
+  "display_name": "Paon des Jardins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Opale",
+    "palette": "Cou gris lilas, traîne pâle à ocelles violets et cuivre",
+    "equipment": {
+      "name": "Bague de patte à cabochon",
+      "editable_part": "paon_opa_harnachement",
+      "hue_deg": -39,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "paon_opa_aile_d",
+      "role": "aile_d",
+      "source_sha256": "01820872eba941b471df1e4dd73d7d1c62929922feee4de14144984cb09fe353",
+      "sha256": "a70e9de5fe02649819a86588e34e7170c7a1350de64ea132699481f0254b2440"
+    },
+    {
+      "id": "paon_opa_aile_g",
+      "role": "aile_g",
+      "source_sha256": "dc8a46e4b4e7a9f24cd766752a022bd247393a8bcdd546b5077e8331475d1b15",
+      "sha256": "c62c0cfc89d5b96cf49bb6c076e50204b959d3f2639b07d6fbc88d17197ed45a"
+    },
+    {
+      "id": "paon_opa_corps",
+      "role": "corps",
+      "source_sha256": "0eedbf3dd31e8ae804b27b352612aec1dd5b60aa91c69b5f2afe665331fd80ae",
+      "sha256": "b521426267f6fd9482cafc6fccbf79e21865ca8b66d05ee6e60e6dd2b5318b0e"
+    },
+    {
+      "id": "paon_opa_cou",
+      "role": "cou",
+      "source_sha256": "7951de811810b775668a8c3b9b874e5e1d348ac5197511d77c71dd18894c8d24",
+      "sha256": "4eef114db91ab73a08c3b1e60d9fa595ee83db8f28feefc5ad9e50dca45ac8f0"
+    },
+    {
+      "id": "paon_opa_crete",
+      "role": "crete",
+      "source_sha256": "d9ff11aac11952621f0b97c650b3bedacb90deba067024ef404679438ce22c43",
+      "sha256": "d6c575fe7e211e3aa671491d3542c4449857d0a5f10a7c403decd5dec46548c5"
+    },
+    {
+      "id": "paon_opa_harnachement",
+      "role": "harnachement",
+      "source_sha256": "a7e4f1956548e96c3c964049f55f3d473ba10fc06bd45e81088e54c31b0c4e1c",
+      "sha256": "e0cfab551e11a105fc3ccd46136ead2bb811829360952d3382e61c538515e62d"
+    },
+    {
+      "id": "paon_opa_patte_d",
+      "role": "patte_d",
+      "source_sha256": "40e5978b5476e47d83b7d56da696040cf62ac7f8a7911915cbdb4e2103623061",
+      "sha256": "ee866251c80cae79324f93e785ab86ec9cc7d63bfe00a0dee2c3266b5e440fdf"
+    },
+    {
+      "id": "paon_opa_patte_g",
+      "role": "patte_g",
+      "source_sha256": "23b07ddf9c10baa6afc45eeddf7279babb7ab5d68be9133a7d853af40712c661",
+      "sha256": "87a53b89b951ae2e3d5a3cfa6a18be42a93fba3b1a3ac3a806b54bfa4b237b2a"
+    },
+    {
+      "id": "paon_opa_queue",
+      "role": "queue",
+      "source_sha256": "695f3687ca4af21c0cfd610428b3339cb27689fef2cee7ae575ccd0961cbedc5",
+      "sha256": "baaa7596fac49241dc14314d223fe8aac470988e787fd57f8509fad49ede816b"
+    },
+    {
+      "id": "paon_opa_tete",
+      "role": "tete",
+      "source_sha256": "65808f353e3fd9eaf055d8696f42ceaa5b1bf970179e0e3ce3a8c1de804c88bb",
+      "sha256": "5ebb737720a662f8e8361d21984fdea7ff507028ef720c48a2af844b8ef79cc2"
+    }
+  ]
+}
