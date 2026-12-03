@@ -1,0 +1,61 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "raie-des-failles",
+  "variant": "quartz",
+  "display_name": "Raie des Failles",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Quartz",
+    "palette": "Prune, taches ambrées",
+    "equipment": {
+      "name": "Harnais de cuir à monture porte-cristal",
+      "editable_part": "raief_qua_harnachement",
+      "hue_deg": 50,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "raief_qua_aile_d",
+      "role": "aile_d",
+      "source_sha256": "2c392615ee7db636f21ab142d4d12573fd98e2c9744126ed74b0e02d34775fdb",
+      "sha256": "049915255f47b2f3c0a1938b99ae0c6eb9032005123287b26033b03ff0748b18"
+    },
+    {
+      "id": "raief_qua_aile_g",
+      "role": "aile_g",
+      "source_sha256": "126fd53f58d12f948395f850f74f44838fdead0a1620fee09e65d144716f5a9e",
+      "sha256": "19404973e9bb1745a4d3e857ad1ebd401b0d27fa5dc801065f79120a8796c245"
+    },
+    {
+      "id": "raief_qua_corps",
+      "role": "corps",
+      "source_sha256": "96404890869ecc204311827c1041ccd7d311514ed452985f1fcd171be46639cb",
+      "sha256": "2cb8219c4779044c97542c4f6131159d0ec7b05df48aaff3e8f83e262c220d3d"
+    },
+    {
+      "id": "raief_qua_harnachement",
+      "role": "harnachement",
+      "source_sha256": "03fd6f19266c2fef689e0ef19768677fb494b76940899ad718142516ec4cb630",
+      "sha256": "a2cf162263921141187b44f1691721206726f0221896633a2adf93887827ec82"
+    },
+    {
+      "id": "raief_qua_lobes",
+      "role": "lobes",
+      "source_sha256": "f8fbfa8b313c1334822114bca7116bf74218cd3e81b070a57f7a14233cbbe0dd",
+      "sha256": "d84bf27287b24f7b7f55ce0d50e09fcde7ba8cc1e5cca0e48849dd45c678257e"
+    },
+    {
+      "id": "raief_qua_queue",
+      "role": "queue",
+      "source_sha256": "788b710ddd72db9ee75c4288f5d3fd3ea8fb1001a73186d175e8afb23fc2ad41",
+      "sha256": "ad4d1f85c86c598602825302578d710f170ab22ba86183067d0fff84295c8cc8"
+    },
+    {
+      "id": "raief_qua_tete",
+      "role": "tete",
+      "source_sha256": "82afd259bba53010ebd9d60293662b88186f34ab1067dc4e109e2fdc6ac9a658",
+      "sha256": "b3d13e2f34e927acdf305fe7f02723fc17beb9c704a8af10539ba3be6214ffa6"
+    }
+  ]
+}

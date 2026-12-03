@@ -1,0 +1,213 @@
+{
+  "species_id": "uo_raie_des_failles_quartz",
+  "species_name": "Raie des Failles · Quartz",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "swimming",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.877573,
+        0.866782
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.877573,
+        0.519369
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.877573,
+        0.171956
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.877573,
+        -0.175458
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.877573,
+        -0.522871
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.877573,
+        -0.870285
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "raief_qua_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        1.38887,
+        0.212009,
+        0.476316
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raief_qua_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -1.38887,
+        0.212009,
+        0.476316
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raief_qua_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.081956
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raief_qua_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000641,
+        0.221553,
+        -0.086956
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raief_qua_lobes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.029058,
+        -0.285344
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raief_qua_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.4691,
+        -0.133069,
+        0.940261
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "raief_qua_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.050276,
+        0.110285
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:raie-des-failles",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "08ee3fb408a8b4b673ff208d38556246346fe0d6263975534f668ff9a5c13a90",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

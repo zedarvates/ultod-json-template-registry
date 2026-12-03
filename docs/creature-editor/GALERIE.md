@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Raie des Failles
+
+![Raie des Failles — capture de l’éditeur Xéno](../../assets/xeno-editor/raie-des-failles-abysse/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/raie-des-failles-abysse/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/raie-des-failles-abysse/v0.1.0/source-recipe.json)
+
+Créature cavernicole à larges nageoires nervurées et à queue annelée. Un harnais de cuir retient un cristal taillé sur son dos.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Lanterneux des Lisières
 
 ![Lanterneux des Lisières — capture de l’éditeur Xéno](../../assets/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/preview.png)

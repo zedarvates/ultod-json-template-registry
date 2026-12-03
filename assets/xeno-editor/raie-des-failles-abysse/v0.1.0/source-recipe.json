@@ -1,0 +1,61 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "raie-des-failles",
+  "variant": "abysse",
+  "display_name": "Raie des Failles",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Abysse",
+    "palette": "Bleu nuit, taches turquoise",
+    "equipment": {
+      "name": "Harnais de cuir à monture porte-cristal",
+      "editable_part": "raief_aby_harnachement",
+      "hue_deg": -35,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "raief_aby_aile_d",
+      "role": "aile_d",
+      "source_sha256": "82af4d07a0b957ad115c537b0c837079a756842547222dc07711680dbbeea895",
+      "sha256": "cb0f83a1eedaceacf526a3d36ed8000322e39ccf0cc76bfe2143ca557ef0d1ba"
+    },
+    {
+      "id": "raief_aby_aile_g",
+      "role": "aile_g",
+      "source_sha256": "7496ac1161b8d8e8deecaec4875fcca4261354730aceee14375877c9b340eade",
+      "sha256": "38a78c8d9c59c3d9b4808d4c4775e1d669de22c2026e3552bef7782426399c30"
+    },
+    {
+      "id": "raief_aby_corps",
+      "role": "corps",
+      "source_sha256": "6be49363779f08bd3faae886bff0021d272236d13bb36c173fee353dee3e77cf",
+      "sha256": "3d0164bd3edec6cb8286fca1808ed36522c0d7a3a915b2a450feae2106c7eb19"
+    },
+    {
+      "id": "raief_aby_harnachement",
+      "role": "harnachement",
+      "source_sha256": "ae321c8e044b04db6056c32462d0e00d8d125a4fa3896aade0d68166b95e5edc",
+      "sha256": "7c6e526da679ba72052a8c26faa64cda68f8afab751ef92ecd1069673ac1fd4b"
+    },
+    {
+      "id": "raief_aby_lobes",
+      "role": "lobes",
+      "source_sha256": "30787434bf5981d4221145311eca92404a41dfefbc329338da2108afbbb57bf9",
+      "sha256": "ba2e1339a69a4c606a68762aaaab158e3b4aa5aaecdfe7327ee19d92fc55e0ec"
+    },
+    {
+      "id": "raief_aby_queue",
+      "role": "queue",
+      "source_sha256": "75f1a433fb8f767f935d2a5ef37bd108db1e3eee534dc32aea61cc72a88e7dcb",
+      "sha256": "55b0c876b3a04d72d0342f9f3ddd9cf714623d24a3689ded827df1fbcd4b1953"
+    },
+    {
+      "id": "raief_aby_tete",
+      "role": "tete",
+      "source_sha256": "a87e13839adf9800a00fd3a3aceb3e5bb900fb45c8c7a2124f555651171df956",
+      "sha256": "70b9bc5505b1ca952642a459d0f073d417719429f96de444435bdc3c4001fe94"
+    }
+  ]
+}
