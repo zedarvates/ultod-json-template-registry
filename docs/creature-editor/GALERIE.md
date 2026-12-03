@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Autour des Forêts
+
+![Autour des Forêts — capture de l’éditeur Xéno](../../assets/xeno-editor/autour-des-forets-gris-perle/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/autour-des-forets-gris-perle/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/autour-des-forets-gris-perle/v0.1.0/source-recipe.json)
+
+Rapace trapu à large poitrine, au sourcil clair et à queue étagée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Épervier des Bocages
+
+![Épervier des Bocages — capture de l’éditeur Xéno](../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/source-recipe.json)
+
+Petit rapace élancé à ailes courtes et à longue queue barrée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Milan des Vallées
 
 ![Milan des Vallées — capture de l’éditeur Xéno](../../assets/xeno-editor/milan-des-vallees-royal/v0.1.0/preview.png)

@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_autour_des_forets_brun_strie",
+  "species_name": "Autour des Forêts · Brun strié",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.3441,
+        0.164028
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3441,
+        0.097239
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3441,
+        0.03045
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3441,
+        -0.036338
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3441,
+        -0.103127
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3441,
+        -0.169916
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "autour_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.11461,
+        0.013447,
+        0.103324
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.11461,
+        0.013447,
+        0.103324
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.016492
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.094424,
+        -0.018795
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.080142,
+        -0.266178,
+        0.140645
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.069264,
+        -0.1331,
+        0.122855
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.069264,
+        -0.1331,
+        0.082007
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.014706,
+        0.176356
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "autour_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.183372,
+        -0.048349
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:autour-des-forets",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "158d4ea7aa8b8cb5414f8cd1f9f1642c7323112e0b05888579db167838d7beab",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

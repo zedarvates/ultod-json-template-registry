@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Autour des Forêts | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/autour-des-forets/v1.0.0/README.md) |
+| Épervier des Bocages | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/epervier-des-bocages/v1.0.0/README.md) |
 | Milan des Vallées | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/milan-des-vallees/v1.0.0/README.md) |
 | Buse des Prés | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/buse-des-pres/v1.0.0/README.md) |
 | Faucon des Falaises | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/faucon-des-falaises/v1.0.0/README.md) |
