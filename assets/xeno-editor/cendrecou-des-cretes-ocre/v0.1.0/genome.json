@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_cendrecou_des_cretes_ocre",
+  "species_name": "Cendrecou des Crêtes · Ocre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.237694,
+        0.652409
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.237694,
+        0.41952
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.237694,
+        0.18663
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.237694,
+        -0.046259
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.237694,
+        -0.279148
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.237694,
+        -0.512038
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "cendrecou_ocr_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.3855,
+        0.061434,
+        0.386762
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.3855,
+        0.061434,
+        0.386762
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.503766,
+        -0.274425
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.034767
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.527556,
+        -0.236535
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.140306,
+        -0.432682
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.287672,
+        0.043516,
+        0.390367
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.285126,
+        0.075343,
+        0.268216
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.426193,
+        0.447045
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cendrecou_ocr_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.107592,
+        -0.502273
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:cendrecou-des-cretes",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "cb345879a03f6b20e9ac200cf6c68493120b81f5df1bf29a61218304c29f3934",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

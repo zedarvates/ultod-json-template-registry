@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Cendrecou des Crêtes
+
+![Cendrecou des Crêtes — capture de l’éditeur Xéno](../../assets/xeno-editor/cendrecou-des-cretes-basalte/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/cendrecou-des-cretes-basalte/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/cendrecou-des-cretes-basalte/v0.1.0/source-recipe.json)
+
+Oiseau terrestre aux longues pattes, aux ailes repliées et à la crête minérale. Son plastron à cabochon s’attache par un harnais de cuir.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Raie des Failles
 
 ![Raie des Failles — capture de l’éditeur Xéno](../../assets/xeno-editor/raie-des-failles-abysse/v0.1.0/preview.png)
