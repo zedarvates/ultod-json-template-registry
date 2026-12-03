@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "faucon-des-falaises",
+  "variant": "sable",
+  "display_name": "Faucon des Falaises",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Sable",
+    "palette": "Plumage brun sable et poitrine claire barrée",
+    "equipment": {
+      "name": "Bracelet de fauconnerie en cuir à grelot",
+      "editable_part": "faucon_sab_harnachement",
+      "hue_deg": -37,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "faucon_sab_aile_d",
+      "role": "aile_d",
+      "source_sha256": "3084c614a550eb08f6752b991aa069b2f2a333f13d84e2c842bbbe9cf212867a",
+      "sha256": "7e381827525e424f65a36204bcf3e141b6fe674f0562cc0bddd77e287cef6662"
+    },
+    {
+      "id": "faucon_sab_aile_g",
+      "role": "aile_g",
+      "source_sha256": "c93f03ecd920a6cb1ee5be8dce773b785aebfd3826c6a28e4bfcc2e6ccee9f35",
+      "sha256": "48856d235bbda501b6bb872efb80c9e0699cedef504b8227e73937f164c13d93"
+    },
+    {
+      "id": "faucon_sab_corps",
+      "role": "corps",
+      "source_sha256": "45ec92577581afd6c519b085c77584555283adce2925904331d4742f14d19092",
+      "sha256": "9cf4f0743cdc8f9b886a686e5d083f5da6a68c1b098297241337172842474fd8"
+    },
+    {
+      "id": "faucon_sab_cou",
+      "role": "cou",
+      "source_sha256": "5fb86e981a5ef520deda650464976f3b74aa3698133cfbc200fa669d9b9d2a0e",
+      "sha256": "b11f99d0ffd744f692d32ecc44afc12757208c40c287199459f6a4eca8840221"
+    },
+    {
+      "id": "faucon_sab_harnachement",
+      "role": "harnachement",
+      "source_sha256": "238923be922fb4778ec3af74157b5ff2b1bba825de5175e2e56ac6a5be35acc7",
+      "sha256": "1267210c42e18947a8de1d5b973495c49d9ff23d77ffab4af04281659f2dc64b"
+    },
+    {
+      "id": "faucon_sab_patte_d",
+      "role": "patte_d",
+      "source_sha256": "5c528090ca5b699c0c3ba7176736d3708a32585f8c74331e10b393ed703d1b2e",
+      "sha256": "9c5d4e4cc4712694d544e12a6fb7915b0ec7d2c4315c9861f5da6dde3b4ee489"
+    },
+    {
+      "id": "faucon_sab_patte_g",
+      "role": "patte_g",
+      "source_sha256": "ac31a5e51ae2c091ff5c6c27332c4aeb6de77e57c1df658cfac4410289124169",
+      "sha256": "4c19cf1c49e5d1600ff25eb099c31c61c444f203e7622bccc696f542545cf3dc"
+    },
+    {
+      "id": "faucon_sab_queue",
+      "role": "queue",
+      "source_sha256": "49ebc3e4887c57d4b155f7ce0b713b3538cf0290b98a7e7f8d884e8bbf8b9ec7",
+      "sha256": "df03c765d8df5a346c911a5477c438dc85ce5886361fbc5d7f6020fd07cda7f2"
+    },
+    {
+      "id": "faucon_sab_tete",
+      "role": "tete",
+      "source_sha256": "55060dc9e946ff2f8c9722f804c90e230eed509250e54f740777d675273b7df3",
+      "sha256": "0852b4cc41fab8ff7e3a6ebadf2eee826f0b598761a97652c4b0887dd8e0ae88"
+    }
+  ]
+}

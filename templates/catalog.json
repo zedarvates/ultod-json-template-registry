@@ -35348,6 +35348,25 @@
       ]
     },
     {
+      "id": "monsters:aigle-des-cimes",
+      "slug": "aigle-des-cimes",
+      "family": "monsters",
+      "name": "aigle-des-cimes",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/aigle-des-cimes/v1.0.0/template.json",
+      "sha256": "20cb6e2c87c53b9ce9ee75b6474b984740190613c5d31137b99a9a003f462590",
+      "spec_checksum": "sha256:5418eafe60b9e0945bf4f093e3f59d459b39f5e8e647d999833a32021df437b8",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "animal-creature-0094",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -43115,6 +43134,25 @@
       "file": "templates/monsters/faisan-des-lisieres/v1.0.0/template.json",
       "sha256": "471f76afac598983e129a3ddc5b37264cd033988c95cb06143845f0f9f1d0e80",
       "spec_checksum": "sha256:567284572c000fcc8c5d26b2252d852ca9c383132d62b55dbb468301dd9ac5a8",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:faucon-des-falaises",
+      "slug": "faucon-des-falaises",
+      "family": "monsters",
+      "name": "faucon-des-falaises",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/faucon-des-falaises/v1.0.0/template.json",
+      "sha256": "e6d53a18764ca86c5f11c6f1051381c5e84765b13a1fce334d50de83eb786b85",
+      "spec_checksum": "sha256:2b403078f02d2de124150955ac4b494efd6da76718ad8a633def4bf0992b1f4f",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -139008,6 +139046,44 @@
       "contract_version": null
     },
     {
+      "id": "xeno-editor:aigle-des-cimes-brun-dore",
+      "slug": "aigle-des-cimes-brun-dore",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:2fc98205a6c58ef92f696da18ceb142cd653d6ba518e6059b8c0cb466ef7cb6d",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "aigle-des-cimes-brun-dore",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "436c0e673e346bbc4ac7d15e72f95faf6081c0139021506b247a865921c62a2f"
+    },
+    {
+      "id": "xeno-editor:aigle-des-cimes-tete-claire",
+      "slug": "aigle-des-cimes-tete-claire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:24d39188eefd746e01e3759a8471a1212043a23b6c7c279b7dbf7e1db1fae482",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "aigle-des-cimes-tete-claire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/aigle-des-cimes-tete-claire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "017e38a0bbca2a32029a5b4be2003922508e784d6c7eb80c0035e7fa4a9ffade"
+    },
+    {
       "id": "xeno-editor:ancient-golem-original",
       "slug": "ancient-golem-original",
       "family": "xeno-editor",
@@ -139747,6 +139823,44 @@
       "file": "templates/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "4e1d8b560aa63c8c4e87fd91b5dc9d5fbe82c40a71ccff0d55d345504b0b200e"
+    },
+    {
+      "id": "xeno-editor:faucon-des-falaises-ardoise",
+      "slug": "faucon-des-falaises-ardoise",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:ce9574e5899120ef3fa5b5afca5ba935a2126527be9d00f35205ae8c3b4d75aa",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "faucon-des-falaises-ardoise",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "7f82738e34760051a1202c341ec5c850a8d81ba8b5c88b0b70f8b3578f0fc00b"
+    },
+    {
+      "id": "xeno-editor:faucon-des-falaises-sable",
+      "slug": "faucon-des-falaises-sable",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:3feef958fc7876ce2b036e9abfb7e035fcc1ab60b4121fa02b6f92d6b7e08fd8",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "faucon-des-falaises-sable",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/faucon-des-falaises-sable/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "c256c2cde62b86e7e2759a3178d07003b8ad197e0263fbcf7c9a0c8e68f6a450"
     },
     {
       "id": "xeno-editor:frog-original",
