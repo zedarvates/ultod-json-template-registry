@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Caille des Chaumes
+
+![Caille des Chaumes — capture de l’éditeur Xéno](../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/source-recipe.json)
+
+Caille trapue à queue courte, aux sourcils clairs et au plumage rayé.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Pintade de basse-cour
+
+![Pintade de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/source-recipe.json)
+
+Pintade au plumage perlé, au casque court et aux barbillons rouges.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Dindon de basse-cour
 
 ![Dindon de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/preview.png)

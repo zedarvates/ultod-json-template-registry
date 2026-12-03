@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "caille-des-chaumes",
+  "variant": "isabelle",
+  "display_name": "Caille des Chaumes",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Isabelle",
+    "palette": "Plumage sable, rayures crème et poitrine claire",
+    "equipment": {
+      "name": "Bague de patte à double liseré",
+      "editable_part": "caille_isa_harnachement",
+      "hue_deg": -24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "caille_isa_aile_d",
+      "role": "aile_d",
+      "source_sha256": "690aa9b64c733b79eb5cde9d5a699ef81759bdff3ca144bdba005de236220276",
+      "sha256": "6696db95db98c3a456efc4dd4bd3f8af901f3047436328ee9fbd6a54d4995040"
+    },
+    {
+      "id": "caille_isa_aile_g",
+      "role": "aile_g",
+      "source_sha256": "8a676d567fa311083179d92d6d5f915df8d1bdaa6935c6f9f78c2b5a26b8b197",
+      "sha256": "326279b4c138a4cad688a148003fa2268f79cf2864497a91d47a0ff3fb68539a"
+    },
+    {
+      "id": "caille_isa_corps",
+      "role": "corps",
+      "source_sha256": "a8194656925e46477330fda6016b1ee6a9b607faa3608e0da7a05cbb91bfc15a",
+      "sha256": "2461bad3dd1f30b2683d9fe5362e26e0102e18c949eefd2e5d06ff1fd78c214e"
+    },
+    {
+      "id": "caille_isa_harnachement",
+      "role": "harnachement",
+      "source_sha256": "7637437a41b7609218518cfa25a529a81526eecdf755dbe003d9e87c16307650",
+      "sha256": "3c4d395128e795eca42d4e54d5c714d46295f57086672afbe24900be92ce61a4"
+    },
+    {
+      "id": "caille_isa_patte_d",
+      "role": "patte_d",
+      "source_sha256": "38c86260ee902f8333fa5437f35b4e21d2e24bfc57dbc1bc71c45f6367b65ed0",
+      "sha256": "42e4690aba1770d1ea87ce50f7359c4a798e0658d7717acb1c07c7c6724451a5"
+    },
+    {
+      "id": "caille_isa_patte_g",
+      "role": "patte_g",
+      "source_sha256": "dbe4a17b45dd1db398e9abba94327f1dd70db2d1163c343bea14b570a3ca4113",
+      "sha256": "1f2828d3c00b3fe53f835e13e2215b0ad94799a981a3bdeabd57aea97b5c90bd"
+    },
+    {
+      "id": "caille_isa_queue",
+      "role": "queue",
+      "source_sha256": "2a78ded3ecf1a6a83c3676fb36302970c5a220d12cd19e3da04cd1e9f60356fd",
+      "sha256": "88d5f981ea8189c77bddd10d4894424443dd7a71e479acadd19ab546b12fe4af"
+    },
+    {
+      "id": "caille_isa_tete",
+      "role": "tete",
+      "source_sha256": "eaced21418bc8d37d52d0ecba891e5c1cd105999dc801b168a4c95881a58f795",
+      "sha256": "db9f370439447ada37e6092cdb5971cc8719601b391d8056c54cf79b56c0cf17"
+    }
+  ]
+}

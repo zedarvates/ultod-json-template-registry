@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_caille_des_chaumes_isabelle",
+  "species_name": "Caille des Chaumes · Isabelle",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.155265,
+        0.097781
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.155265,
+        0.056804
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.155265,
+        0.015828
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.155265,
+        -0.025148
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.155265,
+        -0.066125
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.155265,
+        -0.107101
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "caille_isa_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.06664,
+        0.01011,
+        0.059032
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.06664,
+        0.01011,
+        0.059032
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.010925
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.041895,
+        -0.115452,
+        0.08597
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.036015,
+        -0.034462,
+        0.084036
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.036015,
+        -0.034462,
+        0.063946
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.020137,
+        0.026377
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "caille_isa_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.072585,
+        -0.014855
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:caille-des-chaumes",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "e2669aff7580412ad6c8a7d52db8231c3734d6057260342e9032cc7d50ae45ec",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

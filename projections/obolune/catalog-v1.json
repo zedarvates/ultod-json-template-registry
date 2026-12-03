@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "a8950eec4aef4a81feb3d831fc58ef94985a790387fea16fee14dfd15398649a",
+    "catalog_sha256": "a831f6ba612d582d0a4c929f6c70dee6e95acdedbac8f702d4d7fa748b3d9107",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -40865,6 +40865,26 @@
       }
     },
     {
+      "ref": "monsters:caille-des-chaumes@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "caille-des-chaumes",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/caille-des-chaumes/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/caille-des-chaumes/v1.0.0/template.json",
+        "sha256": "7c8b333e939bcdaf66946a9841630323c6634e2967cffaee8fbddfb16037d015"
+      }
+    },
+    {
       "ref": "monsters:canard-des-bassins@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -50308,6 +50328,26 @@
       "source": {
         "file": "templates/monsters/phalene-des-verrieres/v1.0.0/template.json",
         "sha256": "b943b6dadca3470f1f0d389ea7a85e971a3783d92f2ea167a9e7de94baad2a98"
+      }
+    },
+    {
+      "ref": "monsters:pintade-de-basse-cour@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "pintade-de-basse-cour",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/pintade-de-basse-cour/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/pintade-de-basse-cour/v1.0.0/template.json",
+        "sha256": "931d7bb64f90308faa9855e4023a4bbfd1a32fff845ade7bb3161157a4ff4c61"
       }
     },
     {
@@ -146636,6 +146676,46 @@
       }
     },
     {
+      "ref": "xeno-editor:caille-des-chaumes-isabelle@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "caille-des-chaumes-isabelle",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/caille-des-chaumes-isabelle/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/caille-des-chaumes-isabelle/v0.1.0/template.json",
+        "sha256": "311b28026c743c17a65d1baff27faca2ae2c0669aef46512ada0cbcd2ad18871"
+      }
+    },
+    {
+      "ref": "xeno-editor:caille-des-chaumes-sauvage@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "caille-des-chaumes-sauvage",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/template.json",
+        "sha256": "331daafe2c1147a1d42c238718f48fe09ec3815e1413976a6fab057f1f4b1d32"
+      }
+    },
+    {
       "ref": "xeno-editor:canard-des-bassins-colvert@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -147893,6 +147973,46 @@
       "source": {
         "file": "templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/template.json",
         "sha256": "cbb15cdd8df00bb7a3b4b949fb6f7aeebece523c04b77d7ba106adefe2e5ce42"
+      }
+    },
+    {
+      "ref": "xeno-editor:pintade-de-basse-cour-lavande@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "pintade-de-basse-cour-lavande",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/pintade-de-basse-cour-lavande/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/pintade-de-basse-cour-lavande/v0.1.0/template.json",
+        "sha256": "1709f319f97269f666996e7a227be2ab011b53c6deb86f097bfc18faf6788ba9"
+      }
+    },
+    {
+      "ref": "xeno-editor:pintade-de-basse-cour-perlee@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "pintade-de-basse-cour-perlee",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/template.json",
+        "sha256": "87c3e2c26e0ead68441886557c07e34e5d50b8cc89557267097e59721fbc3b85"
       }
     },
     {

@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "pintade-de-basse-cour",
+  "variant": "lavande",
+  "display_name": "Pintade de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Lavande",
+    "palette": "Plumage gris lilas à pois ivoire",
+    "equipment": {
+      "name": "Bague de patte à rivet",
+      "editable_part": "pintade_lav_harnachement",
+      "hue_deg": -36,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pintade_lav_aile_d",
+      "role": "aile_d",
+      "source_sha256": "d606776cdb10c2ea8884cee88d163685846a7dab68b6ac40cb41a47e5aa17e99",
+      "sha256": "9286d4ad93199f145098262a7c815372c468ef4dd1c71cd0b23c495c54d03c1f"
+    },
+    {
+      "id": "pintade_lav_aile_g",
+      "role": "aile_g",
+      "source_sha256": "aa8228070e149233a897db873c8b3e502b3e99c639ff9a76b95bf3cf93770c98",
+      "sha256": "882d4f1713c0b3ac088e96debf7263550661bcdbacc8f1beeccec964f695310e"
+    },
+    {
+      "id": "pintade_lav_corps",
+      "role": "corps",
+      "source_sha256": "c46ad5384672f02b4de6fb239027c18932d5811b7c9e36a55e230370d867336f",
+      "sha256": "07d3108a24ae55b715fa756853d8b5669dbf9278332eb86f7c10508fb4a26e60"
+    },
+    {
+      "id": "pintade_lav_harnachement",
+      "role": "harnachement",
+      "source_sha256": "8bfc4d7476e832639337493192dd581fd4acf480da54232af8447e9ab48264ad",
+      "sha256": "a080a35528190d70109d58964859724653462fd956d202fa226c758f8b15421b"
+    },
+    {
+      "id": "pintade_lav_patte_d",
+      "role": "patte_d",
+      "source_sha256": "6478d673375b578237bf87bf6f77a0b1127bae309af6daabf056f7670106f67b",
+      "sha256": "89a7663d7a86db6d7e05f53d49a32ddec93329ae3e31b55c968a3407657beb44"
+    },
+    {
+      "id": "pintade_lav_patte_g",
+      "role": "patte_g",
+      "source_sha256": "2e885b6e1840bdfc1cebdafce34c74a382efe958375c418957eb7f4370df6865",
+      "sha256": "8b7fe1462387aca780a5636e02d8196d9d20f7105dd72fffacf9730aa10f94f0"
+    },
+    {
+      "id": "pintade_lav_queue",
+      "role": "queue",
+      "source_sha256": "4cab3634a6e26005137a0cbafafb53a9b69aef97aecb0ae37c2be1a17e864cec",
+      "sha256": "cd75180b083d9ee49ea9100a657875e413cec5fabdd9b3fd895f5c9b3ff9cc1e"
+    },
+    {
+      "id": "pintade_lav_tete",
+      "role": "tete",
+      "source_sha256": "b8fdc6cc99b45ed3b8a98804806c9a2a3e8f691ba0bdba4bf2b65aa89fe6ae30",
+      "sha256": "37bcdf29ab8f12781833527090b429404f792eda53eec2ac80e7dbda7a517114"
+    }
+  ]
+}
