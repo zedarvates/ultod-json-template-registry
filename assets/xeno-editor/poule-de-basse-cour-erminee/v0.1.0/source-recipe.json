@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "poule-de-basse-cour",
+  "variant": "erminee",
+  "display_name": "Poule de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Herminée",
+    "palette": "Plumage clair aux accents sombres",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "poule_erm_harnachement",
+      "hue_deg": -36,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "poule_erm_aile_d",
+      "role": "aile_d",
+      "source_sha256": "b7c5344271c5d417832c0486bac050c4c8a55a2cbfeba5f1859cfbdbea082a3c",
+      "sha256": "fd43b97a97691670ab351ef8d74016d5e8312c12cfed0e1c7877ad7775a6c744"
+    },
+    {
+      "id": "poule_erm_aile_g",
+      "role": "aile_g",
+      "source_sha256": "d07505f909c466764b4f680a9f16de8c0a0347b908717904513143667aa7fe97",
+      "sha256": "f7d3ab163fed4078560c83882fc0e2223e19a44df96bb9f7ceaefab77b5b6088"
+    },
+    {
+      "id": "poule_erm_corps",
+      "role": "corps",
+      "source_sha256": "8b11aa07326bc75c70548f613497770f4682f173e08f341ecb551f742e6f90cd",
+      "sha256": "dc7c11dee06e093d14cad601af8e3ee3d31cfc0398b84c379d74aee842d27c7b"
+    },
+    {
+      "id": "poule_erm_crete",
+      "role": "crete",
+      "source_sha256": "1b962a73e48ffc3fdde0b9e30cb01f76b9576cd4b0bfa59a6804210302f07f44",
+      "sha256": "ad8d2050a8b9f23c4706ba74a77949aa8641dc9e8de18a80893c0c4e89f1a709"
+    },
+    {
+      "id": "poule_erm_harnachement",
+      "role": "harnachement",
+      "source_sha256": "5722577a830653ab762347a63d31c79b829d62a71c5fd6c5291535802eea2bc5",
+      "sha256": "6a131dfcb51357346b121369aaa5d68a50e086338b4999fc75ff8f51b0b7bf69"
+    },
+    {
+      "id": "poule_erm_patte_d",
+      "role": "patte_d",
+      "source_sha256": "740189957c622b72d7b41446bcf2bfab37b9281108a97b814322ab80063936a2",
+      "sha256": "430628694382a2c84666da22e192ed34e56d5154f4cc8e49ab88f7fdd9766cd3"
+    },
+    {
+      "id": "poule_erm_patte_g",
+      "role": "patte_g",
+      "source_sha256": "b7650fa52f488371cb6bfe0c6fdca91f55b1cba0ce54edd32c2c82e6af11121c",
+      "sha256": "ca05804ca6eb0bd1254820fe2c810d0ef130ce1fbbe485783aba4da4f7e959d7"
+    },
+    {
+      "id": "poule_erm_queue",
+      "role": "queue",
+      "source_sha256": "8fc99b1fb3d4939aa9dde52f4725f50bed7608b2b76252cf3efaf0b549526e04",
+      "sha256": "b69818215a572ee7e52e654bf79210475044da08ebf3037fc11aa5eced428c6b"
+    },
+    {
+      "id": "poule_erm_tete",
+      "role": "tete",
+      "source_sha256": "78565f0ae57649b20f54fa80acf11a67a3a5611308339501d62e2f12f29e4aeb",
+      "sha256": "80c836f8c65effffbf1eec5e6401937f065965af74670410d9fc58dcaed13a64"
+    }
+  ]
+}

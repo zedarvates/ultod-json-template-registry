@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_cygne_des_etangs_noir",
+  "species_name": "Cygne des Étangs · Noir",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "swimming",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.48128,
+        0.526017
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.48128,
+        0.322972
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.48128,
+        0.119927
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.48128,
+        -0.083118
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.48128,
+        -0.286163
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.48128,
+        -0.489209
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "cygne_noi_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.21641,
+        0.059318,
+        0.224369
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.21641,
+        0.059318,
+        0.224369
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.042407
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.391322,
+        -0.166115
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.15656,
+        -0.34904,
+        0.346583
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.121133,
+        -0.036941,
+        0.337879
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.121133,
+        -0.036941,
+        0.287719
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.108367,
+        0.133469
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "cygne_noi_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.83808,
+        -0.190651
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:cygne-des-etangs",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "017b6eb6a74b82e471e1d8241c5de13908146e7e6eddf9f93b9128d98dc54687",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

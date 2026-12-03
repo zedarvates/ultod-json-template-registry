@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "poule-de-basse-cour",
+  "variant": "rousse",
+  "display_name": "Poule de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Rousse",
+    "palette": "Plumage fauve et poitrine claire",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "poule_rou_harnachement",
+      "hue_deg": 21,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "poule_rou_aile_d",
+      "role": "aile_d",
+      "source_sha256": "8b91c1968b0275a65c645983e282b9677d15f0b8a10e64984584d58a0e8c24ac",
+      "sha256": "c42fa7d486d2000b5cf7912addabc20959fcdc96a8db0196707692f49fa0a09c"
+    },
+    {
+      "id": "poule_rou_aile_g",
+      "role": "aile_g",
+      "source_sha256": "91d6966592da268d8bcecb5e714a4cd3b85f932ed182ecf22587ff9c90cf182f",
+      "sha256": "5cd125eee4332aaaa34e0fca258d264ac1155801a6cc857f02d57aacc2dcfa3f"
+    },
+    {
+      "id": "poule_rou_corps",
+      "role": "corps",
+      "source_sha256": "ac8dfb763f6e83dd62e814d60b5042696b02f23c93c2c809e210cc16ebcbbc90",
+      "sha256": "5fab3ae6d34d0f0af895f5a7b7aba003af8b80e265616bd3a5583e0476fdb198"
+    },
+    {
+      "id": "poule_rou_crete",
+      "role": "crete",
+      "source_sha256": "1b962a73e48ffc3fdde0b9e30cb01f76b9576cd4b0bfa59a6804210302f07f44",
+      "sha256": "ad8d2050a8b9f23c4706ba74a77949aa8641dc9e8de18a80893c0c4e89f1a709"
+    },
+    {
+      "id": "poule_rou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "83eee5bbf7fa305591bcf81773b223f1c23f02de8852fd0bb76168be57f7d5a7",
+      "sha256": "936e905990a9918c35ad222c0aee4e7ecc62fabacea61ab4200a17be66318fe3"
+    },
+    {
+      "id": "poule_rou_patte_d",
+      "role": "patte_d",
+      "source_sha256": "d7a852f73e1e072de93072c22cccdfaeb0fa835d9960c8a67829522b3890aa99",
+      "sha256": "ee45ba2a303dca523352137a34535496f02c79c5a5a2f8db31f5253eaf70860d"
+    },
+    {
+      "id": "poule_rou_patte_g",
+      "role": "patte_g",
+      "source_sha256": "20dc737405f9f4b4f7d4e67fc3d98290ed8abc8d288df81395eaa75e43cdf84c",
+      "sha256": "85059dcb2940aa14eab7761c1436c266a6ecb2babc6a3fb22f93f1bd203c9a58"
+    },
+    {
+      "id": "poule_rou_queue",
+      "role": "queue",
+      "source_sha256": "25ee3dc1a83a71772382d69d61188a8853e1f35f669c8364bd6eee8750dd78bf",
+      "sha256": "7cd6c0489eea2e405953fb6e89b03a696a58db39e6175ec4f28d9cfb4316befa"
+    },
+    {
+      "id": "poule_rou_tete",
+      "role": "tete",
+      "source_sha256": "61c9e7b9537a9c80b6b4a1a1cf5af1d30c0379257ff22fe98e7783744eebe4da",
+      "sha256": "205088b643086af04e01b7003904ebefdde17ab7bd3337494ff7b8e534300405"
+    }
+  ]
+}

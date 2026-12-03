@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_oie_de_basse_cour_blanche",
+  "species_name": "Oie de basse-cour · Blanche",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "swimming",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.454194,
+        0.378334
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.454194,
+        0.233512
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.454194,
+        0.08869
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.454194,
+        -0.056132
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.454194,
+        -0.200954
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.454194,
+        -0.345776
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "oie_bla_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.196384,
+        0.045864,
+        0.151691
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.196384,
+        0.045864,
+        0.151691
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.029356
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.224349,
+        -0.080586
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.13184,
+        -0.342834,
+        0.251834
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.101724,
+        -0.033235,
+        0.244535
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.101724,
+        -0.033235,
+        0.202295
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.0942,
+        0.08205
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oie_bla_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.500686,
+        -0.137609
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:oie-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "af7a9a70b3f755a342a720dd95c77c9519ae929b01aa2894995e1855a88edfd2",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

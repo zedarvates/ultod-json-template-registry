@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "coq-de-basse-cour",
+  "variant": "argente",
+  "display_name": "Coq de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Argenté",
+    "palette": "Camail clair et queue gris ardoise",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "coq_arg_harnachement",
+      "hue_deg": -26,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "coq_arg_aile_d",
+      "role": "aile_d",
+      "source_sha256": "3e5bce7b99d7fd43467d57c1d308b29270ec1ef54a22d4d9daf9b3e74718dc7e",
+      "sha256": "4dc9740d565b2443903217b2540a9a17e51f59823ae0c981d9f254ef736eacbe"
+    },
+    {
+      "id": "coq_arg_aile_g",
+      "role": "aile_g",
+      "source_sha256": "c577621e28b02e7940c3ac6e548de232c2704b2eabbb2da25673124beaca394e",
+      "sha256": "88041947925d5b08871505bb54983fd2b25743a99aeb3bab61c4ac3dd2a6dffa"
+    },
+    {
+      "id": "coq_arg_corps",
+      "role": "corps",
+      "source_sha256": "a5582ecbc714c18f3a9d014c768f5eba60391e60840f15632c27ee1fd549187d",
+      "sha256": "2483f50772a6f9f2e354fb0491172820c0f306b16c00308e5c62cc4e9d77618c"
+    },
+    {
+      "id": "coq_arg_crete",
+      "role": "crete",
+      "source_sha256": "988d86399b7724a8c2a5b759908cdb6d3c4a92f2515e8f74485aa90c006d89f0",
+      "sha256": "2988cb02c5039806e8efba3481bf609f859d9a9af70ed2b836e8587668c3e459"
+    },
+    {
+      "id": "coq_arg_harnachement",
+      "role": "harnachement",
+      "source_sha256": "6e9a3f74e35df6e4ce72c2e6ab07814b088ab1f84c219ccfebbf5eb11382de91",
+      "sha256": "7a96752115a7a15d0311360d6319960fea29dfcbf48e9fa34fe97e4ec518ebfd"
+    },
+    {
+      "id": "coq_arg_patte_d",
+      "role": "patte_d",
+      "source_sha256": "d8a45798e106fd4c173eedfb7765ea8a694f78f1bbce13d4fcd31eb5161f8070",
+      "sha256": "e8aa31ed41b4710cd43b21ba4fbd480042906436a271c78395c1965ea670ae18"
+    },
+    {
+      "id": "coq_arg_patte_g",
+      "role": "patte_g",
+      "source_sha256": "574c3a9efbc78781e44603e24b4ae739382e31d14f2780e3799c13fef1fe6cee",
+      "sha256": "c22b38c259a7a8a15b50b056a8faf92fd3f5fa7034ee39f3f2fb492497b87243"
+    },
+    {
+      "id": "coq_arg_queue",
+      "role": "queue",
+      "source_sha256": "c5bf8280b8381fb74ba3b3d1f3b7d4c4bb4fc15bc5ab373e02bbc96d62098b62",
+      "sha256": "a61b31670e10c8660734d08d8ad92d4889b098f29162279efd9c88daee2111a4"
+    },
+    {
+      "id": "coq_arg_tete",
+      "role": "tete",
+      "source_sha256": "153ac5636a3f7bddb8802a92d687b23d3021508c300acbeb5b086f3479055c23",
+      "sha256": "56668f8637b7903522428aa0d6c249b7f031690abd3e4a4f04c74811c1b367d8"
+    }
+  ]
+}

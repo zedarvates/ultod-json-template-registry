@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "berger-allemand",
+  "variant": "noir-feu",
+  "display_name": "Berger allemand",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Noir et feu",
+    "palette": "Dos sombre, poitrine et pattes fauves",
+    "equipment": {
+      "name": "Collier de cuir à médaille",
+      "editable_part": "berger_noi_harnachement",
+      "hue_deg": 18,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "berger_noi_corps",
+      "role": "corps",
+      "source_sha256": "b5d50ce47535952422f756e3f31c7ea56ab9e56699d9f82a724b24a0abb01dc4",
+      "sha256": "e5434558c961f0427c5e710593d8e206c42b1eb4ef7f7f1a5f58101ff26e4803"
+    },
+    {
+      "id": "berger_noi_harnachement",
+      "role": "harnachement",
+      "source_sha256": "b9baf290865a1c492e5ebab70d4498cb8593fa2ea581a5d39715e492f58c6ac2",
+      "sha256": "1288e007eebc661058c6ea1a35322133e7edc6820ec0fb09b23a55e2b680cdda"
+    },
+    {
+      "id": "berger_noi_oreille_d",
+      "role": "oreille_d",
+      "source_sha256": "b9c66aa58661df3af73e6414212677e87e7c5a8dd2216d574242e4fa1acd7ee5",
+      "sha256": "40e7eedeb3fe55415fd839ce238a212e784194cc5fab6cac15f91fa842aee4b8"
+    },
+    {
+      "id": "berger_noi_oreille_g",
+      "role": "oreille_g",
+      "source_sha256": "d56aada9a4fec1c3312444d052aa6c555f21ca4ee6ef7285399f2a13509c8a31",
+      "sha256": "1c1bafe941ee5237614c14561b67220109cf01713d34cd8d14515cad316e3e31"
+    },
+    {
+      "id": "berger_noi_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "aa3d130ad13f59e57cd7bec1610ac2fe9747ef1df8489bebf9b988a905478285",
+      "sha256": "5d31d441b0cbc2ab40c36a24b8f961dace9a1d31e9887179891f1edf55db776d"
+    },
+    {
+      "id": "berger_noi_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "c8f9d6ae34425e7ea24b6b39b5c27497f29548fb35880c8d0622212f264e6890",
+      "sha256": "43ef253549a9953f0b30b5f8a935953c3013111c2f472531bfd44ddb3cc29f8d"
+    },
+    {
+      "id": "berger_noi_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "ca871733b80e3934269cff155307a34f43d336d4e6b9461b1e32eeca5cb19c39",
+      "sha256": "14ca508fd065d08a38b252650ce6bc660511ba1d7966b40f446347c6237502d7"
+    },
+    {
+      "id": "berger_noi_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "dbe975152f656bfc2d12959cf85509a052942aa948ff541f1bacccafc6258ff9",
+      "sha256": "83c2d3dde109e88275535aca9dc99729de0e288704d6850c6617728c3ae739d6"
+    },
+    {
+      "id": "berger_noi_queue",
+      "role": "queue",
+      "source_sha256": "384d5c5a6af2bc6a0e146d592121e9cad79b2bdaa7d7453371cb6d86639d63f5",
+      "sha256": "59f85dfcf3451640dbb18172417887800500188defb2a1c19896efed7e4b9c11"
+    },
+    {
+      "id": "berger_noi_tete",
+      "role": "tete",
+      "source_sha256": "f4823ddece9b2a09ca86caf820627a4a1d9c629c8acea37939723e88a3c83f52",
+      "sha256": "d46130ba0f3ed492395382a4b3d7766b30583fd460db0d261cfe47220a147a30"
+    }
+  ]
+}

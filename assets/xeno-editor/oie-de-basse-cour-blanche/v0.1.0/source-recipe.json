@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "oie-de-basse-cour",
+  "variant": "blanche",
+  "display_name": "Oie de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Blanche",
+    "palette": "Plumage ivoire, bec et pattes orangés",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "oie_bla_harnachement",
+      "hue_deg": 18,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "oie_bla_aile_d",
+      "role": "aile_d",
+      "source_sha256": "cf590fb691f9dbd8b5af1bd7b43c0d93a9f52b2e95b75541ef6abde3a855ac00",
+      "sha256": "29737229cd7985318c806f9fdde395cb7fb0765cff5a164dc142d5546097a6b5"
+    },
+    {
+      "id": "oie_bla_aile_g",
+      "role": "aile_g",
+      "source_sha256": "942febfe4efd3cb282366c7535e36e23f097fcfe1580f8e75f9c38415949d86d",
+      "sha256": "73b88c6bf18c74b4cdcf2e4aa67e84f16d86bf17c42c5fee1941b0b8176d0b3e"
+    },
+    {
+      "id": "oie_bla_corps",
+      "role": "corps",
+      "source_sha256": "e651f4f1191a204b7c1dda254a55cb159608fc23b8f41bad6a8c65386f80b38d",
+      "sha256": "f1bcc7fcb1bc8f29eddb0b05422ae386f9e9a92a67c91a2990f36b82af71efd5"
+    },
+    {
+      "id": "oie_bla_cou",
+      "role": "cou",
+      "source_sha256": "377e0e90e7d859cabd5e9820a8057235fb016ac9c439b8a4d8d58fd3785239a3",
+      "sha256": "923f59d7aefb86ffafb7a9a299debcd72f0d16de97fc52b19ec7a30c78b605e0"
+    },
+    {
+      "id": "oie_bla_harnachement",
+      "role": "harnachement",
+      "source_sha256": "e807cf13381f2eac2c95679e2ddfbbd8ca81b51d1b181074e0b0fe3c4881f147",
+      "sha256": "0de6b83f448b81ea5749b4662046e8c2027d0f1b0d616480cbb2555157e9a34a"
+    },
+    {
+      "id": "oie_bla_patte_d",
+      "role": "patte_d",
+      "source_sha256": "d19e050c02e931769567118cc40a3ef8d0699cb9db9405f92b24488ecae361d2",
+      "sha256": "403a17c768bb769ab0a24b9ae6af3c0e8d0c7ce409a935788bba9cee40021257"
+    },
+    {
+      "id": "oie_bla_patte_g",
+      "role": "patte_g",
+      "source_sha256": "d70b39ce8babc22cd93e7a2925dfaa9b43366a6d1043fec55ddfd14899b9059e",
+      "sha256": "f3eb7bd887297829d43edb04012abf7b59e14706ce7750c46abad29d244ad623"
+    },
+    {
+      "id": "oie_bla_queue",
+      "role": "queue",
+      "source_sha256": "dc5f9d83cf2856460cbaf5e7b68793f9b19077db1817087860e8a6fdd40d3928",
+      "sha256": "d8d6f1cffe49f6692e9ecb3a3f45e911f388579dba93ea978e6c80e0aec4e38d"
+    },
+    {
+      "id": "oie_bla_tete",
+      "role": "tete",
+      "source_sha256": "9ffcf813dc748988bcd9ea0e41715e65932b818e9c3a22cf427e619b84297285",
+      "sha256": "10e3923c5854464d602df17e288956e447c3b41b414017eb44724f25ca8e8570"
+    }
+  ]
+}

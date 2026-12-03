@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_berger_allemand_sable",
+  "species_name": "Berger allemand · Sable",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.577528,
+        0.358531
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.577528,
+        0.202528
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.577528,
+        0.046524
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.577528,
+        -0.10948
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.577528,
+        -0.265484
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.577528,
+        -0.421487
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "berger_sab_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.045478
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_harnachement",
+      "attach_point": "spine:5",
+      "position": [
+        -5.8e-05,
+        0.032231,
+        0.024661
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_oreille_d",
+      "attach_point": "spine:5",
+      "position": [
+        0.108855,
+        0.333432,
+        -0.076178
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_oreille_g",
+      "attach_point": "spine:5",
+      "position": [
+        -0.108855,
+        0.333432,
+        -0.076178
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.102531,
+        -0.000537,
+        0.08905
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.102531,
+        -0.000537,
+        0.04775
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.111847,
+        -0.024603,
+        0.034336
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.111847,
+        -0.024603,
+        -0.006964
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.082202,
+        -0.076558,
+        0.249141
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "berger_sab_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.130472,
+        -0.144609
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:berger-allemand",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "c9f7b11ec3857f3829e70ba13c6d321c22b8203e2c87a0b644cf55e43c7f06b5",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

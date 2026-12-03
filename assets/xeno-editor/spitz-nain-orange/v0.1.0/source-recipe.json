@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "spitz-nain",
+  "variant": "orange",
+  "display_name": "Spitz nain",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Orange",
+    "palette": "Robe orange et collerette fauve clair",
+    "equipment": {
+      "name": "Collier de cuir à médaille",
+      "editable_part": "spitz_ora_harnachement",
+      "hue_deg": -37,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "spitz_ora_corps",
+      "role": "corps",
+      "source_sha256": "c4e6d81329195d09485b46ab9e3ded2fb5584f8055148a0ba1a6d79d88c57779",
+      "sha256": "b95e0a91b0ac58c194476c6a90287e803aed0ce545efb14ac1264eb8470499c3"
+    },
+    {
+      "id": "spitz_ora_harnachement",
+      "role": "harnachement",
+      "source_sha256": "26239b1087dbc6a7d1632a319bfe6c4c5094f6f997626240ded9770841710ad6",
+      "sha256": "38b1717cdcc6554eaf2716d32cb7c53022419b856913e0c48e6b06ebdfdd847a"
+    },
+    {
+      "id": "spitz_ora_oreille_d",
+      "role": "oreille_d",
+      "source_sha256": "4f17894fd7007f59ed906d8f47d523fc5678edd723aa8b7168b45798d03009b2",
+      "sha256": "d82920e7e632d721c5056681f5a193f5b5088a2dd20b5a9540b62fbe9a419dcf"
+    },
+    {
+      "id": "spitz_ora_oreille_g",
+      "role": "oreille_g",
+      "source_sha256": "6cd10f06fec2a274595b8ff1ae2dc61716ce5fb2dd5b2be603b31bda7fbf4501",
+      "sha256": "7203af4e281360af36e66a8ec914defa09c9a3f517cd3d5b7b9470efdff738c2"
+    },
+    {
+      "id": "spitz_ora_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "fd67d40c2d50355b0942d25cb3209ff82750e0346f23e02f4ab5a32d1d1e3e45",
+      "sha256": "1cdc11f6900bc8bed321d729655e0b03ff011e4ae94bb793fa45c3647a53a189"
+    },
+    {
+      "id": "spitz_ora_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "a46f7096d8ec637cce4f1cfd6ab5aef65fbe597a0c72c9560b04f9016033e8d1",
+      "sha256": "161b05c3b173d38db814d9bae0806973eb408b911a94e5e4863d6d7229958810"
+    },
+    {
+      "id": "spitz_ora_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "bc75ef1bcb3e0f336ba587b1abc232be5d664adba9c6378d18ac4f7af0b41e4f",
+      "sha256": "e33409204aa33e3e06eaa02486599ca0ce5fe7e93f2cf4d953da282ea2af6f32"
+    },
+    {
+      "id": "spitz_ora_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "06744c3f59846ab7be6429a2aec8176e71978d917bfacca13eed0ff11df2d409",
+      "sha256": "f35f11cbd5e1d170faa1c04e770bbe4b0e09e5c4d80f410f42158bb6d13a293b"
+    },
+    {
+      "id": "spitz_ora_queue",
+      "role": "queue",
+      "source_sha256": "01e8e689e157a84528d2ec804387b52206f7331be26bbe0ddb8ade4b3ea0590a",
+      "sha256": "a636053b57c167056eaf52e5574eba306670b6a91dcd16880683a15ab1856329"
+    },
+    {
+      "id": "spitz_ora_tete",
+      "role": "tete",
+      "source_sha256": "f38c5ffd054179771b69e094b5e6cb1c9e6dfd43b195c11a2438c136cbab37b4",
+      "sha256": "cce690e5ef57126f1beaca57ea7ff4e4e8c4d119551aa7db40426ff21ae6d1df"
+    }
+  ]
+}

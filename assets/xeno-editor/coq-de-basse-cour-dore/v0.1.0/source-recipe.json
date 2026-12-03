@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "coq-de-basse-cour",
+  "variant": "dore",
+  "display_name": "Coq de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Doré",
+    "palette": "Camail fauve et queue vert sombre",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "coq_dor_harnachement",
+      "hue_deg": 35,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "coq_dor_aile_d",
+      "role": "aile_d",
+      "source_sha256": "64bb88d9695323d63718066786ae6af364e959ec6789b692d68f2f05c706be20",
+      "sha256": "a832df4d80433b462cdef0edd1f68c430a43a3f253bfce5f876f1f45ec9d6de5"
+    },
+    {
+      "id": "coq_dor_aile_g",
+      "role": "aile_g",
+      "source_sha256": "6c084e88b539ffc42f94dd4171fba2d8d81fcf2879a42d2b4813623024a430ea",
+      "sha256": "8ba2a3b22b2104f086e0e435bf09a7df1084d06e9569dce2a4f0d7b6672a712b"
+    },
+    {
+      "id": "coq_dor_corps",
+      "role": "corps",
+      "source_sha256": "9ae1c4808764d719e25a22e6eaecaebe70961ee5920a6a80d044a1c76feb2051",
+      "sha256": "2180c5d6dc473178e551f30a45a9afb3bf55f27aad1a569045b4bcb7ffad5577"
+    },
+    {
+      "id": "coq_dor_crete",
+      "role": "crete",
+      "source_sha256": "988d86399b7724a8c2a5b759908cdb6d3c4a92f2515e8f74485aa90c006d89f0",
+      "sha256": "2988cb02c5039806e8efba3481bf609f859d9a9af70ed2b836e8587668c3e459"
+    },
+    {
+      "id": "coq_dor_harnachement",
+      "role": "harnachement",
+      "source_sha256": "dd92b14b1449620bc883a0e66ff25076a7f848163cb4df49aece35f0de66fe18",
+      "sha256": "d2fc2a20649811dfec0b809da65232cd3b22ad463cafcd5d31bf87b7f4124b27"
+    },
+    {
+      "id": "coq_dor_patte_d",
+      "role": "patte_d",
+      "source_sha256": "888d36e026608013c4364fa238b3f64ceb49b642045e24b78639dc37c3d0dca8",
+      "sha256": "3c0b5261c5c6ca406d8060c254245cc007ae76c3edc6f93cbe8479d657806e91"
+    },
+    {
+      "id": "coq_dor_patte_g",
+      "role": "patte_g",
+      "source_sha256": "2e97bef5be884c1b654e608c8dc48bf891e4787277a86bd757f8ff3cc777ab3f",
+      "sha256": "1aaa3564a00ae25fa94f1628a5c9a56d94306de698917856ec5fc92e0809b4b8"
+    },
+    {
+      "id": "coq_dor_queue",
+      "role": "queue",
+      "source_sha256": "c0ca7ca3ad176d0147565fe7c7ec5b16ea466b8f3701eff633e29c2b8dc99941",
+      "sha256": "6d8b0aa0c0faeeea9be874bd67fd47387c71c9de2a2cf806bc3bc51e74ac526d"
+    },
+    {
+      "id": "coq_dor_tete",
+      "role": "tete",
+      "source_sha256": "28a25da302e296250e30a6829577d1ba5892641ec96b5a560dd4ce22e271e2fb",
+      "sha256": "6bb870e1957a3a30b0e8c8ead87353f764b44aaf1a579e75ea8fb2968dcefa5c"
+    }
+  ]
+}

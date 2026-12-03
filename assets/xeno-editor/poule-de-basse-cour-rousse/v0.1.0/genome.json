@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_poule_de_basse_cour_rousse",
+  "species_name": "Poule de basse-cour · Rousse",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.304512,
+        0.205732
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.304512,
+        0.119391
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.304512,
+        0.03305
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.304512,
+        -0.053291
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.304512,
+        -0.139632
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.304512,
+        -0.225973
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "poule_rou_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.106645,
+        0.018611,
+        0.074976
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.106645,
+        0.018611,
+        0.074976
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.023106
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_crete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.170398,
+        -0.011412
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.073542,
+        -0.231747,
+        0.15561
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.062281,
+        -0.045155,
+        0.180521
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.062281,
+        -0.045155,
+        0.145101
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.092133,
+        0.058171
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poule_rou_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.153638,
+        -0.007714
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:poule-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "3267f4b3539eafb083216f13013b4be3076fa574f217a833f94e924a5e325648",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
