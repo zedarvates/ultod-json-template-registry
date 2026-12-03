@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "3de3d2e4119b1838478227803df4740a8cc1a170bbc522cd10142092a6a20e10",
+    "catalog_sha256": "12916bfc8385ba0552f7329d5ed467477e414ac6de404f990070ade29c5508a9",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -51066,6 +51066,26 @@
       "source": {
         "file": "templates/monsters/ronge-braise/v1.0.0/template.json",
         "sha256": "c2c72aa460250b8511c8d64477158c47e0d2e81f60f8d7f87eac1381163b8024"
+      }
+    },
+    {
+      "ref": "monsters:silexeur-des-ruines@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "silexeur-des-ruines",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/silexeur-des-ruines/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/silexeur-des-ruines/v1.0.0/template.json",
+        "sha256": "5a393f69ac3506f45d28175bba7c86c9c9c7889ad3b1a05b563f24ea89cc8e64"
       }
     },
     {
@@ -147193,6 +147213,46 @@
       "source": {
         "file": "templates/xeno-editor/shark-original/v0.1.0/template.json",
         "sha256": "9e3e95850b4a634c82eebc3b706f5def3c36a528df5f80fa510bb0a9a83cd4e2"
+      }
+    },
+    {
+      "ref": "xeno-editor:silexeur-des-ruines-calcaire@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "silexeur-des-ruines-calcaire",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/silexeur-des-ruines-calcaire/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/silexeur-des-ruines-calcaire/v0.1.0/template.json",
+        "sha256": "1850c369692069b919d4b6eebd06c40435d943cbe83a9b7c2269286b43ce00ed"
+      }
+    },
+    {
+      "ref": "xeno-editor:silexeur-des-ruines-scorie@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "silexeur-des-ruines-scorie",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/silexeur-des-ruines-scorie/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/silexeur-des-ruines-scorie/v0.1.0/template.json",
+        "sha256": "45cf0dbac30c54ff53272e3e6155698bbc215198a29f487412c54bffab773406"
       }
     },
     {

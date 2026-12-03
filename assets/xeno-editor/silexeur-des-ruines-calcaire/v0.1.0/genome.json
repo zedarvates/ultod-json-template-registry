@@ -1,0 +1,213 @@
+{
+  "species_id": "uo_silexeur_des_ruines_calcaire",
+  "species_name": "Silexeur des Ruines · Calcaire",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.620898,
+        0.423897
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.620898,
+        0.255355
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.620898,
+        0.086814
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.620898,
+        -0.081728
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.620898,
+        -0.250269
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.620898,
+        -0.418811
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "silex_cal_bras_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.863554,
+        -0.151114,
+        0.0314
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "silex_cal_bras_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.816935,
+        -0.128016,
+        0.06058
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "silex_cal_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.012857,
+        0.0,
+        -0.0388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "silex_cal_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000372,
+        -0.519398,
+        -0.092748
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "silex_cal_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.369971,
+        -0.124212,
+        0.217938
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "silex_cal_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.369282,
+        -0.154029,
+        0.060826
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "silex_cal_tete",
+      "attach_point": "spine:5",
+      "position": [
+        -0.003342,
+        0.50719,
+        -0.00229
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:silexeur-des-ruines",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "b51bf3c82dd69ec2ffcc0aaf13a2ebfb2adb17250caf1b04436eebee13ea58d2",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

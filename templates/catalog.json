@@ -50321,6 +50321,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:silexeur-des-ruines",
+      "slug": "silexeur-des-ruines",
+      "family": "monsters",
+      "name": "silexeur-des-ruines",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/silexeur-des-ruines/v1.0.0/template.json",
+      "sha256": "5a393f69ac3506f45d28175bba7c86c9c9c7889ad3b1a05b563f24ea89cc8e64",
+      "spec_checksum": "sha256:cde545d86341b181a4d37af674b58b8df84a5d9612c2cdc264ffd94020027c64",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "spirit-creature-0246",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -139541,6 +139560,44 @@
       "file": "templates/xeno-editor/shark-original/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "9e3e95850b4a634c82eebc3b706f5def3c36a528df5f80fa510bb0a9a83cd4e2"
+    },
+    {
+      "id": "xeno-editor:silexeur-des-ruines-calcaire",
+      "slug": "silexeur-des-ruines-calcaire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:189a30fb7df891789104a423cde8a143b28ab26beedb8c07256f27e7242470d0",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "silexeur-des-ruines-calcaire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/silexeur-des-ruines-calcaire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "1850c369692069b919d4b6eebd06c40435d943cbe83a9b7c2269286b43ce00ed"
+    },
+    {
+      "id": "xeno-editor:silexeur-des-ruines-scorie",
+      "slug": "silexeur-des-ruines-scorie",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:3305f95fa9064a28b92bfd15f578998126be0526a80ccdbc7431ee96e14e797f",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "silexeur-des-ruines-scorie",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/silexeur-des-ruines-scorie/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "45cf0dbac30c54ff53272e3e6155698bbc215198a29f487412c54bffab773406"
     },
     {
       "id": "xeno-editor:stag-original",

@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "3de3d2e4119b1838478227803df4740a8cc1a170bbc522cd10142092a6a20e10",
+    "catalog_sha256": "12916bfc8385ba0552f7329d5ed467477e414ac6de404f990070ade29c5508a9",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -31980,6 +31980,17 @@
     },
     {
       "ref": "monsters:ronge-braise@1.0.0",
+      "kind": "monster-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "monsters:silexeur-des-ruines@1.0.0",
       "kind": "monster-template",
       "stage": "experimental",
       "status_source": "catalog-status",
@@ -90934,6 +90945,28 @@
     },
     {
       "ref": "xeno-editor:shark-original@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:silexeur-des-ruines-calcaire@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:silexeur-des-ruines-scorie@0.1.0",
       "kind": "xeno-editor-template",
       "stage": "experimental",
       "status_source": "catalog-status",

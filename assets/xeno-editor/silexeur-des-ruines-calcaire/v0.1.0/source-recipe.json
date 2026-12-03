@@ -1,0 +1,61 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "silexeur-des-ruines",
+  "variant": "calcaire",
+  "display_name": "Silexeur des Ruines",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Calcaire",
+    "palette": "Pierre gris-vert, veines turquoise",
+    "equipment": {
+      "name": "Ceinture de cuir et sceau gravé",
+      "editable_part": "silex_cal_harnachement",
+      "hue_deg": 38,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "silex_cal_bras_d",
+      "role": "bras_d",
+      "source_sha256": "be5ad56492dc00d718c2222d0c947afef1c97a64057a6fc4adb7d34df98aa2a8",
+      "sha256": "80d3066f53df7524afdac5d100009206ef6b28b57024e071e3ba106563b94fd6"
+    },
+    {
+      "id": "silex_cal_bras_g",
+      "role": "bras_g",
+      "source_sha256": "df702c7803613fcb65920be2ad2479dc5399db839199ad6ceb39e74d354f08aa",
+      "sha256": "0225b620182a50b8e871a8c2bb64bca279c11bd5d530e2e49eb94341841842bf"
+    },
+    {
+      "id": "silex_cal_corps",
+      "role": "corps",
+      "source_sha256": "ddef938aaff4e9519cf5eed5fbe1fe56fc67038807c4c9f79261a029624753a2",
+      "sha256": "76e899fb92bb1ec28797aaa0f78409fe3b12648e6a1d58c5c5f9f9278acf752b"
+    },
+    {
+      "id": "silex_cal_harnachement",
+      "role": "harnachement",
+      "source_sha256": "91668c128f4fbe5b2cb41395a64d063f5db20950f64425f7ecee8cb197cb1086",
+      "sha256": "20678c7c8df108fb02672386e6e248f0abd892e515a3be4b1b98b026171cd84e"
+    },
+    {
+      "id": "silex_cal_patte_d",
+      "role": "patte_d",
+      "source_sha256": "b4eb323c0238695a64031b392efe22ca803f98c5a895a5c2eac31137b3f87381",
+      "sha256": "7311ebf55d9bda6882691ffd1aeeafcc7b3872ef12af0d89ee11322555952893"
+    },
+    {
+      "id": "silex_cal_patte_g",
+      "role": "patte_g",
+      "source_sha256": "67b2cc2219c30c5895c02dc01eae84ab7ead924d7ec14499ba9762d4ee60fbe5",
+      "sha256": "12b8f5dee962ce20f504f937f1e2d703b94ab4f664a88977ce5029debde5c703"
+    },
+    {
+      "id": "silex_cal_tete",
+      "role": "tete",
+      "source_sha256": "ffb96a2d73325de1b24443105fb6124d94e5ea2ca4a857d417aca624eda4823d",
+      "sha256": "f64314a4d123839277eb7defcffc256c308ad41d16c2348fee80241dd61bf777"
+    }
+  ]
+}
