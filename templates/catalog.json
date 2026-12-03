@@ -49640,6 +49640,25 @@
       ]
     },
     {
+      "id": "monsters:raie-des-failles",
+      "slug": "raie-des-failles",
+      "family": "monsters",
+      "name": "raie-des-failles",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/raie-des-failles/v1.0.0/template.json",
+      "sha256": "c08b1868f4a2030b145e6831d4778cb5f7135b7fa743484b6bad5cadf5db56b0",
+      "spec_checksum": "sha256:5e1fdad191126fd61f4c82e25f9ff7966968b7a61779ea9a9ee523b0769fdd05",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "rift-creature-0014",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -139370,6 +139389,44 @@
       "file": "templates/xeno-editor/rabbit-original/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "8419e603a9c8fc125b348736d9e6cdd5510aa1179e923a225d009d328ca6a863"
+    },
+    {
+      "id": "xeno-editor:raie-des-failles-abysse",
+      "slug": "raie-des-failles-abysse",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:d48753714be2c3e73e2f857bc6fe50ccf0ece3ad69ae41dd867e61edf464874c",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "raie-des-failles-abysse",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/raie-des-failles-abysse/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "7ce430e794d9c1f0bfbd8681c00403a0eabb3dd4132cda1827d23f7eef38cd8b"
+    },
+    {
+      "id": "xeno-editor:raie-des-failles-quartz",
+      "slug": "raie-des-failles-quartz",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:ef2aa3d823536962dd2418cab5789ce068dec6f0b3969ee65831e56d4490a211",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "raie-des-failles-quartz",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/raie-des-failles-quartz/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "ea08c75f91c76fa133a3689827944f31b176c7e889d0a10a42fb5c5b50588814"
     },
     {
       "id": "xeno-editor:ronge-braise",

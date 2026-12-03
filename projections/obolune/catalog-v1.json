@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "1a939a10ca3f015c068801874ef0a39c67186a62ee19f59709c6c2f3d0d44b9a",
+    "catalog_sha256": "99bbf0e72952e46ed1c461403f642a41028921f3dbfd21566e2a8e9c2d1841a3",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -50380,6 +50380,26 @@
       "source": {
         "file": "templates/monsters/plant-creature-0378/v1.0.0/template.json",
         "sha256": "1c59cdb80825377be0a78b49221994e97f80fa3dd501582fff43f74d9da0c192"
+      }
+    },
+    {
+      "ref": "monsters:raie-des-failles@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "raie-des-failles",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/raie-des-failles/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/raie-des-failles/v1.0.0/template.json",
+        "sha256": "c08b1868f4a2030b145e6831d4778cb5f7135b7fa743484b6bad5cadf5db56b0"
       }
     },
     {
@@ -147013,6 +147033,46 @@
       "source": {
         "file": "templates/xeno-editor/rabbit-original/v0.1.0/template.json",
         "sha256": "8419e603a9c8fc125b348736d9e6cdd5510aa1179e923a225d009d328ca6a863"
+      }
+    },
+    {
+      "ref": "xeno-editor:raie-des-failles-abysse@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "raie-des-failles-abysse",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/raie-des-failles-abysse/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/raie-des-failles-abysse/v0.1.0/template.json",
+        "sha256": "7ce430e794d9c1f0bfbd8681c00403a0eabb3dd4132cda1827d23f7eef38cd8b"
+      }
+    },
+    {
+      "ref": "xeno-editor:raie-des-failles-quartz@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "raie-des-failles-quartz",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/raie-des-failles-quartz/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/raie-des-failles-quartz/v0.1.0/template.json",
+        "sha256": "ea08c75f91c76fa133a3689827944f31b176c7e889d0a10a42fb5c5b50588814"
       }
     },
     {
