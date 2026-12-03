@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_pigeon_des_toits_roux",
+  "species_name": "Pigeon des Toits · Roux",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.217238,
+        0.13675
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.217238,
+        0.081925
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.217238,
+        0.0271
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.217238,
+        -0.027725
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.217238,
+        -0.08255
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.217238,
+        -0.137375
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "pigeon_rou_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.079715,
+        0.012237,
+        0.067636
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.079715,
+        0.012237,
+        0.067636
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.012943
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.049087,
+        -0.027665
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.055516,
+        -0.155086,
+        0.11203
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.04593,
+        -0.048257,
+        0.099994
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.04593,
+        -0.048257,
+        0.071184
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.008203,
+        0.061051
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pigeon_rou_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.122787,
+        -0.039049
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:pigeon-des-toits",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "92188998991b36ea39f7a208be4f5475068a9a488e4c99983e3be0bf94ada14c",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

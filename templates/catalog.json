@@ -49575,6 +49575,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:pigeon-des-toits",
+      "slug": "pigeon-des-toits",
+      "family": "monsters",
+      "name": "pigeon-des-toits",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/pigeon-des-toits/v1.0.0/template.json",
+      "sha256": "7b29d657813919591e506b11bfbec59f976d09830060bf8f7bd4618ae3f03822",
+      "spec_checksum": "sha256:d93c525ca8f9139ef70cc21a225d8ad15c66dcc481aef7a2bf96e07c0cb6f63c",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:pintade-de-basse-cour",
       "slug": "pintade-de-basse-cour",
       "family": "monsters",
@@ -51401,6 +51420,25 @@
       "supersedes": [
         "monsters:temporal-undead-creature-0367@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:tourterelle-des-jardins",
+      "slug": "tourterelle-des-jardins",
+      "family": "monsters",
+      "name": "tourterelle-des-jardins",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/tourterelle-des-jardins/v1.0.0/template.json",
+      "sha256": "9da1a64627c8b44ee3bf1ae8a97ded4f39cbd3d42e5c4f777567f668c0820571",
+      "spec_checksum": "sha256:8ebd10b7c3bcc870a926370f22acb6c5c1c18c248f509b1bf528eee68f770202",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "name": "undead-creature-0165",
@@ -140284,6 +140322,44 @@
       "sha256": "cbb15cdd8df00bb7a3b4b949fb6f7aeebece523c04b77d7ba106adefe2e5ce42"
     },
     {
+      "id": "xeno-editor:pigeon-des-toits-bleu-barre",
+      "slug": "pigeon-des-toits-bleu-barre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:80f42ca8e39a27aa4102378113b0b79fe8e7e830249f4c3dfba73ec77f70273d",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "pigeon-des-toits-bleu-barre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "09e69697f7e97bcf652951cb9aaff21593639adc2bc8b6f685c44116b35d10f5"
+    },
+    {
+      "id": "xeno-editor:pigeon-des-toits-roux",
+      "slug": "pigeon-des-toits-roux",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:c041254969b9b4dd370aa651ab47366575d65aceb85db4d519cd68b6c999a1e4",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "pigeon-des-toits-roux",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/pigeon-des-toits-roux/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "8018df2fe45a7ccef4854fcfc03412df2bbb755e6f6fa2ddc9c38c8846cd42cd"
+    },
+    {
       "id": "xeno-editor:pintade-de-basse-cour-lavande",
       "slug": "pintade-de-basse-cour-lavande",
       "family": "xeno-editor",
@@ -140738,6 +140814,44 @@
       "file": "templates/xeno-editor/taureau-roux/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "6fa069eef8737c980bf25ab25c5e886541d12b482ff7e3738b2b3a29e27b9e1f"
+    },
+    {
+      "id": "xeno-editor:tourterelle-des-jardins-perle",
+      "slug": "tourterelle-des-jardins-perle",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:05b0973b671e9346d083795cdd3281d59af3fed656a46d40360ff630114b5d01",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "tourterelle-des-jardins-perle",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/tourterelle-des-jardins-perle/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "f4d51b37de6b5bc4ea0a6f426f0558bb3821e1af873e757e155adb2039413e5c"
+    },
+    {
+      "id": "xeno-editor:tourterelle-des-jardins-sable",
+      "slug": "tourterelle-des-jardins-sable",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:0d7703a15cfdf645d5edcadcb5142bbe24d0eb3f62867a143cd15506973420a6",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "tourterelle-des-jardins-sable",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "70c2d7e55bd8f5b5bcb34b3ec35d5517374f304a4cad9c706b129fed96af3231"
     },
     {
       "id": "xeno-editor:truie-des-vergers",

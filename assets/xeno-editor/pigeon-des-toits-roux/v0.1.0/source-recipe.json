@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "pigeon-des-toits",
+  "variant": "roux",
+  "display_name": "Pigeon des Toits",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Roux",
+    "palette": "Plumage roux et ailes aux barres brun foncé",
+    "equipment": {
+      "name": "Bague de patte à capsule",
+      "editable_part": "pigeon_rou_harnachement",
+      "hue_deg": -27,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pigeon_rou_aile_d",
+      "role": "aile_d",
+      "source_sha256": "3a64021a695d720fcd3daa5467dbcf340a3df760bd770e78cd6d0e75abf0ad27",
+      "sha256": "075a71e62302fc1709382d6a4320fcc9e57ed8b2f9f2c2d66ee1fefde35005d4"
+    },
+    {
+      "id": "pigeon_rou_aile_g",
+      "role": "aile_g",
+      "source_sha256": "38dca62bf2e32867aa49b0cc966ea0c3a739e8724118a1e9b2c2e0fe0042c371",
+      "sha256": "35081f5e716a269880e3f7f83c439ffc3a160de1ef0a2beadef72411f1352bdf"
+    },
+    {
+      "id": "pigeon_rou_corps",
+      "role": "corps",
+      "source_sha256": "44b8d83baa0735834082a3e20e834c36271b7bfa5d0980d6239e5d8c1e6257d7",
+      "sha256": "6e198a0b64f3acaf1bc7204df06541ef3b286515a2cf1f38869075c192d050d6"
+    },
+    {
+      "id": "pigeon_rou_cou",
+      "role": "cou",
+      "source_sha256": "0a3384c49c3178db13fd70a835cde130e333bd0c15bc2109e7b1ca90cd74bd92",
+      "sha256": "644e7b3441ba9f3b69ddaeccf52204c98f8756830f8f9d52eb3cfe817041adf8"
+    },
+    {
+      "id": "pigeon_rou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "031be2c0cfefac59449a9703bee53c6064b0d05112544b42625d8a2d9778b05e",
+      "sha256": "5dc6c83894d11067dae2c8c78103647c16a3820901bfc744c68b3c9a24fba0d4"
+    },
+    {
+      "id": "pigeon_rou_patte_d",
+      "role": "patte_d",
+      "source_sha256": "7c266c5c995d12f6f4a3bfe811067497caba0f513343b62e57de9f226919d960",
+      "sha256": "2bcf0418a48ed3fa084ecf6409903f434d2734a5e83ed1f7695328f850878983"
+    },
+    {
+      "id": "pigeon_rou_patte_g",
+      "role": "patte_g",
+      "source_sha256": "0b220a12b71718407876fdfe162c9b3a015fbfcd2b0c87f520e2c94d16157272",
+      "sha256": "e461dcd6a372dea8ac772cd8ba403466787f514f868f0332c42f1b47c0e65f9b"
+    },
+    {
+      "id": "pigeon_rou_queue",
+      "role": "queue",
+      "source_sha256": "7e1f24b5b96c2e3c9365e321e97aa891a39d66a8aa109529030158937a1ffc00",
+      "sha256": "105dd451f0fd9dd320275077279ac7fe55cd1a75fcee4a86a5223a67bee76abe"
+    },
+    {
+      "id": "pigeon_rou_tete",
+      "role": "tete",
+      "source_sha256": "2804ad2e1ed7f87cd4759d0d913aaceb7a8b39cc518391b12179f5a7c7416f74",
+      "sha256": "9bbe8177f6076dc60f31bb6a061c6671ca78ef8209886928768163ba3d6154f4"
+    }
+  ]
+}
