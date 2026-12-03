@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "roncepelage",
+  "variant": "chataigne",
+  "display_name": "Roncepelage",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Châtaigne",
+    "palette": "Robe rousse, épines brunes et yeux turquoise",
+    "equipment": {
+      "name": "Collier de cuir renforcé à médaillon",
+      "editable_part": "ronce_cha_harnachement",
+      "hue_deg": -32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "ronce_cha_corps",
+      "role": "corps",
+      "source_sha256": "02d6bad245b7b5b2b67fd113349afb1e4e74da5943dc9c3c4d5f7926adf96989",
+      "sha256": "487f0b84252366aa1087fbcc894f802eaad97d9fb2bcb5c00c89c47144c6a5e8"
+    },
+    {
+      "id": "ronce_cha_criniere",
+      "role": "criniere",
+      "source_sha256": "08f10bae2087c76085053906362a0883951e593a24ea7fe77f681775814ea9ac",
+      "sha256": "2766b009cd6f94e1860f15f9aa92551443cc2b680e273715e418df9eca3a9210"
+    },
+    {
+      "id": "ronce_cha_harnachement",
+      "role": "harnachement",
+      "source_sha256": "8e03b0c461aa871324dfc6c46b1a03bed4962be799738b15e21b032d125875aa",
+      "sha256": "0d82e85b745ab3f3a7c3c692ef3052d654aecf0a13fe894e89a90c52553544d8"
+    },
+    {
+      "id": "ronce_cha_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "91df422121bd1f266eb072fded18700ec144fcfc445dce47011abc4924d38846",
+      "sha256": "e168cb976840e291a8b3ec1a68ad0d6ea55bb0eced41dffc454eb1f20ee81f36"
+    },
+    {
+      "id": "ronce_cha_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "ae1c91ae6478c6b33618c015d6982b0757ef206b40c9ec589cbe91e87d5088ed",
+      "sha256": "bc9a5d3c6fa15c0810890f2cd28a5071a9e0fb2778e4047598fcc3bcccf66661"
+    },
+    {
+      "id": "ronce_cha_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "385fb4408cc0d7173d336650c145d6a0aa65d76c44af0eea748494f599e65f0f",
+      "sha256": "c3e3308802577c18013b16b37241d49c9505288f421a4c6f770366033bc6fa34"
+    },
+    {
+      "id": "ronce_cha_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "7705eebfd21a121ccb3be370b3aa51176ee0786fb8d0e83e5a063405c644813a",
+      "sha256": "d20744a11db86b1184d6d95877a9a11d2aa4f28724fa22b5e2764fe621602a50"
+    },
+    {
+      "id": "ronce_cha_queue",
+      "role": "queue",
+      "source_sha256": "ad8a9f7216e860b1d080769ca95ef464cd1c3af32bd915167d4623b4947719cc",
+      "sha256": "61ad04c6ed850306c2c5d43b98b83371da9e8ec9c2c9490a7ac90af2d58a19e0"
+    },
+    {
+      "id": "ronce_cha_tete",
+      "role": "tete",
+      "source_sha256": "d176079da494b8ffcb6851630147e8984bfe0e3889039ebb9e3156ed3446b534",
+      "sha256": "c7bb480b0855563b6edc04fc25174f809ed0d5517f5884bb24d8724e86fa1abe"
+    }
+  ]
+}

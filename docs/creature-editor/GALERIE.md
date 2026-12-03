@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Roncepelage
+
+![Roncepelage — capture de l’éditeur Xéno](../../assets/xeno-editor/roncepelage-lierre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/roncepelage-lierre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/roncepelage-lierre/v0.1.0/source-recipe.json)
+
+Félin des sous-bois à crinière d’épines, au pelage rayé et à longue queue recourbée. Son collier renforcé porte un médaillon.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Vrilleur des Sables
 
 ![Vrilleur des Sables — capture de l’éditeur Xéno](../../assets/xeno-editor/vrilleur-des-sables-dune/v0.1.0/preview.png)
