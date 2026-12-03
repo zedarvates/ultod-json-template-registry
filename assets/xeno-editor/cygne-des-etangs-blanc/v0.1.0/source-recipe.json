@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "cygne-des-etangs",
+  "variant": "blanc",
+  "display_name": "Cygne des Étangs",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Blanc",
+    "palette": "Plumage ivoire, bec orangé et base sombre",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "cygne_bla_harnachement",
+      "hue_deg": 34,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "cygne_bla_aile_d",
+      "role": "aile_d",
+      "source_sha256": "19821e76e085facfe864a72ae31fdc69df7fdea234700dd0c70f27a543c2dade",
+      "sha256": "8a2bb70f0e56cb6dde503510391ac5b8df94788c50c1b26933c6a517fde4875f"
+    },
+    {
+      "id": "cygne_bla_aile_g",
+      "role": "aile_g",
+      "source_sha256": "37b93da411d01aa79ed0081118f3228f56a6c2815d22a54b433ca11d089260dc",
+      "sha256": "3095ed1d0ea0241eb28083cd2ea5c31a422e8cc3e0edf89c2bad5d95a6d57d37"
+    },
+    {
+      "id": "cygne_bla_corps",
+      "role": "corps",
+      "source_sha256": "5ed21fc99660704f7c78575a90f1db9f0568ce87b8726e6fc14b2dc9e38d62af",
+      "sha256": "b7884b5181f379c9519d7ec810cba99eb28941666add093511297bc96d163724"
+    },
+    {
+      "id": "cygne_bla_cou",
+      "role": "cou",
+      "source_sha256": "5caf171eb4258777e77d36e2967158e1800c8677da1bca3984785f8d0dea30b0",
+      "sha256": "1cff90092d4aad8defb5eb01d4225a449803caa4d6624c5a8b4696992d4e03d7"
+    },
+    {
+      "id": "cygne_bla_harnachement",
+      "role": "harnachement",
+      "source_sha256": "d6240fe9b85ceb52ff90c00af127f56bf862eb032d681a939820e878795c06eb",
+      "sha256": "ed653c7354231947e149cdf71de7253dbfad4142d8865ad5f81a6bbf4937f039"
+    },
+    {
+      "id": "cygne_bla_patte_d",
+      "role": "patte_d",
+      "source_sha256": "c652d049f38c2400dd7d1bbb9995f015587ce7afaa935c4eccdf331c3272fa31",
+      "sha256": "954ff1d3a888f90454e38a625028646216f4659ab90cfa1d1b9d6c38b979784b"
+    },
+    {
+      "id": "cygne_bla_patte_g",
+      "role": "patte_g",
+      "source_sha256": "466b040f042c724496c329e0cc52588040cff297dd48a4768e754666091c483b",
+      "sha256": "44de8c6ebe318703d027c5d913d9211fb6abce9d82acd474f999dd867271edf3"
+    },
+    {
+      "id": "cygne_bla_queue",
+      "role": "queue",
+      "source_sha256": "479145e165fadb330f0e5df776a3facea6863741d679ef55fe95bb5f183ec3d7",
+      "sha256": "fc20796c60f2b7abb608e29c7b44c4d3c857e94a1c0a46cca6753d1dc3430b6c"
+    },
+    {
+      "id": "cygne_bla_tete",
+      "role": "tete",
+      "source_sha256": "791dc7106dcdf417f02ca29d4bbff282b4334884ac1fe53a6930169057c36cc1",
+      "sha256": "609defb72911fefc0cbeaa948f1e20a5699d78018a3a2bee7efdab5f9c1aa819"
+    }
+  ]
+}

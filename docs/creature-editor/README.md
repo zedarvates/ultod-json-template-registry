@@ -6,6 +6,13 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Spitz nain | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/spitz-nain/v1.0.0/README.md) |
+| Basset hound | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/basset-hound/v1.0.0/README.md) |
+| Berger allemand | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/berger-allemand/v1.0.0/README.md) |
+| Cygne des Étangs | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/cygne-des-etangs/v1.0.0/README.md) |
+| Oie de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/oie-de-basse-cour/v1.0.0/README.md) |
+| Coq de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/coq-de-basse-cour/v1.0.0/README.md) |
+| Poule de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/poule-de-basse-cour/v1.0.0/README.md) |
 | Suaire des Ruines | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/suaire-des-ruines/v1.0.0/README.md) |
 | Phalène des Verrières | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/phalene-des-verrieres/v1.0.0/README.md) |
 | Crapaud des Orgues | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/crapaud-des-orgues/v1.0.0/README.md) |

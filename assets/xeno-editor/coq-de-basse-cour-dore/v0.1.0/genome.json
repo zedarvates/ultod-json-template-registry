@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_coq_de_basse_cour_dore",
+  "species_name": "Coq de basse-cour · Doré",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.359898,
+        0.189958
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.359898,
+        0.109241
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.359898,
+        0.028524
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.359898,
+        -0.052193
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.359898,
+        -0.132909
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.359898,
+        -0.213626
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "coq_dor_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.09972,
+        -0.014557,
+        0.07247
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.09972,
+        -0.014557,
+        0.07247
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.022271
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_crete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.213048,
+        -0.008205
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.068767,
+        -0.291858,
+        0.147849
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.058108,
+        -0.075844,
+        0.171146
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.058108,
+        -0.075844,
+        0.138026
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.120315,
+        0.070874
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "coq_dor_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.187302,
+        -0.004886
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:coq-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "99b5b22ad736cd2700c7ed1c67758f5ee2a7f387d8b7a84ca000318bf94d05b3",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

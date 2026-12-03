@@ -6,6 +6,76 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Spitz nain
+
+![Spitz nain — capture de l’éditeur Xéno](../../assets/xeno-editor/spitz-nain-creme/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/spitz-nain-creme/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/spitz-nain-creme/v0.1.0/source-recipe.json)
+
+Petit chien au poil fourni, aux oreilles triangulaires et à la queue en panache.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Basset hound
+
+![Basset hound — capture de l’éditeur Xéno](../../assets/xeno-editor/basset-hound-tricolore/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/basset-hound-tricolore/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/basset-hound-tricolore/v0.1.0/source-recipe.json)
+
+Chien au corps long, aux pattes courtes et aux longues oreilles tombantes.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Berger allemand
+
+![Berger allemand — capture de l’éditeur Xéno](../../assets/xeno-editor/berger-allemand-noir-feu/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/berger-allemand-noir-feu/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/berger-allemand-noir-feu/v0.1.0/source-recipe.json)
+
+Chien aux oreilles dressées, au museau allongé et à la queue portée vers le bas.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Cygne des Étangs
+
+![Cygne des Étangs — capture de l’éditeur Xéno](../../assets/xeno-editor/cygne-des-etangs-blanc/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/cygne-des-etangs-blanc/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/cygne-des-etangs-blanc/v0.1.0/source-recipe.json)
+
+Long cou en S, grandes ailes repliées et pattes palmées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Oie de basse-cour
+
+![Oie de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/oie-de-basse-cour-blanche/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/oie-de-basse-cour-blanche/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/oie-de-basse-cour-blanche/v0.1.0/source-recipe.json)
+
+Corps plus haut que celui du canard, cou dressé, bec robuste et grandes pattes palmées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Coq de basse-cour
+
+![Coq de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/coq-de-basse-cour-dore/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/coq-de-basse-cour-dore/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/coq-de-basse-cour-dore/v0.1.0/source-recipe.json)
+
+Grande crête et queue arquée en faucilles. Bague de patte séparée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Poule de basse-cour
+
+![Poule de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/source-recipe.json)
+
+Corps rond, queue courte et petite crête. Bague de patte séparée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Suaire des Ruines
 
 ![Suaire des Ruines — capture de l’éditeur Xéno](../../assets/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/preview.png)

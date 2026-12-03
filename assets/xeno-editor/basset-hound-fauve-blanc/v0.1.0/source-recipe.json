@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "basset-hound",
+  "variant": "fauve-blanc",
+  "display_name": "Basset hound",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Fauve et blanc",
+    "palette": "Robe blanche avec des plages fauves",
+    "equipment": {
+      "name": "Collier de cuir à médaille",
+      "editable_part": "basset_fau_harnachement",
+      "hue_deg": -21,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "basset_fau_corps",
+      "role": "corps",
+      "source_sha256": "e80d8b5424ae2e5e01b9f1068242e703fa0248d8577308b4ea9bc5ae73175367",
+      "sha256": "e7ef6cb2e625b2c19fdb6f166ef4abe8b305c9f3869449b760aef60798d96a64"
+    },
+    {
+      "id": "basset_fau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "1873fc180cead25ba558c6e4f3cdc9e565a23bc4fc835783de2c3e01f54353d1",
+      "sha256": "1998b15d65c4a1a7503067cd7759acd9c78ab44d45f28a3fe3911c7b75b470d4"
+    },
+    {
+      "id": "basset_fau_oreille_d",
+      "role": "oreille_d",
+      "source_sha256": "d6d7e14cc235b7b51031aa41e42f67148f29eaabb38c2d192b574c3a8634d00c",
+      "sha256": "83354d1621c62770644c95d32851b8553ca6aea1b8681881b9d9194534d63e4b"
+    },
+    {
+      "id": "basset_fau_oreille_g",
+      "role": "oreille_g",
+      "source_sha256": "7a601a5ff62f8c34ce8282d94f692dc1cfb2c630182917a99e43c1bb0bfbdc45",
+      "sha256": "e05eb289acdc7c09ed5b0f973b2f7c17c518bc3f6c3892883aba38937486131a"
+    },
+    {
+      "id": "basset_fau_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "bf7efde0433ffee37ac92273ad1f580031a7141cdf48e0f9b4ab55749b912f6c",
+      "sha256": "67f2f79b26963b5086d4a7dc39e8dab1f4847a6dbf45501b9039b5fbc5ab1a9b"
+    },
+    {
+      "id": "basset_fau_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "27f0fe1669857f742f8700f3bae5cb59a34efc6eb8aa237e5641f7e5833555f3",
+      "sha256": "e16c40cd9b5ac56ef9b1e56566c2c38db5c21a10bbbf42cd921fe544be6859d8"
+    },
+    {
+      "id": "basset_fau_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "3fab8dfff7a5f8d16003f626445f6a1b50bd44a74e419d9802b480c69a2b8a79",
+      "sha256": "4c7d705ce707137fce128da405409d0f97228d44732838cf74a151a6ffb3e9c6"
+    },
+    {
+      "id": "basset_fau_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "a391d4190bbe5f0bafc44e50bf198b25e95fc44e2bb61335fdb723e3b7d084f3",
+      "sha256": "3ab6c782bb980e9457445ffe063c59dd86cd60f6d81045a69435a6a7dff8cec1"
+    },
+    {
+      "id": "basset_fau_queue",
+      "role": "queue",
+      "source_sha256": "77a5972b478c4b7fbfe33315af0f87341e9af7809d24f5340ffb2a4b0450611d",
+      "sha256": "d0f569fc899eab0afacfd39603b12b63521f32a54909dbca9fb8c173f0e0315e"
+    },
+    {
+      "id": "basset_fau_tete",
+      "role": "tete",
+      "source_sha256": "459c4eceab156f0434f02f19585df244310bfa7048a301593c0efd50af1a1829",
+      "sha256": "0929df8b8f74b6264b990837a0ec65cf9244b793d62afe17fc1c55858e3a58a8"
+    }
+  ]
+}

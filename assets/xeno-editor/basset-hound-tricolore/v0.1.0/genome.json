@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_basset_hound_tricolore",
+  "species_name": "Basset hound · Tricolore",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.343597,
+        0.384791
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.343597,
+        0.215449
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.343597,
+        0.046106
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.343597,
+        -0.123236
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.343597,
+        -0.292578
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.343597,
+        -0.461921
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "basset_tri_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.050608
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_harnachement",
+      "attach_point": "spine:5",
+      "position": [
+        -5.6e-05,
+        0.023192,
+        0.010147
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_oreille_d",
+      "attach_point": "spine:5",
+      "position": [
+        0.141113,
+        0.028552,
+        -0.116418
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_oreille_g",
+      "attach_point": "spine:5",
+      "position": [
+        -0.141113,
+        0.028552,
+        -0.116418
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.123926,
+        0.007424,
+        0.120244
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.123926,
+        0.007424,
+        0.080344
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.124241,
+        -0.015562,
+        0.030799
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.124241,
+        -0.015562,
+        -0.009101
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.079234,
+        0.047467,
+        0.275669
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "basset_tri_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.124003,
+        -0.144228
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:basset-hound",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "f10c83e17184d1904a928f6572d98c46f769337504673614423ae9c954325c78",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

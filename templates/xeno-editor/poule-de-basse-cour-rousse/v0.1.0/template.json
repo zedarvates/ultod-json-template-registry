@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:poule-de-basse-cour-rousse",
+  "slug": "poule-de-basse-cour-rousse",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:886490f3198ea12cac62af4f6aec4e73e3602f3db9c6261335f232321f42291a",
+  "spec": {
+    "display_name": "Poule de basse-cour · Rousse",
+    "reviewed_model_sha256": "4e574d83e4c29efa54eb46bf6bdab537beed8ad5d05d14eebe56b87b6b022216",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/genome.json",
+    "genome_sha256": "1ca07296d1ed0cc753b7eb5b3d28884bbf40c123d9ce589adadcbd0a4ceab530",
+    "source_recipe_file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "3267f4b3539eafb083216f13013b4be3076fa574f217a833f94e924a5e325648",
+    "registration_file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/registration.json",
+    "registration_sha256": "9f67d426a416d27ff6ad77ecc9526496e3d5e8dd210ff4fe21b19a0e7c66fd4a",
+    "preview_file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/preview.png",
+    "preview_sha256": "b1ffaba7294d48bc530c672fb370e9715704053c916c46c33dda1201c0f0eed4",
+    "godot_preview_file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "4e530310639bbaf04a1341a83953b82e4d2fe7de51f0888b95d1b5b562f2531f",
+    "parts": [
+      {
+        "id": "poule_rou_aile_d",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_aile_d.glb",
+        "sha256": "c42fa7d486d2000b5cf7912addabc20959fcdc96a8db0196707692f49fa0a09c"
+      },
+      {
+        "id": "poule_rou_aile_g",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_aile_g.glb",
+        "sha256": "5cd125eee4332aaaa34e0fca258d264ac1155801a6cc857f02d57aacc2dcfa3f"
+      },
+      {
+        "id": "poule_rou_corps",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_corps.glb",
+        "sha256": "5fab3ae6d34d0f0af895f5a7b7aba003af8b80e265616bd3a5583e0476fdb198"
+      },
+      {
+        "id": "poule_rou_crete",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_crete.glb",
+        "sha256": "ad8d2050a8b9f23c4706ba74a77949aa8641dc9e8de18a80893c0c4e89f1a709"
+      },
+      {
+        "id": "poule_rou_harnachement",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_harnachement.glb",
+        "sha256": "936e905990a9918c35ad222c0aee4e7ecc62fabacea61ab4200a17be66318fe3"
+      },
+      {
+        "id": "poule_rou_patte_d",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_patte_d.glb",
+        "sha256": "ee45ba2a303dca523352137a34535496f02c79c5a5a2f8db31f5253eaf70860d"
+      },
+      {
+        "id": "poule_rou_patte_g",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_patte_g.glb",
+        "sha256": "85059dcb2940aa14eab7761c1436c266a6ecb2babc6a3fb22f93f1bd203c9a58"
+      },
+      {
+        "id": "poule_rou_queue",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_queue.glb",
+        "sha256": "7cd6c0489eea2e405953fb6e89b03a696a58db39e6175ec4f28d9cfb4316befa"
+      },
+      {
+        "id": "poule_rou_tete",
+        "file": "assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/parts/poule_rou_tete.glb",
+        "sha256": "205088b643086af04e01b7003904ebefdde17ab7bd3337494ff7b8e534300405"
+      }
+    ]
+  }
+}

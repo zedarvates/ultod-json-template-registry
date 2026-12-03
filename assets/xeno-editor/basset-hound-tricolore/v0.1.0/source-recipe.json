@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "basset-hound",
+  "variant": "tricolore",
+  "display_name": "Basset hound",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Tricolore",
+    "palette": "Fond blanc cassé, dos noir et oreilles fauves",
+    "equipment": {
+      "name": "Collier de cuir à médaille",
+      "editable_part": "basset_tri_harnachement",
+      "hue_deg": 31,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "basset_tri_corps",
+      "role": "corps",
+      "source_sha256": "4aff553be1f5c06388d8bce577476e0029282739af13f75cf8ee3b346294cd1b",
+      "sha256": "394b5a1b694985b9adaaae9047db00cdd1b34620737be44fc2a48c32bf8fb417"
+    },
+    {
+      "id": "basset_tri_harnachement",
+      "role": "harnachement",
+      "source_sha256": "4b6e82cfe45fb464f2c62a3b7a866f3e261382943abe6745ec594e3ac5223fb8",
+      "sha256": "d23656d95a129892feb4690c39d8bd26de190919979a976f1227d52c6006ff00"
+    },
+    {
+      "id": "basset_tri_oreille_d",
+      "role": "oreille_d",
+      "source_sha256": "18389619451b426db4ffad2d5daac8f3e3d20016d4873fe67503a1f9a46a75f4",
+      "sha256": "8b8e528859c89ea8b506ab4d8ef3c552a4dcdf2edb3bff0ccd679599126a969b"
+    },
+    {
+      "id": "basset_tri_oreille_g",
+      "role": "oreille_g",
+      "source_sha256": "c45a6f388a3781e756f4e3fd9d0b508b68fa646dc82dc622bdd7463ba9fb0172",
+      "sha256": "f68bc8c73e0f56d29d74bf4ef9be4dbec315d7660c52bac2d7298ea6a3b3a591"
+    },
+    {
+      "id": "basset_tri_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "7a1c9850cc3600fd9bced6634fff8536dc7b6767b41605fc77fc6a02e0934147",
+      "sha256": "3e1341e0a5d50f833592d1def7efbf318d96454d2bcb7dcad6bfe4c3c47fa545"
+    },
+    {
+      "id": "basset_tri_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "de2e70248202366bf89468fe5df6789d5a115733b374e53320ac0df0a9054e07",
+      "sha256": "e84a70b3015de3091f8779d10c8964848158325660e6e79909be33f031ee860e"
+    },
+    {
+      "id": "basset_tri_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "e0a704b9c7852d42ebac6dc15d4eb62d7582862aae99f495be9fde1963bd38b1",
+      "sha256": "7a9f01ad4c4c52d2fb1cc2ad9d06ff88b5f8008284cad695b135694e86d6279a"
+    },
+    {
+      "id": "basset_tri_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "8e8b363465ee9efbbc3613a6e74e1582ed21f307aaf747442304e8f51fa61fb0",
+      "sha256": "eda230a39761e9e97341f8773c9c8d508723ac0da4ab6fc7fc8731e8c2511f9c"
+    },
+    {
+      "id": "basset_tri_queue",
+      "role": "queue",
+      "source_sha256": "52f0a304ec81971b781253cb755af2c25743a5f5d35f131eb311e1d119c97229",
+      "sha256": "c0489dc80da3fce788642094a98f4a99071aecfd64ab4630988c61293bab4716"
+    },
+    {
+      "id": "basset_tri_tete",
+      "role": "tete",
+      "source_sha256": "d347edb58de7e2fb2a69a6701a93b2974cb8a7e0c94e7ecccfb263228d26bc2d",
+      "sha256": "064d1c48108d39725a16630123b75f69f6d1019d918e0a2136af71ab2b6c6f64"
+    }
+  ]
+}

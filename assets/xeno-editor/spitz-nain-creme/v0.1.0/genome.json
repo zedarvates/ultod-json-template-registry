@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_spitz_nain_creme",
+  "species_name": "Spitz nain · Crème",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.2538,
+        0.156246
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2538,
+        0.077567
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2538,
+        -0.001113
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2538,
+        -0.079792
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2538,
+        -0.158471
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.2538,
+        -0.23715
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "spitz_cre_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.029883
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_harnachement",
+      "attach_point": "spine:5",
+      "position": [
+        -3.6e-05,
+        0.019256,
+        0.092219
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_oreille_d",
+      "attach_point": "spine:5",
+      "position": [
+        0.06642,
+        0.1818,
+        0.03069
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_oreille_g",
+      "attach_point": "spine:5",
+      "position": [
+        -0.06642,
+        0.1818,
+        0.03069
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.074312,
+        0.000418,
+        0.04486
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.074312,
+        0.000418,
+        0.01966
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.074412,
+        -0.013103,
+        0.058101
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.074412,
+        -0.013103,
+        0.032901
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.047307,
+        0.117172,
+        0.010021
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spitz_cre_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.081,
+        0.001053
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:spitz-nain",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "5b68dbdc61c9c2deef7f1610c8e39a3899da9bfe4b7c726fcb0e833ec8b12486",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
