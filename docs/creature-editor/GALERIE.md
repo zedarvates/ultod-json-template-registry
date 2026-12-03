@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Lanterneux des Lisières
+
+![Lanterneux des Lisières — capture de l’éditeur Xéno](../../assets/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/source-recipe.json)
+
+Monstre d’écorce à trois appuis, coiffé d’une ramure feuillue. Un fanal cerclé de bronze pend à son harnais.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Brisevasque
 
 ![Brisevasque — capture de l’éditeur Xéno](../../assets/xeno-editor/brisevasque-jade/v0.1.0/preview.png)
