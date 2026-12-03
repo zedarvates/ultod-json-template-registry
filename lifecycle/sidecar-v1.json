@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "6ae9255ba0fa5147fcf966865bc59732c379c538c3ee4e7e233287966ff63a0a",
+    "catalog_sha256": "32625dc56275e31ea01bcee562ad6efd8cd1471450cf0df552b0f25b5c05d706",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -26067,6 +26067,17 @@
     },
     {
       "ref": "monsters:coursier-des-aurores@1.0.0",
+      "kind": "monster-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "monsters:crapaud-des-orgues@1.0.0",
       "kind": "monster-template",
       "stage": "experimental",
       "status_source": "catalog-status",
@@ -90459,6 +90470,28 @@
     },
     {
       "ref": "xeno-editor:coursier-des-aurores@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:crapaud-des-orgues-soufre@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:crapaud-des-orgues-tourbe@0.1.0",
       "kind": "xeno-editor-template",
       "stage": "experimental",
       "status_source": "catalog-status",

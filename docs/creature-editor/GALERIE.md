@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Crapaud des Orgues
+
+![Crapaud des Orgues — capture de l’éditeur Xéno](../../assets/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/source-recipe.json)
+
+Amphibien trapu aux pattes palmées, coiffé de huit tubes dorsaux creux. Un harnais de cuir retient un résonateur ventral.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Piquebrise des Falaises
 
 ![Piquebrise des Falaises — capture de l’éditeur Xéno](../../assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/preview.png)
