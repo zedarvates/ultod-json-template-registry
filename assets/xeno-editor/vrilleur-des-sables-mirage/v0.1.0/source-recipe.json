@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "vrilleur-des-sables",
+  "variant": "mirage",
+  "display_name": "Vrilleur des Sables",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Mirage",
+    "palette": "Carapace prune sombre, lueurs ambrées",
+    "equipment": {
+      "name": "Harnais de cuir à balise lumineuse",
+      "editable_part": "vrill_mir_harnachement",
+      "hue_deg": -52,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "vrill_mir_aile_d",
+      "role": "aile_d",
+      "source_sha256": "03951bbe333c9961a995a6fd541754ebb98633cfd731133edf0780edcf8a9448",
+      "sha256": "36db66e239447cecf6f92bef17d2a891d4931d837e9f78efef442b3f8b211aca"
+    },
+    {
+      "id": "vrill_mir_aile_g",
+      "role": "aile_g",
+      "source_sha256": "74afc29d7a426f6b133f5876c04aa98dbdfa5b7b8fa97461c7cf9dc596e05c7e",
+      "sha256": "4be4811959578dfb1b1f31982b0f16b24dc4533f0bc094d69b460e231a38598d"
+    },
+    {
+      "id": "vrill_mir_corps",
+      "role": "corps",
+      "source_sha256": "1c51797d610f9c5d1a513d786e9268ea3b781736b72cf55189251ba95e860bfb",
+      "sha256": "d08ae48d1d7ac7d8cca892e28be5af62b010d01bbcf1c2ac4d84532e1a547583"
+    },
+    {
+      "id": "vrill_mir_harnachement",
+      "role": "harnachement",
+      "source_sha256": "f6061e61253ce83ad3a708db4762e382c6874874bdc4cd2abb01c543c279e14a",
+      "sha256": "f727a1da0a03db57c26afff1221655f987c26d9c01a2a161b9d3a3b77effe257"
+    },
+    {
+      "id": "vrill_mir_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "e5fe6c26e78a1cdcff13e00ade0fde39a375d810b1d282f1de83cf677a9e1ffe",
+      "sha256": "da355eb01350d8477ba5003440f21cbd5f41d0ba8c4ceede39a17eb9b7a8e2f4"
+    },
+    {
+      "id": "vrill_mir_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "fb0283555038059b197f392470558513a67fd30efe6e0f525cf2fc3d23f99808",
+      "sha256": "9f1de6a2ab74ad75b7d80cf25b1533126ae0d41c7ecf72b0067dba4f45b0b7a9"
+    },
+    {
+      "id": "vrill_mir_queue",
+      "role": "queue",
+      "source_sha256": "439656dfebc87d49ff7cf59b42b8b0df591c86df1cd2489655c362d1bc16d77a",
+      "sha256": "478fec6605ad4fb4c9b32a5283e3842503ff2b904135d1356df354ccc5c0971c"
+    },
+    {
+      "id": "vrill_mir_tete",
+      "role": "tete",
+      "source_sha256": "e891cf57f6774fcd609908dea4da3fb7d36b041108ff79dec9e260b21a32c469",
+      "sha256": "100ba0ecb86103fc3f6c41db309ebce0ddec5de957a7f42fb9de1118fba26a02"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "12916bfc8385ba0552f7329d5ed467477e414ac6de404f990070ade29c5508a9",
+    "catalog_sha256": "e39fa00e79b12ffb66f024ac74fef1b01a007710cfc95f39fd37fdf5c4a53dac",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -52471,6 +52471,26 @@
       "source": {
         "file": "templates/monsters/vespertil-de-la-breche/v1.0.0/template.json",
         "sha256": "07b4b1c9de67064027ac51b5d075ab1b80ddc0ee494611f9592dd2a3519a2eb5"
+      }
+    },
+    {
+      "ref": "monsters:vrilleur-des-sables@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "vrilleur-des-sables",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/vrilleur-des-sables/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/vrilleur-des-sables/v1.0.0/template.json",
+        "sha256": "882346f67cc05c14d097be821f774b04748bd06741ecb70bcbd5bab622ced2e7"
       }
     },
     {
@@ -147373,6 +147393,46 @@
       "source": {
         "file": "templates/xeno-editor/vespertil-de-la-breche-cendre/v0.1.0/template.json",
         "sha256": "c90b6d52184f41af641a86fc0468e73d80bd390e12f5a8c737e3a5129aa5c45c"
+      }
+    },
+    {
+      "ref": "xeno-editor:vrilleur-des-sables-dune@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "vrilleur-des-sables-dune",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/vrilleur-des-sables-dune/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/vrilleur-des-sables-dune/v0.1.0/template.json",
+        "sha256": "8700c87515110a01cd43a7b4cd3f53891c11bd59add8235abb8a96ac4b321f7c"
+      }
+    },
+    {
+      "ref": "xeno-editor:vrilleur-des-sables-mirage@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "vrilleur-des-sables-mirage",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/vrilleur-des-sables-mirage/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/vrilleur-des-sables-mirage/v0.1.0/template.json",
+        "sha256": "c5d1de6c993cbf0aee593b189b31ed7cb034c13bd96edad1307aa8818ad170b1"
       }
     },
     {
