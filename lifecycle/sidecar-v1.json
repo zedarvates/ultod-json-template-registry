@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "99bbf0e72952e46ed1c461403f642a41028921f3dbfd21566e2a8e9c2d1841a3",
+    "catalog_sha256": "3de3d2e4119b1838478227803df4740a8cc1a170bbc522cd10142092a6a20e10",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -25786,6 +25786,17 @@
       "supersedes": [
         "monsters:celestial-creature-0341@0.1.0"
       ],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "monsters:cendrecou-des-cretes@1.0.0",
+      "kind": "monster-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
       "consumer_proof": [],
       "unproven": true,
       "release_notes": null
@@ -90346,6 +90357,28 @@
       "release_notes": {
         "summary": "Initial review genome for the original brown bear (source build 02)."
       }
+    },
+    {
+      "ref": "xeno-editor:cendrecou-des-cretes-basalte@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:cendrecou-des-cretes-ocre@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
     },
     {
       "ref": "xeno-editor:chevre-des-haies@0.1.0",

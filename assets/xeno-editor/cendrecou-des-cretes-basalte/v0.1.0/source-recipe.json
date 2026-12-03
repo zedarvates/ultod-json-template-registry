@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "cendrecou-des-cretes",
+  "variant": "basalte",
+  "display_name": "Cendrecou des Crêtes",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Basalte",
+    "palette": "Plumage gris-bleu, crête vert minéral",
+    "equipment": {
+      "name": "Plastron à cabochon et harnais de cuir",
+      "editable_part": "cendrecou_bas_harnachement",
+      "hue_deg": 18,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "cendrecou_bas_aile_d",
+      "role": "aile_d",
+      "source_sha256": "96b894d94f1040b8af8d5443ab15bee63a2c9b1d695d7575be912c6c6f903eba",
+      "sha256": "074963b0a4091e92516a921d2011bb7282d74f610976f85eb17a41a9df8a4a18"
+    },
+    {
+      "id": "cendrecou_bas_aile_g",
+      "role": "aile_g",
+      "source_sha256": "3be14dd5debee0166b0d3496fc270a687bfeb046fc62b0f2cc6ba5947f49e8b6",
+      "sha256": "de1ac13f7158ca39b9ad25008c359d9d4e89a88271d2f6b71257eb868a742471"
+    },
+    {
+      "id": "cendrecou_bas_cornes",
+      "role": "cornes",
+      "source_sha256": "a06eb418b34900b04aa867b752e83920b94a8ab16ca67461f83ae893876b93ba",
+      "sha256": "805919e904b21dc6db804e2d9390bd374b91fc06075128149d531c94b1fcdea8"
+    },
+    {
+      "id": "cendrecou_bas_corps",
+      "role": "corps",
+      "source_sha256": "50a4ff7b47a6c68f6388fd58f53f8e8b02a835f3eb700aa069cfed29bf638953",
+      "sha256": "9b6918625c40c5c5d30526dfa7949b09c0abdc56e15eef4dba069d2167e46dbc"
+    },
+    {
+      "id": "cendrecou_bas_cou",
+      "role": "cou",
+      "source_sha256": "97de1f21791a2140124adfc6ac50af606214844342f1f34e534e989185f8d660",
+      "sha256": "eb654e7f252a76001bf8305650e5443756759e1b4d4dac8de3946cbfcdddd966"
+    },
+    {
+      "id": "cendrecou_bas_harnachement",
+      "role": "harnachement",
+      "source_sha256": "04f19f7d995078a97c1e3cb224399b81a2e0e93877601641b57a04be7b03a9f0",
+      "sha256": "a44ce0cb15eb7537047e76f1fd17982d11b789265b3c746b28511ef921299976"
+    },
+    {
+      "id": "cendrecou_bas_patte_d",
+      "role": "patte_d",
+      "source_sha256": "74f07602e57b0697d8c9cee0b5a6e542bf769431c8371f7b4bbf2aa47f8b3af2",
+      "sha256": "84acce0796ae95610a630fdc4d6436682063b063d09fd4936c2e8c2d93c5e15d"
+    },
+    {
+      "id": "cendrecou_bas_patte_g",
+      "role": "patte_g",
+      "source_sha256": "a3e78a649e408e39f3653030dd39110a04ffb36dfc5fbb16ca5c1aba769a0052",
+      "sha256": "c605abe8a85f8a800decb59519bcaf823961adfeaba522ad98ff02cce9124296"
+    },
+    {
+      "id": "cendrecou_bas_queue",
+      "role": "queue",
+      "source_sha256": "1add67fb64ffd3cef78097c65a8c0b89377adfd4a198168eaa8da08111608118",
+      "sha256": "6d4e19d1f95bb419de817872070c29105124ab4cad733a969c377672fb5d0dc5"
+    },
+    {
+      "id": "cendrecou_bas_tete",
+      "role": "tete",
+      "source_sha256": "73775d996f9aec838cbe29724a73eda31ae490c1ff783b6b452860edbd413c96",
+      "sha256": "8b6e89a142ca437f81a3f4fa7426cb4d846796a1f365ba30ca8bdb4f74ae9b84"
+    }
+  ]
+}

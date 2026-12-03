@@ -6,6 +6,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Cendrecou des Crêtes | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/cendrecou-des-cretes/v1.0.0/README.md) |
 | Raie des Failles | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/raie-des-failles/v1.0.0/README.md) |
 | Lanterneux des Lisières | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/lanterneux-des-lisieres/v1.0.0/README.md) |
 | Brisevasque | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/brisevasque/v1.0.0/README.md) |
