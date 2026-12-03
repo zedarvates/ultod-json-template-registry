@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_epervier_des_bocages_brun",
+  "species_name": "Épervier des Bocages · Brun",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.218654,
+        0.103641
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.218654,
+        0.060952
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.218654,
+        0.018263
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.218654,
+        -0.024426
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.218654,
+        -0.067115
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.218654,
+        -0.109804
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "epervier_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.051765,
+        0.00996,
+        0.074602
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.051765,
+        0.00996,
+        0.074602
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.01088
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.058146,
+        -0.025152
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.04725,
+        -0.166004,
+        0.092465
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.04416,
+        -0.076086,
+        0.080444
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.04416,
+        -0.076086,
+        0.052844
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.006047,
+        0.127659
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "epervier_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.112246,
+        -0.039173
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:epervier-des-bocages",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "0c1058fb9da05d37a160f9f8d64e31b780c008985b8e333cf7e037c167cbcc5f",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

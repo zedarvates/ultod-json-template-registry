@@ -36030,6 +36030,25 @@
       ]
     },
     {
+      "id": "monsters:autour-des-forets",
+      "slug": "autour-des-forets",
+      "family": "monsters",
+      "name": "autour-des-forets",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/autour-des-forets/v1.0.0/template.json",
+      "sha256": "00c4258d5af83cd0eb5c32ecc4aca85408a930b53a88768a06014913c12b9117",
+      "spec_checksum": "sha256:f3e964a96fd3503f662c3a209376a3432f13b3855e3af72dc7a33db1ce6109fc",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:basset-hound",
       "slug": "basset-hound",
       "family": "monsters",
@@ -43138,6 +43157,25 @@
       "supersedes": [
         "monsters:elemental-creature-0157@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:epervier-des-bocages",
+      "slug": "epervier-des-bocages",
+      "family": "monsters",
+      "name": "epervier-des-bocages",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/epervier-des-bocages/v1.0.0/template.json",
+      "sha256": "411eedcb03ed25464a8b48761a4c93aa1b1384a8513eaa3e2a11798f0d3ae456",
+      "spec_checksum": "sha256:2a2df9062c5eb276fbaf15647cce07a3fca0d300936bc862022f0cd02458c781",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "id": "monsters:faisan-des-lisieres",
@@ -139179,6 +139217,44 @@
       "sha256": "6cb97906d1977b66a1aaa3d756b30a0164bf739642be4ba6e1aa356cea3dbaf3"
     },
     {
+      "id": "xeno-editor:autour-des-forets-brun-strie",
+      "slug": "autour-des-forets-brun-strie",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:04f0d80eadec9d09da91b1c2f49615ecce6f0da0400445c9c43a04ab9e0c42d0",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "autour-des-forets-brun-strie",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/autour-des-forets-brun-strie/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "5bcd2bb650cb874fbba82bd9387e511f36f25750d105d143c6ae6113935ac190"
+    },
+    {
+      "id": "xeno-editor:autour-des-forets-gris-perle",
+      "slug": "autour-des-forets-gris-perle",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:c02a7dc6aa27eebc1a1919027906dd7322c5f9560c3c09a715d180341823d900",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "autour-des-forets-gris-perle",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/autour-des-forets-gris-perle/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "7e5a12ec8334a070b2ef53e8ee2c28ebce4c78357a1215d65b40a26e693a06ac"
+    },
+    {
       "id": "xeno-editor:basset-hound-fauve-blanc",
       "slug": "basset-hound-fauve-blanc",
       "family": "xeno-editor",
@@ -139861,6 +139937,44 @@
       "file": "templates/xeno-editor/doe-original/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "e2c92674cd87f7f55d91ea6a46d7c8d4d7af6475f3205d3fc514ebf837805eab"
+    },
+    {
+      "id": "xeno-editor:epervier-des-bocages-bleu-roux",
+      "slug": "epervier-des-bocages-bleu-roux",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:873558fe384b19e7f0e9b897a110fc8c54a25f764d70f22424efe39905ca4a73",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "epervier-des-bocages-bleu-roux",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "9943bc9b10e1ebcf29069b0f86b1fd1a5ad430ee68b735eb0f3a799efa3c9b01"
+    },
+    {
+      "id": "xeno-editor:epervier-des-bocages-brun",
+      "slug": "epervier-des-bocages-brun",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:b321f310545e3b4ab8ac18bdec8b309efd771d1a017e7dbcbb7869bc34359d5b",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "epervier-des-bocages-brun",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/epervier-des-bocages-brun/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "68ceecc2064ec7af52d150537e7a2144a42b48a3f19656f5622edd2f45892177"
     },
     {
       "id": "xeno-editor:faisan-des-lisieres-cuivre",

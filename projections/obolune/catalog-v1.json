@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "8ea9cb8ac3bbd8f7698356d40c10d0cdbc2ccd1820ad03f47c126ba7e0551a6f",
+    "catalog_sha256": "ca3567c88980b29492aa08849d9b28dad741b55c34591a44b25b7525b6302e31",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -36769,6 +36769,26 @@
       }
     },
     {
+      "ref": "monsters:autour-des-forets@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "autour-des-forets",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/autour-des-forets/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/autour-des-forets/v1.0.0/template.json",
+        "sha256": "00c4258d5af83cd0eb5c32ecc4aca85408a930b53a88768a06014913c12b9117"
+      }
+    },
+    {
       "ref": "monsters:basset-hound@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -43893,6 +43913,26 @@
       "source": {
         "file": "templates/monsters/elemental-creature-0157/v1.0.0/template.json",
         "sha256": "da46d0240a65f60f6b9ce51adad832e16da4a66e3f9c9cac1cd1f9bfed06c823"
+      }
+    },
+    {
+      "ref": "monsters:epervier-des-bocages@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "epervier-des-bocages",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/epervier-des-bocages/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/epervier-des-bocages/v1.0.0/template.json",
+        "sha256": "411eedcb03ed25464a8b48761a4c93aa1b1384a8513eaa3e2a11798f0d3ae456"
       }
     },
     {
@@ -146816,6 +146856,46 @@
       }
     },
     {
+      "ref": "xeno-editor:autour-des-forets-brun-strie@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "autour-des-forets-brun-strie",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/autour-des-forets-brun-strie/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/autour-des-forets-brun-strie/v0.1.0/template.json",
+        "sha256": "5bcd2bb650cb874fbba82bd9387e511f36f25750d105d143c6ae6113935ac190"
+      }
+    },
+    {
+      "ref": "xeno-editor:autour-des-forets-gris-perle@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "autour-des-forets-gris-perle",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/autour-des-forets-gris-perle/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/autour-des-forets-gris-perle/v0.1.0/template.json",
+        "sha256": "7e5a12ec8334a070b2ef53e8ee2c28ebce4c78357a1215d65b40a26e693a06ac"
+      }
+    },
+    {
       "ref": "xeno-editor:basset-hound-fauve-blanc@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -147533,6 +147613,46 @@
       "source": {
         "file": "templates/xeno-editor/doe-original/v0.1.0/template.json",
         "sha256": "e2c92674cd87f7f55d91ea6a46d7c8d4d7af6475f3205d3fc514ebf837805eab"
+      }
+    },
+    {
+      "ref": "xeno-editor:epervier-des-bocages-bleu-roux@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "epervier-des-bocages-bleu-roux",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/template.json",
+        "sha256": "9943bc9b10e1ebcf29069b0f86b1fd1a5ad430ee68b735eb0f3a799efa3c9b01"
+      }
+    },
+    {
+      "ref": "xeno-editor:epervier-des-bocages-brun@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "epervier-des-bocages-brun",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/epervier-des-bocages-brun/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/epervier-des-bocages-brun/v0.1.0/template.json",
+        "sha256": "68ceecc2064ec7af52d150537e7a2144a42b48a3f19656f5622edd2f45892177"
       }
     },
     {

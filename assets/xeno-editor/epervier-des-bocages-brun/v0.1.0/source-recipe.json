@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "epervier-des-bocages",
+  "variant": "brun",
+  "display_name": "Épervier des Bocages",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun",
+    "palette": "Dos brun et poitrine sable barrée de noisette",
+    "equipment": {
+      "name": "Bague de patte à rivet oblong",
+      "editable_part": "epervier_bru_harnachement",
+      "hue_deg": -32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "epervier_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "bbbd0a6d75387e76c1dbacd4e0823051a551d14cf5a90e1be0aa2f326fad6b58",
+      "sha256": "bf7814b258554860267ec792d5fc577849fbee33aca1999c51cf271ae77e00cc"
+    },
+    {
+      "id": "epervier_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "1e6bd76dc7a236051978f1f8021ae4fc7de441b6f2ea74207c0abda57f0855cb",
+      "sha256": "4abc8dd8bc03cbebe779e8dd94b4126de4ca40c1aeb8b7cbb89fdf3d390aaa02"
+    },
+    {
+      "id": "epervier_bru_corps",
+      "role": "corps",
+      "source_sha256": "3a1b6faae58dfe1b7ffecf707875f5c4097b1222b4920ca47312d401b15b1dd9",
+      "sha256": "eeecbf6f419017a4321cb3e3f5a9e75ac93c398258999949d56ecb18c8a015ee"
+    },
+    {
+      "id": "epervier_bru_cou",
+      "role": "cou",
+      "source_sha256": "8ee388a7e2728f61242dd4c88f61aba5cd4ecaa2a7c42ab860ff87ec721cf786",
+      "sha256": "376f9c4dacd93aae431bc27e2902ee102d35b9aeab8e19ef669097f0e58bc4cb"
+    },
+    {
+      "id": "epervier_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "2ac0c3f4ed6e953dd223a693ae19eb0c07814fa1f9c744894de5fb33a41bb78c",
+      "sha256": "fa4a2cb12d0899fc92fc93ee5811bf2d70917db117b2dc096c36f260845bf935"
+    },
+    {
+      "id": "epervier_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "c4a822ac35285c0102d5d46a986f1712f219dd48b51c821d381c1ae37c133cbf",
+      "sha256": "be4cab373b1e13fa72e906fafe149b51b48e77aa8ed020448d1893a0c6a0d23e"
+    },
+    {
+      "id": "epervier_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "3fb3e03dbedc19a88ced82f5d751c2f5e5673f6c6a7988f043eda263d38b337e",
+      "sha256": "924f28f504e6805bbcd59de980480e4a630d1248f9a7107b3afb9ef39a6a6c1f"
+    },
+    {
+      "id": "epervier_bru_queue",
+      "role": "queue",
+      "source_sha256": "bb2d8e82f70157b3702ca67e919df14afb0fc4d54a3912af9daa02923086c496",
+      "sha256": "84e0ac534b2cfebf4fc60a30fdc645f6f23ef91408890f5d48a902ae7a144ae4"
+    },
+    {
+      "id": "epervier_bru_tete",
+      "role": "tete",
+      "source_sha256": "6ceeca9e8075396e7573e1ceda24236f2e5f97a0a6e1d52c3de3c981b2445cc5",
+      "sha256": "b623fbd4e2c42c05e73862ec284cbc22f36ad8b66287159e0ffc4fcc86d21ca8"
+    }
+  ]
+}

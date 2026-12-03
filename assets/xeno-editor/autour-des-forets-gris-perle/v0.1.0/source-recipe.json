@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "autour-des-forets",
+  "variant": "gris-perle",
+  "display_name": "Autour des Forêts",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Gris perle",
+    "palette": "Dos gris, sourcil pâle et ventre finement barré",
+    "equipment": {
+      "name": "Bracelet de patte en cuir à boucle",
+      "editable_part": "autour_gri_harnachement",
+      "hue_deg": 18,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "autour_gri_aile_d",
+      "role": "aile_d",
+      "source_sha256": "c3c00eb546af482e4ad936e126da1a47c985c8408c9924e68128f50d53810495",
+      "sha256": "32553143031e9f372ed21992298a0406d6c92888ad8eac4746f2cc90e651cdbe"
+    },
+    {
+      "id": "autour_gri_aile_g",
+      "role": "aile_g",
+      "source_sha256": "92aa24e125fd92953591b281bb8bf6c4987dbf56d95c0adac4f8a4017199ff7d",
+      "sha256": "d8cd5257a3a50c0ae60de050d9a6277f1c98fcd9438168a28e4b7ca2dae6f20c"
+    },
+    {
+      "id": "autour_gri_corps",
+      "role": "corps",
+      "source_sha256": "709a950aecd8cf04a53325abf6dd174405a6803072dda6098f9dd4401d14a2bb",
+      "sha256": "d5fcbf64fdbae7a5902df1501504fe3cbe4466aa67f4ab082a564ade0d25edac"
+    },
+    {
+      "id": "autour_gri_cou",
+      "role": "cou",
+      "source_sha256": "2c82110ddf149449f2ed61fbdb23f7758afe09ffd31ff4866256d377cdbafff3",
+      "sha256": "d82715ea6423d457eba76fc9fb001c63fa3483ffced030d149324ee7f931be1b"
+    },
+    {
+      "id": "autour_gri_harnachement",
+      "role": "harnachement",
+      "source_sha256": "88ec0bc20bf5be9b55874c4b1c8584f5f80c1ef391a877812ba79a3fdf406bd7",
+      "sha256": "89a87e4bd76a4749deeedb99b939aab24975e271191952892e0ddcb8cdf3b490"
+    },
+    {
+      "id": "autour_gri_patte_d",
+      "role": "patte_d",
+      "source_sha256": "4915de7920855e319cbf7691f0a68dc1244ef092449fdc7675ec940f79d67e04",
+      "sha256": "d08b646d37da4b479e91a9b8c743967c5969a9db86c2f64044e8ae37a8719eb6"
+    },
+    {
+      "id": "autour_gri_patte_g",
+      "role": "patte_g",
+      "source_sha256": "10d619eb8b02b46fcbb045b8d4327b2482524d3f48ee6c3c8c4e0d4d5a6339f0",
+      "sha256": "c7143d74da6f03b099e16c79d49fb240f0ce00db263fbc1c37d1115db67feddb"
+    },
+    {
+      "id": "autour_gri_queue",
+      "role": "queue",
+      "source_sha256": "cad2a206786dd28aa15028a20859bb33b573eacaceab2beec7309f2b49eb9f12",
+      "sha256": "9a86df7264ea4dd509406b33664e8c149edc0068ccca6982562d7829f0045123"
+    },
+    {
+      "id": "autour_gri_tete",
+      "role": "tete",
+      "source_sha256": "b534587f97053956c2cec3d56e456ad550de64807c1fa7af878cdb53946bd27c",
+      "sha256": "82dffc2600d437506221cc2ac6a8b2e8927d0d67ef14932ca5ee3813e25696dc"
+    }
+  ]
+}

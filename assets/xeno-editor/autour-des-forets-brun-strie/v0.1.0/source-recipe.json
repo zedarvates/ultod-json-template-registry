@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "autour-des-forets",
+  "variant": "brun-strie",
+  "display_name": "Autour des Forêts",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun strié",
+    "palette": "Dos brun et poitrine claire striée de brun",
+    "equipment": {
+      "name": "Bracelet de patte en cuir à boucle",
+      "editable_part": "autour_bru_harnachement",
+      "hue_deg": -36,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "autour_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "c3acdec0e5f2981020267ea4b121e1972518f0ffe6b781f93c40c6c6b41195b4",
+      "sha256": "1df856be3b24a2ab32451ea6274d5472b7ed35d311c4d729905261a2ec6e7a7a"
+    },
+    {
+      "id": "autour_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "728a9203988b4d7e83808e3175419f8961a38877bf47b7808298fe1e3627cbdf",
+      "sha256": "83c0f8cd3a8e937aafaf768b3683571c52a07f9ad0b07c74dbec6aee6777569c"
+    },
+    {
+      "id": "autour_bru_corps",
+      "role": "corps",
+      "source_sha256": "a7ad95f8f7f05d59f5f2312e4de772dae7b0eb1bddb49cbc129bc364d680f6b9",
+      "sha256": "1abdb5f1a8568ab2e2b98f9578be96e932978bfdcc85ca247286ae429e5d9c55"
+    },
+    {
+      "id": "autour_bru_cou",
+      "role": "cou",
+      "source_sha256": "bac3f61d32de021c51a3c8179f0a143c83587ab29dfc87d01a1180260e1400fa",
+      "sha256": "1dc512d96deaf0346e90f22850e78a60a454f1def38ab546e611c5f45006cf1b"
+    },
+    {
+      "id": "autour_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "b4240509095f0f80e7ed6c0a504fe86b5951d7690010d9166ea05356c0fb5078",
+      "sha256": "e1f3a66f7845e31f35e02e60eeebf587ced20201b003061e8b0d54cd55dd6562"
+    },
+    {
+      "id": "autour_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "cfe9970f2c6dbe6a8e1dd7dc1853ae016bf17ce14b94f04b6017a07b141809aa",
+      "sha256": "1cf8d4d98300dfbe3612fa53a9bfb1ce7931f0d4304e9697067bb3d7339b36fc"
+    },
+    {
+      "id": "autour_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "759193b019175a55191cb3fefa9f38132cd339b653894c83f2a3073095a5fb86",
+      "sha256": "00b9d14f8aa6a6c15ba0f5c6e8f979b04a96b0320f960c6f8e6ea15427304767"
+    },
+    {
+      "id": "autour_bru_queue",
+      "role": "queue",
+      "source_sha256": "d71439dd951f08c878e7255af6e23db80aeaeb75856f4838476457b4c7a3941f",
+      "sha256": "cdd9280a81f47084b5b21bd455f8728bf24ead3790197b6c4ce44000704b4d8a"
+    },
+    {
+      "id": "autour_bru_tete",
+      "role": "tete",
+      "source_sha256": "78505603a8bde8fd3d35e221629f398ad304039c925ded8286854792c3b421e8",
+      "sha256": "766d38b1f42829675e86ea590c6be5162e9d10c7b01e104228da67fbfa0c0b92"
+    }
+  ]
+}
