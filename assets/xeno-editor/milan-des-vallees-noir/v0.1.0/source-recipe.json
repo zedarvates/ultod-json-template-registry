@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "milan-des-vallees",
+  "variant": "noir",
+  "display_name": "Milan des Vallées",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Noir",
+    "palette": "Plumage brun sombre, tête gris brun et queue brun froid",
+    "equipment": {
+      "name": "Bracelet de patte en cuir à grelot",
+      "editable_part": "milan_noi_harnachement",
+      "hue_deg": -33,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "milan_noi_aile_d",
+      "role": "aile_d",
+      "source_sha256": "ce832aafdb310576cd38d9b6d127027a55cb2d68a4e41c980faf69b0e760fc34",
+      "sha256": "f8297d4e1c923ef81670235be54032195ba3184182a153e4c9dd040337efff77"
+    },
+    {
+      "id": "milan_noi_aile_g",
+      "role": "aile_g",
+      "source_sha256": "fedf2b640fb21a430487e0a64367e4cc94adbf9675ba85f2466e510d94938c91",
+      "sha256": "a2d2af3a3d8f09045e44a76229a55e01bef1e1231f4daa4ee693bcf3af3679da"
+    },
+    {
+      "id": "milan_noi_corps",
+      "role": "corps",
+      "source_sha256": "290d0ecbcdd8ab26d2db92a306359683d7a3f43bf37f39d25380c61ac3af57bf",
+      "sha256": "374cd16a184d58ac6f865a24bf466636006ece6b9ac747443ea664d18fe2e437"
+    },
+    {
+      "id": "milan_noi_cou",
+      "role": "cou",
+      "source_sha256": "5f26aa8971c51f5ab3f2039bfcc067cce63877aa1f238866a5d2010f8db283c7",
+      "sha256": "9ac0b64dbe9e31572b5c126feaf5a4da1b507d5ec72772734d796e512c35ec29"
+    },
+    {
+      "id": "milan_noi_harnachement",
+      "role": "harnachement",
+      "source_sha256": "2dd63fafb0e97955a43f9a115818c72e72c64d0b0ef9fa9592ebf8210cdabf95",
+      "sha256": "25443afba07b64222c6f57c7773ba58cbdf2184d3891fc1a849d56bed41545a7"
+    },
+    {
+      "id": "milan_noi_patte_d",
+      "role": "patte_d",
+      "source_sha256": "a625016ed2e16f81b25ccb212723ed6a1eb2a0df64585fa23b6830ababc299a7",
+      "sha256": "0f36571e2e3e20ed01a972f9efdea6f3e98343072f5a16d4b2d2c6f7669ad5a5"
+    },
+    {
+      "id": "milan_noi_patte_g",
+      "role": "patte_g",
+      "source_sha256": "e274729e23f2533f65f1f6fcbd7fe2251c24ea21d6c753dc920e9f7e8d4d8939",
+      "sha256": "83d3eef64697209e44cacae04e6704cf6f545f8dd08ed4c483bf58c818fabdbc"
+    },
+    {
+      "id": "milan_noi_queue",
+      "role": "queue",
+      "source_sha256": "9e2d9e4372b0f1764e8d1979e045b1760bf859fcc83e4d79a04f38a328aad1d9",
+      "sha256": "f1f102907589e1ee053b717848db0ccb6400e7590165f863e6a1ea25a2596f7d"
+    },
+    {
+      "id": "milan_noi_tete",
+      "role": "tete",
+      "source_sha256": "52cff4d2f4cbe666d517fa59e70d36bc5c041e4cbae004f61d2746e7b500a8f8",
+      "sha256": "3f5a59b6689c2614685829c23bdab6eb7c403bef184cf644144bbb801bd5fa85"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_milan_des_vallees_noir",
+  "species_name": "Milan des Vallées · Noir",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.322455,
+        0.161679
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.322455,
+        0.097891
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.322455,
+        0.034103
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.322455,
+        -0.029685
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.322455,
+        -0.093473
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.322455,
+        -0.157261
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "milan_noi_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.126189,
+        0.012827,
+        0.097365
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.126189,
+        0.012827,
+        0.097365
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.014333
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.083952,
+        -0.029594
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.077152,
+        -0.255419,
+        0.129377
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.067799,
+        -0.123891,
+        0.113863
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.067799,
+        -0.123891,
+        0.074695
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.012709,
+        0.146816
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "milan_noi_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.182649,
+        -0.060263
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:milan-des-vallees",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "a9de2814f353f8716f0910464336de9e5dfb2830cdf6933475fb37fa02808536",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

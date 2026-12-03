@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "buse-des-pres",
+  "variant": "claire",
+  "display_name": "Buse des Prés",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Claire",
+    "palette": "Plumage sable, ventre crème et tête grise",
+    "equipment": {
+      "name": "Bague de patte à médaillon",
+      "editable_part": "buse_cla_harnachement",
+      "hue_deg": -29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "buse_cla_aile_d",
+      "role": "aile_d",
+      "source_sha256": "d26c3ac831e862a64032fe88edba19dd87f5e76b0582375992ada8fc29908f21",
+      "sha256": "9383d293c2a6863d7a5218ee32a9e3b05d5516d960add8a86554a1576212a59b"
+    },
+    {
+      "id": "buse_cla_aile_g",
+      "role": "aile_g",
+      "source_sha256": "80514d91a1032d811745856958f4955f68796cbe979550c5da4bbee8811a4e37",
+      "sha256": "be7296f7ecfc308697fa113ba429f00eed89a4932c1b5a5329e7f0ce9f00e3a7"
+    },
+    {
+      "id": "buse_cla_corps",
+      "role": "corps",
+      "source_sha256": "f70a0a36e3e895e052110c0d087a0238772d7c3c63c9989d1aaf453dd99afd3f",
+      "sha256": "321f88396ac9ce7524b5ff1947154fc0910e65b9417fdd1d8b6e1de6f3ba44b4"
+    },
+    {
+      "id": "buse_cla_cou",
+      "role": "cou",
+      "source_sha256": "b5583a48019444fc67ff1790e3e407bb3a8a313bf064f313ecd99b0b04fa0bf7",
+      "sha256": "985c4d0b49fbebd79a30abad48831b32681b43bba177e8a1af7dc57f3e25ff44"
+    },
+    {
+      "id": "buse_cla_harnachement",
+      "role": "harnachement",
+      "source_sha256": "3bd260d8e1bc0aa2e8a74222f0ec5d24643cdb4193a8ced564c4773f4ea9d6e0",
+      "sha256": "31d8790a13141fa16d798167169815ea3fad4e2b6deb1027e205478f802fcccf"
+    },
+    {
+      "id": "buse_cla_patte_d",
+      "role": "patte_d",
+      "source_sha256": "12c8f32b850db2360f7163a72d713f3e4690530d2ac7d2e2d34270cf579ef9d1",
+      "sha256": "89eb9f1d5195e96347f659566c2ed02799d30156f400c3fed626b181df39e7ab"
+    },
+    {
+      "id": "buse_cla_patte_g",
+      "role": "patte_g",
+      "source_sha256": "487ad79fb3a0c652648e7844cb8f5cc80ae8da2b4c422851a2bb99b259814c4a",
+      "sha256": "6403883b7e6138218740a6ac2c1adace204f473c9b8226bfbffdacdb1da293d4"
+    },
+    {
+      "id": "buse_cla_queue",
+      "role": "queue",
+      "source_sha256": "a649924ada6520cea2647d0104fe8c94ab1ff3e4e8c38477b5a36b7b24a04868",
+      "sha256": "9a1e5b5445709386be328a288f080b4a44a6de2f4516e20b386e541aa57acecb"
+    },
+    {
+      "id": "buse_cla_tete",
+      "role": "tete",
+      "source_sha256": "7c50aff802cd34a406c4eb35171aa58c74c228ec2f0a570561aed2a20f75d6b0",
+      "sha256": "efeae9ac115c8d5c92047e8a484630e8c3bf3340052292351a6ed34e93fc87a7"
+    }
+  ]
+}
