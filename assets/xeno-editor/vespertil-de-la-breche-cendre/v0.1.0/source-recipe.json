@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "vespertil-de-la-breche",
+  "variant": "cendre",
+  "display_name": "Vespertil de la Brèche",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cendre",
+    "palette": "Peau brune, membranes cuivre",
+    "equipment": {
+      "name": "Harnachement de cuir et plastron à cabochon",
+      "editable_part": "vespertil_cen_harnachement",
+      "hue_deg": -46,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "vespertil_cen_aile_d",
+      "role": "aile_d",
+      "source_sha256": "eca7bcc7958dba129fed33802257e8acb7bdd2bbec9fabd4cb620d19653163d4",
+      "sha256": "9b6b52a5a14cd2ef2ad456ed07a66c682c22e259baa39b51b483ba84820dd801"
+    },
+    {
+      "id": "vespertil_cen_aile_g",
+      "role": "aile_g",
+      "source_sha256": "2557e193add2eb3a93b69427219c151b64c2dd95d563ab3ab06736e825d2685b",
+      "sha256": "fb1684064c82d0659f5bbe311255325a09ac80595820cefa6e6507e9aa902f27"
+    },
+    {
+      "id": "vespertil_cen_cornes",
+      "role": "cornes",
+      "source_sha256": "a4a49b5c9f94d5fa26545ef7f89a86127fb3dd0a31dff6566d2efcfb8d09c3b2",
+      "sha256": "d678de549052e2f7026e0dc5adc42f7f15cd5c33e2b6412d295eeb56edb21c88"
+    },
+    {
+      "id": "vespertil_cen_corps",
+      "role": "corps",
+      "source_sha256": "a0b58b50cec312ade2eda37f2c799ed3b3d722ef74f6389426482ff84a7d5df4",
+      "sha256": "82bac62068c50173969d4359a0f8ed58fd01e0e5b2ea411d753d0f777f6116c7"
+    },
+    {
+      "id": "vespertil_cen_harnachement",
+      "role": "harnachement",
+      "source_sha256": "1553e91eccc9b69602998cc227b21de4b0f3bcde77359a1e6d5b6e8ebde09c20",
+      "sha256": "a4c24f508daafd2796522b0412207e273d2fcd70c3ae0c1dac4976437f0cde13"
+    },
+    {
+      "id": "vespertil_cen_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "b5bd112235dc574a6a49b7e0a9ea46ff737a623273799b74afe00a910b1bea84",
+      "sha256": "1de9e40238abae75856100e85e840b52c77addf9f7e08bf71284ec3fa0bdf02d"
+    },
+    {
+      "id": "vespertil_cen_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "240bf8460fbd32663c11579b8d90ac81827dbaf8e43b5109d3d8407e700913f2",
+      "sha256": "2b7fa2840f3f3aa86e5bbd22ea69ddf99c1cd4c5a50d913fb996668ad30d2c38"
+    },
+    {
+      "id": "vespertil_cen_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "c4cb34a63fa943cb33a470105f6190a2f5b77f5dcd0a498179a700692a22360a",
+      "sha256": "b03804136fe71f7033464bdb5b3ba45a3acda5cf19495657246d42fc41fa0571"
+    },
+    {
+      "id": "vespertil_cen_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "57e96819f1b573039fb4c5b0dbb3d7e12dd8af287265ea77a6fee31ec619afb7",
+      "sha256": "dbb3ad7f12657acf57d088dc3de11c98baa09c32dc09104c12e710dc767070a4"
+    },
+    {
+      "id": "vespertil_cen_queue",
+      "role": "queue",
+      "source_sha256": "82dc93241384ee07bb42883442022b65ebbbf22456842d58101c8bbc077cac5a",
+      "sha256": "c6af7b894fb02026ff3f1e2b0ab4f7925ca8ac6519b425cb1132be5abc299c9d"
+    },
+    {
+      "id": "vespertil_cen_tete",
+      "role": "tete",
+      "source_sha256": "f23bb57d5df3476eb3940edcdc2a7f161f249e98f1942f731d68f8ecb70017f2",
+      "sha256": "e56110e7c625408438039468573359d730b58d532a288910dd261acb9c06fd86"
+    }
+  ]
+}

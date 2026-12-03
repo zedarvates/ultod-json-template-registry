@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_brisevasque_jade",
+  "species_name": "Brisevasque · Jade",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.924464,
+        0.743124
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.924464,
+        0.470455
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.924464,
+        0.197786
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.924464,
+        -0.074884
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.924464,
+        -0.347553
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.924464,
+        -0.620223
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "brisev_jad_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.046564
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000395,
+        0.153677,
+        -0.092786
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        1.148639,
+        0.237375,
+        0.283426
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -1.148639,
+        0.237375,
+        0.283426
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        1.138639,
+        0.237375,
+        -0.086328
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -1.138639,
+        0.237375,
+        -0.086328
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_patte_milieu_d",
+      "attach_point": "spine:3",
+      "position": [
+        1.227426,
+        0.236517,
+        0.234884
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_patte_milieu_g",
+      "attach_point": "spine:3",
+      "position": [
+        -1.227426,
+        0.236517,
+        0.234884
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_pince_d",
+      "attach_point": "spine:5",
+      "position": [
+        1.142167,
+        -0.2639,
+        -0.6811
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_pince_g",
+      "attach_point": "spine:5",
+      "position": [
+        -1.166158,
+        -0.270294,
+        -0.8233
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "brisev_jad_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.134383,
+        -0.230592
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:brisevasque",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "5e1062bc4fb4cc068f6bc5128e7a4d49418f54e940a5dad42556404007a91884",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

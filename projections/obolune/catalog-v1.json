@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "8c70af288897038863f581852f3ade8d241af459bdf1b05f0d4b7a406945de64",
+    "catalog_sha256": "312a516763cd2d6ee636271618269c61052f9aefdd4852f99a71dcc4fe3c5e26",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -40805,6 +40805,26 @@
       }
     },
     {
+      "ref": "monsters:brisevasque@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "brisevasque",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/brisevasque/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/brisevasque/v1.0.0/template.json",
+        "sha256": "4fa4f30279e7e442738b1abeacb39dbc395e1ca291996e6a2a50be8e50b62621"
+      }
+    },
+    {
       "ref": "monsters:celestial-creature-0078@0.1.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -52351,6 +52371,26 @@
       "source": {
         "file": "templates/monsters/undead-creature-0427/v1.0.0/template.json",
         "sha256": "4ca1fecb1fc9903ed8e304e1cce30e1772225322035a1f684719d9d92ff315fd"
+      }
+    },
+    {
+      "ref": "monsters:vespertil-de-la-breche@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "vespertil-de-la-breche",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/vespertil-de-la-breche/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/vespertil-de-la-breche/v1.0.0/template.json",
+        "sha256": "07b4b1c9de67064027ac51b5d075ab1b80ddc0ee494611f9592dd2a3519a2eb5"
       }
     },
     {
@@ -146016,6 +146056,46 @@
       }
     },
     {
+      "ref": "xeno-editor:brisevasque-jade@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "brisevasque-jade",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/brisevasque-jade/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/brisevasque-jade/v0.1.0/template.json",
+        "sha256": "1af8eb41c66d9f87c6d46fd8583c0a866878b31f6dc80df4e6f64bd6d876163f"
+      }
+    },
+    {
+      "ref": "xeno-editor:brisevasque-rouille@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "brisevasque-rouille",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/brisevasque-rouille/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/brisevasque-rouille/v0.1.0/template.json",
+        "sha256": "70464a06965bffaf88fe722346254e88bb57829f90b0e45a2bb61881c49d16c2"
+      }
+    },
+    {
       "ref": "xeno-editor:brown-bear-original@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -147013,6 +147093,46 @@
       "source": {
         "file": "templates/xeno-editor/vache-pie/v0.1.0/template.json",
         "sha256": "06c31077453284f4300eb137ed1c65f359f63f4c4ed92b5174b7f2a9c567b53c"
+      }
+    },
+    {
+      "ref": "xeno-editor:vespertil-de-la-breche-ardoise@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "vespertil-de-la-breche-ardoise",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/vespertil-de-la-breche-ardoise/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/vespertil-de-la-breche-ardoise/v0.1.0/template.json",
+        "sha256": "e7b970e71b37c6ff0a73732a8c78869b66cecddc3f2bfc54c8fe567cadefa413"
+      }
+    },
+    {
+      "ref": "xeno-editor:vespertil-de-la-breche-cendre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "vespertil-de-la-breche-cendre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/vespertil-de-la-breche-cendre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/vespertil-de-la-breche-cendre/v0.1.0/template.json",
+        "sha256": "c90b6d52184f41af641a86fc0468e73d80bd390e12f5a8c737e3a5129aa5c45c"
       }
     },
     {
