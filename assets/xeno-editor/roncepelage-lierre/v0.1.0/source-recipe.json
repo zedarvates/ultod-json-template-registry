@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "roncepelage",
+  "variant": "lierre",
+  "display_name": "Roncepelage",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Lierre",
+    "palette": "Robe vert mousse, rayures sombres et yeux vert clair",
+    "equipment": {
+      "name": "Collier de cuir renforcé à médaillon",
+      "editable_part": "ronce_lie_harnachement",
+      "hue_deg": 42,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "ronce_lie_corps",
+      "role": "corps",
+      "source_sha256": "1a0ca8f872ded51a7f4b3f7514329c550298cbfddd94c2fbb98f683757836a03",
+      "sha256": "4878a1e3105c6fc16647ee1bdac1ef717faade37fa271c7c84a36552ee0dede7"
+    },
+    {
+      "id": "ronce_lie_criniere",
+      "role": "criniere",
+      "source_sha256": "346dbbb5f6fb94add442a1386ac380403886fb8e3dccf6b1da278743e27b3ac9",
+      "sha256": "f1feeafad2ed77fb3bb45bb00e32be91897bc58664ebf2707648a129d7983b4d"
+    },
+    {
+      "id": "ronce_lie_harnachement",
+      "role": "harnachement",
+      "source_sha256": "7e923aad1fb152c9d68e42f0a1a5c0091242ec20c3753d34c55cc4e9a5150e8c",
+      "sha256": "1e73cfd24c85dc8c001d997cc09b406618fc96885842991447847eba93d6d714"
+    },
+    {
+      "id": "ronce_lie_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "40cec66f3bd5cc170c7cb0a830a6b5b42da00decaa26425aeb3d1dc0697c6bf8",
+      "sha256": "3c008c70311271cb63585b765bc612c676d1af5193465a6c1f667d70e28c4263"
+    },
+    {
+      "id": "ronce_lie_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "7f76c1b384b6df97f5a489a2b6ef200b2e9838d22c192813ed70edf57e32626b",
+      "sha256": "09a7721d84e6a89f6ad4ef53d25b1c4d21083eaf297355b961b33a0502e02071"
+    },
+    {
+      "id": "ronce_lie_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "b35f9ae5b55921598cf1033b1e4fbc57ba316c76b37eabaea9d0b29f037672d1",
+      "sha256": "377518e4ac007dd4c49b03fda2cddc25bb96ad3a6913288e014d71523d40c749"
+    },
+    {
+      "id": "ronce_lie_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "b2803716c7833f170bdbe73b02ae1b5011b0148e8786990a1233a29319596067",
+      "sha256": "06af5ed10042cf4d1c2c3994eff1b8c7f4b7f2866b1d60f78d09b789aa3d5c44"
+    },
+    {
+      "id": "ronce_lie_queue",
+      "role": "queue",
+      "source_sha256": "e90a1dd7425a6743101a69df22fe819abb00bc18eebf273014a5ec425a544258",
+      "sha256": "d2a9c1c59730ade42cf9ccc116a2f7799b6c4c17d2e3f2b3a65673f679226370"
+    },
+    {
+      "id": "ronce_lie_tete",
+      "role": "tete",
+      "source_sha256": "6d31b86f4c3193ee2674d867887fb9d720e1c009361020513728f17891737cd5",
+      "sha256": "d9a1c3d4b1cc8b0ab5016cf41c690175b7fe3b7959fcbfb6116c48dea44a0e30"
+    }
+  ]
+}

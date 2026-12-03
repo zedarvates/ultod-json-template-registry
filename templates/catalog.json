@@ -50302,6 +50302,25 @@
       ]
     },
     {
+      "id": "monsters:roncepelage",
+      "slug": "roncepelage",
+      "family": "monsters",
+      "name": "roncepelage",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/roncepelage/v1.0.0/template.json",
+      "sha256": "7a83c7c578e4179f71247cb264b9914d70025d53be3fdc1c07f627fa594e3559",
+      "spec_checksum": "sha256:bc8d454440db76b9f1efc933cfaa0f482acb04d32572a435db8763240c9db264",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:ronge-braise",
       "slug": "ronge-braise",
       "family": "monsters",
@@ -139522,6 +139541,44 @@
       "file": "templates/xeno-editor/raie-des-failles-quartz/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "ea08c75f91c76fa133a3689827944f31b176c7e889d0a10a42fb5c5b50588814"
+    },
+    {
+      "id": "xeno-editor:roncepelage-chataigne",
+      "slug": "roncepelage-chataigne",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:846a6b695f91a464e48d4da375d658f8d78bb25ead5de4c7190960f9694724c7",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "roncepelage-chataigne",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/roncepelage-chataigne/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "d4ffde077ecab5769aaa086eb4f5b5c7e18fe30bf679a89e658a9cf24f3aa746"
+    },
+    {
+      "id": "xeno-editor:roncepelage-lierre",
+      "slug": "roncepelage-lierre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:a671d07fe09a1ce05cad9233c94c9be331223a7338d15249a88a3cc50dd45da0",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "roncepelage-lierre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/roncepelage-lierre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "a2572b30b649566f51ab2d47f13abdab54c8eb0e9161dd0894b82264b0756e93"
     },
     {
       "id": "xeno-editor:ronge-braise",

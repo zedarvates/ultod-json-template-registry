@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "e39fa00e79b12ffb66f024ac74fef1b01a007710cfc95f39fd37fdf5c4a53dac",
+    "catalog_sha256": "bac01d69e951201a2f0135b2445a9d55f137155e17d163570e803df9af664ba9",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -51044,6 +51044,26 @@
       "source": {
         "file": "templates/monsters/rift-creature-0399/v1.0.0/template.json",
         "sha256": "3f9c9840c12789943152ffb10451872d68bbc91fc77868ac52c09be02a531d9f"
+      }
+    },
+    {
+      "ref": "monsters:roncepelage@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "roncepelage",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/roncepelage/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/roncepelage/v1.0.0/template.json",
+        "sha256": "7a83c7c578e4179f71247cb264b9914d70025d53be3fdc1c07f627fa594e3559"
       }
     },
     {
@@ -147173,6 +147193,46 @@
       "source": {
         "file": "templates/xeno-editor/raie-des-failles-quartz/v0.1.0/template.json",
         "sha256": "ea08c75f91c76fa133a3689827944f31b176c7e889d0a10a42fb5c5b50588814"
+      }
+    },
+    {
+      "ref": "xeno-editor:roncepelage-chataigne@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "roncepelage-chataigne",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/roncepelage-chataigne/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/roncepelage-chataigne/v0.1.0/template.json",
+        "sha256": "d4ffde077ecab5769aaa086eb4f5b5c7e18fe30bf679a89e658a9cf24f3aa746"
+      }
+    },
+    {
+      "ref": "xeno-editor:roncepelage-lierre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "roncepelage-lierre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/roncepelage-lierre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/roncepelage-lierre/v0.1.0/template.json",
+        "sha256": "a2572b30b649566f51ab2d47f13abdab54c8eb0e9161dd0894b82264b0756e93"
       }
     },
     {

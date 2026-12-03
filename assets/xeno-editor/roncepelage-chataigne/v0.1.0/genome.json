@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_roncepelage_chataigne",
+  "species_name": "Roncepelage · Châtaigne",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.943986,
+        0.758444
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.943986,
+        0.445073
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.943986,
+        0.131701
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.943986,
+        -0.18167
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.943986,
+        -0.495042
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.943986,
+        -0.808413
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "ronce_cha_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.080541
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_criniere",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.247966,
+        -0.404142
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_harnachement",
+      "attach_point": "spine:5",
+      "position": [
+        -0.000112,
+        0.083584,
+        -0.042073
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.224,
+        -0.033596,
+        0.240982
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.224,
+        -0.033596,
+        0.108982
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.22971,
+        -0.047296,
+        -0.033657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.22971,
+        -0.047296,
+        -0.165657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.452021,
+        -0.045512,
+        0.694154
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "ronce_cha_tete",
+      "attach_point": "spine:5",
+      "position": [
+        -2.1e-05,
+        0.287842,
+        -0.224176
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:roncepelage",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "7beac012cf998d7753dacbaf6c794c9888dfdfb9d701f7b192a73d060623068d",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
