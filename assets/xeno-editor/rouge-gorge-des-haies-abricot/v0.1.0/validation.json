@@ -1,0 +1,222 @@
+{
+  "editor_sha256": "7bc2dfae9a3c446bbc04a3499c9428bd685d3b4cc0aa00d1f71572e6feb94e18",
+  "godot": {
+    "bounds_m": [
+      0.0950920060276985,
+      0.148829892277718,
+      0.170721158385277
+    ],
+    "file_sha256": "7bc2dfae9a3c446bbc04a3499c9428bd685d3b4cc0aa00d1f71572e6feb94e18",
+    "meshes": 38,
+    "mode": "Godot Compatibility static import"
+  },
+  "parts": 8,
+  "editor_preview_sha256": "c197dbfbd5a7ca9a42342136d521f8c1f36e56b4ca9fb3c4cf4f46fca633e27e",
+  "equipment_hue_deg": -24,
+  "material_factors": {
+    "body": [
+      [
+        "back",
+        [
+          0.611765,
+          0.568627,
+          0.517647,
+          1.0
+        ]
+      ],
+      [
+        "belly",
+        [
+          0.917647,
+          0.862745,
+          0.772549,
+          1.0
+        ]
+      ],
+      [
+        "bib",
+        [
+          0.858824,
+          0.584314,
+          0.384314,
+          1.0
+        ]
+      ]
+    ],
+    "equipment": [
+      [
+        "bronze teinte",
+        [
+          0.662745,
+          0.337255,
+          0.294118,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "equipment_edit": {
+    "harness_id": "rougegorge_abr_harnachement",
+    "original_y_m": -0.063551,
+    "edited_y_m": 0.016449
+  },
+  "plumage_texture_pixels": {
+    "rougegorge_abr_aile_d": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "317708c91eb5404a759d92dc0ae97ef841874a6e247e3680621df71c8a3b1721"
+      ]
+    ],
+    "rougegorge_abr_aile_g": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "317708c91eb5404a759d92dc0ae97ef841874a6e247e3680621df71c8a3b1721"
+      ]
+    ]
+  },
+  "editor_export_adjustment": {
+    "native_sha256": "16d87c069d5d26ddc7f26dc61fb81f44e010430753fea14c927bbbad345ed63b",
+    "removed_guide": "ContinuousBodySkin"
+  },
+  "editor_static_view": {
+    "volume": {
+      "loaded": true,
+      "name": "assembled.glb",
+      "sha256": "7bc2dfae9a3c446bbc04a3499c9428bd685d3b4cc0aa00d1f71572e6feb94e18",
+      "bytes": 493456,
+      "triangles": 7780,
+      "mesh_nodes": 38,
+      "dimensions_m_xyz": [
+        0.095092,
+        0.14883,
+        0.170721
+      ],
+      "delivery": "review_only",
+      "implementation_status": "scaffolding_proxy",
+      "server_authoritative": false,
+      "embedded_skeleton": false,
+      "skinned_meshes": 0,
+      "bone_count": 0,
+      "rig_overlay": null,
+      "material_mode": "source",
+      "vertex_colored_meshes": 0,
+      "textured_meshes": 0,
+      "uv0_meshes": 2,
+      "embedded_basecolor_meshes": 2,
+      "embedded_normal_meshes": 0,
+      "embedded_orm_meshes": 0,
+      "embedded_roughness_meshes": 0,
+      "pbr_complete": false,
+      "pbr_limitation": "basecolor_only_or_incomplete",
+      "appearance_status": "source_material_review"
+    },
+    "procedural_clearance": {
+      "ok": false,
+      "active": true,
+      "finite_bounds": true,
+      "volumes": 8,
+      "sampled_vertices": 985,
+      "floor_y": -0.005,
+      "body_exterior_minimum": 0.48,
+      "pair_overlap_maximum": 0.58,
+      "violations": [
+        {
+          "type": "body_intrusion",
+          "key": "65:source",
+          "uid": 65,
+          "part_id": "rougegorge_abr_aile_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.01982599877125025,
+              0.06706718045926094,
+              -0.024697820068597796
+            ],
+            "max": [
+              0.04754600122874975,
+              0.11060481954073906,
+              0.06025782006859779
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "66:source",
+          "uid": 66,
+          "part_id": "rougegorge_abr_aile_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.04754600122874975,
+              0.06706718045926094,
+              -0.024697820068597796
+            ],
+            "max": [
+              -0.01982599877125025,
+              0.11060481954073906,
+              0.06025782006859779
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "69:source",
+          "uid": 69,
+          "part_id": "rougegorge_abr_patte_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.00801545927283168,
+              0.002723291039004927,
+              -0.011832273805022244
+            ],
+            "max": [
+              0.030668540727168323,
+              0.066446,
+              0.03207627380502223
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "70:source",
+          "uid": 70,
+          "part_id": "rougegorge_abr_patte_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.030668540727168323,
+              0.002723291039004927,
+              -0.023712272873699668
+            ],
+            "max": [
+              -0.00801545927283168,
+              0.066446,
+              0.020196272873699662
+            ]
+          }
+        }
+      ],
+      "floor_penetrations": 0,
+      "body_intrusions": 4,
+      "mirror_collapses": 0,
+      "appendix_overlaps": 0
+    }
+  }
+}

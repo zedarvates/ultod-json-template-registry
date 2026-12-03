@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_busard_des_marais_brun",
+  "species_name": "Busard des Marais · Brun",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.312809,
+        0.163765
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.312809,
+        0.102106
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.312809,
+        0.040446
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.312809,
+        -0.021213
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.312809,
+        -0.082873
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.312809,
+        -0.144533
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "busard_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.132798,
+        0.038671,
+        0.097078
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.132798,
+        0.038671,
+        0.097078
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.011739
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.080158,
+        -0.024928
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.068882,
+        -0.244129,
+        0.117819
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.064912,
+        -0.096396,
+        0.100121
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.064912,
+        -0.096396,
+        0.062145
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.010022,
+        0.084395
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "busard_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.152599,
+        -0.050817
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:busard-des-marais",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "9be8dcbd87ec962ae1f79b489cb3f8ff4a32c241bb7094f992e7e4550cd4873d",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

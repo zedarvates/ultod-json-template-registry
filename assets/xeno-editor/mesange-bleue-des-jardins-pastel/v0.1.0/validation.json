@@ -1,0 +1,222 @@
+{
+  "editor_sha256": "4754325212189edd9dc6f39fe0be89ab9f38d7549466a525cf1a1798563d1711",
+  "godot": {
+    "bounds_m": [
+      0.0739700049161911,
+      0.132219314575195,
+      0.149680092930794
+    ],
+    "file_sha256": "4754325212189edd9dc6f39fe0be89ab9f38d7549466a525cf1a1798563d1711",
+    "meshes": 39,
+    "mode": "Godot Compatibility static import"
+  },
+  "parts": 8,
+  "editor_preview_sha256": "4a1b4f23aeaab1bb10916fae76702709b4d9ef9a40121a67f6f749dadfa1b6b7",
+  "equipment_hue_deg": -29,
+  "material_factors": {
+    "body": [
+      [
+        "back",
+        [
+          0.584314,
+          0.635294,
+          0.466667,
+          1.0
+        ]
+      ],
+      [
+        "belly",
+        [
+          0.898039,
+          0.827451,
+          0.552941,
+          1.0
+        ]
+      ]
+    ],
+    "equipment": [
+      [
+        "accent",
+        [
+          0.901961,
+          0.890196,
+          0.847059,
+          1.0
+        ]
+      ],
+      [
+        "bronze teinte",
+        [
+          0.662745,
+          0.309804,
+          0.294118,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "equipment_edit": {
+    "harness_id": "mesange_pas_harnachement",
+    "original_y_m": -0.055917,
+    "edited_y_m": 0.024083
+  },
+  "plumage_texture_pixels": {
+    "mesange_pas_aile_d": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "19edf3b3f300b481efca70d54af769c84cdd3b8df4cb155114f9c581f2fd1a76"
+      ]
+    ],
+    "mesange_pas_aile_g": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "19edf3b3f300b481efca70d54af769c84cdd3b8df4cb155114f9c581f2fd1a76"
+      ]
+    ]
+  },
+  "editor_export_adjustment": {
+    "native_sha256": "b972c90ab96da13d224bcb3fadb442d50a0037ac646e1d067a21f273c2022129",
+    "removed_guide": "ContinuousBodySkin"
+  },
+  "editor_static_view": {
+    "volume": {
+      "loaded": true,
+      "name": "assembled.glb",
+      "sha256": "4754325212189edd9dc6f39fe0be89ab9f38d7549466a525cf1a1798563d1711",
+      "bytes": 487136,
+      "triangles": 7272,
+      "mesh_nodes": 39,
+      "dimensions_m_xyz": [
+        0.07397,
+        0.132219,
+        0.14968
+      ],
+      "delivery": "review_only",
+      "implementation_status": "scaffolding_proxy",
+      "server_authoritative": false,
+      "embedded_skeleton": false,
+      "skinned_meshes": 0,
+      "bone_count": 0,
+      "rig_overlay": null,
+      "material_mode": "source",
+      "vertex_colored_meshes": 0,
+      "textured_meshes": 0,
+      "uv0_meshes": 2,
+      "embedded_basecolor_meshes": 2,
+      "embedded_normal_meshes": 0,
+      "embedded_orm_meshes": 0,
+      "embedded_roughness_meshes": 0,
+      "pbr_complete": false,
+      "pbr_limitation": "basecolor_only_or_incomplete",
+      "appearance_status": "source_material_review"
+    },
+    "procedural_clearance": {
+      "ok": false,
+      "active": true,
+      "finite_bounds": true,
+      "volumes": 8,
+      "sampled_vertices": 928,
+      "floor_y": -0.005,
+      "body_exterior_minimum": 0.48,
+      "pair_overlap_maximum": 0.58,
+      "violations": [
+        {
+          "type": "body_intrusion",
+          "key": "17:source",
+          "uid": 17,
+          "part_id": "mesange_pas_aile_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.012625000853389502,
+              0.058937825929403304,
+              -0.0217039929702878
+            ],
+            "max": [
+              0.0369849991466105,
+              0.0971981740705967,
+              0.0529539929702878
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "18:source",
+          "uid": 18,
+          "part_id": "mesange_pas_aile_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.0369849991466105,
+              0.058937825929403304,
+              -0.0217039929702878
+            ],
+            "max": [
+              -0.012625000853389502,
+              0.0971981740705967,
+              0.0529539929702878
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "21:source",
+          "uid": 21,
+          "part_id": "mesange_pas_patte_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.007044373801305889,
+              0.0023932550912797515,
+              -0.010398149001896381
+            ],
+            "max": [
+              0.02695162619869411,
+              0.058392000000000006,
+              0.02818814900189638
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "22:source",
+          "uid": 22,
+          "part_id": "mesange_pas_patte_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.02695162619869411,
+              0.0023932550912797515,
+              -0.02083814900189638
+            ],
+            "max": [
+              -0.007044373801305889,
+              0.058392000000000006,
+              0.017748149001896384
+            ]
+          }
+        }
+      ],
+      "floor_penetrations": 0,
+      "body_intrusions": 4,
+      "mirror_collapses": 0,
+      "appendix_overlaps": 0
+    }
+  }
+}

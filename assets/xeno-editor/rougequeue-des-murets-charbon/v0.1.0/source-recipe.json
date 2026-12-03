@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "rougequeue-des-murets",
+  "variant": "charbon",
+  "display_name": "Rougequeue des Murets",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Charbon",
+    "palette": "Plumage sombre et queue rouille vive",
+    "equipment": {
+      "name": "Bague de patte à petite capsule",
+      "editable_part": "rougequeue_cha_harnachement",
+      "hue_deg": 29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "rougequeue_cha_aile_d",
+      "role": "aile_d",
+      "source_sha256": "a959ae766f1075b68832844339ddb32efdfcb34d5f6c8d53c95ded9f8db36659",
+      "sha256": "105d64795332b8e7a19900245297dcd065cf78cea00d094a501b3c4965abee6c"
+    },
+    {
+      "id": "rougequeue_cha_aile_g",
+      "role": "aile_g",
+      "source_sha256": "8853f867fe957feb2bc4e2d8788e3918cbab3049d1d32291b3f0395dfcc1ba1c",
+      "sha256": "c24b49f62609b080853eca8e20f00d5b96cbe1ab5b6347df510813f0f4597ad1"
+    },
+    {
+      "id": "rougequeue_cha_corps",
+      "role": "corps",
+      "source_sha256": "8d97ac0fef77c8bb2ca8240b3f59a6e07668e5cba67dde60fbda64c20fff8253",
+      "sha256": "1f14a7bda2dd1ef5d88006711687853cbde33ee464e7898ac5f6f708ee0666d6"
+    },
+    {
+      "id": "rougequeue_cha_harnachement",
+      "role": "harnachement",
+      "source_sha256": "171836e1d2cebd79e6fc6765f4c89c0a68a57be3a052ad954914975f1ba799fa",
+      "sha256": "7a7172f675994228b87c8390c4930f7834b128e47f3cc148370d0a45de365527"
+    },
+    {
+      "id": "rougequeue_cha_patte_d",
+      "role": "patte_d",
+      "source_sha256": "0efdd45068a4198730394e9018ef2297d8fe0ee4c2f68c993fc45cb30ca125a2",
+      "sha256": "f56555df58a1e25cbf68c991d926ac2487eb5a90d54df269e89334d9987475c6"
+    },
+    {
+      "id": "rougequeue_cha_patte_g",
+      "role": "patte_g",
+      "source_sha256": "a3e504f63838b88f477cf45810ee675cc383c152ede3dac5449e3e861510127a",
+      "sha256": "1477d6a38d02781386fdd6a46e00dd012052bd798289b41eec6cc550a5221c35"
+    },
+    {
+      "id": "rougequeue_cha_queue",
+      "role": "queue",
+      "source_sha256": "225abfde4bfa3865f8506b1372cbbb005e38d20b5bdf33a32bbd33375d3556d0",
+      "sha256": "f33b300507ddd4cd395536b5be73bc935ce93e6f114dd76eea30140b74bb65dd"
+    },
+    {
+      "id": "rougequeue_cha_tete",
+      "role": "tete",
+      "source_sha256": "9275f3dcfb360ff804b7675f255e6039f992bfa941fbf842fc19a262484fb242",
+      "sha256": "ebfd00cc7299a87335d15bb9bb9326b34a23489ac7a8151b0bbe15867ab191c7"
+    }
+  ]
+}

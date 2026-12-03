@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "moineau-des-toits",
+  "variant": "bavette",
+  "display_name": "Moineau des Toits",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Bavette",
+    "palette": "Calotte grise, nuque rousse et bavette sombre",
+    "equipment": {
+      "name": "Bague de patte à rivet oblong",
+      "editable_part": "moineau_bav_harnachement",
+      "hue_deg": 16,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "moineau_bav_aile_d",
+      "role": "aile_d",
+      "source_sha256": "888ff74df6347a73e8e80578c7a8571df70bc54cc92e34e53f94c672f0ecd66f",
+      "sha256": "ee822fa200921b91d91147d2495ce881978edbfa15b933b2483326c7a518473e"
+    },
+    {
+      "id": "moineau_bav_aile_g",
+      "role": "aile_g",
+      "source_sha256": "005ee976263c35737bd3320201cb942bff4fdb0d99c53bd6064ea26863ef9349",
+      "sha256": "8437c23b98394b8a6769184595ec1812a83bde690329771008136f5fc7eecda3"
+    },
+    {
+      "id": "moineau_bav_corps",
+      "role": "corps",
+      "source_sha256": "e9c6a413d5d1a169f72ef4c6351d58706aeb113027b623cd6da891913d0a8d88",
+      "sha256": "1d364f994fcbe6b1b5b8259374f6f9fec0db4ac1ee94d0499f564a90bc9a86e6"
+    },
+    {
+      "id": "moineau_bav_harnachement",
+      "role": "harnachement",
+      "source_sha256": "daae2eaf3bb4138ba49527df41fc8d4085caa60c0f9f9d00db610102b9ba4b60",
+      "sha256": "bec5010ae5048b51cbc8fae3a01182b6121bcb19485bd7f581a97dd3bddb398a"
+    },
+    {
+      "id": "moineau_bav_patte_d",
+      "role": "patte_d",
+      "source_sha256": "766cb394a4ac04253940b69b371be3373bdab99b88727fbaab8082346b18859b",
+      "sha256": "2853c4e928afae89abe9ab711290d01f6e4475126e780d43042a687df125e233"
+    },
+    {
+      "id": "moineau_bav_patte_g",
+      "role": "patte_g",
+      "source_sha256": "89cb71b9b6cc1e813a26d6c9fc0ec101d59b01fd7794efaa07c9bd1b1d426685",
+      "sha256": "ac600aaaba3f23e75da1ca5cf20e54b1240458418349899187101586f36782a7"
+    },
+    {
+      "id": "moineau_bav_queue",
+      "role": "queue",
+      "source_sha256": "8b757876a8d4358acab7fae3ef3c7a707bdaa903aa87f08e8a77b4fdbb6153ea",
+      "sha256": "38d7266396acffeb84de4dc1570f17c062a469b1dc8ad6166ec55750e1b01fb2"
+    },
+    {
+      "id": "moineau_bav_tete",
+      "role": "tete",
+      "source_sha256": "71b24476baf2f33458dbdadb94d4d849ae4979cfe4af3dde33de3f5e051f05a8",
+      "sha256": "6ddd67ffda71b9803fb0e0dfa1e1847fa7607303ce1539c2c267002e8be11836"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_rougequeue_des_murets_brun",
+  "species_name": "Rougequeue des Murets · Brun",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.089659,
+        0.041796
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.089659,
+        0.023733
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.089659,
+        0.00567
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.089659,
+        -0.012393
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.089659,
+        -0.030455
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.089659,
+        -0.048518
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "rougequeue_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.027644,
+        0.003888,
+        0.029433
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.027644,
+        0.003888,
+        0.029433
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.005185
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.022816,
+        -0.066932,
+        0.042201
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.020368,
+        -0.019689,
+        0.041113
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.020368,
+        -0.019689,
+        0.028603
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.013633,
+        0.041921
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rougequeue_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.043503,
+        -0.006937
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:rougequeue-des-murets",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "2558efbe6f1b1a21f471dbdb5d82b73a2a265a7943bae4883f20436046b73cbd",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

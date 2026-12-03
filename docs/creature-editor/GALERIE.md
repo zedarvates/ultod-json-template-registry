@@ -6,6 +6,66 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Moineau des Toits
+
+![Moineau des Toits — capture de l’éditeur Xéno](../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/moineau-des-toits-bavette/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/source-recipe.json)
+
+Petit passereau trapu au bec conique, aux ailes barrées et à queue courte.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Rouge-gorge des Haies
+
+![Rouge-gorge des Haies — capture de l’éditeur Xéno](../../assets/xeno-editor/rouge-gorge-des-haies-cuivre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/rouge-gorge-des-haies-cuivre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/rouge-gorge-des-haies-cuivre/v0.1.0/source-recipe.json)
+
+Passereau rond à plastron orange qui remonte jusqu’au visage.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Rougequeue des Murets
+
+![Rougequeue des Murets — capture de l’éditeur Xéno](../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/source-recipe.json)
+
+Passereau élancé à bec fin et à queue rousse nettement détachée de la silhouette.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Mésange bleue des Jardins
+
+![Mésange bleue des Jardins — capture de l’éditeur Xéno](../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/source-recipe.json)
+
+Petite mésange à calotte bleue, joues claires et ventre jaune.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Balbuzard des Rivages
+
+![Balbuzard des Rivages — capture de l’éditeur Xéno](../../assets/xeno-editor/balbuzard-des-rivages-brun-blanc/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/balbuzard-des-rivages-brun-blanc/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/balbuzard-des-rivages-brun-blanc/v0.1.0/source-recipe.json)
+
+Rapace aux ailes coudées, au bec crochu et au bandeau oculaire foncé.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Busard des Marais
+
+![Busard des Marais — capture de l’éditeur Xéno](../../assets/xeno-editor/busard-des-marais-cendre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/busard-des-marais-cendre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/busard-des-marais-cendre/v0.1.0/source-recipe.json)
+
+Rapace élancé à longues ailes relevées et au croupion clair.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Autour des Forêts
 
 ![Autour des Forêts — capture de l’éditeur Xéno](../../assets/xeno-editor/autour-des-forets-gris-perle/v0.1.0/preview.png)

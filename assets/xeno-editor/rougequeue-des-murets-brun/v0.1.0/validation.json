@@ -1,0 +1,213 @@
+{
+  "editor_sha256": "d17375434c9afb2ab8f5e61c25ded1d78ba7102b5b93e3fe7fbb2aefb10d8e7c",
+  "godot": {
+    "bounds_m": [
+      0.0844780057668686,
+      0.151161834597588,
+      0.216321781277657
+    ],
+    "file_sha256": "d17375434c9afb2ab8f5e61c25ded1d78ba7102b5b93e3fe7fbb2aefb10d8e7c",
+    "meshes": 34,
+    "mode": "Godot Compatibility static import"
+  },
+  "parts": 8,
+  "editor_preview_sha256": "86e82d94ab9c934694b76cf21cbf952e5ff1ae0705758d9b9cc7d92e3f1ee910",
+  "equipment_hue_deg": -28,
+  "material_factors": {
+    "body": [
+      [
+        "back",
+        [
+          0.568627,
+          0.458824,
+          0.388235,
+          1.0
+        ]
+      ],
+      [
+        "belly",
+        [
+          0.776471,
+          0.678431,
+          0.580392,
+          1.0
+        ]
+      ]
+    ],
+    "equipment": [
+      [
+        "bronze teinte",
+        [
+          0.662745,
+          0.313725,
+          0.294118,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "equipment_edit": {
+    "harness_id": "rougequeue_bru_harnachement",
+    "original_y_m": -0.066932,
+    "edited_y_m": 0.013068
+  },
+  "plumage_texture_pixels": {
+    "rougequeue_bru_aile_d": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "91256a4cfe322beb0174453a9635a8c2780a947996ffffac8264237237c8fe49"
+      ]
+    ],
+    "rougequeue_bru_aile_g": [
+      [
+        "plumage aile",
+        512,
+        256,
+        "91256a4cfe322beb0174453a9635a8c2780a947996ffffac8264237237c8fe49"
+      ]
+    ]
+  },
+  "editor_export_adjustment": {
+    "native_sha256": "563142f588b0765d4ad6a9e45e28ae8abb4dd4129e3ac18019b2655724d66841",
+    "removed_guide": "ContinuousBodySkin"
+  },
+  "editor_static_view": {
+    "volume": {
+      "loaded": true,
+      "name": "assembled.glb",
+      "sha256": "d17375434c9afb2ab8f5e61c25ded1d78ba7102b5b93e3fe7fbb2aefb10d8e7c",
+      "bytes": 468552,
+      "triangles": 6224,
+      "mesh_nodes": 34,
+      "dimensions_m_xyz": [
+        0.084478,
+        0.151162,
+        0.216322
+      ],
+      "delivery": "review_only",
+      "implementation_status": "scaffolding_proxy",
+      "server_authoritative": false,
+      "embedded_skeleton": false,
+      "skinned_meshes": 0,
+      "bone_count": 0,
+      "rig_overlay": null,
+      "material_mode": "source",
+      "vertex_colored_meshes": 0,
+      "textured_meshes": 0,
+      "uv0_meshes": 2,
+      "embedded_basecolor_meshes": 2,
+      "embedded_normal_meshes": 0,
+      "embedded_orm_meshes": 0,
+      "embedded_roughness_meshes": 0,
+      "pbr_complete": false,
+      "pbr_limitation": "basecolor_only_or_incomplete",
+      "appearance_status": "source_material_review"
+    },
+    "procedural_clearance": {
+      "ok": false,
+      "active": true,
+      "finite_bounds": true,
+      "volumes": 8,
+      "sampled_vertices": 928,
+      "floor_y": -0.005,
+      "body_exterior_minimum": 0.48,
+      "pair_overlap_maximum": 0.58,
+      "violations": [
+        {
+          "type": "body_intrusion",
+          "key": "97:source",
+          "uid": 97,
+          "part_id": "rougequeue_bru_aile_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.013049000392347573,
+              0.07039174289417267,
+              -0.02937371499747038
+            ],
+            "max": [
+              0.04223899960765243,
+              0.11670225710582734,
+              0.06345371499747038
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "98:source",
+          "uid": 98,
+          "part_id": "rougequeue_bru_aile_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.04223899960765243,
+              0.07039174289417267,
+              -0.02937371499747038
+            ],
+            "max": [
+              -0.013049000392347573,
+              0.11670225710582734,
+              0.06345371499747038
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "101:source",
+          "uid": 101,
+          "part_id": "rougequeue_bru_patte_d",
+          "side": "source",
+          "distal_samples": 1,
+          "exterior_ratio": 1,
+          "maximum_clearance": 0.06800095123558547,
+          "bounds": {
+            "min": [
+              0.008440809297591449,
+              0.0028680583231896206,
+              -0.01246051410195232
+            ],
+            "max": [
+              0.03229519070240855,
+              0.06997,
+              0.03377651410195231
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "102:source",
+          "uid": 102,
+          "part_id": "rougequeue_bru_patte_g",
+          "side": "source",
+          "distal_samples": 1,
+          "exterior_ratio": 1,
+          "maximum_clearance": 0.06800095123558547,
+          "bounds": {
+            "min": [
+              -0.03229519070240855,
+              0.0028680583231896206,
+              -0.02497051549893618
+            ],
+            "max": [
+              -0.008440809297591449,
+              0.06997,
+              0.021266515498936173
+            ]
+          }
+        }
+      ],
+      "floor_penetrations": 0,
+      "body_intrusions": 4,
+      "mirror_collapses": 0,
+      "appendix_overlaps": 0
+    }
+  }
+}

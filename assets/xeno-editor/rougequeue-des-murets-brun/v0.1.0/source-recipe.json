@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "rougequeue-des-murets",
+  "variant": "brun",
+  "display_name": "Rougequeue des Murets",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun",
+    "palette": "Dos brun doux, ventre beige et queue cuivrée",
+    "equipment": {
+      "name": "Bague de patte à petite capsule",
+      "editable_part": "rougequeue_bru_harnachement",
+      "hue_deg": -28,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "rougequeue_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "0ffd4d200bf0406bdbecb279b546984a5e9f6e23c0f4be3760e46e1dceacd960",
+      "sha256": "b88908d5383d29f1a5736309ddcb13c8d2b3fdae0276f5c2fb186f0d9a100bfc"
+    },
+    {
+      "id": "rougequeue_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "fded7c3dd7b94e5101f9c75e38a11ae9614ce72dbaf5fc9db70d56f8f12d0e05",
+      "sha256": "e912ab0a3564fc246dab7d06a05fa47d7980d10761d3d535af20a6d355d664ba"
+    },
+    {
+      "id": "rougequeue_bru_corps",
+      "role": "corps",
+      "source_sha256": "ff555a6d781af1175cb37ebf4511d7cf166ca4d1ce6fe8516e6cdf966612bb56",
+      "sha256": "3ef4d971a8b4cb25dd7226ea65af24fb25af44845af497a53857ac80f150f042"
+    },
+    {
+      "id": "rougequeue_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "021a2f8f1250777d9018276e782ea86b73f9d63f7eb5dc073ebde0d3411ed1d3",
+      "sha256": "f8d9c9a80f7b045bb47b0741c216edf18e0f8f111cdeb7542982fd6f25f57d3d"
+    },
+    {
+      "id": "rougequeue_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "5760c02620bd08acece6a3e44ac675fa12b292f9f823782fb55e4eb639a002b5",
+      "sha256": "91aff448d0cb755f63825787c0621c1d360888f9b2edb1af1983d38ea89bc1d2"
+    },
+    {
+      "id": "rougequeue_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "2c746bd8184cda96d507ceed9377c0353c71bf299c15e6ea8e7105ae982b09cf",
+      "sha256": "edaa79b8afb5c35babf08fd7406682b66859e10031da2364bea33688abb74e06"
+    },
+    {
+      "id": "rougequeue_bru_queue",
+      "role": "queue",
+      "source_sha256": "455e3eead8b669a433278b1dc400f3feb169b583e2de6776cef1d6c1f67e87e8",
+      "sha256": "41d73870d150b465c9af02bbcf06b3b09370bb97d730b3a11e24a85add1c49fe"
+    },
+    {
+      "id": "rougequeue_bru_tete",
+      "role": "tete",
+      "source_sha256": "f1ca427e7028ea4f179dfc30c5a2c0de6acf61b033593fcb97cde2e368d7813d",
+      "sha256": "af4aae6da09b06db3db7f7642a1cdb7fc2d7de63cfc4ed93272b5649bcb03cfe"
+    }
+  ]
+}

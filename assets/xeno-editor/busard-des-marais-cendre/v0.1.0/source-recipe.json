@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "busard-des-marais",
+  "variant": "cendre",
+  "display_name": "Busard des Marais",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cendré",
+    "palette": "Manteau gris, ventre clair et pointes d’ailes ardoise",
+    "equipment": {
+      "name": "Bague de patte à deux rivets",
+      "editable_part": "busard_cen_harnachement",
+      "hue_deg": 25,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "busard_cen_aile_d",
+      "role": "aile_d",
+      "source_sha256": "55c0850fd96e4c70ff670ff3f5ae9fe406cfbfe43350e792685a9a48f3b4e817",
+      "sha256": "4eecf74938de10ecb3a5bd5b397573d519769732c1882a2f857f188abf5ecf41"
+    },
+    {
+      "id": "busard_cen_aile_g",
+      "role": "aile_g",
+      "source_sha256": "b93dc8aa5ffa0c04f4a178bb895dd41b64bc3db71a1d353c4a53c178a9a4c7bd",
+      "sha256": "35796d2a5a1e836bc5eccb6edf113a4f56fabb2c0d25f7e7cbc0a042fd2fd02b"
+    },
+    {
+      "id": "busard_cen_corps",
+      "role": "corps",
+      "source_sha256": "5274b87034963edf09dca22b8fe8fcf9bbb60a93b5012b3b3142942553723ab8",
+      "sha256": "b0a1366af8c9fb8cf8ae619a2b7f9fa2435a40c2e929d0e0e71ad793b727124a"
+    },
+    {
+      "id": "busard_cen_cou",
+      "role": "cou",
+      "source_sha256": "44df4f266262b651417c799c1f43c64f9faec61c324dd9041db27d81d7d47915",
+      "sha256": "5beb34d49949e1365e5d908ddbd6acf44c0d702a877d6178ac0ff7167251e4b3"
+    },
+    {
+      "id": "busard_cen_harnachement",
+      "role": "harnachement",
+      "source_sha256": "d44a98d8a4b5910e417410c784e53aee6cdcbc20902ffd65b8c7d0fafbbc8f6f",
+      "sha256": "9bc9d7c3a149a3020b415a71ccfe27ab4e9a952c2b6e89910128eea30f64103a"
+    },
+    {
+      "id": "busard_cen_patte_d",
+      "role": "patte_d",
+      "source_sha256": "2a20ace768b4f979daae5c3bf0d3fdc9d26b838d8d27d8dc0f2036ebbeba1c97",
+      "sha256": "d79e07c40030ebb2a02d5e29dd336dbaef5cb510ae254924800f8c3493e5d666"
+    },
+    {
+      "id": "busard_cen_patte_g",
+      "role": "patte_g",
+      "source_sha256": "8985e0842eccbc056ff720db739939de1d8270248b74ed8cb7a1f0765f6cca31",
+      "sha256": "491fa77e29c51e8152dfb67315f32eb1e9fba30d18d2d0c75cb0c6ab5a89a892"
+    },
+    {
+      "id": "busard_cen_queue",
+      "role": "queue",
+      "source_sha256": "d978286f0411ba25d94f144a750fc0ebca606ec7f46fa7785863942f53b13f5b",
+      "sha256": "c49f5768554ffd33b6119825c01bf90a3185bfd836102e8a50f075096c0c3117"
+    },
+    {
+      "id": "busard_cen_tete",
+      "role": "tete",
+      "source_sha256": "14676b7faeb42a6bae2b85715e05e0542ab4c6e4d7a6d734bc065959e9cb048a",
+      "sha256": "fed9a79c77142e0e828f671600ec5acbb92b40509e002078e4eb6ec6b1882283"
+    }
+  ]
+}

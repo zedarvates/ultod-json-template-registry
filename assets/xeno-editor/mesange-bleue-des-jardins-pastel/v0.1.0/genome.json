@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_mesange_bleue_des_jardins_pastel",
+  "species_name": "Mésange bleue des Jardins · Pastel",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.074883,
+        0.033399
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.074883,
+        0.018621
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.074883,
+        0.003844
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.074883,
+        -0.010934
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.074883,
+        -0.025712
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.074883,
+        -0.04049
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "mesange_pas_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.024805,
+        0.003185,
+        0.026559
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.024805,
+        0.003185,
+        0.026559
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.004468
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.017574,
+        -0.055917,
+        0.035514
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.016998,
+        -0.016491,
+        0.034607
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.016998,
+        -0.016491,
+        0.024167
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.006684,
+        0.020715
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "mesange_pas_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.041252,
+        -0.005789
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:mesange-bleue-des-jardins",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "0016cffe2e88b50c3241d9be1eab53c778351b51df3a2f3f5e7aee28d3616d9f",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

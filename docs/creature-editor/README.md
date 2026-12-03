@@ -6,6 +6,12 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Moineau des Toits | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/moineau-des-toits/v1.0.0/README.md) |
+| Rouge-gorge des Haies | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/rouge-gorge-des-haies/v1.0.0/README.md) |
+| Rougequeue des Murets | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/rougequeue-des-murets/v1.0.0/README.md) |
+| Mésange bleue des Jardins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/mesange-bleue-des-jardins/v1.0.0/README.md) |
+| Balbuzard des Rivages | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/balbuzard-des-rivages/v1.0.0/README.md) |
+| Busard des Marais | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/busard-des-marais/v1.0.0/README.md) |
 | Autour des Forêts | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/autour-des-forets/v1.0.0/README.md) |
 | Épervier des Bocages | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/epervier-des-bocages/v1.0.0/README.md) |
 | Milan des Vallées | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/milan-des-vallees/v1.0.0/README.md) |

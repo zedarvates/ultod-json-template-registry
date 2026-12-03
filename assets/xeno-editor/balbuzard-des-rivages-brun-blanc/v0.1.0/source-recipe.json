@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "balbuzard-des-rivages",
+  "variant": "brun-blanc",
+  "display_name": "Balbuzard des Rivages",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun et blanc",
+    "palette": "Ailes chocolat, tête crème et bandeau brun",
+    "equipment": {
+      "name": "Bracelet en cuir à boucle ovale",
+      "editable_part": "balbuzard_bru_harnachement",
+      "hue_deg": 31,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "balbuzard_bru_aile_d",
+      "role": "aile_d",
+      "source_sha256": "d3538aeaef3f0f8f96641ad9acb1776ad37b181cc58c43e6a0bc7be6fd34d7a1",
+      "sha256": "272db23dfdfd18032160666d21ec19e7ac92def62c82d9ad7dcc6d1034919765"
+    },
+    {
+      "id": "balbuzard_bru_aile_g",
+      "role": "aile_g",
+      "source_sha256": "9c8dd6455234d9718abe3fbe0cd4d1a3be72694168f734e6d9efa5b04a72b321",
+      "sha256": "4a2d060f3e2671ef8f57b46da6334708fdc3a8452bba5e6c74fa15955e03f9b2"
+    },
+    {
+      "id": "balbuzard_bru_corps",
+      "role": "corps",
+      "source_sha256": "94eeb52a26f324fcc76ee934922a14d7880bcf90236d548eee2e7eb39a2ef160",
+      "sha256": "859ae6dd66a31c8b8355acb00e17eb6cfd8e1fd46424dfdaedf407a4a314909b"
+    },
+    {
+      "id": "balbuzard_bru_cou",
+      "role": "cou",
+      "source_sha256": "3194a6915749d5da9414d9f04099335479530aad496fff6fbf56b11795d426a7",
+      "sha256": "addbf525d125ec7111db6bcada78b5a259bbb8f6c571b0522659ffd863a9a029"
+    },
+    {
+      "id": "balbuzard_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "851ac25c3486aaeb7eeb12817aa1c8b9eae72f619cd84d1290298d0dae2965f8",
+      "sha256": "71ba8a88122cfd101543188d5b32fdd3d91a734c44f341e83517f8234d12d1f7"
+    },
+    {
+      "id": "balbuzard_bru_patte_d",
+      "role": "patte_d",
+      "source_sha256": "ca8011f59a53050444047db6ca80aa8f2e012752b3ba18fba107681a9b66910d",
+      "sha256": "e916abf971f29093f3e576948d8f9376479b470f38cad2e4e454982e2eebcf71"
+    },
+    {
+      "id": "balbuzard_bru_patte_g",
+      "role": "patte_g",
+      "source_sha256": "6c7942f318c824fef75cd832283dfcc388a25934d6af7aa52db09eddd4cf53d3",
+      "sha256": "aec10e8d9bf08afec165f0ae6bbeb693b71068021fea65f57fab0df8193b4f13"
+    },
+    {
+      "id": "balbuzard_bru_queue",
+      "role": "queue",
+      "source_sha256": "630134536f338fa7fb480bdb71d09cb3239c9889eaba3d28ac375eed474470db",
+      "sha256": "7930199a156d7c8664e16c1c274566975a6b73954fc05231eae83ffdb9312002"
+    },
+    {
+      "id": "balbuzard_bru_tete",
+      "role": "tete",
+      "source_sha256": "cf5854ce41d1547dfd08dd1cf3ab57ed32eb29bce7b6cb69831af5278c6f3ffb",
+      "sha256": "17b0ff5a624167ce30d8b435c0ede8aedf98961cabaecfe3a0b452622faa9ced"
+    }
+  ]
+}
