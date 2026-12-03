@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "poussin-de-basse-cour",
+  "variant": "duvet-jaune",
+  "display_name": "Poussin de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Duvet jaune",
+    "palette": "Duvet jaune et poitrine crème",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "poussin_jau_harnachement",
+      "hue_deg": 27,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "poussin_jau_aile_d",
+      "role": "aile_d",
+      "source_sha256": "2330eaf56302846ac4cfc45fa4424c4868ba50a7b28cf01140577ac0b3a5cf29",
+      "sha256": "6b3a0b8d394e40c09513368b217187cc8303195844e6783055fb781c5bd57899"
+    },
+    {
+      "id": "poussin_jau_aile_g",
+      "role": "aile_g",
+      "source_sha256": "8d408af978ceeb37157c3447f188ff337a4ff543c0900497e72ba8667f917fc5",
+      "sha256": "f7e1d32c702afde378d88930d17fb9162020322837e4b712c3c0d03c5efac059"
+    },
+    {
+      "id": "poussin_jau_corps",
+      "role": "corps",
+      "source_sha256": "a9864acc4dd200b7fe7dbcb4a74d2bfe6b5bff7ac26de3d028e9cfb3a5620d54",
+      "sha256": "65177ec42cbabdcd622605051a78f4a7222970f13277c5c4e53998e3a2b5e875"
+    },
+    {
+      "id": "poussin_jau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "10612c2e624356b036408b970fedbdd4e8fec3ccd4040088b698e10b3584cf9a",
+      "sha256": "674cfef3c439dc501a16d6bf7feb344f72f6e3a6075e3984005e24a562bad328"
+    },
+    {
+      "id": "poussin_jau_patte_d",
+      "role": "patte_d",
+      "source_sha256": "f01903f6d9c567ab3fa5f01e62471bdf97b221a1ed6903ee48fb46eaaa39d084",
+      "sha256": "865c8963ae8c31dc22a8299ba2d6447039e7a04187c433d738d00d4ba7d37fcd"
+    },
+    {
+      "id": "poussin_jau_patte_g",
+      "role": "patte_g",
+      "source_sha256": "40f7688bf4c2bc184f7aea86e837f96c163c31fabdff37cfd2c3e83a932dfbd2",
+      "sha256": "42dada7b0ec8b26b94fb242e163936741bf37bceec6aeed97104b09c93627368"
+    },
+    {
+      "id": "poussin_jau_queue",
+      "role": "queue",
+      "source_sha256": "2c71fca06e7d780e35a39683e9d6eb5b08c3e62b48922d604d5c38ff82f5b1d1",
+      "sha256": "4d43a158ee98fb1e08dbe6e41f325bee9cf1a856d9fb516e44222195b3e6bf72"
+    },
+    {
+      "id": "poussin_jau_tete",
+      "role": "tete",
+      "source_sha256": "8fe8b67f55c54d8165e66991f3971b2cb5e619e4cbd76ffa027ff890073c49f5",
+      "sha256": "8a9e62c66f9e8f6d39a4fef053a48c7b1e112e35101cce77212aedbe9dd8b8b0"
+    }
+  ]
+}

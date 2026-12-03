@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_canard_des_bassins_colvert",
+  "species_name": "Canard des Bassins · Colvert",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "swimming",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.277241,
+        0.269617
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277241,
+        0.161666
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277241,
+        0.053715
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277241,
+        -0.054236
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277241,
+        -0.162186
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.277241,
+        -0.270137
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "canard_col_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.142375,
+        0.03993,
+        0.128891
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.142375,
+        0.03993,
+        0.128891
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.025385
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.106202,
+        -0.029592
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.103,
+        -0.190241,
+        0.201936
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.08616,
+        -0.020567,
+        0.196175
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.08616,
+        -0.020567,
+        0.163175
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.078017,
+        0.051821
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "canard_col_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.249759,
+        -0.063598
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:canard-des-bassins",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "9066369907b82e03e696cf3d4e1637bf5d2637ef0b62d1fad748e5662004407f",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Canard des Bassins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/canard-des-bassins/v1.0.0/README.md) |
+| Poussin de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/poussin-de-basse-cour/v1.0.0/README.md) |
 | Spitz nain | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/spitz-nain/v1.0.0/README.md) |
 | Basset hound | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/basset-hound/v1.0.0/README.md) |
 | Berger allemand | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/berger-allemand/v1.0.0/README.md) |

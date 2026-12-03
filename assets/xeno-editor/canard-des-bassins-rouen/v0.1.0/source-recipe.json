@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "canard-des-bassins",
+  "variant": "rouen",
+  "display_name": "Canard des Bassins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun de Rouen",
+    "palette": "Plumage brun à rémiges bleues",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "canard_rou_harnachement",
+      "hue_deg": -28,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "canard_rou_aile_d",
+      "role": "aile_d",
+      "source_sha256": "0cc4be4ff3c59767c09a146ad20343b6c1140f4aa08f407c08ba3df9eb07374e",
+      "sha256": "e946d750c649ab324a7d9a5f87d1bb142e3611d525e9ed1d0e3d676e83afc368"
+    },
+    {
+      "id": "canard_rou_aile_g",
+      "role": "aile_g",
+      "source_sha256": "616fb5af1c19c86916550a29a1bc2ce8ebbc79e72ba739f5f2aa6b55f79e381e",
+      "sha256": "e799169eb7eedf7420df539842f0e2bbcbc7e654bf2d75405121e4231b23a646"
+    },
+    {
+      "id": "canard_rou_corps",
+      "role": "corps",
+      "source_sha256": "1c0cd8e67be15496a2e5f564df4abab45b6bfab99af614d1fc6de5f72c6d1a57",
+      "sha256": "61e3b5a7d309b126ccb688dfb7be886fe54b561d989d23e9c3a0aca792d5b81f"
+    },
+    {
+      "id": "canard_rou_cou",
+      "role": "cou",
+      "source_sha256": "4b99f0d2e390de1abc63fe07bba81fc36cb7dfbd31ec79ca95fbd4c0b9fcc735",
+      "sha256": "52a43427d2d3164f0a77dfbaaba2e7c810eec7f6741463b29a254ff647255a1d"
+    },
+    {
+      "id": "canard_rou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "9da192fc4f489633cc8ab671c242ddbc7c4958c20f1aa5817c7a4874ce972e18",
+      "sha256": "9a46e02296593d2f6a4b7dd50b4e3494c58960e5efced23d8c50efc041504d08"
+    },
+    {
+      "id": "canard_rou_patte_d",
+      "role": "patte_d",
+      "source_sha256": "7c49cb7634c729c88bf8696e4f866f13f67a135e5a2cfbbd1845714baa7c9160",
+      "sha256": "5a7f6bce150af3f555a739ace6b892ca2c3ce4109eead95216b4c9f5c6b0da81"
+    },
+    {
+      "id": "canard_rou_patte_g",
+      "role": "patte_g",
+      "source_sha256": "e847d016b78d69f9f96e4ee84a00fe369837a933032a938108d78b7d6a3836af",
+      "sha256": "5ec2d63714b7b0e8ab56c3f9c5c2afc40ee43b857c88ee55ead0f67c93c22772"
+    },
+    {
+      "id": "canard_rou_queue",
+      "role": "queue",
+      "source_sha256": "c04cb5fc1e67d9c5edebbb464697de2a3b440ad8f5ecfef9328851d26dbf5c73",
+      "sha256": "53ebd97c77745d7f6831dd7d9c52e598806f0ed12dce582346190f9f333857ac"
+    },
+    {
+      "id": "canard_rou_tete",
+      "role": "tete",
+      "source_sha256": "50e0495196ab31f63a623ab408b603e609b21bb85c2a8320ea9c42d89d1075b1",
+      "sha256": "0bef9bd4b741a6a6f2e567bc3add609a6aa6862971c0356b35c702e3d1ab3d03"
+    }
+  ]
+}

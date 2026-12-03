@@ -1,0 +1,147 @@
+{
+  "editor_sha256": "6bd3aee32fde30382b1948a2586a740ccf6e96bd16d46c9566ac8cc91ab827ff",
+  "godot": {
+    "bounds_m": [
+      0.127099990844727,
+      0.184656605124474,
+      0.211444795131683
+    ],
+    "file_sha256": "6bd3aee32fde30382b1948a2586a740ccf6e96bd16d46c9566ac8cc91ab827ff",
+    "meshes": 39,
+    "mode": "Godot Compatibility static import"
+  },
+  "parts": 8,
+  "editor_preview_sha256": "2862a6858da9b7d0c56fbf084bb7e52bc71e48443483ef6e112ae424703cffed",
+  "equipment_hue_deg": -25,
+  "material_factors": {
+    "body": [
+      [
+        "belly",
+        [
+          0.85098,
+          0.717647,
+          0.52549,
+          1.0
+        ]
+      ],
+      [
+        "hide",
+        [
+          0.682353,
+          0.513725,
+          0.364706,
+          1.0
+        ]
+      ]
+    ],
+    "equipment": [
+      [
+        "bronze teinte",
+        [
+          0.662745,
+          0.333333,
+          0.294118,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "equipment_edit": {
+    "harness_id": "poussin_bru_harnachement",
+    "original_y_m": -0.085729,
+    "edited_y_m": -0.005729
+  },
+  "editor_static_view": {
+    "volume": {
+      "loaded": true,
+      "name": "assembled.glb",
+      "sha256": "6bd3aee32fde30382b1948a2586a740ccf6e96bd16d46c9566ac8cc91ab827ff",
+      "bytes": 193144,
+      "triangles": 6496,
+      "mesh_nodes": 39,
+      "dimensions_m_xyz": [
+        0.1271,
+        0.184657,
+        0.211445
+      ],
+      "delivery": "review_only",
+      "implementation_status": "scaffolding_proxy",
+      "server_authoritative": false,
+      "embedded_skeleton": false,
+      "skinned_meshes": 0,
+      "bone_count": 0,
+      "rig_overlay": null,
+      "material_mode": "source",
+      "vertex_colored_meshes": 0,
+      "textured_meshes": 0,
+      "uv0_meshes": 1,
+      "embedded_basecolor_meshes": 0,
+      "embedded_normal_meshes": 0,
+      "embedded_orm_meshes": 0,
+      "embedded_roughness_meshes": 0,
+      "pbr_complete": false,
+      "pbr_limitation": "basecolor_only_or_incomplete",
+      "appearance_status": "source_material_review"
+    },
+    "procedural_clearance": {
+      "ok": false,
+      "active": true,
+      "finite_bounds": true,
+      "volumes": 8,
+      "sampled_vertices": 919,
+      "floor_y": -0.005,
+      "body_exterior_minimum": 0.48,
+      "pair_overlap_maximum": 0.58,
+      "violations": [
+        {
+          "type": "body_intrusion",
+          "key": "37:source",
+          "uid": 37,
+          "part_id": "poussin_bru_aile_d",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              0.02231999879091978,
+              0.09299102975010873,
+              -0.05100434252560139
+            ],
+            "max": [
+              0.06355000120908022,
+              0.1599689702498913,
+              0.046974342525601384
+            ]
+          }
+        },
+        {
+          "type": "body_intrusion",
+          "key": "38:source",
+          "uid": 38,
+          "part_id": "poussin_bru_aile_g",
+          "side": "source",
+          "distal_samples": 0,
+          "exterior_ratio": 0,
+          "maximum_clearance": null,
+          "bounds": {
+            "min": [
+              -0.06355000120908022,
+              0.09299102975010873,
+              -0.05100434252560139
+            ],
+            "max": [
+              -0.02231999879091978,
+              0.1599689702498913,
+              0.046974342525601384
+            ]
+          }
+        }
+      ],
+      "floor_penetrations": 0,
+      "body_intrusions": 2,
+      "mirror_collapses": 0,
+      "appendix_overlaps": 0
+    }
+  }
+}

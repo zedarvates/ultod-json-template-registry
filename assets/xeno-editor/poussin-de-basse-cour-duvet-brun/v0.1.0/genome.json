@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_poussin_de_basse_cour_duvet_brun",
+  "species_name": "Poussin de basse-cour · Duvet brun",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.115024,
+        0.062999
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.115024,
+        0.038629
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.115024,
+        0.014259
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.115024,
+        -0.010111
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.115024,
+        -0.034482
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.115024,
+        -0.058852
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "poussin_bru_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.042935,
+        0.011456,
+        0.008096
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.042935,
+        0.011456,
+        0.008096
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.005128
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.029608,
+        -0.085729,
+        0.040914
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.024333,
+        -0.018622,
+        0.049239
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.024333,
+        -0.018622,
+        0.034979
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.029445,
+        0.014147
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "poussin_bru_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.038426,
+        -0.005005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:poussin-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "1b865d5eb67f4ac601cdec00096df7548ac484b4e8616836373e3b1a6393ffa9",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
