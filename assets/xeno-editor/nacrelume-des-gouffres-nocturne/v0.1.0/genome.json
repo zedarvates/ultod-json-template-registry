@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_nacrelume_des_gouffres_nocturne",
+  "species_name": "Nacrelume des Gouffres · Nocturne",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "swimming",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        2.310971,
+        0.829266
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.310971,
+        0.467614
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.310971,
+        0.105962
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.310971,
+        -0.25569
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.310971,
+        -0.617342
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.310971,
+        -0.978994
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "nacre_noc_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.105962
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000129,
+        0.067529,
+        -0.130598
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_liseret",
+      "attach_point": "spine:2",
+      "position": [
+        -0.000166,
+        -0.38332,
+        -0.105962
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tentacule_1",
+      "attach_point": "spine:2",
+      "position": [
+        0.667503,
+        -1.221028,
+        0.120115
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tentacule_2",
+      "attach_point": "spine:2",
+      "position": [
+        0.169865,
+        -1.157623,
+        0.584223
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tentacule_3",
+      "attach_point": "spine:2",
+      "position": [
+        -0.559727,
+        -1.243367,
+        0.384168
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tentacule_4",
+      "attach_point": "spine:2",
+      "position": [
+        -0.695229,
+        -1.128314,
+        -0.342351
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tentacule_5",
+      "attach_point": "spine:2",
+      "position": [
+        -0.170075,
+        -1.212619,
+        -0.831074
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tentacule_6",
+      "attach_point": "spine:2",
+      "position": [
+        0.594936,
+        -1.17821,
+        -0.560977
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "nacre_noc_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.406471,
+        0.978994
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:nacrelume-des-gouffres",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "c80f6fa3fa6181810a5857bf980429637353896f1f0e19a86d71e731b230f311",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
