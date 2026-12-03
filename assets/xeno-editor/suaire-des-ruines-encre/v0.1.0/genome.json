@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_suaire_des_ruines_encre",
+  "species_name": "Suaire des Ruines · Encre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "flying",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.364022,
+        0.549595
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.364022,
+        0.359455
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.364022,
+        0.169315
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.364022,
+        -0.020825
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.364022,
+        -0.210964
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.364022,
+        -0.401104
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "suaire_enc_bras_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.509867,
+        0.333294,
+        -0.140317
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_bras_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.511647,
+        0.33606,
+        -0.140317
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.085116,
+        -0.0,
+        -0.023596
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        -0.004903,
+        0.46488,
+        -0.437251
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_pan_1",
+      "attach_point": "spine:2",
+      "position": [
+        -0.273025,
+        -0.791733,
+        -0.141963
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_pan_2",
+      "attach_point": "spine:2",
+      "position": [
+        0.564928,
+        -0.811912,
+        -0.149383
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_pan_3",
+      "attach_point": "spine:2",
+      "position": [
+        0.468452,
+        -0.801708,
+        0.577467
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "suaire_enc_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.006178,
+        1.060573,
+        0.24792
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:suaire-des-ruines",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "d97b97345ef8c9e0997947cff8c9255a24505bd695fa10f9b5c8ad35f0cf79b2",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

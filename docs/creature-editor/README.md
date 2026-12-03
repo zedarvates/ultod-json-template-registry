@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Suaire des Ruines | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/suaire-des-ruines/v1.0.0/README.md) |
+| Phalène des Verrières | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/phalene-des-verrieres/v1.0.0/README.md) |
 | Crapaud des Orgues | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/crapaud-des-orgues/v1.0.0/README.md) |
 | Piquebrise des Falaises | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/piquebrise-des-falaises/v1.0.0/README.md) |
 | Nacrelume des Gouffres | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/nacrelume-des-gouffres/v1.0.0/README.md) |

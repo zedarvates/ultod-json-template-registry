@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "32625dc56275e31ea01bcee562ad6efd8cd1471450cf0df552b0f25b5c05d706",
+    "catalog_sha256": "04ff746c92d0290254b2488c98e1b873244c6eefab6dde91d39e1e21697e561d",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -50131,6 +50131,26 @@
       }
     },
     {
+      "ref": "monsters:phalene-des-verrieres@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "phalene-des-verrieres",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/phalene-des-verrieres/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/phalene-des-verrieres/v1.0.0/template.json",
+        "sha256": "b943b6dadca3470f1f0d389ea7a85e971a3783d92f2ea167a9e7de94baad2a98"
+      }
+    },
+    {
       "ref": "monsters:piquebrise-des-falaises@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -51244,6 +51264,26 @@
       "source": {
         "file": "templates/monsters/spirit-creature-0400/v1.0.0/template.json",
         "sha256": "34aefe93448cc5fe26ca6f74ec6c8a5f2161552d2542b1a15819bb53aa646525"
+      }
+    },
+    {
+      "ref": "monsters:suaire-des-ruines@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "suaire-des-ruines",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/suaire-des-ruines/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/suaire-des-ruines/v1.0.0/template.json",
+        "sha256": "f21e0ce2ec85d914251033447480a596cecdd4775133572b67e067b338bade30"
       }
     },
     {
@@ -147276,6 +147316,46 @@
       }
     },
     {
+      "ref": "xeno-editor:phalene-des-verrieres-ambre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "phalene-des-verrieres-ambre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/template.json",
+        "sha256": "d2cc6bf503865fab526d1c1a826995d9c8f6b99acf45349cbeaa17db9f0b5f41"
+      }
+    },
+    {
+      "ref": "xeno-editor:phalene-des-verrieres-azure@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "phalene-des-verrieres-azure",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/template.json",
+        "sha256": "cbb15cdd8df00bb7a3b4b949fb6f7aeebece523c04b77d7ba106adefe2e5ce42"
+      }
+    },
+    {
       "ref": "xeno-editor:piquebrise-des-falaises-granit@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -147533,6 +147613,46 @@
       "source": {
         "file": "templates/xeno-editor/stag-original/v0.1.0/template.json",
         "sha256": "3cff121e05ad42db468a358c6ef950e4d55647f626fadaece8960d8dac9eb1be"
+      }
+    },
+    {
+      "ref": "xeno-editor:suaire-des-ruines-encre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "suaire-des-ruines-encre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/suaire-des-ruines-encre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/suaire-des-ruines-encre/v0.1.0/template.json",
+        "sha256": "2ec7622442101b30c76dbb7af48fdf64ce2f7ea569439789a283ef03ca6fcf25"
+      }
+    },
+    {
+      "ref": "xeno-editor:suaire-des-ruines-ivoire@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "suaire-des-ruines-ivoire",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/template.json",
+        "sha256": "7fd38276a746d3ba1635c3faafa00dd027f68c5478530ff3f147e98f4f903ebe"
       }
     },
     {

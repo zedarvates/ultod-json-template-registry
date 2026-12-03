@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Suaire des Ruines
+
+![Suaire des Ruines — capture de l’éditeur Xéno](../../assets/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/source-recipe.json)
+
+Spectre au masque de porcelaine et au manteau à plis, prolongé par trois pans échancrés. Sa broche à cordon se détache du manteau.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Phalène des Verrières
+
+![Phalène des Verrières — capture de l’éditeur Xéno](../../assets/xeno-editor/phalene-des-verrieres-azure/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/phalene-des-verrieres-azure/v0.1.0/source-recipe.json)
+
+Phalène fantastique à quatre ailes dont les nervures sombres dessinent des motifs de vitrail. Un collier porte deux cabochons.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Crapaud des Orgues
 
 ![Crapaud des Orgues — capture de l’éditeur Xéno](../../assets/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/preview.png)

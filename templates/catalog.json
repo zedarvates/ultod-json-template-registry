@@ -49385,6 +49385,25 @@
       ]
     },
     {
+      "id": "monsters:phalene-des-verrieres",
+      "slug": "phalene-des-verrieres",
+      "family": "monsters",
+      "name": "phalene-des-verrieres",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/phalene-des-verrieres/v1.0.0/template.json",
+      "sha256": "b943b6dadca3470f1f0d389ea7a85e971a3783d92f2ea167a9e7de94baad2a98",
+      "spec_checksum": "sha256:445b6ab22df23df27d81920adf6cf27e280c341c5c8da2ffe25afa8a6165ce96",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:piquebrise-des-falaises",
       "slug": "piquebrise-des-falaises",
       "family": "monsters",
@@ -50492,6 +50511,25 @@
       "supersedes": [
         "monsters:spirit-creature-0400@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:suaire-des-ruines",
+      "slug": "suaire-des-ruines",
+      "family": "monsters",
+      "name": "suaire-des-ruines",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/suaire-des-ruines/v1.0.0/template.json",
+      "sha256": "f21e0ce2ec85d914251033447480a596cecdd4775133572b67e067b338bade30",
+      "spec_checksum": "sha256:239a82c8f98d1f941557fe88feec9504bca34ad2114ffafee4112c85c776e55d",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "name": "summoned-beast-creature-0357",
@@ -139619,6 +139657,44 @@
       "sha256": "0bc1f604ed14d59738d4a9176f8edc1dbea17dfb21fa7da9122aaf1006cc5a26"
     },
     {
+      "id": "xeno-editor:phalene-des-verrieres-ambre",
+      "slug": "phalene-des-verrieres-ambre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:8c799cc01fb78da9ed3e060228adc4d57e16faa85a7915010eac91b96bfa3f41",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "phalene-des-verrieres-ambre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "d2cc6bf503865fab526d1c1a826995d9c8f6b99acf45349cbeaa17db9f0b5f41"
+    },
+    {
+      "id": "xeno-editor:phalene-des-verrieres-azure",
+      "slug": "phalene-des-verrieres-azure",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:22da20b9cd67e1ce5303f73bc4806e43dc6192c850e02e8adac3ab7ff3dd299d",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "phalene-des-verrieres-azure",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "cbb15cdd8df00bb7a3b4b949fb6f7aeebece523c04b77d7ba106adefe2e5ce42"
+    },
+    {
       "id": "xeno-editor:piquebrise-des-falaises-granit",
       "slug": "piquebrise-des-falaises-granit",
       "family": "xeno-editor",
@@ -139864,6 +139940,44 @@
       "file": "templates/xeno-editor/stag-original/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "3cff121e05ad42db468a358c6ef950e4d55647f626fadaece8960d8dac9eb1be"
+    },
+    {
+      "id": "xeno-editor:suaire-des-ruines-encre",
+      "slug": "suaire-des-ruines-encre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:7a2c661e85642ef766193c18a6fb79b62e9f2ce3ebd4c5e1cb21198d79de1f43",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "suaire-des-ruines-encre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/suaire-des-ruines-encre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "2ec7622442101b30c76dbb7af48fdf64ce2f7ea569439789a283ef03ca6fcf25"
+    },
+    {
+      "id": "xeno-editor:suaire-des-ruines-ivoire",
+      "slug": "suaire-des-ruines-ivoire",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:2c427dbe32ccd9a0c932d5700055eaf9cc6c994ef50924dd6c9d5164e29cf33e",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "suaire-des-ruines-ivoire",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "7fd38276a746d3ba1635c3faafa00dd027f68c5478530ff3f147e98f4f903ebe"
     },
     {
       "id": "xeno-editor:taureau-roux",

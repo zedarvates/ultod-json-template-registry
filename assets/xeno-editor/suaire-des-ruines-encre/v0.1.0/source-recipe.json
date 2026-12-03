@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "suaire-des-ruines",
+  "variant": "encre",
+  "display_name": "Suaire des Ruines",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Encre",
+    "palette": "Manteau violet nuit, lueurs ambrées",
+    "equipment": {
+      "name": "Broche à cabochon et cordon de cuir",
+      "editable_part": "suaire_enc_harnachement",
+      "hue_deg": -47,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "suaire_enc_bras_d",
+      "role": "bras_d",
+      "source_sha256": "6bb7336da84cc4cc8e996735dbafb9fd47acb7d60c890c12568f1267eb1cfb8d",
+      "sha256": "c05c2aef14c2c2f784810b505202a670798b1a6d6c084c2d09a713c6b4ccde57"
+    },
+    {
+      "id": "suaire_enc_bras_g",
+      "role": "bras_g",
+      "source_sha256": "761e55e4e81a777f33a1fc9046dc02b0e80d9d8ab8c57d63b9716b0c5347a4ee",
+      "sha256": "639a2af8a228f0c01139ce7b54910c79916a850dc836544bb119ebb32a1d6798"
+    },
+    {
+      "id": "suaire_enc_corps",
+      "role": "corps",
+      "source_sha256": "83ec41a24334a93cbcab9c6bdb36bdd0cbd3b14641249f5e5a1a046d96654803",
+      "sha256": "c792cf92379bf1ab44a3d622bbcbed0e4c0e7e7bc7eff1801069975452f33df3"
+    },
+    {
+      "id": "suaire_enc_harnachement",
+      "role": "harnachement",
+      "source_sha256": "2a1672f45e9d7ce714b227c2bda56482313ebeeb7ac0555fdb3cc95206f3f8b9",
+      "sha256": "ce92dc371d180a189c71f40fdd0ff12e6ff7c7e1956ac9500b69a0cc8995d4bd"
+    },
+    {
+      "id": "suaire_enc_pan_1",
+      "role": "pan_1",
+      "source_sha256": "1a99adacf4cb3c29ba324a02194ed1eb31072120ce13ea04f30935157e4b2861",
+      "sha256": "85ac6782de9443ebc8b562a725529f6abb957f7bcfe10c8dfbaf8b10a99c2cc7"
+    },
+    {
+      "id": "suaire_enc_pan_2",
+      "role": "pan_2",
+      "source_sha256": "0dd4f3c44c6f93ae41b60b2466a4678b1af2b31fe2a48dc697d614d64b6b5a55",
+      "sha256": "0179a006a8c9be028e6f39178e3e396ecc55b66d8547b7aa46f60971ac498a6d"
+    },
+    {
+      "id": "suaire_enc_pan_3",
+      "role": "pan_3",
+      "source_sha256": "2eb0286bcef2d52b156647d0e2aa98edbc45b5faa4b03a35d38c47dbd8f63691",
+      "sha256": "9968c1999e398c61fa5af76a018509d15edb5e08e966fb88b8416826a4c447a2"
+    },
+    {
+      "id": "suaire_enc_tete",
+      "role": "tete",
+      "source_sha256": "fc5c5246398728c3e50be2be1ef08c0eefbc2dbc707497205481da074b7f8086",
+      "sha256": "d9e25502196a7abfc2168618d9172e6ea096a270f0e9f144a4f401756c8bdc67"
+    }
+  ]
+}
