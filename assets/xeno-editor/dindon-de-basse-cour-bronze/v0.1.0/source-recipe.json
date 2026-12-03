@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "dindon-de-basse-cour",
+  "variant": "bronze",
+  "display_name": "Dindon de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Bronzé",
+    "palette": "Plumage brun à reflets verts et éventail bordé de cuivre",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "dindon_bro_harnachement",
+      "hue_deg": 32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "dindon_bro_aile_d",
+      "role": "aile_d",
+      "source_sha256": "3f0bd7c503102f32257035c0df3f731903d2161baffd03bdee32fc248c0a76cb",
+      "sha256": "5b20e2278a77ae4973929ae4e2fd55fee0f4d8e4d2e5f957329b3429fef5f993"
+    },
+    {
+      "id": "dindon_bro_aile_g",
+      "role": "aile_g",
+      "source_sha256": "f8281cc1c9d29a1ba2c3983e132e68d9fcecd90da2aa0dcd0ab3a3e0ec54e1e8",
+      "sha256": "3a2e16a46c6a933c2367145e84686ace737e80168d8801f719192ec2b8494899"
+    },
+    {
+      "id": "dindon_bro_corps",
+      "role": "corps",
+      "source_sha256": "2584fffbe1e8d87497785638cab0a305a4cd88e078abc6dd97cb03d8ed2d0a1e",
+      "sha256": "07e1a5d3c79d793f73f32893bf4309ac509c218de20bc9b2b3c4f673fd6b55ae"
+    },
+    {
+      "id": "dindon_bro_harnachement",
+      "role": "harnachement",
+      "source_sha256": "b12e3bbff8770033f56c5b2d990c74d721a65f9f5ad77b118aa17f76ac209e40",
+      "sha256": "03e097aa2904c8ded6537bef144e633d6f1ea8549d3ee6d7929956d8bc68ac71"
+    },
+    {
+      "id": "dindon_bro_patte_d",
+      "role": "patte_d",
+      "source_sha256": "00348d4d7de0a68185616b1bb7f1dbae8546daece419909631664e46804cbdeb",
+      "sha256": "ecd899889bd98e6bde9c8de97747b15a7e16851b5e9dfb9bb2ef85a7e022ded1"
+    },
+    {
+      "id": "dindon_bro_patte_g",
+      "role": "patte_g",
+      "source_sha256": "e4d4734b34f927e2cd1956c28aec9ca042349d9f5b6e5d9d873ef69b244ff2e3",
+      "sha256": "76feb513bacd0cf7791d63aa8ff1fc1c1947911fc64b1c1f7988918216363c1f"
+    },
+    {
+      "id": "dindon_bro_queue",
+      "role": "queue",
+      "source_sha256": "481768ab3e301e3239686d759a9a29cb05cb188c3a1f474a6c9530c63d8c662b",
+      "sha256": "0f1357a4128d6c7d50674b6c7bac77ca380b9339a91a7a62bd72b2774dcaf3ea"
+    },
+    {
+      "id": "dindon_bro_tete",
+      "role": "tete",
+      "source_sha256": "7d6f4dbe69b6dc3eb20294f29f9976d5c541c79328c1b2a927dbf944c5154802",
+      "sha256": "6023a8582c15709f9109135d7eed6d374f18145a5f2d198259d142006fed11e9"
+    }
+  ]
+}

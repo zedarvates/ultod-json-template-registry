@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_dinde_de_basse_cour_blanche",
+  "species_name": "Dinde de basse-cour · Blanche",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.464595,
+        0.263563
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.464595,
+        0.152925
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.464595,
+        0.042287
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.464595,
+        -0.068351
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.464595,
+        -0.178989
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.464595,
+        -0.289627
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "dinde_bla_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.1628,
+        -0.029595,
+        0.093351
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.1628,
+        -0.029595,
+        0.093351
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.029626
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.109039,
+        -0.366595,
+        0.223239
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.097,
+        -0.115299,
+        0.182721
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.097,
+        -0.115299,
+        0.182721
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.078783,
+        0.181273
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dinde_bla_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.260762,
+        -0.05611
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:dinde-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "d7cb00c7a22eeac04c0dfa02183129f4e4e97d66f4eb8a4a955ca7b811223ae0",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

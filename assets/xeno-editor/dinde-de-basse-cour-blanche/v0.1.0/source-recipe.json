@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "dinde-de-basse-cour",
+  "variant": "blanche",
+  "display_name": "Dinde de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Blanche",
+    "palette": "Plumage ivoire et tête rosée",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "dinde_bla_harnachement",
+      "hue_deg": -32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "dinde_bla_aile_d",
+      "role": "aile_d",
+      "source_sha256": "bf575e528bce067223c7a9ca8eaac2346f15fd5dff6a2bb18d269a320fe0299e",
+      "sha256": "b814c0d851e93fd328ce1a4b755da91840f3c0e6e9509a730eaf5fca66bb30d4"
+    },
+    {
+      "id": "dinde_bla_aile_g",
+      "role": "aile_g",
+      "source_sha256": "3bc1c6e72fc2dc6fc9e7cc2eae622a620db46d5f5dd27e410cdb1bb954b3e184",
+      "sha256": "f105a1a3dee4289653583ad5facaaf24a3f73bfa353bd007cf723723ebdf1efb"
+    },
+    {
+      "id": "dinde_bla_corps",
+      "role": "corps",
+      "source_sha256": "2e5de7f0ec2fd2179aa3566e1e0bd56edd8c8ae9c478901664dc393d32d3c095",
+      "sha256": "1ffe09e2b59ed214fb70afac97646a6a10c489a643751d24d4871438a877ba01"
+    },
+    {
+      "id": "dinde_bla_harnachement",
+      "role": "harnachement",
+      "source_sha256": "ed49f0a213b8205cfe8b7807ea19b58574ba3bd6e636bff6f6c87e8ec15aaa86",
+      "sha256": "72b6a4f32513aefe9224d685d96a3cb0c3b4f07bd038613eeb4a83f1f24ce4f8"
+    },
+    {
+      "id": "dinde_bla_patte_d",
+      "role": "patte_d",
+      "source_sha256": "7330c57be58657bba337e092b3a51338ce37cdfb81d5a29fe6cc573f84c69a69",
+      "sha256": "e99b749fd0c39402926117db95372a6f7cd21571e5e11ad09e7af86206cfb808"
+    },
+    {
+      "id": "dinde_bla_patte_g",
+      "role": "patte_g",
+      "source_sha256": "8070025089c4c1d703a36ee0edf31fd6c3cd06f7d87b39f0d4070f300b2c311c",
+      "sha256": "89cbbba2efcab328bae7ef2aea8b4f7387c2f31b8e5c9a65e1471c12c22b583a"
+    },
+    {
+      "id": "dinde_bla_queue",
+      "role": "queue",
+      "source_sha256": "ea2e9902a0e14a01d71c7b93708fbf598a4e6d4091501de968e170baf6418d8c",
+      "sha256": "f375fd060e3d2d9391a61cfd9d2258050f957ff575f0fe8819bac73dfaad39c1"
+    },
+    {
+      "id": "dinde_bla_tete",
+      "role": "tete",
+      "source_sha256": "3c183840b8447047652950a266608b232a4a8adf3ce9e125b4aea8a7928d2542",
+      "sha256": "8a93e42cfd712a323e4f60d404c96778a354f113b68bfe671230bda7c4f30836"
+    }
+  ]
+}

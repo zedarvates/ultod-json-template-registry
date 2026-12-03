@@ -40823,6 +40823,44 @@
       "compatibility": []
     },
     {
+      "id": "monsters:dinde-de-basse-cour",
+      "slug": "dinde-de-basse-cour",
+      "family": "monsters",
+      "name": "dinde-de-basse-cour",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/dinde-de-basse-cour/v1.0.0/template.json",
+      "sha256": "ce2013cad23b303921236c3ffc41029a6e489837e52a872319e8ff05eaebfdb9",
+      "spec_checksum": "sha256:8decc579434a043b2a5f4103c95e3f801bcc1633d99f0d6f7b74ac0ebf0d42c3",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:dindon-de-basse-cour",
+      "slug": "dindon-de-basse-cour",
+      "family": "monsters",
+      "name": "dindon-de-basse-cour",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/dindon-de-basse-cour/v1.0.0/template.json",
+      "sha256": "89bd9e1535aac46d10268fad4c16bbc1d2b8f1fb2576cee2e27efa5966803d0f",
+      "spec_checksum": "sha256:73d78b091d656f684a69975ac879af1b3de9215615dd9619af6b95b83f70700b",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "dragon-creature-0003",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -139234,6 +139272,82 @@
       "file": "templates/xeno-editor/cygne-des-etangs-noir/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "ecd5bf765bb532879182502b24f5559c2d0e44463951afd7dca354c022745bc9"
+    },
+    {
+      "id": "xeno-editor:dinde-de-basse-cour-blanche",
+      "slug": "dinde-de-basse-cour-blanche",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:515a96aa9892bdfded397ae5a136893163b6453a897b8427b2b629be2f3d6e08",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "dinde-de-basse-cour-blanche",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/dinde-de-basse-cour-blanche/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "85d3860d48379223eb83306b89fcd30ea0d4d66f4c3bb8f6b15d8c43e3631d7f"
+    },
+    {
+      "id": "xeno-editor:dinde-de-basse-cour-fauve",
+      "slug": "dinde-de-basse-cour-fauve",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:c42f18459720e1bbb73b202bb6d673ba644c9c5d4d1788c49dbad9d94b2f6766",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "dinde-de-basse-cour-fauve",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "a85868ce13ca14802a248cf0c0574e52ada2dec0b785c9e60f07cd2785659168"
+    },
+    {
+      "id": "xeno-editor:dindon-de-basse-cour-bronze",
+      "slug": "dindon-de-basse-cour-bronze",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:5c4eba7c2f4081936d49af3bc66536dca0747e34db804fdbb890f09c659d46eb",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "dindon-de-basse-cour-bronze",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "764109220246f1ba17d1f5ff117ec4232c3e0fc11833c83bac0385741e7435ff"
+    },
+    {
+      "id": "xeno-editor:dindon-de-basse-cour-noir",
+      "slug": "dindon-de-basse-cour-noir",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:230646aeccff535e2c7c80b368dfb19c9be1fe5eb634f1ee22a24dc1aa7a5171",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "dindon-de-basse-cour-noir",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/dindon-de-basse-cour-noir/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "8a705f69c1cfd5277a203a81ef6ce4e59420ad65638a6a1dfbc971fa92089b5b"
     },
     {
       "id": "xeno-editor:doe-original",

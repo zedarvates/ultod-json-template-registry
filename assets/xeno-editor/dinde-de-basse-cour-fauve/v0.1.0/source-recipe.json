@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "dinde-de-basse-cour",
+  "variant": "fauve",
+  "display_name": "Dinde de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Fauve",
+    "palette": "Plumage fauve barré et tête rose",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "dinde_fau_harnachement",
+      "hue_deg": 19,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "dinde_fau_aile_d",
+      "role": "aile_d",
+      "source_sha256": "ea6d65f22114ffbb0c29a12f751695e632e5019cc3fb1cddd05d518b42f54b09",
+      "sha256": "3e65e2c918ef856c8d3103c8d563fde69b60731156594a337b8b8d3e82888445"
+    },
+    {
+      "id": "dinde_fau_aile_g",
+      "role": "aile_g",
+      "source_sha256": "cc90f3851f36d89dd264fdcb88c7ddae22b2d2ea2ce7555cf1b31c6f7ddb0c86",
+      "sha256": "317dabb9ff5b620d4ab5a58069e13d2e2dc4142c4691fbb1bb8a16eeff71be7c"
+    },
+    {
+      "id": "dinde_fau_corps",
+      "role": "corps",
+      "source_sha256": "43b7102bfdc81ca1ab5d646acb63644e9d393a58ff713718467ff2713d663567",
+      "sha256": "ec72c7194d6f50a2b996284eeee83ce34092f97c2b1f75509934935f4929ec30"
+    },
+    {
+      "id": "dinde_fau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "50629c4caaa88f9c8aab876c29d9423cbd23d46a8564e9ae59aa742dfcb93c82",
+      "sha256": "26e4329947a45c620ddcd75e98947af929ef648ddf33de485299385c7e7d80ba"
+    },
+    {
+      "id": "dinde_fau_patte_d",
+      "role": "patte_d",
+      "source_sha256": "8cf85143ecc123b4bfcc191f5ccf511f6d33fee76fb9078a52ce2972de2206c5",
+      "sha256": "6e9d8a7d4de68ff90df508bf400b336a7a761a4e076c0a27bff7ea4fff860e2f"
+    },
+    {
+      "id": "dinde_fau_patte_g",
+      "role": "patte_g",
+      "source_sha256": "04199cf3ccd68a71ae8da38347204ca5b8e5257ffae2d14e238c8e047b1fd931",
+      "sha256": "8c21ee5c10c3e8f9b1636c16e54449f8f8f706cb8e40c0d4a57dd310dccb84c0"
+    },
+    {
+      "id": "dinde_fau_queue",
+      "role": "queue",
+      "source_sha256": "91cbd982d4a0a42e585c50b5eed8917600688d9b0eda948925623e7f939b6aa2",
+      "sha256": "91ec5689ae351b35db96f6e94ba2d97e6e24fc1b7f7cc6f73b49f78edd69acd1"
+    },
+    {
+      "id": "dinde_fau_tete",
+      "role": "tete",
+      "source_sha256": "58f396dfb3685222db7cbf7b36de7a44347be3db713d12f9098e7a69b6183e25",
+      "sha256": "e66a2cd24cc676850a696e8913e42177b69eda2907441aad32c906015e4ba4dc"
+    }
+  ]
+}

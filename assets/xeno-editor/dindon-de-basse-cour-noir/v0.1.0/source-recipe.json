@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "dindon-de-basse-cour",
+  "variant": "noir",
+  "display_name": "Dindon de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Noir",
+    "palette": "Plumage noir ardoisé et bordure de queue claire",
+    "equipment": {
+      "name": "Bague de patte teintée",
+      "editable_part": "dindon_noi_harnachement",
+      "hue_deg": -38,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "dindon_noi_aile_d",
+      "role": "aile_d",
+      "source_sha256": "2ee9fdfead38e9b0b9f2e177bced88601302d66981f0e7172efacc0adbdd6e52",
+      "sha256": "f294c7da45292cbcc76ef1e98d80cf4338caa03b87f4ddd015b537a1b2c34b77"
+    },
+    {
+      "id": "dindon_noi_aile_g",
+      "role": "aile_g",
+      "source_sha256": "8e0263ea96db16d89174ee041a9f9cbb6c99022d3c7ea2efae6a60398b06633d",
+      "sha256": "32df7dfa2ce50a5cad5efc30b761db68f6492b1d6909d5668e5e226a213d73f1"
+    },
+    {
+      "id": "dindon_noi_corps",
+      "role": "corps",
+      "source_sha256": "ee0ab9de7abcd29e22ad25db62c5fffb282e7ac69bf419bb8dd7c2006b39f5ee",
+      "sha256": "69bffadb89ed5067d42e1a94d1fa4f0fc53021737c050a8976da050c58fccc42"
+    },
+    {
+      "id": "dindon_noi_harnachement",
+      "role": "harnachement",
+      "source_sha256": "cebf1b6b617258595f2ac03d1ac9caa160b5732ddd1f9c22da82b574f850c725",
+      "sha256": "b1f501c1b59f4cf31671c2624d9c5ff67b895dc23b9f901afadfdb47648b9b49"
+    },
+    {
+      "id": "dindon_noi_patte_d",
+      "role": "patte_d",
+      "source_sha256": "c6ea8448e570d437381b4ff7453ed4a0a7bdcb86834a30f5b5352bd23b38e2ea",
+      "sha256": "afa1e9ef78a3dbb2b1ac5d76b3b81e018b9a85e1c6837a52cf7cbed76f585447"
+    },
+    {
+      "id": "dindon_noi_patte_g",
+      "role": "patte_g",
+      "source_sha256": "301b26b2f42e78cca764d163096fd4bb537ac111c82529e5281f7bd9d6c18b51",
+      "sha256": "403ebcb75dd03e39c6467bbd09d2936fc4f2beef70ebc7fc20f9f4176ad78d97"
+    },
+    {
+      "id": "dindon_noi_queue",
+      "role": "queue",
+      "source_sha256": "812f7e5be87cef8d001a2a919cc2aee5c6717a7ea663b70a84f6860660be1e68",
+      "sha256": "4a2dc92e79281d82c1905014bda14f60528595e8aa4f5519eea2e4f55743ab0e"
+    },
+    {
+      "id": "dindon_noi_tete",
+      "role": "tete",
+      "source_sha256": "4b669cba8190ae6a2ba5ec273b183992f207bd9d992f335b34376a34d3f2dc15",
+      "sha256": "1ba420d7206d0d3ee8b574e0bd8b9437572b225068985bacf70905a156fd344f"
+    }
+  ]
+}
