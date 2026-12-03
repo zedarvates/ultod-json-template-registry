@@ -6,6 +6,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Piquebrise des Falaises | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/piquebrise-des-falaises/v1.0.0/README.md) |
 | Nacrelume des Gouffres | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/nacrelume-des-gouffres/v1.0.0/README.md) |
 | Roncepelage | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/roncepelage/v1.0.0/README.md) |
 | Vrilleur des Sables | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/vrilleur-des-sables/v1.0.0/README.md) |

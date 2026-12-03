@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:piquebrise-des-falaises-granit",
+  "slug": "piquebrise-des-falaises-granit",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:9a49f07aa5ac270e48638b0640c4bb53bd4c5c6887b20af1dc5360657368d37b",
+  "spec": {
+    "display_name": "Piquebrise des Falaises · Granit",
+    "reviewed_model_sha256": "8d58f0f955c6014e82282b96edc2a444c83162115d567b3cbb48eed5683dcef6",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/genome.json",
+    "genome_sha256": "40470a77f789bd020cd3e63ee6daa1049b833cd5d72505c39a248a2d6a840d27",
+    "source_recipe_file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "bcb6090880bf3b60a7e88462382ec4571e25e02c4603be8b25581a8ca75d54a1",
+    "registration_file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/registration.json",
+    "registration_sha256": "a83d671ff50be6534ab7c6c814500c5afc9bb1839b9a1fc40b345cb7a98e9f0d",
+    "preview_file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/preview.png",
+    "preview_sha256": "e1168492c8ef51a158f7ced0b5317239f791cb993eb110f4925ee40e57e83df4",
+    "godot_preview_file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "2fa868d4c94f3c1649500ffd268ef5d3b7aedf91b0b8471e0af887c847493d95",
+    "parts": [
+      {
+        "id": "pique_gra_carapace",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_carapace.glb",
+        "sha256": "650fd4c6ce0dfde5b8d5f8f5faa7de4140fdc114b0130b5bb75b44b3b7250c53"
+      },
+      {
+        "id": "pique_gra_corps",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_corps.glb",
+        "sha256": "552d8e26255642192dc965f8dfd1ffde790876826e165e73cebb331ae39ccea9"
+      },
+      {
+        "id": "pique_gra_harnachement",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_harnachement.glb",
+        "sha256": "044c9e03510c7437611a4576d41e4833fe35538c029190c05b4c28851b7673a9"
+      },
+      {
+        "id": "pique_gra_patte_arriere_d",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_patte_arriere_d.glb",
+        "sha256": "2e6df9700b498a337ea98fbf4e530797d197d1f07dacdc2c9d5345003da254aa"
+      },
+      {
+        "id": "pique_gra_patte_arriere_g",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_patte_arriere_g.glb",
+        "sha256": "d9272d2bb4e550d73ec0a73f830ef21fb0496f096870c18f4ce0be72c5a87bc0"
+      },
+      {
+        "id": "pique_gra_patte_avant_d",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_patte_avant_d.glb",
+        "sha256": "34f226c1f15ec90f7e32d0dcd0a87ee3a0d03c5ebd0f64b3985b0029457620d8"
+      },
+      {
+        "id": "pique_gra_patte_avant_g",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_patte_avant_g.glb",
+        "sha256": "332e51935c68772a18681b04035bf6bd40642e5645471e36793b91c1938f9cd0"
+      },
+      {
+        "id": "pique_gra_piquants",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_piquants.glb",
+        "sha256": "c2812debeef7d48109a5659c4bff2fd29b8594f56989446c78949a3a7e1e2e22"
+      },
+      {
+        "id": "pique_gra_queue",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_queue.glb",
+        "sha256": "db6776ca51079d7970c7d44bb7dc7be0ccedeb87e5bddeed2bd5eb4ab7a6e8d1"
+      },
+      {
+        "id": "pique_gra_tete",
+        "file": "assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/parts/pique_gra_tete.glb",
+        "sha256": "96ef3ec78fc2064f8466d5f2c671bf74ccc7b0f0d17e216dfdf2a23a9e00bce5"
+      }
+    ]
+  }
+}

@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "25a9abbfeb1d303093595d55700e4f216abfc7d7eb3b10f73a620a2a843221e5",
+    "catalog_sha256": "6ae9255ba0fa5147fcf966865bc59732c379c538c3ee4e7e233287966ff63a0a",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -31398,6 +31398,17 @@
       "supersedes": [
         "monsters:ooze-creature-0282@0.1.0"
       ],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "monsters:piquebrise-des-falaises@1.0.0",
+      "kind": "monster-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
       "consumer_proof": [],
       "unproven": true,
       "release_notes": null
@@ -90932,6 +90943,28 @@
     },
     {
       "ref": "xeno-editor:nacrelume-des-gouffres-opaline@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:piquebrise-des-falaises-granit@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:piquebrise-des-falaises-laterite@0.1.0",
       "kind": "xeno-editor-template",
       "stage": "experimental",
       "status_source": "catalog-status",

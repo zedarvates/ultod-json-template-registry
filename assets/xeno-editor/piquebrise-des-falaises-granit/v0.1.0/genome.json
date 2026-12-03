@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_piquebrise_des_falaises_granit",
+  "species_name": "Piquebrise des Falaises · Granit",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.65,
+        0.752181
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        0.456106
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        0.160032
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        -0.136042
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        -0.432117
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        -0.728191
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "pique_gra_carapace",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.12086,
+        -0.031032
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.066032
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.091347,
+        -0.135032
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.433901,
+        0.075014,
+        0.196671
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.433901,
+        0.075014,
+        0.082671
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.449971,
+        0.05993,
+        -0.130079
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.449971,
+        0.05993,
+        -0.244079
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_piquants",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.520645,
+        0.101345
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.294411,
+        -0.094006,
+        0.617985
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pique_gra_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.117805,
+        -0.318839
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:piquebrise-des-falaises",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "bcb6090880bf3b60a7e88462382ec4571e25e02c4603be8b25581a8ca75d54a1",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "piquebrise-des-falaises",
+  "variant": "laterite",
+  "display_name": "Piquebrise des Falaises",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Latérite",
+    "palette": "Carapace terre rouge, piquants cuivrés",
+    "equipment": {
+      "name": "Bât de cuir à deux sacoches",
+      "editable_part": "pique_lat_harnachement",
+      "hue_deg": -18,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pique_lat_carapace",
+      "role": "carapace",
+      "source_sha256": "eabd3019eca1113b009976ee6432a7109ce61ebb71209875899d48244dac5be6",
+      "sha256": "1036e131e634dc4a74ba6d9b9e8dd93999d1bcdb97746fdadfb7ce3cca292196"
+    },
+    {
+      "id": "pique_lat_corps",
+      "role": "corps",
+      "source_sha256": "3f76d0839491c604a4a91fe70205e4b2b0eae3d01fc02f155fda8dcfdab5722c",
+      "sha256": "76074195cb8f769f730f879cf71d53d52b377dab4cf5ca590736a37f2ac9a3c2"
+    },
+    {
+      "id": "pique_lat_harnachement",
+      "role": "harnachement",
+      "source_sha256": "40af57f49a75e232f9bfe83b13ac5315f91f00f43168be15dcbebdeb4de03844",
+      "sha256": "c5788be7f50c8914eab29adc99442b536b3e276cc476a7c8001d9442886aaf94"
+    },
+    {
+      "id": "pique_lat_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "c2a039edff5285362b2cbdaf8d450874bfcfb64b6b41a3c823ae64a8594cd7fc",
+      "sha256": "501820b9f5f884a1c6ce0486ff4c0e91e9cae410b2e420a38232cc409b84b04f"
+    },
+    {
+      "id": "pique_lat_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "616e0562811fa2fba8dcf5872d9eb9c461b9964bc5ca2121f182c7e015c8149c",
+      "sha256": "5c2079f9995238ef164a9a0e6ee8c5399da9abedb75ec547c3454b60525152bb"
+    },
+    {
+      "id": "pique_lat_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "a0b98a28eb97732699f98ae1836c01de4cc4f3981a709fb8f13bc5cf177fe22c",
+      "sha256": "f9ddc066a903b9634b330a29ad3e921b7127574122aa762192fa7e6296746a29"
+    },
+    {
+      "id": "pique_lat_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "f025484b4af2659ef9c566335dfc861c8ec6f8bc5172b4c13c95b6b63c1c3773",
+      "sha256": "1c5d51bde2b4a98d9d2d8077edd2131914d1842b935419d8cee8f94a0048331e"
+    },
+    {
+      "id": "pique_lat_piquants",
+      "role": "piquants",
+      "source_sha256": "34488d01bed4ef44b125b3fb05b90222b6230368f091941ae5b7a5947f3eaf08",
+      "sha256": "d80b2633511accf91d2ca98d974169932af7c4133990c5b0655813ef577cf2d8"
+    },
+    {
+      "id": "pique_lat_queue",
+      "role": "queue",
+      "source_sha256": "8e7a7aa71e12be85b6aa06cd551f403510cfae54bdad7f571a5834de4dc5f0a5",
+      "sha256": "103aee6327a282bb96c1343b7d2abd8f1e078ace4783d56ecb3bb8edb3189bfc"
+    },
+    {
+      "id": "pique_lat_tete",
+      "role": "tete",
+      "source_sha256": "c947ad243cdc613138a4df24cd1f2e49ffadfefd847deef2ee33bc79f50e577a",
+      "sha256": "033bd2785f5e7e2d5bdb20ae83228d7bb0b40077dfa3e3b81eb57ebec49705dd"
+    }
+  ]
+}
