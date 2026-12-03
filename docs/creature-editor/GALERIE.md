@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Dindon de basse-cour
+
+![Dindon de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/source-recipe.json)
+
+Dindon en parade, à la queue en éventail et aux caroncules rouges.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Dinde de basse-cour
+
+![Dinde de basse-cour — capture de l’éditeur Xéno](../../assets/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/source-recipe.json)
+
+Dinde au cou dénudé et aux ailes barrées. La queue reste repliée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Canard des Bassins
 
 ![Canard des Bassins — capture de l’éditeur Xéno](../../assets/xeno-editor/canard-des-bassins-colvert/v0.1.0/preview.png)

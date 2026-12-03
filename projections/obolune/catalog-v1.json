@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "2fae676b4f3f430278a1fb1079240232fab22b982a7be092625a3d01d539c83b",
+    "catalog_sha256": "a8950eec4aef4a81feb3d831fc58ef94985a790387fea16fee14dfd15398649a",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -41569,6 +41569,46 @@
       "source": {
         "file": "templates/monsters/cygne-des-etangs/v1.0.0/template.json",
         "sha256": "0da464c1a2bc7fa111c29f4d45fe37d37c4f45e329d75264c912df51caea853c"
+      }
+    },
+    {
+      "ref": "monsters:dinde-de-basse-cour@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "dinde-de-basse-cour",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/dinde-de-basse-cour/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/dinde-de-basse-cour/v1.0.0/template.json",
+        "sha256": "ce2013cad23b303921236c3ffc41029a6e489837e52a872319e8ff05eaebfdb9"
+      }
+    },
+    {
+      "ref": "monsters:dindon-de-basse-cour@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "dindon-de-basse-cour",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/dindon-de-basse-cour/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/dindon-de-basse-cour/v1.0.0/template.json",
+        "sha256": "89bd9e1535aac46d10268fad4c16bbc1d2b8f1fb2576cee2e27efa5966803d0f"
       }
     },
     {
@@ -146873,6 +146913,86 @@
       "source": {
         "file": "templates/xeno-editor/cygne-des-etangs-noir/v0.1.0/template.json",
         "sha256": "ecd5bf765bb532879182502b24f5559c2d0e44463951afd7dca354c022745bc9"
+      }
+    },
+    {
+      "ref": "xeno-editor:dinde-de-basse-cour-blanche@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "dinde-de-basse-cour-blanche",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/dinde-de-basse-cour-blanche/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/dinde-de-basse-cour-blanche/v0.1.0/template.json",
+        "sha256": "85d3860d48379223eb83306b89fcd30ea0d4d66f4c3bb8f6b15d8c43e3631d7f"
+      }
+    },
+    {
+      "ref": "xeno-editor:dinde-de-basse-cour-fauve@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "dinde-de-basse-cour-fauve",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/template.json",
+        "sha256": "a85868ce13ca14802a248cf0c0574e52ada2dec0b785c9e60f07cd2785659168"
+      }
+    },
+    {
+      "ref": "xeno-editor:dindon-de-basse-cour-bronze@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "dindon-de-basse-cour-bronze",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/template.json",
+        "sha256": "764109220246f1ba17d1f5ff117ec4232c3e0fc11833c83bac0385741e7435ff"
+      }
+    },
+    {
+      "ref": "xeno-editor:dindon-de-basse-cour-noir@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "dindon-de-basse-cour-noir",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/dindon-de-basse-cour-noir/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/dindon-de-basse-cour-noir/v0.1.0/template.json",
+        "sha256": "8a705f69c1cfd5277a203a81ef6ce4e59420ad65638a6a1dfbc971fa92089b5b"
       }
     },
     {

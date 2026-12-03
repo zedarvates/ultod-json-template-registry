@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_dindon_de_basse_cour_noir",
+  "species_name": "Dindon de basse-cour · Noir",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.573731,
+        0.305734
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.573731,
+        0.176287
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.573731,
+        0.04684
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.573731,
+        -0.082607
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.573731,
+        -0.212054
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.573731,
+        -0.341501
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "dindon_noi_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.224576,
+        -0.034331,
+        0.111607
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.224576,
+        -0.034331,
+        0.111607
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.035408
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.126485,
+        -0.460051,
+        0.263384
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.11252,
+        -0.13808,
+        0.216386
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.11252,
+        -0.13808,
+        0.216386
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.269458,
+        0.163846
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dindon_noi_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.298731,
+        -0.059554
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:dindon-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "749920afe9aade1eec7beb757fe18208f0149c5fff1129b1a4dba378ab7120a8",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
