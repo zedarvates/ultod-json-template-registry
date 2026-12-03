@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "piquebrise-des-falaises",
+  "variant": "granit",
+  "display_name": "Piquebrise des Falaises",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Granit",
+    "palette": "Carapace gris-bleu, piquants minéraux pâles",
+    "equipment": {
+      "name": "Bât de cuir à deux sacoches",
+      "editable_part": "pique_gra_harnachement",
+      "hue_deg": 47,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pique_gra_carapace",
+      "role": "carapace",
+      "source_sha256": "b17bb33a2a059992c8978f95449dad11d8121fc89e8671b726d20f7befe489d8",
+      "sha256": "650fd4c6ce0dfde5b8d5f8f5faa7de4140fdc114b0130b5bb75b44b3b7250c53"
+    },
+    {
+      "id": "pique_gra_corps",
+      "role": "corps",
+      "source_sha256": "0ecd0df39804151c81f488e846b3b155d2378fb64eb1342f20fe64b7310a7469",
+      "sha256": "552d8e26255642192dc965f8dfd1ffde790876826e165e73cebb331ae39ccea9"
+    },
+    {
+      "id": "pique_gra_harnachement",
+      "role": "harnachement",
+      "source_sha256": "57e4fbe6dc6e6375e44d6d4cf69d3fb60dc21eebe0093d29747a626a5ea9c2fe",
+      "sha256": "044c9e03510c7437611a4576d41e4833fe35538c029190c05b4c28851b7673a9"
+    },
+    {
+      "id": "pique_gra_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "74554cf748cc2eece1036a6320b8efdc69d33a625898a8fea8e1177b76c02b36",
+      "sha256": "2e6df9700b498a337ea98fbf4e530797d197d1f07dacdc2c9d5345003da254aa"
+    },
+    {
+      "id": "pique_gra_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "2dfad98ca65f1acd1a0433e50f7bf76d755e8ff52e4172bcfcf285e618e0d24c",
+      "sha256": "d9272d2bb4e550d73ec0a73f830ef21fb0496f096870c18f4ce0be72c5a87bc0"
+    },
+    {
+      "id": "pique_gra_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "79aaf76baeb090ea7a87b1cd88d1c9bb7f0530f7c0dc2d3e4355b58214968ca5",
+      "sha256": "34f226c1f15ec90f7e32d0dcd0a87ee3a0d03c5ebd0f64b3985b0029457620d8"
+    },
+    {
+      "id": "pique_gra_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "9c4a58b7106a1bc33bf5405749c1ebcad5482cb1c04e681e28a2595b3d5be9bd",
+      "sha256": "332e51935c68772a18681b04035bf6bd40642e5645471e36793b91c1938f9cd0"
+    },
+    {
+      "id": "pique_gra_piquants",
+      "role": "piquants",
+      "source_sha256": "26dcf37af59af9cb3a63184dc69e583a1791e582cd6946db0975f0f2f4952b31",
+      "sha256": "c2812debeef7d48109a5659c4bff2fd29b8594f56989446c78949a3a7e1e2e22"
+    },
+    {
+      "id": "pique_gra_queue",
+      "role": "queue",
+      "source_sha256": "f5714138f9181a6a3c8d0d9d14461f857dc56ce8ca98bece5291f4991643ff02",
+      "sha256": "db6776ca51079d7970c7d44bb7dc7be0ccedeb87e5bddeed2bd5eb4ab7a6e8d1"
+    },
+    {
+      "id": "pique_gra_tete",
+      "role": "tete",
+      "source_sha256": "356fd449dbfadca63951311a98b1c6ced02ede830311e5addbb35272c886a645",
+      "sha256": "96ef3ec78fc2064f8466d5f2c671bf74ccc7b0f0d17e216dfdf2a23a9e00bce5"
+    }
+  ]
+}

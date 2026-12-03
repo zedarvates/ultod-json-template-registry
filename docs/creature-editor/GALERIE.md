@@ -6,6 +6,16 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Piquebrise des Falaises
+
+![Piquebrise des Falaises — capture de l’éditeur Xéno](../../assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/source-recipe.json)
+
+Créature trapue à plaques dorsales, aux piquants minéraux et aux larges griffes. Son bât de cuir porte deux sacoches.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Nacrelume des Gouffres
 
 ![Nacrelume des Gouffres — capture de l’éditeur Xéno](../../assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/preview.png)

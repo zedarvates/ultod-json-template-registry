@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "25a9abbfeb1d303093595d55700e4f216abfc7d7eb3b10f73a620a2a843221e5",
+    "catalog_sha256": "6ae9255ba0fa5147fcf966865bc59732c379c538c3ee4e7e233287966ff63a0a",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -50108,6 +50108,26 @@
       "source": {
         "file": "templates/monsters/ooze-creature-0282/v1.0.0/template.json",
         "sha256": "5c3dbacfd1a114dd0f5746ddda944f5911b0619b0c74063fe06a1f1a4cf65d96"
+      }
+    },
+    {
+      "ref": "monsters:piquebrise-des-falaises@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "piquebrise-des-falaises",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/piquebrise-des-falaises/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/piquebrise-des-falaises/v1.0.0/template.json",
+        "sha256": "07dd764999b7088c740402cc4ba9eaa44a1280100f0c8805fee26fc51b54dc0f"
       }
     },
     {
@@ -147193,6 +147213,46 @@
       "source": {
         "file": "templates/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/template.json",
         "sha256": "0bc1f604ed14d59738d4a9176f8edc1dbea17dfb21fa7da9122aaf1006cc5a26"
+      }
+    },
+    {
+      "ref": "xeno-editor:piquebrise-des-falaises-granit@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "piquebrise-des-falaises-granit",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/template.json",
+        "sha256": "a67eaa05732351898d3081d3652517f0165f836fb4a82989f29c7d738e47d82b"
+      }
+    },
+    {
+      "ref": "xeno-editor:piquebrise-des-falaises-laterite@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "piquebrise-des-falaises-laterite",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/piquebrise-des-falaises-laterite/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/piquebrise-des-falaises-laterite/v0.1.0/template.json",
+        "sha256": "b1a62d036927a1e190da21c4790b2adc538f1fa5d38a2ee4f40d1fc80bea701b"
       }
     },
     {
