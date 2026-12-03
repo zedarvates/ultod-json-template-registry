@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_perdrix_des_haies_rousse",
+  "species_name": "Perdrix des Haies · Rousse",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.169679,
+        0.105039
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.169679,
+        0.061747
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.169679,
+        0.018455
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.169679,
+        -0.024837
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.169679,
+        -0.068129
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.169679,
+        -0.11142
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "perdrix_rou_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.070314,
+        0.014175,
+        0.065661
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.070314,
+        0.014175,
+        0.065661
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.011053
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.047877,
+        -0.013909
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.045621,
+        -0.125017,
+        0.09046
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.04247,
+        -0.036104,
+        0.086063
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.04247,
+        -0.036104,
+        0.061403
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.019894,
+        0.025342
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "perdrix_rou_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.087059,
+        -0.020788
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:perdrix-des-haies",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "86f89b01b73d58a8fb809c01e947d67c4f3a6797ac0155cf745733b75e0ab420",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

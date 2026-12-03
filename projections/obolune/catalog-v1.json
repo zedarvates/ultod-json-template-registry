@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "171614be8e2d94e900f87903699e35e498698078c34a66b4f7d51a3c7818be21",
+    "catalog_sha256": "a111a1490c3df28ecabecb63d8eaeb6c95f3daa661b16b2f8f04058ba838d3ae",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -43816,6 +43816,26 @@
       }
     },
     {
+      "ref": "monsters:faisan-des-lisieres@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "faisan-des-lisieres",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/faisan-des-lisieres/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/faisan-des-lisieres/v1.0.0/template.json",
+        "sha256": "471f76afac598983e129a3ddc5b37264cd033988c95cb06143845f0f9f1d0e80"
+      }
+    },
+    {
       "ref": "monsters:fey-creature-0140@0.1.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -50308,6 +50328,26 @@
       "source": {
         "file": "templates/monsters/ooze-creature-0282/v1.0.0/template.json",
         "sha256": "5c3dbacfd1a114dd0f5746ddda944f5911b0619b0c74063fe06a1f1a4cf65d96"
+      }
+    },
+    {
+      "ref": "monsters:perdrix-des-haies@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "perdrix-des-haies",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/perdrix-des-haies/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/perdrix-des-haies/v1.0.0/template.json",
+        "sha256": "a595bc8eb28e699ba041e307d5a98a9fa6e0effc9f4b118362e3493cfbd72286"
       }
     },
     {
@@ -147136,6 +147176,46 @@
       }
     },
     {
+      "ref": "xeno-editor:faisan-des-lisieres-cuivre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "faisan-des-lisieres-cuivre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/template.json",
+        "sha256": "46f0677bbd815fe307a03f747ce9b017ca69eaec003c7cba7015fd0e60523560"
+      }
+    },
+    {
+      "ref": "xeno-editor:faisan-des-lisieres-sombre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "faisan-des-lisieres-sombre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/template.json",
+        "sha256": "4e1d8b560aa63c8c4e87fd91b5dc9d5fbe82c40a71ccff0d55d345504b0b200e"
+      }
+    },
+    {
       "ref": "xeno-editor:frog-original@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -147973,6 +148053,46 @@
       "source": {
         "file": "templates/xeno-editor/oie-de-basse-cour-cendree/v0.1.0/template.json",
         "sha256": "e0d2d80c568e116e9c18493c480ad3d8bef32a00383c6c8ffdd70b7d876a15e7"
+      }
+    },
+    {
+      "ref": "xeno-editor:perdrix-des-haies-grise@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "perdrix-des-haies-grise",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/perdrix-des-haies-grise/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/perdrix-des-haies-grise/v0.1.0/template.json",
+        "sha256": "25019529921d714de6b53e6b9ed02cb0812ccceef012532a39ce2e6f4b306c2a"
+      }
+    },
+    {
+      "ref": "xeno-editor:perdrix-des-haies-rousse@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "perdrix-des-haies-rousse",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/perdrix-des-haies-rousse/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/perdrix-des-haies-rousse/v0.1.0/template.json",
+        "sha256": "6b20a6b02de4e0cc81fc5ffd0fda9cc384225d54d16f9ecf18234116ece71fbf"
       }
     },
     {

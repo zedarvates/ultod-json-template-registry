@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Perdrix des Haies
+
+![Perdrix des Haies — capture de l’éditeur Xéno](../../assets/xeno-editor/perdrix-des-haies-grise/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/perdrix-des-haies-grise/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/perdrix-des-haies-grise/v0.1.0/source-recipe.json)
+
+Perdrix trapue à queue courte, aux flancs barrés et à la bavette marquée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Faisan des Lisières
+
+![Faisan des Lisières — capture de l’éditeur Xéno](../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/source-recipe.json)
+
+Faisan à longue queue barrée, à col clair et au masque rouge.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Tourterelle des Jardins
 
 ![Tourterelle des Jardins — capture de l’éditeur Xéno](../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/preview.png)

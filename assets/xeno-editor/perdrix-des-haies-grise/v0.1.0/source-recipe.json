@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "perdrix-des-haies",
+  "variant": "grise",
+  "display_name": "Perdrix des Haies",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Grise",
+    "palette": "Plumage gris brun, face rousse et bavette noisette",
+    "equipment": {
+      "name": "Bague de patte à liseré contrasté",
+      "editable_part": "perdrix_gri_harnachement",
+      "hue_deg": 14,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "perdrix_gri_aile_d",
+      "role": "aile_d",
+      "source_sha256": "c9cf3e430c46bee04e015b43203af8f8e75d7d2b7a113cc6646c884eed3c005d",
+      "sha256": "8f82ee7b1ebc05a0a8b1e72557f55598a32062a4f1881a17ead82c328401aca8"
+    },
+    {
+      "id": "perdrix_gri_aile_g",
+      "role": "aile_g",
+      "source_sha256": "bab10b4538cb440f830d18802ced8cfa1c84c10a3db897661f91f62a074184b9",
+      "sha256": "2c7731c3634f7db568ffa19e883b9ebdf1345c8959acb2bfa7c5598b7d4f730b"
+    },
+    {
+      "id": "perdrix_gri_corps",
+      "role": "corps",
+      "source_sha256": "6be491482a1dc85e8c27761555ea73aab4b45f456a54fc9a0e951d281da55ace",
+      "sha256": "1ab5a9d110e2a667dab35b5814f0c15f06dddf9b022725a9fcf39f7403c0576f"
+    },
+    {
+      "id": "perdrix_gri_cou",
+      "role": "cou",
+      "source_sha256": "566dfb810b6e88f434aa7097376f7d85f41c4670af88ed976d84eb4239619f7a",
+      "sha256": "52852f414c7e24b24f3dda882f93770dc19b236ebc4ffbdd62a5478805303b8f"
+    },
+    {
+      "id": "perdrix_gri_harnachement",
+      "role": "harnachement",
+      "source_sha256": "1f6aefc9a99ae4d734e9a5f4ae08f6ffa184b75f4b4ccf7a4375dde12b9e00af",
+      "sha256": "c7a9f484c9da39b1306e2c9c72912928508aa9c27a52bbac7bcbcb8092ef1778"
+    },
+    {
+      "id": "perdrix_gri_patte_d",
+      "role": "patte_d",
+      "source_sha256": "92ad89b0de420c4feaa864d5dd610f38dba9b90cbb23a749a3843467c8fd7c67",
+      "sha256": "3313e8edf340c7695281f80d08c2ce56c3ff44a03b38e428183883c5d5944e95"
+    },
+    {
+      "id": "perdrix_gri_patte_g",
+      "role": "patte_g",
+      "source_sha256": "95f7ec86bdbdeebf3ccfdd1fccb92a865d7d5e544c3ceea5cb08c80e7615c2bc",
+      "sha256": "2b08b65f672b8b562aaa9d04e5325c0744b092e501121e91b0744143aa310d61"
+    },
+    {
+      "id": "perdrix_gri_queue",
+      "role": "queue",
+      "source_sha256": "7962068106c709fb491d010c4cc2f54b75367dc2851e258e0e45589c692c3706",
+      "sha256": "c39b8465a65366cb27d1e54b0a2a1493b5162d8b83ee6bb391de9c7e6493d78c"
+    },
+    {
+      "id": "perdrix_gri_tete",
+      "role": "tete",
+      "source_sha256": "1136e26461cf73b53e021206d7f227e1a2916b746afec2593a7d0f2ae8efcf3d",
+      "sha256": "767bc2ef29fe33595c9782f487ca749592011803e982355231b06e310324ce77"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "perdrix-des-haies",
+  "variant": "rousse",
+  "display_name": "Perdrix des Haies",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Rousse",
+    "palette": "Plumage fauve, gorge claire et flancs barrés",
+    "equipment": {
+      "name": "Bague de patte à liseré contrasté",
+      "editable_part": "perdrix_rou_harnachement",
+      "hue_deg": -28,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "perdrix_rou_aile_d",
+      "role": "aile_d",
+      "source_sha256": "c662b2b2f0f8a82a345cf9b4f81357f74286d91d85362d657ec51944a70898e4",
+      "sha256": "ad4251e7b51478e26758befdba22bf901c330a2b393e6000a871969df54f9672"
+    },
+    {
+      "id": "perdrix_rou_aile_g",
+      "role": "aile_g",
+      "source_sha256": "a11c546abf14addd3f1a7c299e6a03207bc13cdbc3cda50066116193e38ac47e",
+      "sha256": "bd423775149c421bfe6e36ed14cbc1b93f36a20f1cf674faceabf253abb7cf44"
+    },
+    {
+      "id": "perdrix_rou_corps",
+      "role": "corps",
+      "source_sha256": "c61cba8c6fe95bd797d1948a81c0d638ac9be2afba5cc61645b6e9c7adc72a51",
+      "sha256": "e416321e034e569b3e2ad428a6e1078ae1dee3bc73dd0102b3b573261122b5a2"
+    },
+    {
+      "id": "perdrix_rou_cou",
+      "role": "cou",
+      "source_sha256": "b7987fc6d541baed5d8baec2e23bdeefe5cc18c3c213a4223dee2ca98c370a86",
+      "sha256": "bd84384a5b76abf6f6f27170df9b618e39c7b43bdcb57bc51ac64944bddcf6de"
+    },
+    {
+      "id": "perdrix_rou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "ff10776a66e1fdfa54c5224ad22afc94255eea884c10c5ee749e6d76427aef8e",
+      "sha256": "1519db45b322a16231e35d4c63627343cf56e7002a66b0d6bf141217ca7aa505"
+    },
+    {
+      "id": "perdrix_rou_patte_d",
+      "role": "patte_d",
+      "source_sha256": "f64d019e36a49e3e8d8ef8911ee19e6c408e232da93128550f0db81bd769f17b",
+      "sha256": "4946bf58dfa021804d5c82a0f7b395f69c214f3c5d698a6aaf5dcc668b7a16ad"
+    },
+    {
+      "id": "perdrix_rou_patte_g",
+      "role": "patte_g",
+      "source_sha256": "d173f75d907b3b69555cdce2d3891dc9033d229b83985a28dea4fca6f95ef91c",
+      "sha256": "d3ddea495d4f3ca69484f053af751185848df67cf0d6018cd76764914eb7f438"
+    },
+    {
+      "id": "perdrix_rou_queue",
+      "role": "queue",
+      "source_sha256": "2a44fc4e0cdf83eb41b787646b4030982e1bfd57132a65ff39016200ded449bc",
+      "sha256": "02e8686979b397a117f83a55da0a11ad1134f0f2b345a06f5b66366eaf23e1ef"
+    },
+    {
+      "id": "perdrix_rou_tete",
+      "role": "tete",
+      "source_sha256": "da91936fc3b7ba2fcc09bc930e175bda2b6c13a534ca4ae35aec8e95344346e2",
+      "sha256": "e578e3dfdc1d47f071ad6421fbfbd38a30e0ddeea19085bd187c7bcde1672a55"
+    }
+  ]
+}
