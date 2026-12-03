@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Caille des Chaumes | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/caille-des-chaumes/v1.0.0/README.md) |
+| Pintade de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/pintade-de-basse-cour/v1.0.0/README.md) |
 | Dindon de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/dindon-de-basse-cour/v1.0.0/README.md) |
 | Dinde de basse-cour | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/dinde-de-basse-cour/v1.0.0/README.md) |
 | Canard des Bassins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/canard-des-bassins/v1.0.0/README.md) |

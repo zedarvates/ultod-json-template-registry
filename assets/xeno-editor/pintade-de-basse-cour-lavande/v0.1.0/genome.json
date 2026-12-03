@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_pintade_de_basse_cour_lavande",
+  "species_name": "Pintade de basse-cour · Lavande",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.355774,
+        0.191094
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.355774,
+        0.110229
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.355774,
+        0.029364
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.355774,
+        -0.0515
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.355774,
+        -0.132365
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.355774,
+        -0.21323
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "pintade_lav_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.11696,
+        -0.013924,
+        0.096778
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.11696,
+        -0.013924,
+        0.096778
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.022089
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.076786,
+        -0.285899,
+        0.167195
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.06321,
+        -0.094892,
+        0.1638
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.06321,
+        -0.094892,
+        0.12854
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.003686,
+        0.050115
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "pintade_lav_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.229233,
+        -0.047256
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:pintade-de-basse-cour",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "b77cb4887e85be49eb85d3e1b3e1eeb53140622294ab71dc3c769ec4e51c936f",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

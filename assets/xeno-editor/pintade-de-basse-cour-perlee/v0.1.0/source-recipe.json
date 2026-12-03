@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "pintade-de-basse-cour",
+  "variant": "perlee",
+  "display_name": "Pintade de basse-cour",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Perlée",
+    "palette": "Plumage gris anthracite à pois clairs",
+    "equipment": {
+      "name": "Bague de patte à rivet",
+      "editable_part": "pintade_per_harnachement",
+      "hue_deg": 29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "pintade_per_aile_d",
+      "role": "aile_d",
+      "source_sha256": "fd3b67d72b975222378bb9c4a327dfa2e071704a50ebbe5348312ad6519d1922",
+      "sha256": "f67c9e225a0013cf51f82b66a260cc0de7bab9c699374bec51c2097898d394fd"
+    },
+    {
+      "id": "pintade_per_aile_g",
+      "role": "aile_g",
+      "source_sha256": "c5a1538fc7dff7fe06d715bc670d8e031ad9bcebb51bb4fb5c88e9d619b0d646",
+      "sha256": "d81d54669eb866d650e04432010d3bead8611fe4f94d237fa9acfe9d0679acec"
+    },
+    {
+      "id": "pintade_per_corps",
+      "role": "corps",
+      "source_sha256": "d32121a3c8091a5eeeaed6519ef45e53cf46743d13371c0c92254ced0b50eb9e",
+      "sha256": "653235fed63bad4caba9276e15d3c67fd49e1000b8020f2cd04cd6dcd0645d8c"
+    },
+    {
+      "id": "pintade_per_harnachement",
+      "role": "harnachement",
+      "source_sha256": "4e0d0e9e615bba05d92cf973a78337e7af588049c1a336438bfb9a9ddb3dca7a",
+      "sha256": "e3dbaf01f366c7ff789b0b1b83052fcf0e6f8f5ac70e4983e0dfd43a7f1f91ae"
+    },
+    {
+      "id": "pintade_per_patte_d",
+      "role": "patte_d",
+      "source_sha256": "a5ac85e522eb8884d74a880cac8d31f578d5a62f8de93d35ca9b83b7a205c135",
+      "sha256": "0f53555fe745d3da6bb1be9033e4f8c8a9d47e1f4212e561decbb9ab44bb8e9a"
+    },
+    {
+      "id": "pintade_per_patte_g",
+      "role": "patte_g",
+      "source_sha256": "ed9d3d075eb44d18cde31a5381c3f8fe959519eea78b585d29a3ae2d922b405d",
+      "sha256": "fe486065a352cf65398c3c8df7e408628bf924a0fe0893db74472c6f2ac75607"
+    },
+    {
+      "id": "pintade_per_queue",
+      "role": "queue",
+      "source_sha256": "3483a8014d0cd0bc200d6c4f25ecfa0b97c84db2059090425f177dccb9f777b8",
+      "sha256": "aa8715537e0dad958acbae5855cc7ef784c1fa7c9052395c69d0690cf78d9096"
+    },
+    {
+      "id": "pintade_per_tete",
+      "role": "tete",
+      "source_sha256": "163a0e8b76856fb5883b7a3c8d7e89c87c59f5c47aced43d478fa95112fcc502",
+      "sha256": "57ae3e9d2818c9b34a8c0699ccc34b5ff1f9efca5cc933e17fcf009e73c76b10"
+    }
+  ]
+}

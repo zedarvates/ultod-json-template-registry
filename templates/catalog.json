@@ -40124,6 +40124,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:caille-des-chaumes",
+      "slug": "caille-des-chaumes",
+      "family": "monsters",
+      "name": "caille-des-chaumes",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/caille-des-chaumes/v1.0.0/template.json",
+      "sha256": "7c8b333e939bcdaf66946a9841630323c6634e2967cffaee8fbddfb16037d015",
+      "spec_checksum": "sha256:b42c8381d67d9a0325cf966ef27904ca5aa75d3327c001ca610d07452b06a61c",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:canard-des-bassins",
       "slug": "canard-des-bassins",
       "family": "monsters",
@@ -49550,6 +49569,25 @@
       "file": "templates/monsters/phalene-des-verrieres/v1.0.0/template.json",
       "sha256": "b943b6dadca3470f1f0d389ea7a85e971a3783d92f2ea167a9e7de94baad2a98",
       "spec_checksum": "sha256:445b6ab22df23df27d81920adf6cf27e280c341c5c8da2ffe25afa8a6165ce96",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:pintade-de-basse-cour",
+      "slug": "pintade-de-basse-cour",
+      "family": "monsters",
+      "name": "pintade-de-basse-cour",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/pintade-de-basse-cour/v1.0.0/template.json",
+      "sha256": "931d7bb64f90308faa9855e4023a4bbfd1a32fff845ade7bb3161157a4ff4c61",
+      "spec_checksum": "sha256:bc7c44e038ac4d026b041b80f627f89c83308b38a0fe7839e36ebbed549b3895",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -139008,6 +139046,44 @@
       "sha256": "b5719ef446c15d0b2fece0dfa8090491d63c9f693b589b7f10ff5159bcb0a40a"
     },
     {
+      "id": "xeno-editor:caille-des-chaumes-isabelle",
+      "slug": "caille-des-chaumes-isabelle",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:f3e1f3b59daa32b70ad2880c4544bbcde31045ab1fe8517edd17ad14cad2138f",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "caille-des-chaumes-isabelle",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/caille-des-chaumes-isabelle/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "311b28026c743c17a65d1baff27faca2ae2c0669aef46512ada0cbcd2ad18871"
+    },
+    {
+      "id": "xeno-editor:caille-des-chaumes-sauvage",
+      "slug": "caille-des-chaumes-sauvage",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:018179e086580ca365e5abc9527900fc200f46ec6ac54000ff73ea03e29f066c",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "caille-des-chaumes-sauvage",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "331daafe2c1147a1d42c238718f48fe09ec3815e1413976a6fab057f1f4b1d32"
+    },
+    {
       "id": "xeno-editor:canard-des-bassins-colvert",
       "slug": "canard-des-bassins-colvert",
       "family": "xeno-editor",
@@ -140206,6 +140282,44 @@
       "file": "templates/xeno-editor/phalene-des-verrieres-azure/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "cbb15cdd8df00bb7a3b4b949fb6f7aeebece523c04b77d7ba106adefe2e5ce42"
+    },
+    {
+      "id": "xeno-editor:pintade-de-basse-cour-lavande",
+      "slug": "pintade-de-basse-cour-lavande",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:4b59baf2a10c2c709c93c7402b3f89711484cb3b2e7132410985765f82dce40c",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "pintade-de-basse-cour-lavande",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/pintade-de-basse-cour-lavande/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "1709f319f97269f666996e7a227be2ab011b53c6deb86f097bfc18faf6788ba9"
+    },
+    {
+      "id": "xeno-editor:pintade-de-basse-cour-perlee",
+      "slug": "pintade-de-basse-cour-perlee",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:f68da2cdfad21b7b314682a35f41990c6f1ebd9156e50d6d0514d28c876f5dbd",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "pintade-de-basse-cour-perlee",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "87c3e2c26e0ead68441886557c07e34e5d50b8cc89557267097e59721fbc3b85"
     },
     {
       "id": "xeno-editor:piquebrise-des-falaises-granit",

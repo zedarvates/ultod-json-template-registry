@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "caille-des-chaumes",
+  "variant": "sauvage",
+  "display_name": "Caille des Chaumes",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Sauvage",
+    "palette": "Plumage brun, rayures paille et poitrine rousse",
+    "equipment": {
+      "name": "Bague de patte à double liseré",
+      "editable_part": "caille_sau_harnachement",
+      "hue_deg": 16,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "caille_sau_aile_d",
+      "role": "aile_d",
+      "source_sha256": "00c8555bd0ed568001b0c9f92f27ac97a978789079fe1da032d32f68a4394c48",
+      "sha256": "879bb0ac8a6ba11ef7f1ab4d894a88f69e0f3d5b1a4b37e0ec3f41959d82a5b2"
+    },
+    {
+      "id": "caille_sau_aile_g",
+      "role": "aile_g",
+      "source_sha256": "b924e1113830f1a39935dd942dc43bec13f413d502bcaab52486f7cca2050679",
+      "sha256": "8325b9431ae8c39f1eb03e6924dbb1d6857f654b12a5bce2cacd782b48e41610"
+    },
+    {
+      "id": "caille_sau_corps",
+      "role": "corps",
+      "source_sha256": "28a39173c5e7f01613fd6396210e9649bccb4624030adedbaf881aba2fe8faf5",
+      "sha256": "629bc6158f5c30b7ac219e8297727e9d8a4cda1a8853df29b70d08aa203911f4"
+    },
+    {
+      "id": "caille_sau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "4b83b8e9ef62c0b46e9a87745c5efa7a17e8feb5624db8bbd2759a4186ae1e52",
+      "sha256": "24ea1ab1710b3a9b03650da21348cf922ed0508c0d6b3b3ccb3d980231126a9e"
+    },
+    {
+      "id": "caille_sau_patte_d",
+      "role": "patte_d",
+      "source_sha256": "48da05fbbc5df33e1261714544d6d8318c3bb35af79606135241499107464ba4",
+      "sha256": "1d9342e953a438d9a489ebf3583fa726b7d097fa4ec89ad388c3fc39f54d39ab"
+    },
+    {
+      "id": "caille_sau_patte_g",
+      "role": "patte_g",
+      "source_sha256": "128bd1c50bcd01f3ad6d6a93dc6f5d906f431d47c6b69d45a0ec53252bb8d29b",
+      "sha256": "566b0ac69f0e7fb4ac8718fe307c61ad04d7f08ef4a27ff9b61d718d91470a90"
+    },
+    {
+      "id": "caille_sau_queue",
+      "role": "queue",
+      "source_sha256": "59120df704be7918665e1bb7bdb260f357c71edf1888809729731d50a2012480",
+      "sha256": "088ffae6d6feb838aefd19e1a875366182f2351a4d3af08c3cd1b8899d3849a0"
+    },
+    {
+      "id": "caille_sau_tete",
+      "role": "tete",
+      "source_sha256": "ee2ed517abbf012a869241b453b98c78561f67b1072b4ce2db980920ae8ab051",
+      "sha256": "cd8999dc5d6f6754b8a803b85007b8efad07784e3813740124957e1d0e046dcb"
+    }
+  ]
+}
