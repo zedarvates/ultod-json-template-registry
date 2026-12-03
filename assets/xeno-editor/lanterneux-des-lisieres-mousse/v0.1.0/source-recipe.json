@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "lanterneux-des-lisieres",
+  "variant": "mousse",
+  "display_name": "Lanterneux des Lisières",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Mousse",
+    "palette": "Écorce brune, feuillage vert et lueur jaune",
+    "equipment": {
+      "name": "Harnais de cuir à fanal amovible",
+      "editable_part": "lantern_mou_harnachement",
+      "hue_deg": 36,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "lantern_mou_corps",
+      "role": "corps",
+      "source_sha256": "37995a3bd0e90fb04dbca83d85bd5a636bc8f51f940f352c9e2e44ee1df7edd6",
+      "sha256": "1f8dd5d3446e61504a65d0bb9f12d88057a895d9585fde2f9e592452b274095b"
+    },
+    {
+      "id": "lantern_mou_feuillage",
+      "role": "feuillage",
+      "source_sha256": "114f98342cc643843a13fce7634e9236768ac49e0419196b5891d4c8a76c1d9f",
+      "sha256": "89997101677ed3f9ea6bcb5f085f2a099aebfc63a19c5312508ec7200b6bd24b"
+    },
+    {
+      "id": "lantern_mou_harnachement",
+      "role": "harnachement",
+      "source_sha256": "141074e7d3c018a417142d94933e767c4eb516a24c3ef44ef79a5718e4c29630",
+      "sha256": "61ed89f032ba00a8c14d4c09fa8719333c861a6587659085db48deec27c97343"
+    },
+    {
+      "id": "lantern_mou_patte_arriere",
+      "role": "patte_arriere",
+      "source_sha256": "33a849e21caec2acb5a474e6b5d8bf539e7cca5f49ad548af33028a5c945d3de",
+      "sha256": "b5573dd04619d3438526558516a705cbc3b29a453ae4d976be246e743592068a"
+    },
+    {
+      "id": "lantern_mou_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "3ee7c849a0c31fe11abb651c7232d61eedde60b4464cf588122b19d86fdcdeec",
+      "sha256": "495c2ade64af9a79d9bef6de4484d3c1a5c805d08cd9f75acec54c920befe01a"
+    },
+    {
+      "id": "lantern_mou_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "0105004a8ee8e5b379479a7b4d2d4b12fce2ef0f7386f118cc9cdd7344e552f1",
+      "sha256": "c5b2bb45aab403f47f1c632219b22c8d1a09e77ae8629404b37b057c50c6b0d0"
+    },
+    {
+      "id": "lantern_mou_ramure",
+      "role": "ramure",
+      "source_sha256": "6c8a9db4270da6525c604f7982c99f4130f46f9e61fbb4b641da4fc744da121d",
+      "sha256": "90bdfded8426c615032a6114d15f7457198d46fce638d921a99eb7fb7fb54783"
+    },
+    {
+      "id": "lantern_mou_tete",
+      "role": "tete",
+      "source_sha256": "2453c49b1489ff6c9d40dfa694ad7065f0cd0df550ec15c46f7ae359769cabc0",
+      "sha256": "4d30bad3fef6db6b017881359d6c8924744b31f704aa59fed8181cb444723a9b"
+    }
+  ]
+}

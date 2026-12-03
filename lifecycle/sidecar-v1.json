@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "312a516763cd2d6ee636271618269c61052f9aefdd4852f99a71dcc4fe3c5e26",
+    "catalog_sha256": "1a939a10ca3f015c068801874ef0a39c67186a62ee19f59709c6c2f3d0d44b9a",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -29397,6 +29397,17 @@
       "supersedes": [
         "monsters:humanoid-creature-0398@0.1.0"
       ],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "monsters:lanterneux-des-lisieres@1.0.0",
+      "kind": "monster-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
       "consumer_proof": [],
       "unproven": true,
       "release_notes": null
@@ -90756,6 +90767,28 @@
     },
     {
       "ref": "xeno-editor:lama-des-hauts-pres@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:lanterneux-des-lisieres-braise@0.1.0",
+      "kind": "xeno-editor-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "xeno-editor:lanterneux-des-lisieres-mousse@0.1.0",
       "kind": "xeno-editor-template",
       "stage": "experimental",
       "status_source": "catalog-status",

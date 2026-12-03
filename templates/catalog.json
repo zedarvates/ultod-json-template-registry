@@ -46111,6 +46111,25 @@
       ]
     },
     {
+      "id": "monsters:lanterneux-des-lisieres",
+      "slug": "lanterneux-des-lisieres",
+      "family": "monsters",
+      "name": "lanterneux-des-lisieres",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
+      "sha256": "85d2ab0023ab35a735ab8a0695080acb39587cfb0a150197f41938436a8d787d",
+      "spec_checksum": "sha256:f3bc094bd0e5467c7e176239f234b4d0f7e627f20e94ca19fa1436bf35c36ea5",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "monster-creature-0039",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -139237,6 +139256,44 @@
       "file": "templates/xeno-editor/lama-des-hauts-pres/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "e1465a5089132a9d8c7e8756253be2cfd923a1cff9f96b6ee2168eed5668053d"
+    },
+    {
+      "id": "xeno-editor:lanterneux-des-lisieres-braise",
+      "slug": "lanterneux-des-lisieres-braise",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:a6b06d628c7f7417db33f04eadc20246ab3f21cfa3e8871d57f71de8215fe48b",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "lanterneux-des-lisieres-braise",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/lanterneux-des-lisieres-braise/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "c7e770a89406bfd1e589db878ee78ae5909a4c0c863b6d0d7aeda60da6376361"
+    },
+    {
+      "id": "xeno-editor:lanterneux-des-lisieres-mousse",
+      "slug": "lanterneux-des-lisieres-mousse",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:6c0293abe756fa4c3f1436244f178be5b3de41c321bea0aa83cdb4c4b79d9ec6",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "lanterneux-des-lisieres-mousse",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "3662fa9f3c6b95525f49f65af8cc88d65a0977f341a4c1e0059c6151d2e100b7"
     },
     {
       "id": "xeno-editor:lapin-de-garenne",

@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "312a516763cd2d6ee636271618269c61052f9aefdd4852f99a71dcc4fe3c5e26",
+    "catalog_sha256": "1a939a10ca3f015c068801874ef0a39c67186a62ee19f59709c6c2f3d0d44b9a",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -46850,6 +46850,26 @@
       "source": {
         "file": "templates/monsters/humanoid-creature-0398/v1.0.0/template.json",
         "sha256": "b247614626b5be028138cd064cd19efb489a3b1fc7cd7532dcfbdfc37e245321"
+      }
+    },
+    {
+      "ref": "monsters:lanterneux-des-lisieres@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "lanterneux-des-lisieres",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
+        "sha256": "85d2ab0023ab35a735ab8a0695080acb39587cfb0a150197f41938436a8d787d"
       }
     },
     {
@@ -146873,6 +146893,46 @@
       "source": {
         "file": "templates/xeno-editor/lama-des-hauts-pres/v0.1.0/template.json",
         "sha256": "e1465a5089132a9d8c7e8756253be2cfd923a1cff9f96b6ee2168eed5668053d"
+      }
+    },
+    {
+      "ref": "xeno-editor:lanterneux-des-lisieres-braise@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "lanterneux-des-lisieres-braise",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/lanterneux-des-lisieres-braise/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/lanterneux-des-lisieres-braise/v0.1.0/template.json",
+        "sha256": "c7e770a89406bfd1e589db878ee78ae5909a4c0c863b6d0d7aeda60da6376361"
+      }
+    },
+    {
+      "ref": "xeno-editor:lanterneux-des-lisieres-mousse@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "lanterneux-des-lisieres-mousse",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/template.json",
+        "sha256": "3662fa9f3c6b95525f49f65af8cc88d65a0977f341a4c1e0059c6151d2e100b7"
       }
     },
     {

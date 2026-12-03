@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_lanterneux_des_lisieres_mousse",
+  "species_name": "Lanterneux des Lisières · Mousse",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.67
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.246883,
+        0.467176
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.246883,
+        0.280483
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.246883,
+        0.09379
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.246883,
+        -0.092903
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.246883,
+        -0.279595
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.246883,
+        -0.466288
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "lantern_mou_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.04365
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_feuillage",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.598117,
+        0.721288
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_harnachement",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.01443,
+        -0.320061
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_patte_arriere",
+      "attach_point": "spine:1",
+      "position": [
+        0.014968,
+        -0.064731,
+        0.640076
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.755561,
+        0.180919,
+        -0.156835
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.755561,
+        0.180919,
+        -0.156835
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_ramure",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.289268,
+        0.481343
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lantern_mou_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.713117,
+        0.070428
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:lanterneux-des-lisieres",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "8c7dc2edb632257ad5436eb921f9b21797ef8976875c38bcb78f1f5fef8b3965",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
