@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Paonne des Jardins
+
+![Paonne des Jardins — capture de l’éditeur Xéno](../../assets/xeno-editor/paonne-des-jardins-brune/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/paonne-des-jardins-brune/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/paonne-des-jardins-brune/v0.1.0/source-recipe.json)
+
+Paonne à petite aigrette, à plumes de gorge fines et à queue repliée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Paon des Jardins
+
+![Paon des Jardins — capture de l’éditeur Xéno](../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/paon-des-jardins-bleu/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/source-recipe.json)
+
+Paon à aigrette et à longue traîne déployée en deux rangées de plumes à ocelles.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Perdrix des Haies
 
 ![Perdrix des Haies — capture de l’éditeur Xéno](../../assets/xeno-editor/perdrix-des-haies-grise/v0.1.0/preview.png)

@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_paonne_des_jardins_ivoire",
+  "species_name": "Paonne des Jardins · Ivoire",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "omnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.284531,
+        0.182063
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.284531,
+        0.114556
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.284531,
+        0.047049
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.284531,
+        -0.020458
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.284531,
+        -0.087965
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.284531,
+        -0.155472
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "paonne_ivo_aile_d",
+      "attach_point": "spine:3",
+      "position": [
+        0.085645,
+        0.01635,
+        0.076753
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_aile_g",
+      "attach_point": "spine:3",
+      "position": [
+        -0.085645,
+        0.01635,
+        0.076753
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.01207
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.119546,
+        -0.038117
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_crete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.314105,
+        -0.024648
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.066224,
+        -0.215525,
+        0.119129
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_patte_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.060399,
+        -0.051934,
+        0.114374
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_patte_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.060399,
+        -0.051934,
+        0.083952
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        0.040392,
+        0.075752
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "paonne_ivo_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.245999,
+        -0.055529
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:paonne-des-jardins",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "0b5c2d9c88de7a9a33bc1e48ecf444d1c06c89efb44c5c02f43473bc216c4a28",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

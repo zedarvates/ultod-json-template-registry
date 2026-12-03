@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Paonne des Jardins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/paonne-des-jardins/v1.0.0/README.md) |
+| Paon des Jardins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/paon-des-jardins/v1.0.0/README.md) |
 | Perdrix des Haies | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/perdrix-des-haies/v1.0.0/README.md) |
 | Faisan des Lisières | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/faisan-des-lisieres/v1.0.0/README.md) |
 | Tourterelle des Jardins | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/tourterelle-des-jardins/v1.0.0/README.md) |

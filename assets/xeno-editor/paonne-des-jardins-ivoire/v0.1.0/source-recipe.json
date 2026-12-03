@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "paonne-des-jardins",
+  "variant": "ivoire",
+  "display_name": "Paonne des Jardins",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ivoire",
+    "palette": "Plumage ivoire, cou gris rosé et ailes sablées",
+    "equipment": {
+      "name": "Bague de patte à liseré",
+      "editable_part": "paonne_ivo_harnachement",
+      "hue_deg": -26,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "paonne_ivo_aile_d",
+      "role": "aile_d",
+      "source_sha256": "ccc350789e4f5dc532a8f397c09b986143187d9795fb06299438bead1f073293",
+      "sha256": "8c57e91fc9c036aa22d0631cb8cab520c5115e528dc67f5536873b64f93d48f8"
+    },
+    {
+      "id": "paonne_ivo_aile_g",
+      "role": "aile_g",
+      "source_sha256": "de00845ae681d1215c85f24baaf625843caf41c525bbe269ab64ff1aed2d496a",
+      "sha256": "6b1ffe2f5a0b2783b3119370935819908580b95cc4b9b53ef83587209f529513"
+    },
+    {
+      "id": "paonne_ivo_corps",
+      "role": "corps",
+      "source_sha256": "7a82011521defab8e6356fa6bc7e5f8c2837167363affb840625eaebe9bba3e9",
+      "sha256": "d7dddcd0849138975b7bebb31c09e501374cf618dd895e3bb1b4aebd604b80e3"
+    },
+    {
+      "id": "paonne_ivo_cou",
+      "role": "cou",
+      "source_sha256": "30e9defbcd4b4c9cc3e6f6f76863aa5f46c22f815e1fd2f1f59d3b72af6a0fcc",
+      "sha256": "ba78377f36816f653407ad30b5b8ead888210331c69105f3cddc8688b9ee2734"
+    },
+    {
+      "id": "paonne_ivo_crete",
+      "role": "crete",
+      "source_sha256": "91968bf3566d195cedfc7210b9585486aee2ce603e5117d7bb01e4a4ca4ff3ac",
+      "sha256": "740233ef1fcc5102aacb6401890c3f70b8679149ba4e0a1c57dad7fb550966f1"
+    },
+    {
+      "id": "paonne_ivo_harnachement",
+      "role": "harnachement",
+      "source_sha256": "1759ff8188c51151b7b33772af168f4f78e65a68de1eb348d5647dfd71534c24",
+      "sha256": "79e1e1d4a1aed3e462f66e3fadffc0b00f90325a3f79e61a52f6f0cbf6bd59fc"
+    },
+    {
+      "id": "paonne_ivo_patte_d",
+      "role": "patte_d",
+      "source_sha256": "d40c4603c5d367a49651210389ff93849ba7f7b562577f0e956e22f56089d922",
+      "sha256": "efbc18152610adc4710b708743caebb3a285fb58fb61baafe144dbdd2f0f8c0b"
+    },
+    {
+      "id": "paonne_ivo_patte_g",
+      "role": "patte_g",
+      "source_sha256": "4e7e99ee93836c31a0a041da8e07661308d869df63e8a4c4d07c89a99f0c0793",
+      "sha256": "ddb4addca56095a5faccad8ec8fb18385316687a4b24a976ad739c917afb043d"
+    },
+    {
+      "id": "paonne_ivo_queue",
+      "role": "queue",
+      "source_sha256": "955a9aca553b093550266b43620253a86c736dc236b60b1a0475c327d46d63f7",
+      "sha256": "e31e180e8be064a8407cb636a99a900a50be61e324edbba3e6e8c590ba02fe4d"
+    },
+    {
+      "id": "paonne_ivo_tete",
+      "role": "tete",
+      "source_sha256": "9f76dff07a191a4185c6a88b1c2089579c956fee49ed81ebc3e0abc32fc3ec76",
+      "sha256": "8a5d299ea8425d11aaf187885ca4376027da55ee22bf8313912b6dc2efaad56e"
+    }
+  ]
+}

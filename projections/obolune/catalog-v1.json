@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "a111a1490c3df28ecabecb63d8eaeb6c95f3daa661b16b2f8f04058ba838d3ae",
+    "catalog_sha256": "7d7076346a3f531efb0893a50b5db54350039923366ac9c2e6a544a57e3e3087",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -50328,6 +50328,46 @@
       "source": {
         "file": "templates/monsters/ooze-creature-0282/v1.0.0/template.json",
         "sha256": "5c3dbacfd1a114dd0f5746ddda944f5911b0619b0c74063fe06a1f1a4cf65d96"
+      }
+    },
+    {
+      "ref": "monsters:paon-des-jardins@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "paon-des-jardins",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/paon-des-jardins/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/paon-des-jardins/v1.0.0/template.json",
+        "sha256": "6f74a4c091bd519957f6249c03c1c769e8fd06f923e941745407a94abc414d18"
+      }
+    },
+    {
+      "ref": "monsters:paonne-des-jardins@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "paonne-des-jardins",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/paonne-des-jardins/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/paonne-des-jardins/v1.0.0/template.json",
+        "sha256": "425dc292c35a88a70057779e40b53812abd88bab76635a161931b645f1c6117d"
       }
     },
     {
@@ -148053,6 +148093,86 @@
       "source": {
         "file": "templates/xeno-editor/oie-de-basse-cour-cendree/v0.1.0/template.json",
         "sha256": "e0d2d80c568e116e9c18493c480ad3d8bef32a00383c6c8ffdd70b7d876a15e7"
+      }
+    },
+    {
+      "ref": "xeno-editor:paon-des-jardins-bleu@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "paon-des-jardins-bleu",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/paon-des-jardins-bleu/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/paon-des-jardins-bleu/v0.1.0/template.json",
+        "sha256": "6aa1cce9f9f93c321fc175aca2856d816d4575d61e84824215393d999af66f43"
+      }
+    },
+    {
+      "ref": "xeno-editor:paon-des-jardins-opale@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "paon-des-jardins-opale",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/paon-des-jardins-opale/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/paon-des-jardins-opale/v0.1.0/template.json",
+        "sha256": "fd468f87c7b0b32ad51b0bb271f70044de4efb812857bf53a2965bb913545ede"
+      }
+    },
+    {
+      "ref": "xeno-editor:paonne-des-jardins-brune@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "paonne-des-jardins-brune",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/paonne-des-jardins-brune/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/paonne-des-jardins-brune/v0.1.0/template.json",
+        "sha256": "e186dd270086a18bb5d9c8e66b24f78719d48cbdc801dc89f36f34f93fe9ec08"
+      }
+    },
+    {
+      "ref": "xeno-editor:paonne-des-jardins-ivoire@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "paonne-des-jardins-ivoire",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/paonne-des-jardins-ivoire/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/paonne-des-jardins-ivoire/v0.1.0/template.json",
+        "sha256": "2a9f1eb1b14a2197175b0197e5ff4e0b0467f11abb4316154b819e72ba60db36"
       }
     },
     {
