@@ -6,7 +6,7 @@ Le registre JSON partagé des montures contient désormais `mammouth-laineux`. L
 | --- | --- |
 | Registre JSON | Profil terrestre installé et comparé octet par octet. |
 | Régions actuelles | Empreintes relevées pour `marais_de_verre.json` et `trammel_donjons.json`. |
-| Compilation du GameServer candidat | La première compilation a signalé un `try` mal placé. La source a été corrigée. La recompilation attend les ressources d’Odin. |
+| Compilation du GameServer candidat | Réussie sur Windows, quatre étapes sur quatre. L’empreinte du binaire figure dans les mesures. |
 | Chargement et reconnexion | En attente de l’exécution du candidat. |
 | Contenu gauche et droit après reconnexion | Aucune mesure de jeu à ce stade. |
 | Vue du joueur 2 | Aucune capture de cette session à ce stade. |
