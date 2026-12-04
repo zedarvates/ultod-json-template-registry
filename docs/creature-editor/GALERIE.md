@@ -6,6 +6,13 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Bestiaire celtique des gués et des sources
+
+[Bestiaire et essais, version 1.0.0](bestiaire-celtique/v1.0.0/README.md) · [Huit créatures et leurs aptitudes](bestiaire-celtique/v1.0.0/Bestiaire.md)
+
+![Grand cerf des gués dans Godot](bestiaire-celtique/v1.0.0/cerf/ecorce/godot.png)
+![Loutre des sources dans Godot](bestiaire-celtique/v1.0.0/loutre/cuivre/godot.png)
+
 ## Qilin des terrasses de jade
 
 ![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.1/preview.png)
