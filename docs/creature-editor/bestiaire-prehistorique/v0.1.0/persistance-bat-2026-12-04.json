@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "lot": "0.1.0",
+  "regions_sha256": {
+    "marais_de_verre.json": "381e9a934b82d2b61b20c298c806749fb21b90095d31c96b991b5bd145fc6b09",
+    "trammel_donjons.json": "ad8a223123ba6f1a16fbf53d5a917a68187ee9558f83e8203882d981eeb0f38a"
+  },
+  "profil_mammouth_sha256": "f1aa9fad46467479f88c901e9dc9921dd62a80563e0755a5a122b5ce3525f541",
+  "commande": "actuel.ps1 tls → regions.py <backend> <préfixe binaires> <dossier isolé> --templates <profils mount>",
+  "game_server_sha256": "287d3957a2f6f8736c71e2df60f919efc7f9e1486732d75497c811ffec501e13",
+  "login_server_sha256": "1a1779918c1478f44d2a0d588435788e883db7bbde7cf83fd0d2e29e88c8379b",
+  "test_deux_sessions": {
+    "code_sortie": 1,
+    "erreur_serveur": "MountNotFound",
+    "temoin": [
+      {
+        "template": "horse_basic",
+        "actor": 124,
+        "mount_notices": 2,
+        "dismount_notices": 2
+      }
+    ],
+    "observation": {
+      "identifiant": "mammouth-laineux",
+      "action": "invocation",
+      "accuse_cavalier": false,
+      "annonce_joueur2": false,
+      "fenetre_s": 12
+    }
+  },
+  "contre_essai_ancien_binaire": {
+    "code_sortie": 1,
+    "sha256": "828268da777c4ebc30650b1db1459fcbb5c227f9ccd21b56398239aae4c15166",
+    "erreur": "UnknownRegionTargetKind"
+  },
+  "controle_postgresql_independant": {
+    "migration": "112_owned_pack_animals",
+    "migration_sha256": "7af786b803c224b1c4f66864f395200b26b4bf504392c50564e340855ca505fc",
+    "resultats": {
+      "horse": "accepted",
+      "llama": "accepted",
+      "mammouth-laineux": {
+        "sqlstate": "23514",
+        "constraint": "owned_pack_animals_species_check"
+      }
+    },
+    "transaction": "annulée"
+  },
+  "chargement_sacoches": "non atteint",
+  "reconnexion_chargee": "non atteinte",
+  "vue_graphique_j2": "non exécutée"
+}
