@@ -6,6 +6,22 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Qilin des terrasses de jade
+
+[Fiche 0.1.0](qilin-des-terrasses-de-jade/v0.1.0/README.md) · [Recette JSON](qilin-des-terrasses-de-jade/v0.1.0/recipe.json)
+
+Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au tapis brodé.
+
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB.
+
+## Dragon-serpent des eaux d’encre
+
+[Fiche 0.1.0](dragon-serpent-des-eaux-dencre/v0.1.0/README.md) · [Recette JSON](dragon-serpent-des-eaux-dencre/v0.1.0/recipe.json)
+
+Dragon de rivière aux longues moustaches, à collier articulé et à nage ondulante.
+
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB.
+
 ## Bestiaire préhistorique
 
 [Mammouth laineux de bât et de selle et smilodon terrestre · v0.1.0](bestiaire-prehistorique/v0.1.0/README.md)
