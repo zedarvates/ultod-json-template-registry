@@ -1,0 +1,124 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "source_cuivre_corps",
+      "name": "corps",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "source_cuivre_amulette",
+      "name": "amulette",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "source_cuivre_corps",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/source_cuivre_corps.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "86a581c9fe8d0d957b40e69df91c86f9cc66d8045c11e7a038076073c6e35141",
+      "bytes": 619376,
+      "triangles": 49120,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "source_cuivre_amulette",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/source_cuivre_amulette.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "428eedee633fd5e5d7643fb3a48f8e8f312666a63619de99926d27364c06f004",
+      "bytes": 43588,
+      "triangles": 2240,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "source_cuivre_corps": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "corps"
+      },
+      "source_cuivre_amulette": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "corps"
+      }
+    }
+  }
+}

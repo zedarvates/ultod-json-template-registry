@@ -1,0 +1,292 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "gue_ecorce_corps",
+      "name": "corps",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_ecorce_ramure",
+      "name": "ramure",
+      "category": "head",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_ecorce_tapis",
+      "name": "tapis",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_ecorce_selle",
+      "name": "selle",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_ecorce_poitrail",
+      "name": "poitrail",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "gue_ecorce_corps",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_ecorce_corps.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "46def8c2c86179ee411296c7a8d85e8c02bed2088a5edea52c968cfe16c3b1a1",
+      "bytes": 2479100,
+      "triangles": 22532,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_ecorce_ramure",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_ecorce_ramure.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "d195560f61066260c2f88a94daebb52ee0b8d2540546f3853fe6c4e9e00065fe",
+      "bytes": 9596,
+      "triangles": 360,
+      "metadata": {
+        "category": "head",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_ecorce_tapis",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_ecorce_tapis.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "7178547b10e96f9822f52d5cf0ff52d050c9119d37a1cfccce57e18458bbf74e",
+      "bytes": 226932,
+      "triangles": 9788,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_ecorce_selle",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_ecorce_selle.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "0dd3e45555f094cd3ed1ba645931ff00af2aa7ef08865a86a0c280cb76bb7485",
+      "bytes": 44452,
+      "triangles": 3456,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_ecorce_poitrail",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_ecorce_poitrail.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "394e5c5b51e59aa54068291b0bdcb29bd83c44cfacf3f3f339ff3c225490c9bd",
+      "bytes": 118948,
+      "triangles": 5288,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "gue_ecorce_corps": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "corps"
+      },
+      "gue_ecorce_ramure": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "head",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "ramure"
+      },
+      "gue_ecorce_tapis": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "tapis"
+      },
+      "gue_ecorce_selle": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "selle"
+      },
+      "gue_ecorce_poitrail": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "poitrail"
+      }
+    }
+  }
+}
