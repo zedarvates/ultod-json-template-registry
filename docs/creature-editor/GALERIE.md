@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Dik-dik
+
+![Dik-dik — capture de l’éditeur Xéno](../../assets/xeno-editor/dik-dik-grison/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/dik-dik-grison/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/dik-dik-grison/v0.1.0/source-recipe.json)
+
+Petite antilope au museau effilé, à touffe frontale et aux yeux cerclés de crème.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Bubale de savane
+
+![Bubale de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/bubale-de-savane-laterite/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/bubale-de-savane-laterite/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/bubale-de-savane-laterite/v0.1.0/source-recipe.json)
+
+Antilope au garrot haut, au long chanfrein et aux cornes coudées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Bestiaire celtique des gués et des sources
 
 [Bestiaire et essais, version 1.0.0](bestiaire-celtique/v1.0.0/README.md) · [Huit créatures et leurs aptitudes](bestiaire-celtique/v1.0.0/Bestiaire.md)

@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "4944a1cf77df7a336c66ed9150861692ba5e81037d3594d101f63601d9f3c475",
+    "catalog_sha256": "6e1f4c7ea6dfe41cf6d6ff0f95b086c27404fae2a822b9d42b152e7341ec757d",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -40925,6 +40925,26 @@
       }
     },
     {
+      "ref": "monsters:bubale-de-savane@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "bubale-de-savane",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/bubale-de-savane/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/bubale-de-savane/v1.0.0/template.json",
+        "sha256": "37bd6f407c9183111e6b00544cc5fb616ebf83ec95495aca7e56f2bd87067bab"
+      }
+    },
+    {
       "ref": "monsters:buffle-africain@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -41749,6 +41769,26 @@
       "source": {
         "file": "templates/monsters/cygne-des-etangs/v1.0.0/template.json",
         "sha256": "0da464c1a2bc7fa111c29f4d45fe37d37c4f45e329d75264c912df51caea853c"
+      }
+    },
+    {
+      "ref": "monsters:dik-dik@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "dik-dik",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/dik-dik/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/dik-dik/v1.0.0/template.json",
+        "sha256": "279be04d2ce4253124e7a01512974e3a608a88a8115d405dc99351e1e296fa1d"
       }
     },
     {
@@ -147516,6 +147556,46 @@
       }
     },
     {
+      "ref": "xeno-editor:bubale-de-savane-laterite@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "bubale-de-savane-laterite",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/bubale-de-savane-laterite/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/bubale-de-savane-laterite/v0.1.0/template.json",
+        "sha256": "6f34858943505105bf4f9c09f6f77766f51608e3429995dfbb0e20c5f8fde439"
+      }
+    },
+    {
+      "ref": "xeno-editor:bubale-de-savane-paille@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "bubale-de-savane-paille",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/bubale-de-savane-paille/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/bubale-de-savane-paille/v0.1.0/template.json",
+        "sha256": "abf1812efa91bc67ae7cd8fc6e9baaaabe10209950400d75c1891490cba387d5"
+      }
+    },
+    {
       "ref": "xeno-editor:buffle-africain-brun@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -148033,6 +148113,46 @@
       "source": {
         "file": "templates/xeno-editor/cygne-des-etangs-noir/v0.1.0/template.json",
         "sha256": "ecd5bf765bb532879182502b24f5559c2d0e44463951afd7dca354c022745bc9"
+      }
+    },
+    {
+      "ref": "xeno-editor:dik-dik-cannelle@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "dik-dik-cannelle",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/dik-dik-cannelle/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/dik-dik-cannelle/v0.1.0/template.json",
+        "sha256": "bea5d32c98cc5117cfb451d45e26c4cfc39f74b801d174889abb553ba452500e"
+      }
+    },
+    {
+      "ref": "xeno-editor:dik-dik-grison@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "dik-dik-grison",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/dik-dik-grison/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/dik-dik-grison/v0.1.0/template.json",
+        "sha256": "0c7b764046922a85ca3e5e14698b3130d154e091089600d987365e38fecd3adf"
       }
     },
     {
