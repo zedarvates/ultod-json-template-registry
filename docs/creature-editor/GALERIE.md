@@ -998,11 +998,13 @@ Appuis et déformations mesurés sur sol plat dans l’éditeur et Godot isolés
 
 ## Faune urbaine cyberpunk
 
+![Faune urbaine cyberpunk — capture Xéno en lumière de jour](faune-urbaine-cyberpunk/v0.1.0/preview.png)
+
 [Fiche 0.1.0](faune-urbaine-cyberpunk/v0.1.0/README.md) · [Recette JSON](faune-urbaine-cyberpunk/v0.1.0/recipe.json)
 
 Félin coursier des venelles et gecko des gaines. Quatre apparences et cinq familles de matériaux.
 
-Les quatre GLB animés ont été mesurés. Les captures Xéno et la session Godot à deux joueurs sont en attente.
+Quatre variantes vérifiées dans Xéno et dans une extension isolée de l’enclos Godot d’Ultimate Odycer. Les 18 captures du joueur 2 couvrent le parcours automatique avec deux clients ENet.
 
 ## Puma — tête continue et pelage nuancé
 
