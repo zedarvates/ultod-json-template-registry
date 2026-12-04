@@ -1,0 +1,250 @@
+{
+  "contact_band_m": 0.02,
+  "max_sample_interval_s": 0.076,
+  "closure": {
+    "server": [
+      "Fin du parcours : attente des deux rapports clients",
+      "Rapport reçu : rider",
+      "Rapport reçu : observer",
+      "Départ confirmé : observer",
+      "Départ confirmé : rider"
+    ],
+    "rider": [
+      "Déconnexion confirmée : rider"
+    ],
+    "observer": [
+      "Déconnexion confirmée : observer"
+    ]
+  },
+  "acknowledgements": 2,
+  "variants": {
+    "belier-fjords-givre": {
+      "feet": {
+        "FrontL": {
+          "samples": 118,
+          "above_band": 45,
+          "below_band": 0,
+          "in_band": 73,
+          "intervals": 13,
+          "singletons": 0,
+          "median_cm": 0.03,
+          "max_cm": 0.18,
+          "interval_lengths_cm": [
+            0.045,
+            0.089,
+            0.043,
+            0.055,
+            0.011,
+            0.012,
+            0.012,
+            0.01,
+            0.012,
+            0.177,
+            0.029,
+            0.025,
+            0.055
+          ]
+        },
+        "FrontR": {
+          "samples": 118,
+          "above_band": 49,
+          "below_band": 0,
+          "in_band": 69,
+          "intervals": 13,
+          "singletons": 0,
+          "median_cm": 0.01,
+          "max_cm": 0.06,
+          "interval_lengths_cm": [
+            0.001,
+            0.014,
+            0.032,
+            0.007,
+            0.018,
+            0.011,
+            0.014,
+            0.026,
+            0.06,
+            0.031,
+            0.012,
+            0.013,
+            0.01
+          ]
+        },
+        "HindL": {
+          "samples": 118,
+          "above_band": 48,
+          "below_band": 0,
+          "in_band": 70,
+          "intervals": 12,
+          "singletons": 1,
+          "median_cm": 0.01,
+          "max_cm": 0.1,
+          "interval_lengths_cm": [
+            0.013,
+            0.029,
+            0.02,
+            0.097,
+            0.024,
+            0.025,
+            0.009,
+            0.013,
+            0.011,
+            0.013,
+            0.01,
+            0.015
+          ]
+        },
+        "HindR": {
+          "samples": 118,
+          "above_band": 47,
+          "below_band": 0,
+          "in_band": 71,
+          "intervals": 13,
+          "singletons": 0,
+          "median_cm": 0.01,
+          "max_cm": 0.07,
+          "interval_lengths_cm": [
+            0.075,
+            0.019,
+            0.011,
+            0.013,
+            0.011,
+            0.013,
+            0.01,
+            0.016,
+            0.071,
+            0.021,
+            0.03,
+            0.011,
+            0.006
+          ]
+        }
+      },
+      "terrain_altitude_max_m": 1.03682613372803,
+      "barrier_contacts": 40,
+      "observer_snapshots": 241,
+      "rider_motion_m": 23.8089598522056,
+      "material_srgb": {
+        "Cuir_renes": "a58e81",
+        "Cuir_sangles": "8e817a",
+        "Fer_boucles": "cdb19a",
+        "Laine_selle": "9ab8c1"
+      },
+      "sha256": "6a0099c19986781eef66eccf1bff3e0f6d4b03a2f31dd056c3ec7ecf878827ae"
+    },
+    "belier-fjords-tourbe": {
+      "feet": {
+        "FrontL": {
+          "samples": 118,
+          "above_band": 45,
+          "below_band": 0,
+          "in_band": 73,
+          "intervals": 13,
+          "singletons": 0,
+          "median_cm": 0.03,
+          "max_cm": 0.18,
+          "interval_lengths_cm": [
+            0.04,
+            0.095,
+            0.042,
+            0.05,
+            0.011,
+            0.015,
+            0.018,
+            0.013,
+            0.011,
+            0.183,
+            0.03,
+            0.024,
+            0.061
+          ]
+        },
+        "FrontR": {
+          "samples": 118,
+          "above_band": 49,
+          "below_band": 0,
+          "in_band": 69,
+          "intervals": 13,
+          "singletons": 0,
+          "median_cm": 0.01,
+          "max_cm": 0.07,
+          "interval_lengths_cm": [
+            0.005,
+            0.012,
+            0.024,
+            0.013,
+            0.017,
+            0.01,
+            0.012,
+            0.035,
+            0.07,
+            0.023,
+            0.008,
+            0.014,
+            0.011
+          ]
+        },
+        "HindL": {
+          "samples": 118,
+          "above_band": 48,
+          "below_band": 0,
+          "in_band": 70,
+          "intervals": 12,
+          "singletons": 1,
+          "median_cm": 0.01,
+          "max_cm": 0.1,
+          "interval_lengths_cm": [
+            0.017,
+            0.029,
+            0.017,
+            0.097,
+            0.05,
+            0.016,
+            0.012,
+            0.012,
+            0.011,
+            0.013,
+            0.011,
+            0.014
+          ]
+        },
+        "HindR": {
+          "samples": 118,
+          "above_band": 47,
+          "below_band": 0,
+          "in_band": 71,
+          "intervals": 13,
+          "singletons": 0,
+          "median_cm": 0.01,
+          "max_cm": 0.08,
+          "interval_lengths_cm": [
+            0.077,
+            0.013,
+            0.01,
+            0.013,
+            0.009,
+            0.016,
+            0.012,
+            0.013,
+            0.07,
+            0.021,
+            0.033,
+            0.015,
+            0.004
+          ]
+        }
+      },
+      "terrain_altitude_max_m": 1.03682613372803,
+      "barrier_contacts": 40,
+      "observer_snapshots": 240,
+      "rider_motion_m": 23.7699962797924,
+      "material_srgb": {
+        "Cuir_renes": "a58e81",
+        "Cuir_sangles": "9f8266",
+        "Fer_boucles": "9fc0c4",
+        "Laine_selle": "bd9a8b"
+      },
+      "sha256": "42a0c712a0c5641c65e896c6e5931de2c0c2be707d1021a0b13a82bb07409756"
+    }
+  }
+}
