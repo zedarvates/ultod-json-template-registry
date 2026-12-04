@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "6e1f4c7ea6dfe41cf6d6ff0f95b086c27404fae2a822b9d42b152e7341ec757d",
+    "catalog_sha256": "fbfaa2e477448cbd5f15adf55be342913974569dfc48b4240baa50ccbd8ac2ee",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -45581,6 +45581,26 @@
       }
     },
     {
+      "ref": "monsters:hippopotame@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "hippopotame",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/hippopotame/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/hippopotame/v1.0.0/template.json",
+        "sha256": "bc8a71a3a187e856a63364cc191b167484cc51ba59e668903bf9cc013b192589"
+      }
+    },
+    {
       "ref": "monsters:humanoid-creature-0034@0.1.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -50888,6 +50908,26 @@
       "source": {
         "file": "templates/monsters/perdrix-des-haies/v1.0.0/template.json",
         "sha256": "a595bc8eb28e699ba041e307d5a98a9fa6e0effc9f4b118362e3493cfbd72286"
+      }
+    },
+    {
+      "ref": "monsters:phacochere@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "phacochere",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/phacochere/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/phacochere/v1.0.0/template.json",
+        "sha256": "3857341aadd39273b7032ac123c1b02d2e25ae6fcf4f5e825379e6585aad512e"
       }
     },
     {
@@ -149216,6 +149256,46 @@
       }
     },
     {
+      "ref": "xeno-editor:hippopotame-cuivre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "hippopotame-cuivre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/hippopotame-cuivre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/hippopotame-cuivre/v0.1.0/template.json",
+        "sha256": "46885d613d6576a1527c4b7a6aeb253692db6472fbd7a0f6671b8bf6e9f9f1e3"
+      }
+    },
+    {
+      "ref": "xeno-editor:hippopotame-vase@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "hippopotame-vase",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/hippopotame-vase/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/hippopotame-vase/v0.1.0/template.json",
+        "sha256": "89790568d76477cad14aa7380b336dd4165eb117d8856869ac5e8d3e12aa4c03"
+      }
+    },
+    {
       "ref": "xeno-editor:horned-oni-original@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -149933,6 +150013,46 @@
       "source": {
         "file": "templates/xeno-editor/perdrix-des-haies-rousse/v0.1.0/template.json",
         "sha256": "6b20a6b02de4e0cc81fc5ffd0fda9cc384225d54d16f9ecf18234116ece71fbf"
+      }
+    },
+    {
+      "ref": "xeno-editor:phacochere-brousse@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "phacochere-brousse",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/phacochere-brousse/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/phacochere-brousse/v0.1.0/template.json",
+        "sha256": "aba2f706bb45e3bee4f7ae9e39de6f1e739435d5501bba2e7b653d7df0cfc0eb"
+      }
+    },
+    {
+      "ref": "xeno-editor:phacochere-schiste@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "phacochere-schiste",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/phacochere-schiste/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/phacochere-schiste/v0.1.0/template.json",
+        "sha256": "760be085f951c964d71a35076b03151479e99764b83028106c0c58ca91a99159"
       }
     },
     {

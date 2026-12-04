@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Phacochère
+
+![Phacochère — capture de l’éditeur Xéno](../../assets/xeno-editor/phacochere-brousse/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/phacochere-brousse/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/phacochere-brousse/v0.1.0/source-recipe.json)
+
+Herbivore des herbes sèches à crinière sombre et défenses recourbées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Hippopotame
+
+![Hippopotame — capture de l’éditeur Xéno](../../assets/xeno-editor/hippopotame-vase/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/hippopotame-vase/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/hippopotame-vase/v0.1.0/source-recipe.json)
+
+Grand herbivore des mares, au large mufle et aux yeux saillants.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Bélier géant des fjords · Tourbe
 
 ![Bélier géant des fjords · Tourbe — capture Xéno](belier-fjords-tourbe/v1.0.0/preview.png)

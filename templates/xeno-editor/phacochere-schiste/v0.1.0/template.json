@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:phacochere-schiste",
+  "slug": "phacochere-schiste",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:7664d265fc1184fb009198980ac86c8f0f53ef4815c6cb91be98194811ad2a83",
+  "spec": {
+    "display_name": "Phacochère · Schiste",
+    "reviewed_model_sha256": "6c10acc10b20f5e9bdfc189245657d94bc7735c187b543b68e71e8a7fffefb93",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/phacochere-schiste/v0.1.0/genome.json",
+    "genome_sha256": "4d6220c488a0bcc8baf29b7386825039831153b4cabb8555cb55bfa2a3a47410",
+    "source_recipe_file": "assets/xeno-editor/phacochere-schiste/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "38c9488fe962bc48df30f5ca617f95143015f808e45947060c041803c896d034",
+    "registration_file": "assets/xeno-editor/phacochere-schiste/v0.1.0/registration.json",
+    "registration_sha256": "f7b4d9754771fcd3608749932917bd42171c9a47ad1cc473cc1f46ee730e9c1b",
+    "preview_file": "assets/xeno-editor/phacochere-schiste/v0.1.0/preview.png",
+    "preview_sha256": "3966ff6ae8eeb2458d0018ae247e973c11ffb91ea855d49218a0efd4831bd5ec",
+    "godot_preview_file": "assets/xeno-editor/phacochere-schiste/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "159bec6e41507f5250432c5a25b9f2288a2262db722683ba458bdae3cd0b47c4",
+    "parts": [
+      {
+        "id": "phaco_sch_corps",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_corps.glb",
+        "sha256": "5006a8b2fc74d8612b540549d4bc50c2b085cb56c87226c83e7ecee32f567690"
+      },
+      {
+        "id": "phaco_sch_criniere",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_criniere.glb",
+        "sha256": "fc722caba02dfbf9f60df870303e578088d5402be4476c4cd86bf42bcf0e3e6f"
+      },
+      {
+        "id": "phaco_sch_defenses",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_defenses.glb",
+        "sha256": "c8288a259ee7d944cdcebda86797eda21c77189baa27d2505060e771b76557d1"
+      },
+      {
+        "id": "phaco_sch_harnachement",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_harnachement.glb",
+        "sha256": "ed6d027bffcaa141ffbb3a44dc522db92a481d3b24d46a8ec69dc6c3a2c97481"
+      },
+      {
+        "id": "phaco_sch_oreilles",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_oreilles.glb",
+        "sha256": "9ba67bd2c77fafbf4923401e1e0cad1a6e68ad43023b30a32d010e8dd7bb82a9"
+      },
+      {
+        "id": "phaco_sch_patte_arriere_d",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_patte_arriere_d.glb",
+        "sha256": "98fc750174a21fa83887df053bc8ff7ac30c9a7860c6ce1e3518877781f08b21"
+      },
+      {
+        "id": "phaco_sch_patte_arriere_g",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_patte_arriere_g.glb",
+        "sha256": "5e72ab76e208be7d977625cb07be2306aa6cb94bd14be4f43e31026a4c0bdab4"
+      },
+      {
+        "id": "phaco_sch_patte_avant_d",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_patte_avant_d.glb",
+        "sha256": "ba3518d22fefae26cb552c48baa1b83ca1f14956659ad7765729e15020b1b30d"
+      },
+      {
+        "id": "phaco_sch_patte_avant_g",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_patte_avant_g.glb",
+        "sha256": "6ad8bc362fab1082636c3e781abf878866d88ae52eccca3f2e51582286d9e044"
+      },
+      {
+        "id": "phaco_sch_queue",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_queue.glb",
+        "sha256": "00a6601c6c2f30579cc67917550939e2dc48221167370de2c5350e785128d41c"
+      },
+      {
+        "id": "phaco_sch_tete",
+        "file": "assets/xeno-editor/phacochere-schiste/v0.1.0/parts/phaco_sch_tete.glb",
+        "sha256": "97d96424f11f163c87574d1ad9d42ca4c7a40b5873e3198f9c3bb06ae0580b2a"
+      }
+    ]
+  }
+}
