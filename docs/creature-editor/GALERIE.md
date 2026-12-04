@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Impala de savane
+
+![Impala de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/impala-de-savane-cuivre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/source-recipe.json)
+
+Antilope élancée à ventre clair et longues cornes en lyre.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Gnou bleu
+
+![Gnou bleu — capture de l’éditeur Xéno](../../assets/xeno-editor/gnou-bleu-bleute/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/gnou-bleu-bleute/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/gnou-bleu-bleute/v0.1.0/source-recipe.json)
+
+Avant-train puissant, barbe sombre et cornes recourbées vers le haut.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Buffle africain
 
 ![Buffle africain — capture de l’éditeur Xéno](../../assets/xeno-editor/buffle-africain-ebene/v0.1.0/preview.png)

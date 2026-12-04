@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_gnou_bleu_bleute",
+  "species_name": "Gnou bleu · Bleuté",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.182508,
+        0.6336
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.182508,
+        0.35654
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.182508,
+        0.079479
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.182508,
+        -0.197581
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.182508,
+        -0.474641
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.182508,
+        -0.751702
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "gnou_ble_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.351838,
+        -0.248298
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.081657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.106887,
+        -0.190065
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.092508,
+        0.509641
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.277104,
+        -0.176929
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.2432,
+        -0.058104,
+        0.167445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.2432,
+        -0.058104,
+        0.167445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.2432,
+        -0.087773,
+        -0.026959
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.2432,
+        -0.087773,
+        -0.026959
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.019,
+        -0.379165,
+        0.273097
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gnou_ble_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.069965,
+        -0.352512
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:gnou-bleu",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "3049fcdb8eed08a5630cc3faa5f8959dceae5ae828ea9552417789657d99dac3",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

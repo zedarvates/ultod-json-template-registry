@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "gnou-bleu",
+  "variant": "bleute",
+  "display_name": "Gnou bleu",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Bleuté",
+    "palette": "Robe gris bleuté",
+    "equipment": {
+      "name": "Sangle à boucles teintées",
+      "editable_part": "gnou_ble_harnachement",
+      "hue_deg": 27,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "gnou_ble_cornes",
+      "role": "cornes",
+      "source_sha256": "9015a1e8a5e074e578f3629035b0a47615379ef48d8a81b7bc45ef5fca0eb571",
+      "sha256": "ccebb4182974c31cba4a95d0280ddd12b278e8f6820ca69f5f5198a449af82fd"
+    },
+    {
+      "id": "gnou_ble_corps",
+      "role": "corps",
+      "source_sha256": "193182e1258035a434e17e0a2aa75ba2d38655f66081c8e7e513915c843fe31c",
+      "sha256": "1ca131b76827b6876687043fb832343a0984db24e638e6210d832b91a4990893"
+    },
+    {
+      "id": "gnou_ble_cou",
+      "role": "cou",
+      "source_sha256": "19e230193206c445f15f058c13adee8965009a368eede5aba2e396def7ca7312",
+      "sha256": "05b98f54d4292efa11a65ea3f6f7762c5a51879d54a44b6f50d26ec0789af948"
+    },
+    {
+      "id": "gnou_ble_harnachement",
+      "role": "harnachement",
+      "source_sha256": "ad46ab58323b81e8ec3fcfdb6c83adc21defefc23371c12f82b898e579bfb4bb",
+      "sha256": "f597c5f1a3153a226d19231930c33825fd64c2c4155db4f1a51a30ff0c496986"
+    },
+    {
+      "id": "gnou_ble_oreilles",
+      "role": "oreilles",
+      "source_sha256": "75eb29e03407ae370a3f84d94f34dbea0a81ca7bbeeffd1ca6b13242d3fdee67",
+      "sha256": "17f8143ed7833e1bf6215729cb60ea46480fd08ea1d1a4a018bc3249d13b3b1f"
+    },
+    {
+      "id": "gnou_ble_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "60f47c512ec1c6ac21c2788a7ad1a3eff649302d631de8e57f1e1b168ed7b698",
+      "sha256": "764f1a0385c146e9c6dff4a134c623b2f95d636ddb55b2da9a95fb378ac99247"
+    },
+    {
+      "id": "gnou_ble_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "c184c403d9346848c58103189c3ea07260180fc0abcca6c596623394aa92fee0",
+      "sha256": "205b1a8538714618451b2d2f952f8568977ea41137318e98607bea879c5a3f2d"
+    },
+    {
+      "id": "gnou_ble_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "d53ee5c80e8835294661bf304b205ac1471b78578fe4b4df9e36309abc7f14d8",
+      "sha256": "125b8a8842463aa28194ae26d635f58074ad52e75343c56e94ca723d42fa4603"
+    },
+    {
+      "id": "gnou_ble_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "22e774a7f8b5906efafa0a66f11c17e709c1e5f49024611a9604144a22316a96",
+      "sha256": "dcbb23d9f977f9e033e51ed0fdf3e29beac1f20357738febb3b7c80314656623"
+    },
+    {
+      "id": "gnou_ble_queue",
+      "role": "queue",
+      "source_sha256": "fd153b1da56121454f7977b64b73a08d49f0b8914ae55f1da37eae45cfe379c9",
+      "sha256": "d4f5675d60775f42689c04af95e9becf99e1d8e5a3dcc828c117e5c36e5d355a"
+    },
+    {
+      "id": "gnou_ble_tete",
+      "role": "tete",
+      "source_sha256": "d940ce33fe5cfc7cc682de1aba9a16e5a2a1fffa0a435cd31791823c64c098a3",
+      "sha256": "e531805e373b54ae11c376b58872ee82cb76a292b2cab3c48f163e309229bbdf"
+    }
+  ]
+}

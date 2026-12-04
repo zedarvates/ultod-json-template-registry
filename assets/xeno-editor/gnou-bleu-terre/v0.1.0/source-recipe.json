@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "gnou-bleu",
+  "variant": "terre",
+  "display_name": "Gnou bleu",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Terre",
+    "palette": "Robe brun terre",
+    "equipment": {
+      "name": "Sangle à boucles teintées",
+      "editable_part": "gnou_ter_harnachement",
+      "hue_deg": -32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "gnou_ter_cornes",
+      "role": "cornes",
+      "source_sha256": "9015a1e8a5e074e578f3629035b0a47615379ef48d8a81b7bc45ef5fca0eb571",
+      "sha256": "ccebb4182974c31cba4a95d0280ddd12b278e8f6820ca69f5f5198a449af82fd"
+    },
+    {
+      "id": "gnou_ter_corps",
+      "role": "corps",
+      "source_sha256": "7c95d4d7e542b6bed23c17da08bafa3d34e31d6b0897a903d0d5e6f1d0fd31f9",
+      "sha256": "ad9c1fcdb82fd28af3c664678f17f8511f97f9d195273faf054c477ecee0963f"
+    },
+    {
+      "id": "gnou_ter_cou",
+      "role": "cou",
+      "source_sha256": "0ea5f95b00846055e119f320bdd89f3a7a819dcfa27cbc83b4bd5e4138bd5efd",
+      "sha256": "13135b5b9a3315a123cd27157e35d85fd89b391a30a68d410a0e90016ccc80a3"
+    },
+    {
+      "id": "gnou_ter_harnachement",
+      "role": "harnachement",
+      "source_sha256": "5f3b0a84a76f9ed507262efaaf2efb8983baac6c76bee13ed6867f3e30d8b781",
+      "sha256": "8eda3d708be165c1f99c4871ee4297a3895083b5937e477b88e754b997a6ddd0"
+    },
+    {
+      "id": "gnou_ter_oreilles",
+      "role": "oreilles",
+      "source_sha256": "1f8af69325a746723a370460ca355bfdb8129e936c3cf4ae1d810697a7efd8cb",
+      "sha256": "570fc68740b30b84f666d093a4d957fcc49111364d75e0d0276a9f9895688189"
+    },
+    {
+      "id": "gnou_ter_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "760ef33922341f37bf9bd24fb4093e2f36d18cf17ad8841eed9e5894f77d93f2",
+      "sha256": "ca4ef0c9cfc65dff47bd4611afca7687adc3b1a5e29f9e8a1a46c979f38ab7ca"
+    },
+    {
+      "id": "gnou_ter_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "31b47d65e8d49b2571fef6c026f161c05bef724725d03d24a0bf5b87cc2f633c",
+      "sha256": "ab711f9e501bb0874e57cc0a1f45a9ace16270acf0d8c5d3871eb7320aeede40"
+    },
+    {
+      "id": "gnou_ter_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "632173f5b24065c614317183b0a18e3deb31c34a20c307e58a807aa861358f0e",
+      "sha256": "52595b0bf794dc266921a9ecee6c5da8b38e35c652dda1a6da83290e8aea0d5e"
+    },
+    {
+      "id": "gnou_ter_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "460baa4b601e2beef1a761f632401af45595b6afcf452925b145e19dc37c1f77",
+      "sha256": "3f832309ef1079ee0d84ed43b7c97f72e03338f3577f409a085b48d06711d354"
+    },
+    {
+      "id": "gnou_ter_queue",
+      "role": "queue",
+      "source_sha256": "c1b51ae875d778a6d6267c920a277242a1aa55f43814df9e08a433f34c945ea7",
+      "sha256": "76d5d21ffb8b4d3ac628a65d42f102a098305f8e9364ab27efece0fbe14d98ae"
+    },
+    {
+      "id": "gnou_ter_tete",
+      "role": "tete",
+      "source_sha256": "a5cb5c763560b0d579828bc333c1ac35727de38f2a2de6cba2fa54aedea94dea",
+      "sha256": "375720a0391b9710a525853a149e1611f43f96544eabe8241acd54a3b1e2d0db"
+    }
+  ]
+}
