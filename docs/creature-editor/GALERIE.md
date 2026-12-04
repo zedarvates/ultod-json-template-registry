@@ -1,10 +1,40 @@
 # Galerie des créatures originales
 
-Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-03.
+Recettes de l’éditeur, captures réelles et états de revue — mise à jour du 2026-12-04.
 
 Les images montrent des prototypes locaux et les variantes précisées dans chaque fiche. Les JSON conservent les paramètres et les références de dépendances ; les générateurs, pièces et modèles disponibles sont précisés dans chaque fiche. Aucun modèle présenté ici n’est déclaré prêt pour le jeu ni photoréaliste final.
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
+
+## Zèbre des Plaines
+
+![Zèbre des Plaines — capture de l’éditeur Xéno](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/zebre-des-plaines-classique/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.0/source-recipe.json)
+
+Équidé compact à robe blanche rayée de bandes noires qui se prolongent sur les membres.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Girafe des Acacias
+
+![Girafe des Acacias — capture de l’éditeur Xéno](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/source-recipe.json)
+
+Girafe élancée au long cou, aux petites ossicônes et aux grandes taches polygonales.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Lion de Savane
+
+![Lion de Savane — capture de l’éditeur Xéno](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/lion-de-savane-fauve/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.0/source-recipe.json)
+
+Grand félin à crinière épaisse, épaules hautes et longue queue terminée par un pinceau.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
 
 ## Moineau des Toits
 
