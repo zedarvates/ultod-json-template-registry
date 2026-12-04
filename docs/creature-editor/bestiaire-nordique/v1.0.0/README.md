@@ -23,8 +23,8 @@ Les aptitudes du tableau décrivent la conception du bestiaire. Le premier lot p
 | Cornes et rênes | Garde minimale conservatrice de 2,3 cm sur le même balayage, après correction du passage des rênes sous la joue. |
 | Étui et aile | Aile au repos, 11,6 cm séparent verticalement les deux enveloppes. |
 | Animation | Chaque GLB de bélier contient six clips. Chaque corbeau contient les clips de décollage et de pose. |
-| Xéno et Godot | Les preuves de chargement et les captures sont consignées par variante une fois le rendu effectué. |
-| Essai à deux joueurs | En attente du parcours graphique. |
+| Xéno et Godot | Les quatre projets natifs Xéno ont conservé les 42 pièces, leurs attaches et leurs transformations après réexport. Godot 4.8 beta 3 a chargé 28 maillages par bélier et 61 par corbeau. Chaque clip a été échantillonné à neuf instants. Les captures graphiques sont en attente. |
+| Essai à deux joueurs | Le registre historique de l’enclos a répondu ERR aux deux nouveaux identifiants. Le parcours du registre enrichi des deux profils JSON est en attente. |
 
 
 ![Corbeau, ailes repliees et en vol](Silhouettes-corbeau.png)

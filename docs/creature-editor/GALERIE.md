@@ -12,7 +12,7 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Parcours avec deux clients en attente.
+Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu. Parcours avec deux clients en attente.
 
 ## Bélier géant des fjords · Givre
 
@@ -20,7 +20,7 @@ Contrôle Xéno en attente. Contrôle Godot en attente. Parcours avec deux clien
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Parcours avec deux clients en attente.
+Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu. Parcours avec deux clients en attente.
 
 ## Corbeau des neiges · Suie
 
@@ -28,7 +28,7 @@ Contrôle Xéno en attente. Contrôle Godot en attente. Parcours avec deux clien
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot en attente.
+Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu.
 
 ## Corbeau des neiges · Argent
 
@@ -36,7 +36,7 @@ Contrôle Xéno en attente. Contrôle Godot en attente.
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot en attente.
+Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu.
 
 ## Topi de savane
 

@@ -1,0 +1,396 @@
+{
+  "format": "uo.creature-authoring",
+  "schema_version": 1,
+  "document_id": "belier-fjords-givre",
+  "genome_fields": {
+    "species_id": "uo_belier_fjords_givre",
+    "species_name": "Bélier géant des fjords · Givre",
+    "chemistry": "water_carbon",
+    "base_traits": {
+      "scale": 1,
+      "diet": "herbivore",
+      "locomotion_preference": "walking",
+      "aggressiveness": 0.22
+    },
+    "spine": [
+      {
+        "pos": [
+          0,
+          1.08,
+          0.72
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          0.41
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          0.09999999999999998
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          -0.20999999999999996
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          -0.52
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          -0.8300000000000001
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      }
+    ],
+    "delivery": "review_only",
+    "review_only": true,
+    "server_authoritative": false
+  },
+  "instances": [
+    {
+      "id": "belier-fjords-givre_p1",
+      "part_id": "fjords_givre_toison",
+      "asset_sha256": "aac61f04273d6f747ec80e74f2f5988bd101d77a7263cebab736a2e917ecaab1",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p2",
+      "part_id": "fjords_givre_tete",
+      "asset_sha256": "872c280bc083728f9821d2039d62c97efadfb11bc1b3a94491a7f5eeeb0ce1d2",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p3",
+      "part_id": "fjords_givre_FrontL",
+      "asset_sha256": "db69bbed879c9d197ebdc9d973d55e7bf9d8a7c23b8f081279d1ec413a627abd",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p4",
+      "part_id": "fjords_givre_FrontR",
+      "asset_sha256": "7fc67bbf1e704301f26ad7ce18013b6c43ac2a3e61e51c8f4b148f9a48c9b467",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p5",
+      "part_id": "fjords_givre_HindL",
+      "asset_sha256": "0b9cd6e0f062814f73bc9acc38ac9cbff643c93b0ad14b001f9dc2c66120560a",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p6",
+      "part_id": "fjords_givre_HindR",
+      "asset_sha256": "c64b9138c47c29edf8e2d70f32de3aa2a220bd086d336e1bdab253c575c1ae68",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p7",
+      "part_id": "fjords_givre_cornes",
+      "asset_sha256": "e596d0a089031ccd171761af26c2bb989de0f2fc0c5c6a73916dfca1511a1e0d",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p8",
+      "part_id": "fjords_givre_selle",
+      "asset_sha256": "bc0cf0eb0d21af28cb907a7e6ee4c073e2906ba6b513e1837598b1c403c4ef62",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p9",
+      "part_id": "fjords_givre_sangles",
+      "asset_sha256": "04b6611b29c28c398be68dd9b22181f840a2cff223eb99d8236826654c0bd288",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p10",
+      "part_id": "fjords_givre_boucles",
+      "asset_sha256": "84141888be42f357dd273c89e015edc4b9202a860fe00467229ef5040904d4ad",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-givre_p11",
+      "part_id": "fjords_givre_renes",
+      "asset_sha256": "95e83ade21bfc82b0e2374bab4cb74cf84a95440fda8f3654e14cba71ae71fb0",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    }
+  ]
+}
