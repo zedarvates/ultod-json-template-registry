@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ultimateodycer.com/schemas/classes/1.2.0",
+  "title": "Warion RE classes gameplay profile",
+  "allOf": [
+    {
+      "$ref": "https://ultimateodycer.com/schemas/template-contract/1.0.0"
+    },
+    {
+      "properties": {
+        "spec": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "display_name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "base_hp": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "attack_mod": {
+              "type": "number"
+            },
+            "run_speed": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "display_order": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "starter_items": {
+              "type": "object",
+              "propertyNames": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "required": [
+            "id",
+            "display_name",
+            "description",
+            "base_hp",
+            "attack_mod",
+            "run_speed",
+            "display_order",
+            "starter_items"
+          ],
+          "additionalProperties": false
+        },
+        "dependencies": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "pattern": "^spells:"
+          }
+        }
+      }
+    }
+  ]
+}

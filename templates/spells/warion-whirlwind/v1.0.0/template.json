@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-whirlwind",
+  "slug": "warion-whirlwind",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:c5fdbdaf1b014e55333a85be5717dffd9a73881a15787ba09eb24b79c3ecdb87",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "whirlwind",
+    "display_name": "Cyclone d'épée",
+    "short": "Cyclone",
+    "icon": "ICON_GL_SKILL_005",
+    "sfx": "sk_whirlwind",
+    "anim": "GF_Gladiator_GS_Skill005",
+    "shape": "Whirlwind",
+    "duration": 1.77,
+    "hit_time": 0.6,
+    "cooldown": 9.0,
+    "mana_cost": 20.0,
+    "damage_mult": 1.4,
+    "range": 3.8
+  }
+}

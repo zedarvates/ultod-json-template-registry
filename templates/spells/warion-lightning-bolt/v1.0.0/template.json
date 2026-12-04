@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-lightning-bolt",
+  "slug": "warion-lightning-bolt",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:251b116308e3866777a23af709c47d1f5f2d06d7abf363f9fbe7530e3526e588",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 50.0,
+    "id": "lightning_bolt",
+    "display_name": "Éclair de foudre",
+    "short": "Foudre",
+    "icon": "ICON_EL_SKILL_002",
+    "sfx": "sk_lightning_bolt",
+    "anim": "GF_Elementalist_OR_Skill002",
+    "shape": "Target",
+    "duration": 1.73,
+    "hit_time": 0.9,
+    "cooldown": 8.0,
+    "mana_cost": 20.0,
+    "damage_mult": 2.6,
+    "range": 12.0
+  }
+}

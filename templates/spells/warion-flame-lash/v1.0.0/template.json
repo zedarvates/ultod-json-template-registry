@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-flame-lash",
+  "slug": "warion-flame-lash",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:f70b0b2908a1aaa2fa98ef2bddb909e654391ab4b4223a718d945574a4135372",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 60.0,
+    "id": "flame_lash",
+    "display_name": "Trait de flammes",
+    "short": "Flammes",
+    "icon": "ICON_SO_SKILL_001",
+    "sfx": "sk_flame_lash",
+    "anim": "GF_Sorcerer_MB_Skill001",
+    "shape": "Target",
+    "duration": 2.6,
+    "hit_time": 1.6,
+    "cooldown": 7.0,
+    "mana_cost": 22.0,
+    "damage_mult": 2.8,
+    "range": 12.0
+  }
+}

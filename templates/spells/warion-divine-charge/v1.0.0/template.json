@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-divine-charge",
+  "slug": "warion-divine-charge",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:9ca1b093de933cb151edb502f6a61e6c1a90384d235061160804050b48924df6",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "divine_charge",
+    "display_name": "Charge divine",
+    "short": "Charge",
+    "icon": "ICON_TE_SKILL_003",
+    "sfx": "sk_divine_charge",
+    "anim": "GF_Templar_SW_Skill003",
+    "shape": "Leap",
+    "duration": 1.63,
+    "hit_time": 0.9,
+    "cooldown": 11.0,
+    "mana_cost": 15.0,
+    "damage_mult": 1.6,
+    "range": 3.5
+  }
+}

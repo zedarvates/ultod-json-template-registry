@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:warion-elementalist",
+  "slug": "warion-elementalist",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:ab262a3a9627953245f4653714c3f403730c9d5ff2123b007ec5868c85400c56",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:warion-ice-lance@1.0.0",
+    "spells:warion-lightning-bolt@1.0.0",
+    "spells:warion-elemental-nova@1.0.0"
+  ],
+  "spec": {
+    "id": "elementalist",
+    "display_name": "Élémentaliste",
+    "description": "Orbe des esprits — canalise les éléments et leurs serviteurs.",
+    "base_hp": 85.0,
+    "attack_mod": 10.0,
+    "run_speed": 5.5,
+    "display_order": 7,
+    "starter_items": {
+      "potion_hp": 5,
+      "shard": 2
+    }
+  }
+}

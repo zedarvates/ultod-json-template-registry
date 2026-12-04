@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-double-strike",
+  "slug": "warion-double-strike",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:6a682e5b157f04e53efe151b6115343b9e417375ba73655991172b0a2958e51f",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 110.0,
+    "id": "double_strike",
+    "display_name": "Coup double",
+    "short": "Double",
+    "icon": "ICON_AS_SKILL_001",
+    "sfx": "sk_double_strike",
+    "anim": "GF_Assassin_DA_Skill001",
+    "shape": "Target",
+    "duration": 2.13,
+    "hit_time": 0.7,
+    "cooldown": 4.0,
+    "mana_cost": 8.0,
+    "damage_mult": 2.2,
+    "range": 2.8
+  }
+}

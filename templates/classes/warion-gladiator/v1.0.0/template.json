@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:warion-gladiator",
+  "slug": "warion-gladiator",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:2f830e8c48205e4f0c3dd0f03eb9e4b616f58346d682031ae0e7fde9b8174dc6",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:warion-crush@1.0.0",
+    "spells:warion-whirlwind@1.0.0",
+    "spells:warion-leap@1.0.0"
+  ],
+  "spec": {
+    "id": "gladiator",
+    "display_name": "Gladiateur",
+    "description": "Maître de la grande épée — frappe lourde, encaisse les coups.",
+    "base_hp": 150.0,
+    "attack_mod": 6.0,
+    "run_speed": 6.0,
+    "display_order": 0,
+    "starter_items": {
+      "potion_hp": 3,
+      "shard": 1
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-staff-sweep",
+  "slug": "warion-staff-sweep",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:6163835d02ddfe587bd020be1da079f5f6539ab3e003b11524df03b189c772ab",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "staff_sweep",
+    "display_name": "Balayage du bâton",
+    "short": "Balayage",
+    "icon": "ICON_CH_SKILL_003",
+    "sfx": "sk_staff_sweep",
+    "anim": "GF_Chanter_ST_Skill003",
+    "shape": "Whirlwind",
+    "duration": 2.37,
+    "hit_time": 1.0,
+    "cooldown": 8.0,
+    "mana_cost": 16.0,
+    "damage_mult": 1.4,
+    "range": 3.6
+  }
+}

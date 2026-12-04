@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-shadow-jump",
+  "slug": "warion-shadow-jump",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:e9e1067d5cafc731f491dd2e1a29f868b51b3bfc627309b0e14a0903863212a3",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "shadow_jump",
+    "display_name": "Saut de l'ombre",
+    "short": "Ombre",
+    "icon": "ICON_AS_SKILL_003",
+    "sfx": "sk_shadow_jump",
+    "anim": "GF_Assassin_DA_Skill003",
+    "shape": "Leap",
+    "duration": 1.73,
+    "hit_time": 0.9,
+    "cooldown": 9.0,
+    "mana_cost": 12.0,
+    "damage_mult": 1.8,
+    "range": 3.0
+  }
+}

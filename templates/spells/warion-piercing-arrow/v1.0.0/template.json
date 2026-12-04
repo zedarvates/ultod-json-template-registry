@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-piercing-arrow",
+  "slug": "warion-piercing-arrow",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:d8dbfeac20f4341436ebb019477685b5c6220a7992a497f295e15d9153b4a955",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 40.0,
+    "id": "piercing_arrow",
+    "display_name": "Flèche perçante",
+    "short": "Perce",
+    "icon": "ICON_RA_SKILL_002",
+    "sfx": "sk_piercing_arrow",
+    "anim": "GF_Ranger_BW_Skill002",
+    "shape": "Target",
+    "duration": 1.5,
+    "hit_time": 0.8,
+    "cooldown": 9.0,
+    "mana_cost": 18.0,
+    "damage_mult": 2.6,
+    "range": 15.0
+  }
+}

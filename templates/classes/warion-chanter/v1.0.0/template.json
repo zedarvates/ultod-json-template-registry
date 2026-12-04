@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:warion-chanter",
+  "slug": "warion-chanter",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:f2990c02a5cc07b9fb785a5838b47967a08391c0f0beb55516a4a57134ba5db8",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:warion-staff-strike@1.0.0",
+    "spells:warion-life-mantra@1.0.0",
+    "spells:warion-staff-sweep@1.0.0"
+  ],
+  "spec": {
+    "id": "chanter",
+    "display_name": "Chanter",
+    "description": "Bâton et mantras — buffs alliés, corps solide.",
+    "base_hp": 120.0,
+    "attack_mod": 4.0,
+    "run_speed": 6.5,
+    "display_order": 6,
+    "starter_items": {
+      "potion_hp": 4,
+      "shard": 1
+    }
+  }
+}

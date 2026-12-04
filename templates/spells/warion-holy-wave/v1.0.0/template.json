@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-holy-wave",
+  "slug": "warion-holy-wave",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:8a44fec286b92b027234514d324e36157a92536318544b961dd1aa3a3476f751",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "holy_wave",
+    "display_name": "Vague sacrée",
+    "short": "Vague",
+    "icon": "ICON_TE_SKILL_002",
+    "sfx": "sk_holy_wave",
+    "anim": "GF_Templar_SW_Skill002",
+    "shape": "Whirlwind",
+    "duration": 1.63,
+    "hit_time": 0.7,
+    "cooldown": 8.0,
+    "mana_cost": 16.0,
+    "damage_mult": 1.2,
+    "range": 3.5
+  }
+}

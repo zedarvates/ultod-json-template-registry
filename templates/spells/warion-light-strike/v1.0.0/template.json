@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-light-strike",
+  "slug": "warion-light-strike",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:b8443b98a52c5fe34170200cad9d940effdbb6937aa7b030cc2434e219d8fbe2",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 120.0,
+    "id": "light_strike",
+    "display_name": "Frappe de lumière",
+    "short": "Lumière",
+    "icon": "ICON_CL_SKILL_001",
+    "sfx": "sk_light_strike",
+    "anim": "GF_Cleric_MA_Skill001",
+    "shape": "Target",
+    "duration": 1.82,
+    "hit_time": 0.8,
+    "cooldown": 5.0,
+    "mana_cost": 10.0,
+    "damage_mult": 1.5,
+    "range": 3.0
+  }
+}

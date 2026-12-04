@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-leap",
+  "slug": "warion-leap",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:e91af632db76e5874df1084c9d1d1cb86ac670d7f850763ccd63c33a9c152da3",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "leap",
+    "display_name": "Bond du prédateur",
+    "short": "Bond",
+    "icon": "ICON_GL_SKILL_010",
+    "sfx": "sk_leap",
+    "anim": "GF_Gladiator_GS_Skill010",
+    "shape": "Leap",
+    "duration": 1.73,
+    "hit_time": 1.0,
+    "cooldown": 12.0,
+    "mana_cost": 18.0,
+    "damage_mult": 2.0,
+    "range": 3.5
+  }
+}

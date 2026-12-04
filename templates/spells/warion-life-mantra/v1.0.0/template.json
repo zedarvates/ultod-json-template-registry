@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-life-mantra",
+  "slug": "warion-life-mantra",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:c493359e0db350dca88c3c7250d060ddb878658490097ae2d7600c1eed17e66e",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0.25,
+    "arc_deg": 140,
+    "id": "life_mantra",
+    "display_name": "Mantra de vie",
+    "short": "Mantra",
+    "icon": "ICON_CH_SKILL_002",
+    "sfx": "sk_life_mantra",
+    "anim": "GF_Chanter_ST_Skill002",
+    "shape": "Target",
+    "duration": 2.67,
+    "hit_time": 1.2,
+    "cooldown": 15.0,
+    "mana_cost": 20.0,
+    "damage_mult": 0.0,
+    "range": 0.0
+  }
+}

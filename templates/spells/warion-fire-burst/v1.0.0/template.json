@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-fire-burst",
+  "slug": "warion-fire-burst",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:a9c2988598b5963ddc04542113137beda58761fc64f5eb18dc418551b274149b",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "fire_burst",
+    "display_name": "Explosion ardente",
+    "short": "Explosion",
+    "icon": "ICON_SO_SKILL_002",
+    "sfx": "sk_fire_burst",
+    "anim": "GF_Sorcerer_MB_Skill003_Fire",
+    "shape": "Whirlwind",
+    "duration": 1.93,
+    "hit_time": 1.1,
+    "cooldown": 10.0,
+    "mana_cost": 26.0,
+    "damage_mult": 1.8,
+    "range": 4.0
+  }
+}

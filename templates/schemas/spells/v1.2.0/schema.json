@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ultimateodycer.com/schemas/spells/1.2.0",
+  "title": "Warion RE spells gameplay profile",
+  "allOf": [
+    {
+      "$ref": "https://ultimateodycer.com/schemas/template-contract/1.0.0"
+    },
+    {
+      "properties": {
+        "spec": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "display_name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "short": {
+              "type": "string",
+              "minLength": 1
+            },
+            "icon": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_]*$"
+            },
+            "anim": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_]*$"
+            },
+            "sfx": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_]*$"
+            },
+            "shape": {
+              "enum": [
+                "Target",
+                "Whirlwind",
+                "Leap"
+              ]
+            },
+            "duration": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "hit_time": {
+              "type": "number",
+              "minimum": 0
+            },
+            "cooldown": {
+              "type": "number",
+              "minimum": 0
+            },
+            "mana_cost": {
+              "type": "number",
+              "minimum": 0
+            },
+            "damage_mult": {
+              "type": "number",
+              "minimum": 0
+            },
+            "heal_mult": {
+              "type": "number",
+              "minimum": 0
+            },
+            "range": {
+              "type": "number",
+              "minimum": 0
+            },
+            "arc_deg": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 360
+            }
+          },
+          "required": [
+            "id",
+            "display_name",
+            "short",
+            "icon",
+            "anim",
+            "sfx",
+            "shape",
+            "duration",
+            "hit_time",
+            "cooldown",
+            "mana_cost",
+            "damage_mult",
+            "heal_mult",
+            "range",
+            "arc_deg"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}
