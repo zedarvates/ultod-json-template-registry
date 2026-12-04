@@ -1,0 +1,292 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "gue_aube_corps",
+      "name": "corps",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_aube_ramure",
+      "name": "ramure",
+      "category": "head",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_aube_tapis",
+      "name": "tapis",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_aube_selle",
+      "name": "selle",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    },
+    {
+      "part_id": "gue_aube_poitrail",
+      "name": "poitrail",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "gue_aube_corps",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_aube_corps.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "42808f64afaab3357c5b700b7fb1adab501e184fb93046d414174aa59d330547",
+      "bytes": 2479052,
+      "triangles": 22532,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_aube_ramure",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_aube_ramure.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "d195560f61066260c2f88a94daebb52ee0b8d2540546f3853fe6c4e9e00065fe",
+      "bytes": 9596,
+      "triangles": 360,
+      "metadata": {
+        "category": "head",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_aube_tapis",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_aube_tapis.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "a69915de496d9e912f6f78d44e1f2fa2449c2cfd5e167e9960504cc9e36d7671",
+      "bytes": 226932,
+      "triangles": 9788,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_aube_selle",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_aube_selle.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "b21e191c678e11d9943e0e529a600b0ce9bcaf608f00ee4ed551a2048f2d1496",
+      "bytes": 44448,
+      "triangles": 3456,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    },
+    {
+      "id": "gue_aube_poitrail",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/gue_aube_poitrail.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "bb88829f807ba6c92ed8ead05579b787e1d04b1299b9b225bc670952b9833c61",
+      "bytes": 118944,
+      "triangles": 5288,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "gue_aube_corps": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "corps"
+      },
+      "gue_aube_ramure": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "head",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "ramure"
+      },
+      "gue_aube_tapis": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "tapis"
+      },
+      "gue_aube_selle": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "selle"
+      },
+      "gue_aube_poitrail": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": false
+        },
+        "audit": "poitrail"
+      }
+    }
+  }
+}

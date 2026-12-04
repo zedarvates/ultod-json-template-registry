@@ -1,0 +1,139 @@
+{
+  "species_id": "uo_cerf_des_gues_ecorce",
+  "species_name": "Grand cerf des gués — Écorce",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "radius": 0.015,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0,
+        1,
+        -0.05
+      ],
+      "radius": 0.015,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "gue_ecorce_corps",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gue_ecorce_ramure",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gue_ecorce_tapis",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gue_ecorce_selle",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "gue_ecorce_poitrail",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:grand-cerf-des-gues",
+    "recipe": "recipe.json",
+    "recipe_sha256": "cb1f318c9ab618d114620c86a6c82d4d2831cb2dd41430238652bed8425a7391",
+    "server_sources": [],
+    "scope": "Pièces éditables et assemblage articulé de revue."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "name": "Grand cerf des gués — Écorce",
+  "source": "uo-bestiary/deer/build-08/model.glb",
+  "source_sha256": "5a597a48dde979526a3092c0abaf223e7ae2967647903dbcabe787aab101d933",
+  "export_sha256": "5280bc400b47f0f9c9c4516300f0b1ed7d48455838c9024ca6237d7af6a15ef6",
+  "coat": [
+    0.37,
+    0.22,
+    0.115
+  ],
+  "parts": [
+    {
+      "id": "gue_ecorce_ramure",
+      "node": "ramure",
+      "bone": "DeerHead",
+      "hues": {
+        "andouillers": "#bb9869"
+      },
+      "path": "parts/gue_ecorce_ramure.glb"
+    },
+    {
+      "id": "gue_ecorce_tapis",
+      "node": "tapis",
+      "bone": "DeerChest",
+      "hues": {
+        "laine": "#304839",
+        "trame": "#c89b5a"
+      },
+      "path": "parts/gue_ecorce_tapis.glb"
+    },
+    {
+      "id": "gue_ecorce_selle",
+      "node": "selle",
+      "bone": "DeerChest",
+      "hues": {
+        "cuir": "#583122",
+        "sangle": "#ae754b"
+      },
+      "path": "parts/gue_ecorce_selle.glb"
+    },
+    {
+      "id": "gue_ecorce_poitrail",
+      "node": "poitrail",
+      "bone": "DeerChest",
+      "hues": {
+        "bandouliere": "#583122",
+        "entrelacs_bronze": "#c89b5a"
+      },
+      "path": "parts/gue_ecorce_poitrail.glb"
+    }
+  ],
+  "seat_world_rest_m": [
+    0,
+    1.282,
+    0.084
+  ],
+  "yaw_deg": [
+    -65,
+    65
+  ]
+}

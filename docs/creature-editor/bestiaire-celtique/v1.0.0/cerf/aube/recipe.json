@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "name": "Grand cerf des gués — Aube",
+  "source": "uo-bestiary/deer/build-08/model.glb",
+  "source_sha256": "5a597a48dde979526a3092c0abaf223e7ae2967647903dbcabe787aab101d933",
+  "export_sha256": "93c7c6407334800fade42ade3aca2df6c7690d1583c887b14512d9ff4b27ac9e",
+  "coat": [
+    0.94,
+    0.76,
+    0.53
+  ],
+  "parts": [
+    {
+      "id": "gue_aube_ramure",
+      "node": "ramure",
+      "bone": "DeerHead",
+      "hues": {
+        "andouillers": "#bb9869"
+      },
+      "path": "parts/gue_aube_ramure.glb"
+    },
+    {
+      "id": "gue_aube_tapis",
+      "node": "tapis",
+      "bone": "DeerChest",
+      "hues": {
+        "laine": "#37576a",
+        "trame": "#e6ca8f"
+      },
+      "path": "parts/gue_aube_tapis.glb"
+    },
+    {
+      "id": "gue_aube_selle",
+      "node": "selle",
+      "bone": "DeerChest",
+      "hues": {
+        "cuir": "#70452c",
+        "sangle": "#c79b61"
+      },
+      "path": "parts/gue_aube_selle.glb"
+    },
+    {
+      "id": "gue_aube_poitrail",
+      "node": "poitrail",
+      "bone": "DeerChest",
+      "hues": {
+        "bandouliere": "#70452c",
+        "entrelacs_bronze": "#e6ca8f"
+      },
+      "path": "parts/gue_aube_poitrail.glb"
+    }
+  ],
+  "seat_world_rest_m": [
+    0,
+    1.282,
+    0.084
+  ],
+  "yaw_deg": [
+    -65,
+    65
+  ]
+}
