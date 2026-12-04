@@ -6,6 +6,38 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Bélier géant des fjords · Tourbe
+
+[Fiche 1.0.0](belier-fjords-tourbe/v1.0.0/README.md) · [Recette JSON](belier-fjords-tourbe/v1.0.0/recipe.json)
+
+Monture des corniches de Skeld.
+
+Contrôle Xéno en attente. Contrôle Godot en attente. Parcours avec deux clients en attente.
+
+## Bélier géant des fjords · Givre
+
+[Fiche 1.0.0](belier-fjords-givre/v1.0.0/README.md) · [Recette JSON](belier-fjords-givre/v1.0.0/recipe.json)
+
+Monture des corniches de Skeld.
+
+Contrôle Xéno en attente. Contrôle Godot en attente. Parcours avec deux clients en attente.
+
+## Corbeau des neiges · Suie
+
+[Fiche 1.0.0](corbeau-des-neiges-suie/v1.0.0/README.md) · [Recette JSON](corbeau-des-neiges-suie/v1.0.0/recipe.json)
+
+Éclaireur des nuits polaires, équipé pour le courrier.
+
+Contrôle Xéno en attente. Contrôle Godot en attente.
+
+## Corbeau des neiges · Argent
+
+[Fiche 1.0.0](corbeau-des-neiges-argent/v1.0.0/README.md) · [Recette JSON](corbeau-des-neiges-argent/v1.0.0/recipe.json)
+
+Éclaireur des nuits polaires, équipé pour le courrier.
+
+Contrôle Xéno en attente. Contrôle Godot en attente.
+
 ## Topi de savane
 
 ![Topi de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/topi-de-savane-cuivre/v0.1.0/preview.png)

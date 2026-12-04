@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "skin": "givre",
+  "source": "Xéno · sheep/candidate-08/walk-05",
+  "source_sha256": "cf2df07aaead47721475d54f6de9d6021025d6cd514c28abf104291d4ae62a4d",
+  "seat_m": [
+    0.0,
+    1.7168,
+    0.17575000000000002
+  ],
+  "seat_node": "SheepBodyAssembly",
+  "clips": [
+    "Marche",
+    "Tete_basse",
+    "Virage_gauche",
+    "Virage_droit",
+    "Pente_12deg",
+    "Arret"
+  ],
+  "equipment": {
+    "selle": "Laine_selle",
+    "sangles": "Cuir_sangles",
+    "boucles": "Fer_boucles",
+    "renes": "Cuir_renes"
+  },
+  "clearance": {
+    "samples": 65,
+    "head_down_deg": 32,
+    "knee_proxy_radius_m": 0.098,
+    "nearest_horn_vertex_to_knee_envelope_m": 0.8605,
+    "nearest_horn_rein_vertices_m": 0.1197,
+    "horn_rein_lower_bound_m": 0.02322,
+    "horn_knee_lower_bound_m": 0.83567,
+    "method": "Enveloppes de triangles subdivisés, 65 poses, correction de déplacement entre poses, avatar assis de FieldArt"
+  },
+  "equipment_slots": {
+    "selle": {
+      "part_id": "fjords_givre_selle",
+      "file": "parts/fjords_givre_selle.glb",
+      "material": "Laine_selle",
+      "removable": true,
+      "swatch_srgb": "#9ab8c1",
+      "hue_deg": 194.0,
+      "base_color_linear": [
+        0.3215686274509804,
+        0.47843137254901963,
+        0.5333333333333333
+      ]
+    },
+    "sangles": {
+      "part_id": "fjords_givre_sangles",
+      "file": "parts/fjords_givre_sangles.glb",
+      "material": "Cuir_sangles",
+      "removable": true,
+      "swatch_srgb": "#8e817a",
+      "hue_deg": 20.2,
+      "base_color_linear": [
+        0.27058823529411763,
+        0.2196078431372549,
+        0.19607843137254902
+      ]
+    },
+    "boucles": {
+      "part_id": "fjords_givre_boucles",
+      "file": "parts/fjords_givre_boucles.glb",
+      "material": "Fer_boucles",
+      "removable": true,
+      "swatch_srgb": "#cdb19a",
+      "hue_deg": 27.4,
+      "base_color_linear": [
+        0.6078431372549019,
+        0.4392156862745098,
+        0.3215686274509804
+      ]
+    },
+    "renes": {
+      "part_id": "fjords_givre_renes",
+      "file": "parts/fjords_givre_renes.glb",
+      "material": "Cuir_renes",
+      "removable": true,
+      "swatch_srgb": "#a58e81",
+      "hue_deg": 21.7,
+      "base_color_linear": [
+        0.3764705882352941,
+        0.27058823529411763,
+        0.2196078431372549
+      ]
+    }
+  },
+  "genome": "genome.json",
+  "registration": "registration.json",
+  "animated_model": "assembled.glb",
+  "animated_model_sha256": "ff5b98d7d749db99e98822bb7c33db10ca25d201af1b41ebb7cd7c1ca8e1d6c5"
+}
