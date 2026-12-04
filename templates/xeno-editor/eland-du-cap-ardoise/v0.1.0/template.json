@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:eland-du-cap-ardoise",
+  "slug": "eland-du-cap-ardoise",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:d65d0948fbb56059494bbe32108352b1bc74b3522030dc1aa0f614f3b0111960",
+  "spec": {
+    "display_name": "Éland du Cap · Ardoise",
+    "reviewed_model_sha256": "2c26c745d94bd09d5ba20d6997927613e5a24309e01e31db53eb1e7f57855399",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/genome.json",
+    "genome_sha256": "94fa81d52c3e77c99cc7f28c7b9e6b9b94c0f0a59be4193a721525b8de9aa08c",
+    "source_recipe_file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "23482bc48b84ab439745c63033da0d41ba41b09c07b5bb1791fcf20ff3b25838",
+    "registration_file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/registration.json",
+    "registration_sha256": "472b69009b4b4c3b8aee69ad57be286127cced3f309b001568078478b3ef190a",
+    "preview_file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/preview.png",
+    "preview_sha256": "c0270fe20a79785b147d7ac92ab98e46432c62c1c0d8f00c37eef18b88a20329",
+    "godot_preview_file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "3e0dce94887fa32c7df4719833fb46d8ef2b70c282542b322c41de06cd40d67d",
+    "parts": [
+      {
+        "id": "eland_ard_cornes",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_cornes.glb",
+        "sha256": "8f383c244de6dc3a8e79d0bf21173d8e71ab29e9f8d4ed56497d04d16b85a455"
+      },
+      {
+        "id": "eland_ard_corps",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_corps.glb",
+        "sha256": "ad28e670e69e7525bb3e31d19497ec29540a7d4a14dce74c3c67f7b1ba702422"
+      },
+      {
+        "id": "eland_ard_cou",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_cou.glb",
+        "sha256": "14b2670af84b3dbdb70fd5a03f825d2a3148419286a16ebc14b7c7a352d647e5"
+      },
+      {
+        "id": "eland_ard_harnachement",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_harnachement.glb",
+        "sha256": "5d9342efba5332a2e2c158c69b19af14ffc729015f180dcb4d261aea1cf4f2a7"
+      },
+      {
+        "id": "eland_ard_oreilles",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_oreilles.glb",
+        "sha256": "672d9d834ba4048774e3e6206238ae963561dfe12a01f4abfd22ed619a348d9d"
+      },
+      {
+        "id": "eland_ard_patte_arriere_d",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_patte_arriere_d.glb",
+        "sha256": "80b24dfa6768138536e511c02d0cdd85c50cbb1f593e8adb9ec899b3152a3d5e"
+      },
+      {
+        "id": "eland_ard_patte_arriere_g",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_patte_arriere_g.glb",
+        "sha256": "6777e641fe56d578b2cd856f6a406fb7a3b96db9ea101c4e75dfc97b624ac554"
+      },
+      {
+        "id": "eland_ard_patte_avant_d",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_patte_avant_d.glb",
+        "sha256": "35e9322befe9333acb3560c5dd675948cc192ee0b5cc745629111aa8d733f5c8"
+      },
+      {
+        "id": "eland_ard_patte_avant_g",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_patte_avant_g.glb",
+        "sha256": "9735377c4e8094c3e7c92259097f68b095a1dd8f2b39cdbcfe6058eb36190c1a"
+      },
+      {
+        "id": "eland_ard_queue",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_queue.glb",
+        "sha256": "6555e553e69821ed9116169bceb12c9e216c514bcfe6007016a3daecfb503dd2"
+      },
+      {
+        "id": "eland_ard_tete",
+        "file": "assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/parts/eland_ard_tete.glb",
+        "sha256": "a9f7724fce870bf5bfccb1fce284a072650440e50a0253f0c791895f0b5262e6"
+      }
+    ]
+  }
+}

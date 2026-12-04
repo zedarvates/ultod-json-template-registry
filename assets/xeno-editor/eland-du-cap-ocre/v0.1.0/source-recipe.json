@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "eland-du-cap",
+  "variant": "ocre",
+  "display_name": "Éland du Cap",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ocre",
+    "palette": "Robe ocre légèrement rayée",
+    "equipment": {
+      "name": "Sangle large à boucles teintées",
+      "editable_part": "eland_ocr_harnachement",
+      "hue_deg": 31,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "eland_ocr_cornes",
+      "role": "cornes",
+      "source_sha256": "d5e7a5a66de5a8da0abcbdb8155b6f943e005c3f0e1528a2a04d77af5b15e298",
+      "sha256": "8f383c244de6dc3a8e79d0bf21173d8e71ab29e9f8d4ed56497d04d16b85a455"
+    },
+    {
+      "id": "eland_ocr_corps",
+      "role": "corps",
+      "source_sha256": "7228f5172f39bfa1cee74f4f2e7f453829c62cbbc8d78d14a5fdbafe9d5d0361",
+      "sha256": "e07c11a0d6cf03b44c7d844b72b0d03eff0807993540fbab949b31e3384287f7"
+    },
+    {
+      "id": "eland_ocr_cou",
+      "role": "cou",
+      "source_sha256": "899b4231023d55bf92578c7a8a2cb41126949ce627561b94e07f2a3a0f1d1025",
+      "sha256": "cc4d8fd955b3ff26431aa18f159773fd26b68271ea4bf56f03643100d6dc822a"
+    },
+    {
+      "id": "eland_ocr_harnachement",
+      "role": "harnachement",
+      "source_sha256": "9325d81ee6b7d1fb0c60ef210d778069a11f6cc4622b6d9d65a97012f45b8019",
+      "sha256": "ccdc37e9c6277a77be6b79b20306ee161b4e7be27817eae963fa3587e6205a4e"
+    },
+    {
+      "id": "eland_ocr_oreilles",
+      "role": "oreilles",
+      "source_sha256": "218b95b3558a5238f0d07e82721fd23dc93da37af3d99d8a061003cbafe9a751",
+      "sha256": "4abe6f277ed7f270ec0b095f8cd64a8bfce86cac416ee7875bd692d314d560f9"
+    },
+    {
+      "id": "eland_ocr_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "ae526616c9a8c899e1fce44a6c9780799645e245e0ef5e7e4ee6fd8802ce2296",
+      "sha256": "ab7efdcec75e8a2999348c1c7bd5eef6cb1152669d47f197cd8c1badfbb6a94c"
+    },
+    {
+      "id": "eland_ocr_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "8232a0e45687bbd8dd4b2c3b9b31d383b886ff5b91229476d3fca8fa3d11fcf7",
+      "sha256": "1fd658a95dd5d1418b8b53a389c61beffc9041cebcb99714bfa33449ff46ba13"
+    },
+    {
+      "id": "eland_ocr_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "fffd0b05783d3dfcc0c3c0325d46dbe0bd1c042137ab092b86c1f08ad5c9d119",
+      "sha256": "01a6fc88bad872159d9be3a6eec6db477ff0f92a1076bbb5dc4aea35b575da5a"
+    },
+    {
+      "id": "eland_ocr_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "ce8061f0083550f1642c13d73eb8f11325fc1ee93a1405d5e70a9fdf33633a2d",
+      "sha256": "ff2ff57e59d979f496b4fd7525e0a4792b6ceda55ac336d31e080322876e0556"
+    },
+    {
+      "id": "eland_ocr_queue",
+      "role": "queue",
+      "source_sha256": "0b8dbb72859afbf0c7f9fd80fb761da75da7f9ead9fe44aad1001b687a375f27",
+      "sha256": "7ac9a58e4939fe4c7b328e986a9b7b9f1ce9505322c12af7bc6e50257a4300ed"
+    },
+    {
+      "id": "eland_ocr_tete",
+      "role": "tete",
+      "source_sha256": "4fa45c47343e604b69567a9b9675e6b3536007887b0a1c33abf70b706019f06a",
+      "sha256": "0a990f4c334ac5b5d6153407b02def0b76b2687c74ef0503933c755a893c0baa"
+    }
+  ]
+}

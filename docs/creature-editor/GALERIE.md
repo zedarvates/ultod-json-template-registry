@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Éland du Cap
+
+![Éland du Cap — capture de l’éditeur Xéno](../../assets/xeno-editor/eland-du-cap-ocre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/eland-du-cap-ocre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/eland-du-cap-ocre/v0.1.0/source-recipe.json)
+
+Grande antilope au tronc massif, au fanon marqué et aux cornes torsadées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Grand koudou
+
+![Grand koudou — capture de l’éditeur Xéno](../../assets/xeno-editor/grand-koudou-brume/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/grand-koudou-brume/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/grand-koudou-brume/v0.1.0/source-recipe.json)
+
+Antilope à longues cornes spiralées, chevron facial et fines rayures claires.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Springbok
 
 ![Springbok — capture de l’éditeur Xéno](../../assets/xeno-editor/springbok-fauve/v0.1.0/preview.png)
