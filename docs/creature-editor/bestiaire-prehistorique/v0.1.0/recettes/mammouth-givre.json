@@ -1,0 +1,87 @@
+{
+  "version": "0.1.0",
+  "espece": "mammouth",
+  "robe": "Givre",
+  "palette_srgb": {
+    "fur": "9f9380",
+    "shade": "645d59",
+    "dark": "302929",
+    "eye": "271c16",
+    "gold": "cda25a",
+    "ivory": "ebd9b6",
+    "cream": "d7c6a9",
+    "leather": "4e6458",
+    "cloth": "a64e39",
+    "wood": "695145",
+    "bone": "d1bd98"
+  },
+  "animations": [
+    "Repos",
+    "Marche",
+    "Course",
+    "Virage"
+  ],
+  "hierarchie": {
+    "Dos": null,
+    "Tete": "Dos",
+    "DefenseG": "Tete",
+    "DefenseD": "Tete",
+    "Trompe0": "Tete",
+    "Trompe1": "Trompe0",
+    "Trompe2": "Trompe1",
+    "Trompe3": "Trompe2",
+    "Trompe4": "Trompe3",
+    "Trompe5": "Trompe4",
+    "Tapis": "Dos",
+    "Bat": "Dos",
+    "Assise": "Bat",
+    "SacocheG": "Bat",
+    "SacocheD": "Bat",
+    "AvantG": "Dos",
+    "AvantGBas": "AvantG",
+    "ArriereG": "Dos",
+    "ArriereGBas": "ArriereG",
+    "AvantD": "Dos",
+    "AvantDBas": "AvantD",
+    "ArriereD": "Dos",
+    "ArriereDBas": "ArriereD",
+    "Queue": "Dos"
+  },
+  "pieces": [
+    "Dos",
+    "Tete",
+    "DefenseG",
+    "DefenseD",
+    "Trompe0",
+    "Trompe1",
+    "Trompe2",
+    "Trompe3",
+    "Trompe4",
+    "Trompe5",
+    "Tapis",
+    "Bat",
+    "SacocheG",
+    "SacocheD",
+    "AvantG",
+    "AvantGBas",
+    "ArriereG",
+    "ArriereGBas",
+    "AvantD",
+    "AvantDBas",
+    "ArriereD",
+    "ArriereDBas",
+    "Queue"
+  ],
+  "modele_sha256": "c57648afa8c42e0c58dfbe90912c41bdbea47a34bd3f484f00f97b4f14391184",
+  "siege": "Assise",
+  "hues": {
+    "0": {
+      "file": "anime.glb",
+      "sha256": "c57648afa8c42e0c58dfbe90912c41bdbea47a34bd3f484f00f97b4f14391184"
+    },
+    "75": {
+      "file": "anime-hue75.glb",
+      "sha256": "8eae1e9a947a1a13e8d808ceca3a34a055c863946228da3a6233518f8b0ad9e3"
+    }
+  }
+}

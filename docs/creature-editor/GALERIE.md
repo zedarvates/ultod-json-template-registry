@@ -6,6 +6,10 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Bestiaire préhistorique
+
+[Mammouth laineux de bât et de selle et smilodon terrestre · v0.1.0](bestiaire-prehistorique/v0.1.0/README.md)
+
 ## Topi de savane
 
 ![Topi de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/topi-de-savane-cuivre/v0.1.0/preview.png)
