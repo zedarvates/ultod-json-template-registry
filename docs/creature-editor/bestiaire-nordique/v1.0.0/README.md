@@ -21,7 +21,10 @@ Les aptitudes du tableau décrivent la conception du bestiaire. Le premier lot p
 |---|---|
 | Cornes et genoux | Garde minimale conservatrice de 83,5 cm pour le gabarit d’avatar assis de FieldArt et la selle livrée. Balayage de 0 à 32° de flexion de tête. |
 | Cornes et rênes | Garde minimale conservatrice de 2,3 cm sur le même balayage, après correction du passage des rênes sous la joue. |
-| Étui et aile | Aile au repos, 13,2 cm séparent verticalement les deux enveloppes. |
+| Étui et aile | Aile au repos, 11,6 cm séparent verticalement les deux enveloppes. |
 | Animation | Chaque GLB de bélier contient six clips. Chaque corbeau contient les clips de décollage et de pose. |
 | Xéno et Godot | Les preuves de chargement et les captures sont consignées par variante une fois le rendu effectué. |
 | Essai à deux joueurs | En attente du parcours graphique. |
+
+
+![Corbeau, ailes repliees et en vol](Silhouettes-corbeau.png)
