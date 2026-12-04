@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "08543f7790b92232fcdd4fdc8f8a10da5f28c3655c220d087c487ebb77a32e00",
+    "catalog_sha256": "bcee8c17b374d76e6cdc891952a04899ad0e152557e7107f02cbc51ba02b91cd",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -10501,6 +10501,28 @@
       "source": {
         "file": "templates/classes/warion-gladiator/v1.0.0/template.json",
         "sha256": "075c966b43484710916ca64a097ebde6f74482db67311df575477d4fc9645256"
+      }
+    },
+    {
+      "ref": "classes:warion-herboriste@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-herboriste",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-infusion@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-herboriste/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-herboriste/v1.0.0/template.json",
+        "sha256": "7b1891de17793d7642ead0ad65447ebe6ce1ad2b9df6efbc781f70f2a6511698"
       }
     },
     {
@@ -145181,6 +145203,26 @@
       "source": {
         "file": "templates/spells/warion-inferno/v1.0.0/template.json",
         "sha256": "b4e2424cbb4b9bbc9d72c25713616b439448d63679a231f069c9e42ba3ffa671"
+      }
+    },
+    {
+      "ref": "spells:warion-infusion@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-infusion",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-infusion/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-infusion/v1.0.0/template.json",
+        "sha256": "e11c6bbd4228a304e3a8066bbbdd9571aa6e313c0591af9a6b74c877b95afae8"
       }
     },
     {

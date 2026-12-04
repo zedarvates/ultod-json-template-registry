@@ -9,7 +9,7 @@
   ],
   "source_of_truth": {
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "08543f7790b92232fcdd4fdc8f8a10da5f28c3655c220d087c487ebb77a32e00",
+    "catalog_sha256": "bcee8c17b374d76e6cdc891952a04899ad0e152557e7107f02cbc51ba02b91cd",
     "curated_input": "lifecycle/release-notes-v1.json"
   },
   "derivation": {
@@ -6471,6 +6471,17 @@
     },
     {
       "ref": "classes:warion-gladiator@1.0.0",
+      "kind": "classe-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "classes:warion-herboriste@1.0.0",
       "kind": "classe-template",
       "stage": "experimental",
       "status_source": "catalog-status",
@@ -89606,6 +89617,17 @@
     },
     {
       "ref": "spells:warion-inferno@1.0.0",
+      "kind": "spell-template",
+      "stage": "experimental",
+      "status_source": "catalog-status",
+      "successor": null,
+      "supersedes": [],
+      "consumer_proof": [],
+      "unproven": true,
+      "release_notes": null
+    },
+    {
+      "ref": "spells:warion-infusion@1.0.0",
       "kind": "spell-template",
       "stage": "experimental",
       "status_source": "catalog-status",

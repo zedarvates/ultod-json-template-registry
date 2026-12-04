@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-infusion",
+  "slug": "warion-infusion",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:a49989508295f053cf660caefce47d67dfc457c5ffbe35600762ecc2063cd92c",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0.42,
+    "arc_deg": 140,
+    "id": "infusion",
+    "display_name": "Infusion",
+    "short": "Infusion",
+    "icon": "ICON_CL_SKILL_002",
+    "sfx": "sk_healing_blessing",
+    "anim": "GF_Cleric_MA_Skill002",
+    "shape": "Target",
+    "duration": 2.05,
+    "hit_time": 1.1,
+    "cooldown": 12.0,
+    "mana_cost": 24.0,
+    "damage_mult": 0.0,
+    "range": 0.0
+  }
+}
