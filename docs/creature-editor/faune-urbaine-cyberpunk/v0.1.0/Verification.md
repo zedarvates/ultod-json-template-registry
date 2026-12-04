@@ -1,5 +1,7 @@
 # Capacités observées et limites des essais
 
+[Essai à Moonglow avec deux clients Godot complets · 12 captures J2](ville-j2/README.md)
+
 Quatre variantes vérifiées dans Xéno et dans une extension isolée de l’enclos Godot d’Ultimate Odycer. Les 18 captures du joueur 2 couvrent le parcours automatique avec deux clients ENet.
 
 | Capacité | Observation | Reste à tester |
