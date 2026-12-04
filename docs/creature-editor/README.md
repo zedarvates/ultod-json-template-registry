@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Impala de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/impala-de-savane/v1.0.0/README.md) |
+| Gnou bleu | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/gnou-bleu/v1.0.0/README.md) |
 | Buffle africain | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/buffle-africain/v1.0.0/README.md) |
 | Rhinocéros blanc | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/rhinoceros-blanc/v1.0.0/README.md) |
 | Éléphant de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/elephant-de-savane/v1.0.0/README.md) |

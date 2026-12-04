@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_impala_de_savane_sable",
+  "species_name": "Impala de savane · Sable",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.922,
+        0.4464
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.922,
+        0.25172
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.922,
+        0.05704
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.922,
+        -0.13764
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.922,
+        -0.33232
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.922,
+        -0.527
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "impala_sab_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.884998,
+        -0.136344
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.05704
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.238036,
+        -0.128867
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.008,
+        0.36732
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.628601,
+        -0.131641
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.1472,
+        0.033401,
+        0.123214
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.1472,
+        0.033401,
+        0.123214
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.1472,
+        0.011535,
+        -0.02108
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.1472,
+        0.011535,
+        -0.02108
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.019,
+        -0.088832,
+        0.194234
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "impala_sab_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.508,
+        -0.26422
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:impala-de-savane",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "8652356dcd7222960b006fba105ea8baea10ce548f38f77aab20674b69f223fe",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

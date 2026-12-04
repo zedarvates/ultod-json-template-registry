@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "impala-de-savane",
+  "variant": "sable",
+  "display_name": "Impala de savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Sable",
+    "palette": "Robe sable et ventre clair",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "impala_sab_harnachement",
+      "hue_deg": -25,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "impala_sab_cornes",
+      "role": "cornes",
+      "source_sha256": "84f6e51a8352da12c870750d908b477f74b78733f24215a0969aedd1e6ba65c3",
+      "sha256": "7baccb9d65b050673c2a2f7c76b278be768c7301ec753b8afba429a2c8fe09a5"
+    },
+    {
+      "id": "impala_sab_corps",
+      "role": "corps",
+      "source_sha256": "34df4e9f00c5bca745521ed9e143f250272103001ec04723cd03c1af8344d061",
+      "sha256": "453f1a0a1f9cf2c7e2bf37c43e287a67b28d08be531fac09409497be23d4325e"
+    },
+    {
+      "id": "impala_sab_cou",
+      "role": "cou",
+      "source_sha256": "deba51f9266676c58b6c8cbe6cb5a8788a31df912077d3307f482f0103a1e81c",
+      "sha256": "4457ecc2fb3716386bdd7eb9cbaffd0abdbeb046b59fee034e9fbd81b0155f2b"
+    },
+    {
+      "id": "impala_sab_harnachement",
+      "role": "harnachement",
+      "source_sha256": "0adf6f1a1c573ce40562d19188aec5cf8a0fd69dcf709f4f3e284afe639f1f81",
+      "sha256": "22d2a93377d8a90b71cc9e37cdbfcd1827731a7b9907bf6b94179351a78b7d43"
+    },
+    {
+      "id": "impala_sab_oreilles",
+      "role": "oreilles",
+      "source_sha256": "4e85e880e889f01ae69a09dcdff277a1137ce50e30e8f981c00cf50c80be11d2",
+      "sha256": "6246c8508bd6db7a96e1ef6755f108ffd0d823f9514d8af10a75fd79abf10806"
+    },
+    {
+      "id": "impala_sab_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "5057e7c4375b5d810ab8c813691beb6c45048c034d39054d811ed33608597c99",
+      "sha256": "938403dd2bf78250e5268ceec3404cfca20b67f846d2225206bbd4ed343d5f8b"
+    },
+    {
+      "id": "impala_sab_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "f6b7ab9bcb77956e1f818a7510edafd8906dc58c3d8f48106d98008a359d1643",
+      "sha256": "e9157f3ae4bc7ae42868de710f98ac9d93a7bb89b3035977626d40eacd1d21ed"
+    },
+    {
+      "id": "impala_sab_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "55875ba6dd87c1b7e76904298b1016273be8be0eaa909a76ea5da04d61342580",
+      "sha256": "d903b975be3088b1f4b401c05b7c6983c953e87b50a03e6ad21ed3f6c41ff67c"
+    },
+    {
+      "id": "impala_sab_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "69deef98e5d7a52103145cac119f386af90ce47928b9e7f8a1a35172bd4e48a0",
+      "sha256": "fd64d7a5b0a48540d24b3617fa035c829a2d7ed50f6f4c264629ae07ee991ef3"
+    },
+    {
+      "id": "impala_sab_queue",
+      "role": "queue",
+      "source_sha256": "8d8f5de57ba0b4406bd0ad8f5475b0f357d8dd15a453ba1592450e3ad1e864dc",
+      "sha256": "e91fe21cd8e185ef61775ea4250b9638db0a9308827e11984cf5a3cc960e6d30"
+    },
+    {
+      "id": "impala_sab_tete",
+      "role": "tete",
+      "source_sha256": "9d963bbc0cdee260b0ba214e5d94037ae089a0cbb0aec4383ff02640271fdbbe",
+      "sha256": "58f22d0ca6b32dc30cedf5dba267e6026a71a74fcc5c03feb7532961508326eb"
+    }
+  ]
+}
