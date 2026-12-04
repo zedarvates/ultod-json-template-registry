@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "59d1cb52830fdd80ff606da52b26fbfff3b2f10a10ed3c6343c1baa84007c5ab",
+    "catalog_sha256": "7df55a0f527a8bb8175fe7d26f0447779d3875c1ad709c2d6e18e53591d161df",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -45070,6 +45070,26 @@
       }
     },
     {
+      "ref": "monsters:gazelle-de-thomson@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "gazelle-de-thomson",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/gazelle-de-thomson/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/gazelle-de-thomson/v1.0.0/template.json",
+        "sha256": "53ffb59cede4d725a2316c36aa00c203ef88bbbdbbee51840596bbdadba91314"
+      }
+    },
+    {
       "ref": "monsters:giant-creature-0091@0.1.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -52084,6 +52104,26 @@
       "source": {
         "file": "templates/monsters/spitz-nain/v1.0.0/template.json",
         "sha256": "9adf833adf95d72f36ec278caab447f66464733913a6eb0408c16002538590ca"
+      }
+    },
+    {
+      "ref": "monsters:springbok@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "springbok",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/springbok/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/springbok/v1.0.0/template.json",
+        "sha256": "5b8ed77bd3928c093301c55217fee55f05f4a349f341af20693756c9cf772962"
       }
     },
     {
@@ -148196,6 +148236,46 @@
       }
     },
     {
+      "ref": "xeno-editor:gazelle-de-thomson-miel@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "gazelle-de-thomson-miel",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/gazelle-de-thomson-miel/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/gazelle-de-thomson-miel/v0.1.0/template.json",
+        "sha256": "a04c8e0c4f7b6d5b08258df2ff7a36cc4cdc13c3de8f7a2a1efdc04961e1c547"
+      }
+    },
+    {
+      "ref": "xeno-editor:gazelle-de-thomson-roux@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "gazelle-de-thomson-roux",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/gazelle-de-thomson-roux/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/gazelle-de-thomson-roux/v0.1.0/template.json",
+        "sha256": "015dafb501672266e3f146084ac7d616a4270058b67a078517db110b59ea7700"
+      }
+    },
+    {
       "ref": "xeno-editor:gazer-original-three-eyes@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -150173,6 +150253,46 @@
       "source": {
         "file": "templates/xeno-editor/spitz-nain-orange/v0.1.0/template.json",
         "sha256": "b7e3dbb4aa2dc5593724c2d8b75bd57371cb3d4aa09ef8fbc0d24a70dd36b6df"
+      }
+    },
+    {
+      "ref": "xeno-editor:springbok-fauve@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "springbok-fauve",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/springbok-fauve/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/springbok-fauve/v0.1.0/template.json",
+        "sha256": "3d41655596c43d652f310a17eb3f1e6c1e7b7e26586c808c0d812465546da2e0"
+      }
+    },
+    {
+      "ref": "xeno-editor:springbok-isabelle@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "springbok-isabelle",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/springbok-isabelle/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/springbok-isabelle/v0.1.0/template.json",
+        "sha256": "8e25c2f9a2e844e76a76af06dca72b60d8b7d89e93021ecbece0a3c27936a214"
       }
     },
     {

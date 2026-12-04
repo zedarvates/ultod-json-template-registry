@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_gazelle_de_thomson_roux",
+  "species_name": "Gazelle de Thomson · Roux",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.72,
+        0.3348
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.72,
+        0.18879
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.72,
+        0.04278
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.72,
+        -0.10323
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.72,
+        -0.24924
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.72,
+        -0.39525
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "thomson_rou_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.493249,
+        -0.115349
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.04278
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.133464,
+        -0.129836
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.26424
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.376754,
+        -0.090944
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.09324,
+        0.015012,
+        0.093611
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.09324,
+        0.015012,
+        0.093611
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.09324,
+        0.002463,
+        -0.03441
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.09324,
+        0.002463,
+        -0.03441
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.007,
+        -0.058187,
+        0.14741
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "thomson_rou_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.29,
+        -0.162019
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:gazelle-de-thomson",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "7270f8497c20ec38b3066ace536df7a3153f5a71b7b61c5cfa446bbe2aa1d717",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

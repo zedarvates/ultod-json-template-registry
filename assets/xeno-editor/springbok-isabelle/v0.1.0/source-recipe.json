@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "springbok",
+  "variant": "isabelle",
+  "display_name": "Springbok",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Isabelle",
+    "palette": "Robe sable pâle et flanc brun",
+    "equipment": {
+      "name": "Sangle de cuir à boucles teintées",
+      "editable_part": "spring_isa_harnachement",
+      "hue_deg": -29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "spring_isa_cornes",
+      "role": "cornes",
+      "source_sha256": "a3210ab5ad35b314d75d37bb5390162994648858c7276f2ab2b71d66952f8b84",
+      "sha256": "3395c559e14c5944eb1dbf175603431ea9190aaba1dc7b1c3fd6c2bea6ce555f"
+    },
+    {
+      "id": "spring_isa_corps",
+      "role": "corps",
+      "source_sha256": "1538b4028a154f48c09cc8853e0d1fa717662a9b5684d8b970f7e00d6f3eda9a",
+      "sha256": "b28596dec3cef6d4894c409b73901535591d0de7fe2e5b71194a20b6eb1d8ef8"
+    },
+    {
+      "id": "spring_isa_cou",
+      "role": "cou",
+      "source_sha256": "5cddb44560fdf6051333c22e24a2c93f0a82a2ace57255b2647dc6b258ed85d9",
+      "sha256": "a97ed6801cc44917c8dd4d2fc917d55e1fda56249dc7b74a3473fabf45f3d44c"
+    },
+    {
+      "id": "spring_isa_harnachement",
+      "role": "harnachement",
+      "source_sha256": "096f7ef0148d493f11fa6478be21e65a75d579a964ec7b9301111ccd8fb1bcc4",
+      "sha256": "9294707de4d9e48ce1a6dd55a35d2370c198eea4ae72f0031d23c2eb60993337"
+    },
+    {
+      "id": "spring_isa_oreilles",
+      "role": "oreilles",
+      "source_sha256": "29f8000f44ba990733c2160761481bc7b106291b76e4b8ecb6da43cfbdadd2dd",
+      "sha256": "e778d36aea88ef23a42422018eadbc50fcd9caa45c00c8ed0dd94cc773a380d8"
+    },
+    {
+      "id": "spring_isa_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "1ef0ed1c29e2d84806244312165ececf78557daedeeeaa14a1445167649fcdd0",
+      "sha256": "6b7fa5c6c8458538b79378327dc999ba186c27f896a7e99b71f9686ae26658ec"
+    },
+    {
+      "id": "spring_isa_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "7ccaca305db7d805f1e8e3fca245206bac40521d05e63e1ba92e1dc7e81e1cfb",
+      "sha256": "2c3b6f16b15beec6f0c2e07bbb4aebb69ca306b2b7cedd35ffacf37467ffb221"
+    },
+    {
+      "id": "spring_isa_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "e94def6f666cfa53b8586a12a9fab091e8595d438a1bc43ffb41f9f05e7f9bbf",
+      "sha256": "5e6767b996fd654ffd2d1dc463a7d35f6dd68eea6b9f076d8ed9b9f159e7b4f9"
+    },
+    {
+      "id": "spring_isa_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "7449b5c7efa98c86430bd2743e217e35f73a1c77b7963685e8fdd43f5b6caa92",
+      "sha256": "c7ad853b492063ad3973523e64d31e7c1fe387308f12704ef16eed9b4426c295"
+    },
+    {
+      "id": "spring_isa_queue",
+      "role": "queue",
+      "source_sha256": "0f0b287d309fde4c56038bc8f113317ce9c3ab827d2698be7c0d7a5052d586f1",
+      "sha256": "7ade1123352e4275c4e8d15a7d0ff345b99511065750f7b74dee68192fc1ff58"
+    },
+    {
+      "id": "spring_isa_tete",
+      "role": "tete",
+      "source_sha256": "42ef111135cdec9883daef88c9b19ef635372b3e25b3cb26fdc76b1e2c13866e",
+      "sha256": "206c7d38d146629922fd61ae5736d561ffc78cd67a99e7b0d09f44c3fba67b74"
+    }
+  ]
+}

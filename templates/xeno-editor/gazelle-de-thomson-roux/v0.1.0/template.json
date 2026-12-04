@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:gazelle-de-thomson-roux",
+  "slug": "gazelle-de-thomson-roux",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:954bbe5a9da3a238db378f71f0629b11b40def6c81cceb738d026f211a84bdaa",
+  "spec": {
+    "display_name": "Gazelle de Thomson · Roux",
+    "reviewed_model_sha256": "fd569195d56fcc7447223561a732cc994b40cee7b1f4e4e8452d61dbfd354d32",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/genome.json",
+    "genome_sha256": "1b1a5a9ed0120e8d6ee2e6bcbe39a85a000e0a3f47f4f31ea5b8beb0c498050c",
+    "source_recipe_file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "7270f8497c20ec38b3066ace536df7a3153f5a71b7b61c5cfa446bbe2aa1d717",
+    "registration_file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/registration.json",
+    "registration_sha256": "c102e1f5bce7f7820f513c84e773bf9cf47c8bfab90909f7f0d00c3443b4ea97",
+    "preview_file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/preview.png",
+    "preview_sha256": "e57b528388223b873ea32517829f5b074a31c26a3b2ec2531aa0f57685fe7c29",
+    "godot_preview_file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "842ff7862e1481ddfe2349f7eebc8db8cf4061d990315f1e5a692c8b5ac29cb0",
+    "parts": [
+      {
+        "id": "thomson_rou_cornes",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_cornes.glb",
+        "sha256": "252b523bd7861652b5afa32adfeaaf1e80a07b81038ca57d067763121614af51"
+      },
+      {
+        "id": "thomson_rou_corps",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_corps.glb",
+        "sha256": "e0a134ddeb83e3623cbb6eff6fca0bbc7d6c310ab60bdd4a3cfc43c9f61c1a6d"
+      },
+      {
+        "id": "thomson_rou_cou",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_cou.glb",
+        "sha256": "0bc3012c72c1fa9d3cdf683a12fd5add03be1e142759157a604a3b78cff9011d"
+      },
+      {
+        "id": "thomson_rou_harnachement",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_harnachement.glb",
+        "sha256": "aa88f0dc58e8ea4c5c1ceda9dbcac159d6c2cff737f7bb37ad1eeb382c7140e6"
+      },
+      {
+        "id": "thomson_rou_oreilles",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_oreilles.glb",
+        "sha256": "309aae3d34dfd107a54122f2e38b40bc607a244d03e5197c49f322e41f0f428e"
+      },
+      {
+        "id": "thomson_rou_patte_arriere_d",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_patte_arriere_d.glb",
+        "sha256": "bc0a6ddd58fb0a69a8c372f68437debfb2d2913bdc3bb958e49165bf4a14cde2"
+      },
+      {
+        "id": "thomson_rou_patte_arriere_g",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_patte_arriere_g.glb",
+        "sha256": "a12356cce7de7f03c9e1a2cc029d12a815cba6f93528a22699e4791e0dafd76b"
+      },
+      {
+        "id": "thomson_rou_patte_avant_d",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_patte_avant_d.glb",
+        "sha256": "c3ed1022d78e6b9ff01ef02d40f72dd6fccb5915e8778588f1411a37df9bed3f"
+      },
+      {
+        "id": "thomson_rou_patte_avant_g",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_patte_avant_g.glb",
+        "sha256": "01cd41b71208bee372e5ab7f2d6da7e6da1ca76949f1807e8c93344fb1fda636"
+      },
+      {
+        "id": "thomson_rou_queue",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_queue.glb",
+        "sha256": "693b7c7cb710159e76becaa26bd9c863b2710ff344f1cdae8653fe3c621a75a5"
+      },
+      {
+        "id": "thomson_rou_tete",
+        "file": "assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/parts/thomson_rou_tete.glb",
+        "sha256": "3bc16f05b72a8cca6a703ce4969a6dea84d64208f7c254d1c90e454ecf5ea68a"
+      }
+    ]
+  }
+}

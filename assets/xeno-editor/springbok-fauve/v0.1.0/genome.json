@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_springbok_fauve",
+  "species_name": "Springbok · Fauve",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.94,
+        0.4212
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.94,
+        0.23751
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.94,
+        0.05382
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.94,
+        -0.12987
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.94,
+        -0.31356
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.94,
+        -0.49725
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "spring_fau_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.638799,
+        -0.116769
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.05382
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.183678,
+        -0.167343
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.0,
+        0.32856
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.484891,
+        -0.129714
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.12915,
+        0.016268,
+        0.11702
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.12915,
+        0.016268,
+        0.11702
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.12915,
+        0.002615,
+        -0.04329
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.12915,
+        0.002615,
+        -0.04329
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.007,
+        -0.057255,
+        0.185375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "spring_fau_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.4,
+        -0.210522
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:springbok",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "7b2105410f0171ea494092696e7aa759afe997b8f1acef62265e3364f2005743",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

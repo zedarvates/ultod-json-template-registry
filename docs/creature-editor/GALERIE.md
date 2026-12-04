@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Springbok
+
+![Springbok — capture de l’éditeur Xéno](../../assets/xeno-editor/springbok-fauve/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/springbok-fauve/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/springbok-fauve/v0.1.0/source-recipe.json)
+
+Antilope au masque clair, à bande dorsale blanche et aux cornes recourbées vers l’intérieur.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Gazelle de Thomson
+
+![Gazelle de Thomson — capture de l’éditeur Xéno](../../assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/gazelle-de-thomson-miel/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/source-recipe.json)
+
+Petite gazelle au bandeau latéral noir et aux cornes fines.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Impala de savane
 
 ![Impala de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/preview.png)

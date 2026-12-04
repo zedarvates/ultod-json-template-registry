@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "springbok",
+  "variant": "fauve",
+  "display_name": "Springbok",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Fauve",
+    "palette": "Robe fauve et masque crème",
+    "equipment": {
+      "name": "Sangle de cuir à boucles teintées",
+      "editable_part": "spring_fau_harnachement",
+      "hue_deg": 32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "spring_fau_cornes",
+      "role": "cornes",
+      "source_sha256": "a3210ab5ad35b314d75d37bb5390162994648858c7276f2ab2b71d66952f8b84",
+      "sha256": "3395c559e14c5944eb1dbf175603431ea9190aaba1dc7b1c3fd6c2bea6ce555f"
+    },
+    {
+      "id": "spring_fau_corps",
+      "role": "corps",
+      "source_sha256": "a6643a9c459936d3a2bdf5e81761b8085a0601fadac784130d0ee2f2d333ecdd",
+      "sha256": "94e59b0e2e1a3cb8586514c71f2a7ca3045f42e252947336c3acac4e49e1438c"
+    },
+    {
+      "id": "spring_fau_cou",
+      "role": "cou",
+      "source_sha256": "b9637b02456637f5752f8ca59fea95d073a0b681b1aa60b47e16b0720d6766f0",
+      "sha256": "b67f3c291b1006807765f7b494968993e90c35da579d03e7fe515010b911e431"
+    },
+    {
+      "id": "spring_fau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "af3f7d4b6b326a4327728b483148d548b176240ab8e2ca9e308157e40ac1c15c",
+      "sha256": "48b6bb434814d61665bf961233f7f11235a0ec0857e40be707a48662965d79ec"
+    },
+    {
+      "id": "spring_fau_oreilles",
+      "role": "oreilles",
+      "source_sha256": "35f6f4298f3b13a49a9149860c0078dcd0f7cc0ffb32f59ef85fa718d0af6341",
+      "sha256": "f4e2ca9d095425b202df283419696eb62df5e49e2c5c241fae8c394dac748935"
+    },
+    {
+      "id": "spring_fau_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "6e0669562a331a6c2116c2653dbb1cbb49ea348638f50b126a8a6c9b297e6e77",
+      "sha256": "4a9d3ad51171b11973714aa5de54f99dbf6f7c27ad509c2c69e64896caf6a39a"
+    },
+    {
+      "id": "spring_fau_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "403d31447acc29f000e419a6287039550ae44b09ff811f6c84237676fa5bf537",
+      "sha256": "98bc17e6bc3fb2719c185a04143a8b62b9d000e0eed13d578dbcce82da75a57e"
+    },
+    {
+      "id": "spring_fau_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "23339ccfa021ab0bcea3c965cb5b1cb1e6cf53cefe2444c98837d7c8e682a526",
+      "sha256": "ce69f43532f81b88535a88836b1328d5c4be4d61293807d0014b4123f2989fd1"
+    },
+    {
+      "id": "spring_fau_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "d21dc4b8a76e7a2f0c188f1d633db060acd5c1b8e88c92ee2c636b342cd40a23",
+      "sha256": "34ceec2dfbfcf97c8df5b629a55862220d38874f0b1dde0549ab1c9f0ed47394"
+    },
+    {
+      "id": "spring_fau_queue",
+      "role": "queue",
+      "source_sha256": "0f0b287d309fde4c56038bc8f113317ce9c3ab827d2698be7c0d7a5052d586f1",
+      "sha256": "7ade1123352e4275c4e8d15a7d0ff345b99511065750f7b74dee68192fc1ff58"
+    },
+    {
+      "id": "spring_fau_tete",
+      "role": "tete",
+      "source_sha256": "dace04e64453ce8fd4c3d7bb03a5f12181c66e8252ffd34b7eea65001a5e9ea9",
+      "sha256": "5aa3427cb3e8116d48f2f357f7c5687c8a00a1afbd45631b9404b8fa392965b0"
+    }
+  ]
+}
