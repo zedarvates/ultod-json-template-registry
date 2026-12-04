@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "bubale-de-savane",
+  "variant": "laterite",
+  "display_name": "Bubale de savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Latérite",
+    "palette": "Robe brun roux",
+    "equipment": {
+      "name": "Sangle à boucles teintées",
+      "editable_part": "bubale_lat_harnachement",
+      "hue_deg": 26,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "bubale_lat_cornes",
+      "role": "cornes",
+      "source_sha256": "1f0fc3fedbd4acd3ef29f833be9ac3bc5a910e8d2e9e6ad6a268d1d340126d4f",
+      "sha256": "0473aec4288ac20fa6f7e89d8598db8de2a3a490a095b267e397ee585c949a42"
+    },
+    {
+      "id": "bubale_lat_corps",
+      "role": "corps",
+      "source_sha256": "d36f6455a5d4f0a4bf411eeadb91750b6905af96283540937a13780337cd7242",
+      "sha256": "ad68884c61be3a85ede7b782df878e5b8eef1c3042b4fac10b1825ab69785db3"
+    },
+    {
+      "id": "bubale_lat_cou",
+      "role": "cou",
+      "source_sha256": "e84b93b73c15f010cd57876abba8b335bce8c484d3ef328d9b55d8466025057a",
+      "sha256": "04fa0c5e4bd2e04c7f3a2c1ffa6499d6f0397faf3b308360f39f5f0f54f4bc3d"
+    },
+    {
+      "id": "bubale_lat_harnachement",
+      "role": "harnachement",
+      "source_sha256": "4ce89a4a5a0e72cf464a5949b7c2da5b95400ec7beb6f3de5b220e452a5cbbd1",
+      "sha256": "8faf57c1fe795a237ad8ce953c779664aa2b3aa7f38699681bba13218edb6acb"
+    },
+    {
+      "id": "bubale_lat_oreilles",
+      "role": "oreilles",
+      "source_sha256": "2a73fd0162e229625c31013c516c68671623bf55e5da97bf09a34d5d898324b5",
+      "sha256": "1398c15eab9e57faeb6bf1eb1d60fcd06e0acc77f0d8699a336e51eac117fde3"
+    },
+    {
+      "id": "bubale_lat_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "b81620a92a3f6a82f276b717c3a56a8921f9aaf1d1ba36e0a41d58c887ff1e49",
+      "sha256": "321a3d73a1e7b2abe6024def0cf84ae620e0029badf93ebf186ac76ee2be8604"
+    },
+    {
+      "id": "bubale_lat_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "622a5e0ad5ec3832fcde58723b8cc58a3e4a8c8dd98381582e686a39c1f34332",
+      "sha256": "ca4ee2ad172c31cfdd9c0fe16b3fc265501275e22d11efb5507681c4453c9559"
+    },
+    {
+      "id": "bubale_lat_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "dca86d70a966bd45c932ed4f17e47ba98130e33d53f117b292246cf90d36cac2",
+      "sha256": "1e845f8fd38642466c13d53bc1df3400174ba342d350a7fdce58f85a0fa77a0e"
+    },
+    {
+      "id": "bubale_lat_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "188b805198d3e816f557f29c2846dbff438e11cfa6c3726bce0f9f154a7a4d01",
+      "sha256": "47a27157986fd79d6e77770aba5e9333af7cc0e4f47cc4f2dd35b8cfaefdbac3"
+    },
+    {
+      "id": "bubale_lat_queue",
+      "role": "queue",
+      "source_sha256": "8c5456a14fef73e9cde573d8436bb682b4984a549de9e6276d9afef932f897cf",
+      "sha256": "22930b11a6aae6d2e25ecc873ac45e1b0942ea190625d8967ecf3f9025680ae3"
+    },
+    {
+      "id": "bubale_lat_tete",
+      "role": "tete",
+      "source_sha256": "6466fc94cfa61495d8b57aa492bb69088026d11d986e95bb15731a96f80721d5",
+      "sha256": "fad06d6a0b02a77cab946b9a38f4f6916d2884377bbf8e6dcf8b3aa4f1b166d1"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_dik_dik_cannelle",
+  "species_name": "Dik-dik · Cannelle",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.3234,
+        0.165185
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3234,
+        0.093146
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3234,
+        0.021107
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3234,
+        -0.050932
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3234,
+        -0.122971
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.3234,
+        -0.19501
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "dikdik_can_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.243704,
+        -0.039284
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.021107
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.065236,
+        -0.047469
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.128851
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.232448,
+        -0.03362
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.065856,
+        0.014641,
+        0.04206
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.065856,
+        0.014641,
+        0.04206
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.065856,
+        0.002247,
+        -0.010603
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.065856,
+        0.002247,
+        -0.010603
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.00392,
+        -0.023027,
+        0.075212
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "dikdik_can_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.181796,
+        -0.100321
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:dik-dik",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "baf2373cb1e574f63930d9c0004e9731323df4ef2f5f04c70a94f789c69e84d3",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
