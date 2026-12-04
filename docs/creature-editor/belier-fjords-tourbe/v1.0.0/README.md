@@ -1,5 +1,8 @@
 # Bélier géant des fjords · Tourbe
 
+**Essai sur moraine.** [Appuis en virage, en dévers et à l’arrêt](../../bestiaire-nordique/manoeuvres-moraine-v1/README.md).
+
+
 **Correction des appuis.** [Comparaison avant et après pour les quatre sabots de Tourbe et Givre](../../bestiaire-nordique/appuis-moraine-v2/README.md).
 
 
