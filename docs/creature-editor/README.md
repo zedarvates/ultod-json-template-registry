@@ -13,6 +13,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 | Dik-dik | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/dik-dik/v1.0.0/README.md) |
 | Bubale de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/bubale-de-savane/v1.0.0/README.md) |
 | Bestiaire celtique des gués et des sources | 1.0.0 | [Quatre variantes et preuves](bestiaire-celtique/v1.0.0/README.md) |
+| Grand cerf des gués, arrêt et recul | 1.0.0 | [Profil et captures J2](bestiaire-celtique/degagement/v1.0.0/README.md) |
 | Topi de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/topi-de-savane/v1.0.0/README.md) |
 | Oryx gazelle | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/oryx-gazelle/v1.0.0/README.md) |
 | Éland du Cap | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/eland-du-cap/v1.0.0/README.md) |

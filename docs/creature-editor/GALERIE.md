@@ -120,6 +120,8 @@ Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose st
 
 ## Bestiaire celtique des gués et des sources
 
+[Grand cerf monté — profil et quatre parcours vus par J2](bestiaire-celtique/degagement/v1.0.0/README.md)
+
 [Bestiaire et essais, version 1.0.0](bestiaire-celtique/v1.0.0/README.md) · [Huit créatures et leurs aptitudes](bestiaire-celtique/v1.0.0/Bestiaire.md)
 
 ![Grand cerf des gués dans Godot](bestiaire-celtique/v1.0.0/cerf/ecorce/godot.png)
