@@ -10,11 +10,19 @@ Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au 
 
 [Import Godot et déplacement des os sur chaque clip](import-godot-celadon.json)
 
+![Xéno · Céladon](xeno-celadon.png)
+
+![Godot · Céladon](godot-celadon.png)
+
 ## Ambre
 
 [GLB animé](ambre.glb) · [Génome Xéno](ambre.genome.json) · [Catalogue des pièces](ambre.registration.json)
 
 [Import Godot et déplacement des os sur chaque clip](import-godot-ambre.json)
+
+![Xéno · Ambre](xeno-ambre.png)
+
+![Godot · Ambre](godot-ambre.png)
 
 ## Reproduction
 
@@ -22,6 +30,6 @@ Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au 
 
 Le génome et son fragment de catalogue servent à éditer les pièces en pose de repos. Le GLB de revue conserve le rig et les clips.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
 
 [Mesures de dégagement sur les poses échantillonnées](clearance.json)

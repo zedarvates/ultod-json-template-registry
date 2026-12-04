@@ -10,11 +10,19 @@ Dragon de rivière aux longues moustaches, à collier articulé et à nage ondul
 
 [Import Godot et déplacement des os sur chaque clip](import-godot-encre.json)
 
+![Xéno · Encre](xeno-encre.png)
+
+![Godot · Encre](godot-encre.png)
+
 ## Porcelaine
 
 [GLB animé](porcelaine.glb) · [Génome Xéno](porcelaine.genome.json) · [Catalogue des pièces](porcelaine.registration.json)
 
 [Import Godot et déplacement des os sur chaque clip](import-godot-porcelaine.json)
+
+![Xéno · Porcelaine](xeno-porcelaine.png)
+
+![Godot · Porcelaine](godot-porcelaine.png)
 
 ## Reproduction
 
@@ -22,6 +30,6 @@ Dragon de rivière aux longues moustaches, à collier articulé et à nage ondul
 
 Le génome et son fragment de catalogue servent à éditer les pièces en pose de repos. Le GLB de revue conserve le rig et les clips.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
 
 [Mesures de dégagement sur les poses échantillonnées](clearance.json)
