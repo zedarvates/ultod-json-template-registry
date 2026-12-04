@@ -1,22 +1,88 @@
 {
-  "registre": {
-    "id": "mammouth-laineux",
-    "sha256": "f1aa9fad46467479f88c901e9dc9921dd62a80563e0755a5a122b5ce3525f541",
-    "identique_export_xeno": true
-  },
-  "regions_sources": {
+  "regions": {
     "marais_de_verre.json": "381e9a934b82d2b61b20c298c806749fb21b90095d31c96b991b5bd145fc6b09",
     "trammel_donjons.json": "ad8a223123ba6f1a16fbf53d5a917a68187ee9558f83e8203882d981eeb0f38a"
   },
-  "candidat_stockage": {
-    "migration": 113,
-    "correctif_applicable_a_la_base_112": true,
-    "sha256_patch": "0712f7e4098e818a5ffc9e19b68ee71d38f795c206aab83aafcd42e573f70e2c"
+  "migration": 113,
+  "animal": 1,
+  "j2_avant": {
+    "entity": 129,
+    "frame": "010000000000000081033f8000000000000000000000",
+    "pose": [
+      3,
+      1.0,
+      0.0,
+      0.0
+    ]
   },
-  "session_deux_joueurs": "banc lancé, en attente de ressources",
-  "compilation": {
-    "etapes_reussies": 4,
-    "etapes_total": 4,
-    "executable_sha256": "7461ef8f06a0663192239dceda891c72c9afbf459506913a1589a9d8433f4f91"
+  "avant": {
+    "1": [
+      [
+        2607580022,
+        5
+      ]
+    ],
+    "2": [
+      [
+        1425559028,
+        1
+      ]
+    ]
+  },
+  "postgres_avant": [
+    [
+      1,
+      2607580022,
+      5
+    ],
+    [
+      2,
+      1425559028,
+      1
+    ]
+  ],
+  "monte_avant": "000000000000007f006d616d6d6f7574682d6c61696e657578",
+  "capture_avant": "ok",
+  "j2_deconnexion": {
+    "entity": 129,
+    "frame": "00",
+    "pose": null
+  },
+  "postgres_hors_ligne": [
+    [
+      1,
+      2607580022,
+      5
+    ],
+    [
+      2,
+      1425559028,
+      1
+    ]
+  ],
+  "capture_absence": "ok",
+  "j2_apres": {
+    "entity": 142,
+    "frame": "01000000000000008e033f8000000000000000000000",
+    "pose": [
+      3,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "apres": {
+    "1": [
+      [
+        2607580022,
+        5
+      ]
+    ],
+    "2": [
+      [
+        1425559028,
+        1
+      ]
+    ]
   }
 }
