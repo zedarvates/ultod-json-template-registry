@@ -44306,6 +44306,25 @@
       ]
     },
     {
+      "id": "monsters:gazelle-de-thomson",
+      "slug": "gazelle-de-thomson",
+      "family": "monsters",
+      "name": "gazelle-de-thomson",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/gazelle-de-thomson/v1.0.0/template.json",
+      "sha256": "53ffb59cede4d725a2316c36aa00c203ef88bbbdbbee51840596bbdadba91314",
+      "spec_checksum": "sha256:9f7438d7bfe301ca94173640c77b5ab6f6b115adcf9f5ca378f0f89421b17876",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "giant-creature-0091",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -51286,6 +51305,25 @@
       "file": "templates/monsters/spitz-nain/v1.0.0/template.json",
       "sha256": "9adf833adf95d72f36ec278caab447f66464733913a6eb0408c16002538590ca",
       "spec_checksum": "sha256:b8a07dea243554f7de613d0d1fbb46508eaa91dc108c8630759a22e34d6969ef",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:springbok",
+      "slug": "springbok",
+      "family": "monsters",
+      "name": "springbok",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/springbok/v1.0.0/template.json",
+      "sha256": "5b8ed77bd3928c093301c55217fee55f05f4a349f341af20693756c9cf772962",
+      "spec_checksum": "sha256:222e35c6a3e7d3b49f872169f2c7fd42ecabfeda2c7b7ae9293408d73a75cbd7",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -140490,6 +140528,44 @@
       "sha256": "de6f35702e4bbeeff3a27eb3411aad1c7260872c0336afd327f5fb58646c0f1c"
     },
     {
+      "id": "xeno-editor:gazelle-de-thomson-miel",
+      "slug": "gazelle-de-thomson-miel",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:bec7caead269e2b2109ed3b7401dfba6974c7092a1fdc6c310b96d08067f89f2",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "gazelle-de-thomson-miel",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/gazelle-de-thomson-miel/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "a04c8e0c4f7b6d5b08258df2ff7a36cc4cdc13c3de8f7a2a1efdc04961e1c547"
+    },
+    {
+      "id": "xeno-editor:gazelle-de-thomson-roux",
+      "slug": "gazelle-de-thomson-roux",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:954bbe5a9da3a238db378f71f0629b11b40def6c81cceb738d026f211a84bdaa",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "gazelle-de-thomson-roux",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/gazelle-de-thomson-roux/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "015dafb501672266e3f146084ac7d616a4270058b67a078517db110b59ea7700"
+    },
+    {
       "id": "xeno-editor:gazer-original-three-eyes",
       "slug": "gazer-original-three-eyes",
       "family": "xeno-editor",
@@ -142384,6 +142460,44 @@
       "file": "templates/xeno-editor/spitz-nain-orange/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "b7e3dbb4aa2dc5593724c2d8b75bd57371cb3d4aa09ef8fbc0d24a70dd36b6df"
+    },
+    {
+      "id": "xeno-editor:springbok-fauve",
+      "slug": "springbok-fauve",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:e2980383bfba45421093dea58c7a2ebe575dd5833559e46166439e4c885724d2",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "springbok-fauve",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/springbok-fauve/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "3d41655596c43d652f310a17eb3f1e6c1e7b7e26586c808c0d812465546da2e0"
+    },
+    {
+      "id": "xeno-editor:springbok-isabelle",
+      "slug": "springbok-isabelle",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:14bbe2741b06c8a00dbc2627cb029f4e15b22554817e986cd117b85c99da9023",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "springbok-isabelle",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/springbok-isabelle/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "8e25c2f9a2e844e76a76af06dca72b60d8b7d89e93021ecbece0a3c27936a214"
     },
     {
       "id": "xeno-editor:stag-original",

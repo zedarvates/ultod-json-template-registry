@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "gazelle-de-thomson",
+  "variant": "miel",
+  "display_name": "Gazelle de Thomson",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Miel",
+    "palette": "Robe miel et bande noire",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "thomson_mie_harnachement",
+      "hue_deg": 21,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "thomson_mie_cornes",
+      "role": "cornes",
+      "source_sha256": "efb2d194a67954690a670d150577d4a366fd0438db67c0bac289ac1a5fae2e1e",
+      "sha256": "252b523bd7861652b5afa32adfeaaf1e80a07b81038ca57d067763121614af51"
+    },
+    {
+      "id": "thomson_mie_corps",
+      "role": "corps",
+      "source_sha256": "73f4b750e4a0958129a2d38b48c15a7985cbe018a00985efe202fd1936e346d8",
+      "sha256": "e2b386a815aa7b521b7f4a598f9895028fdc8377144db4bf4b702720829d4b8a"
+    },
+    {
+      "id": "thomson_mie_cou",
+      "role": "cou",
+      "source_sha256": "1c8bb1b696db8df4fc5c91579bace79c1e9456370643331f6560ec473ddc5b07",
+      "sha256": "07cf88debec45ad4ae418f78c8f66e93134dfe329c9cee9afbbefee8eb6eb692"
+    },
+    {
+      "id": "thomson_mie_harnachement",
+      "role": "harnachement",
+      "source_sha256": "f100d4fd9e34e784ce40a68f107c04c292386ee3dcb157d0fbf3f58e67a4f3b9",
+      "sha256": "c17760e967cca8136874dd80b7d2dd83c772f03c08510546214b1ca94bea4426"
+    },
+    {
+      "id": "thomson_mie_oreilles",
+      "role": "oreilles",
+      "source_sha256": "561a9464b02f732d135df2a8a03b048c7aa2f69c87fbd52f9c9eb11cd9e9691b",
+      "sha256": "3cec81316be93469a7afe32b82145f1dc7dc400248fb9ba5d232c1de739f2e89"
+    },
+    {
+      "id": "thomson_mie_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "81156fde8b9a33b74b3210c052d53f8cc7d920c8dbbbf14dc6da4cd343c14bd8",
+      "sha256": "9b9de17455f787d5a4e033e2b09cbbf511524172351acd65cba62d9e003745c5"
+    },
+    {
+      "id": "thomson_mie_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "0d395853e036168544e8c310d68491cfa32eb9f7b7940442b5884e3044e17640",
+      "sha256": "1e2c57d33049af8c5df9164c2fbcedd5c28dd8f1ad4d2929bfb9fd31c6f47c2c"
+    },
+    {
+      "id": "thomson_mie_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "49ac64850aa74e1960bde8c98cd3d28f2bd157d4b3418a72c1d0f025ffea117c",
+      "sha256": "79c0f7bf23b936f06be33e9d7f7f87e353c48b3fd156b275c25c705b5c335ced"
+    },
+    {
+      "id": "thomson_mie_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "00e701571e465a8969ddf7357df408326d3ba2b9fc3773d1ce562f3e0518fb02",
+      "sha256": "66c3818bdf0f7f902adeb08ad8a75267018e1f463e91ea87375d3c28a4b7ef52"
+    },
+    {
+      "id": "thomson_mie_queue",
+      "role": "queue",
+      "source_sha256": "d795a3b8d6bab955d41541a4ce89c2089cdcab763a5e33f433a69dc8c80ac3c6",
+      "sha256": "693b7c7cb710159e76becaa26bd9c863b2710ff344f1cdae8653fe3c621a75a5"
+    },
+    {
+      "id": "thomson_mie_tete",
+      "role": "tete",
+      "source_sha256": "4256034279858fe7ea98098e288aa02f611f23f025eeb288d31ef0276121098f",
+      "sha256": "fb6f888a8fb6e07c4725b8872ac1210b873a6d3d472e3244b2d3eb065f6816a8"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:gazelle-de-thomson-miel",
+  "slug": "gazelle-de-thomson-miel",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:bec7caead269e2b2109ed3b7401dfba6974c7092a1fdc6c310b96d08067f89f2",
+  "spec": {
+    "display_name": "Gazelle de Thomson · Miel",
+    "reviewed_model_sha256": "12966d3ff14135f4d76ee1816af046cc21923d6e0c917ba5e559b1ac36ad8e71",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/genome.json",
+    "genome_sha256": "869fcd78305ddd623d524e277abedef70753c9bb2417a3c78954cc01089e54dd",
+    "source_recipe_file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "99dcdf1f8981f6955317edae595e3a684cb80a17c592ca6541f5044dd886450d",
+    "registration_file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/registration.json",
+    "registration_sha256": "4f72de4f7aa594078dd486501224bf7054c53fdfc2333bd61333a5cc4c8cfa13",
+    "preview_file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/preview.png",
+    "preview_sha256": "a810978831eb4dee35ec269fa5764588f0d29e8d8ef8114c52d1348f0c470c54",
+    "godot_preview_file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "f812110d0bbad714f26efbd74c8dd40bfeb7ffe1c6659ffe497da304fd2519f4",
+    "parts": [
+      {
+        "id": "thomson_mie_cornes",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_cornes.glb",
+        "sha256": "252b523bd7861652b5afa32adfeaaf1e80a07b81038ca57d067763121614af51"
+      },
+      {
+        "id": "thomson_mie_corps",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_corps.glb",
+        "sha256": "e2b386a815aa7b521b7f4a598f9895028fdc8377144db4bf4b702720829d4b8a"
+      },
+      {
+        "id": "thomson_mie_cou",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_cou.glb",
+        "sha256": "07cf88debec45ad4ae418f78c8f66e93134dfe329c9cee9afbbefee8eb6eb692"
+      },
+      {
+        "id": "thomson_mie_harnachement",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_harnachement.glb",
+        "sha256": "c17760e967cca8136874dd80b7d2dd83c772f03c08510546214b1ca94bea4426"
+      },
+      {
+        "id": "thomson_mie_oreilles",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_oreilles.glb",
+        "sha256": "3cec81316be93469a7afe32b82145f1dc7dc400248fb9ba5d232c1de739f2e89"
+      },
+      {
+        "id": "thomson_mie_patte_arriere_d",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_patte_arriere_d.glb",
+        "sha256": "9b9de17455f787d5a4e033e2b09cbbf511524172351acd65cba62d9e003745c5"
+      },
+      {
+        "id": "thomson_mie_patte_arriere_g",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_patte_arriere_g.glb",
+        "sha256": "1e2c57d33049af8c5df9164c2fbcedd5c28dd8f1ad4d2929bfb9fd31c6f47c2c"
+      },
+      {
+        "id": "thomson_mie_patte_avant_d",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_patte_avant_d.glb",
+        "sha256": "79c0f7bf23b936f06be33e9d7f7f87e353c48b3fd156b275c25c705b5c335ced"
+      },
+      {
+        "id": "thomson_mie_patte_avant_g",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_patte_avant_g.glb",
+        "sha256": "66c3818bdf0f7f902adeb08ad8a75267018e1f463e91ea87375d3c28a4b7ef52"
+      },
+      {
+        "id": "thomson_mie_queue",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_queue.glb",
+        "sha256": "693b7c7cb710159e76becaa26bd9c863b2710ff344f1cdae8653fe3c621a75a5"
+      },
+      {
+        "id": "thomson_mie_tete",
+        "file": "assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/parts/thomson_mie_tete.glb",
+        "sha256": "fb6f888a8fb6e07c4725b8872ac1210b873a6d3d472e3244b2d3eb065f6816a8"
+      }
+    ]
+  }
+}
