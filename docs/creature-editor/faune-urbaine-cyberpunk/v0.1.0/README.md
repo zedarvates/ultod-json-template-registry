@@ -1,5 +1,7 @@
 # Faune urbaine d’Ultimate Odycer
 
+[Ruelle sombre · teintes, croisement et accès aux sacoches depuis J2](ruelle-j2/README.md)
+
 [Essai à Moonglow avec deux clients Godot complets · 12 captures J2](ville-j2/README.md)
 
 Six espèces se partagent la ville. Le félin et le gecko font l’objet de recettes 3D. Les quatre autres entrées décrivent des comportements proposés.
