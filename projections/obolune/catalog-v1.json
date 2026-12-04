@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "e88a8e0d2735700b6c8123e8676513dbadd23ac52b171c94fe2c9d685f24ca27",
+    "catalog_sha256": "03a253bf107a24a43e8e99149e0a47f17300aeb3f84ffc425e571866ea99b98a",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -45381,6 +45381,26 @@
       }
     },
     {
+      "ref": "monsters:girafe-des-acacias@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "girafe-des-acacias",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/girafe-des-acacias/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/girafe-des-acacias/v1.0.0/template.json",
+        "sha256": "6da7e6c0a2abf223126cc0fbc042f9197f683256d8e80474a980e4e798169d72"
+      }
+    },
+    {
       "ref": "monsters:hibou-des-sapins@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -47290,6 +47310,26 @@
       "source": {
         "file": "templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
         "sha256": "85d2ab0023ab35a735ab8a0695080acb39587cfb0a150197f41938436a8d787d"
+      }
+    },
+    {
+      "ref": "monsters:lion-de-savane@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "lion-de-savane",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/lion-de-savane/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/lion-de-savane/v1.0.0/template.json",
+        "sha256": "8bf8014dbea930071463129ecd81ec4d49ae7535c60e324c4b7946ae183b0730"
       }
     },
     {
@@ -53311,6 +53351,26 @@
       "source": {
         "file": "templates/monsters/vrilleur-des-sables/v1.0.0/template.json",
         "sha256": "882346f67cc05c14d097be821f774b04748bd06741ecb70bcbd5bab622ced2e7"
+      }
+    },
+    {
+      "ref": "monsters:zebre-des-plaines@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "zebre-des-plaines",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/zebre-des-plaines/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/zebre-des-plaines/v1.0.0/template.json",
+        "sha256": "a3f72d083c417d1e50bb3fb4c6f1c9e4a5dd9af139e940878c378321ea4a3279"
       }
     },
     {
@@ -148256,6 +148316,46 @@
       }
     },
     {
+      "ref": "xeno-editor:girafe-des-acacias-reticulee@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "girafe-des-acacias-reticulee",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/template.json",
+        "sha256": "14fcb2ef852df812cfd57f9c295faae22a6fdba46f1f9e3d3b3a2980cdd33383"
+      }
+    },
+    {
+      "ref": "xeno-editor:girafe-des-acacias-rothschild@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "girafe-des-acacias-rothschild",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/girafe-des-acacias-rothschild/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/girafe-des-acacias-rothschild/v0.1.0/template.json",
+        "sha256": "16a1767bb2ad0cd8c59b1e31d1b0ac18f081c3c754963bc9fe36deea1e23c003"
+      }
+    },
+    {
       "ref": "xeno-editor:griffon-original@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -148693,6 +148793,46 @@
       "source": {
         "file": "templates/xeno-editor/lapin-de-garenne/v0.1.0/template.json",
         "sha256": "0d67fac4adbf5b6f2f649732ebda3bc77f3c2c94597fa0074105f20b7d4095e9"
+      }
+    },
+    {
+      "ref": "xeno-editor:lion-de-savane-fauve@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "lion-de-savane-fauve",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/lion-de-savane-fauve/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/lion-de-savane-fauve/v0.1.0/template.json",
+        "sha256": "cfc71ff8a20597adff39cd91b2ab2bb3f5208276b4370e1dfadb21c94ae4a038"
+      }
+    },
+    {
+      "ref": "xeno-editor:lion-de-savane-pale@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "lion-de-savane-pale",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/lion-de-savane-pale/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/lion-de-savane-pale/v0.1.0/template.json",
+        "sha256": "58be43860fde049b247be27a3dee62aad85cbd9a40f772b7a250141c8346fa17"
       }
     },
     {
@@ -149893,6 +150033,46 @@
       "source": {
         "file": "templates/xeno-editor/vrilleur-des-sables-mirage/v0.1.0/template.json",
         "sha256": "c5d1de6c993cbf0aee593b189b31ed7cb034c13bd96edad1307aa8818ad170b1"
+      }
+    },
+    {
+      "ref": "xeno-editor:zebre-des-plaines-classique@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "zebre-des-plaines-classique",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/zebre-des-plaines-classique/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/zebre-des-plaines-classique/v0.1.0/template.json",
+        "sha256": "e447efd4326d52f2a266c8ec5fa0cd546d7d29ac7a483d5b11dfc297fd8feab8"
+      }
+    },
+    {
+      "ref": "xeno-editor:zebre-des-plaines-ombre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "zebre-des-plaines-ombre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/zebre-des-plaines-ombre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/zebre-des-plaines-ombre/v0.1.0/template.json",
+        "sha256": "a41da611bf123653ca71655a3ec88e20110b2cb0922272e03134a789b36225f5"
       }
     },
     {

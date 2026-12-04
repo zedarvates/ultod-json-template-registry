@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "girafe-des-acacias",
+  "variant": "rothschild",
+  "display_name": "Girafe des Acacias",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Rothschild",
+    "palette": "Robe dorée à taches brunes séparées",
+    "equipment": {
+      "name": "Harnais de cuir à pendentif d’acacia",
+      "editable_part": "girafe_rot_harnachement",
+      "hue_deg": -29,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "girafe_rot_corps",
+      "role": "corps",
+      "source_sha256": "9ffea7f0d0536567f19d71ca91846fca5ffe1cf206a1c4a2fa6586aa6e7763c6",
+      "sha256": "9114a57c2ad70ba450856432d921994a473fc07a1534e3aa72ebb87832bfe546"
+    },
+    {
+      "id": "girafe_rot_cou",
+      "role": "cou",
+      "source_sha256": "785115630de4248d675c92dff93b6ccf337e528040a006a4333cc43de01b234f",
+      "sha256": "f22cf9ec0105a05e9c29e13a51363c2bc209392c265f83cd2c6c2d34c5ae757d"
+    },
+    {
+      "id": "girafe_rot_harnachement",
+      "role": "harnachement",
+      "source_sha256": "5ebd8f911a1ce4c18b5f6f33411a2dc86dc05ded68a130593b9fad5816c15b6b",
+      "sha256": "722ae10dfb1076436ef691a3d50e28b856f0f409a0f500961e42e01ab0fe4c93"
+    },
+    {
+      "id": "girafe_rot_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "5d4d5633b4e158e1f860e81a0aef48b18170a8faeafff26d85e1e11b2e727a3f",
+      "sha256": "b0517f49782bdc7468379309ecfbff03cd29faa38663070146291c33891133a9"
+    },
+    {
+      "id": "girafe_rot_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "1ac70f309dcfcec101e9c12667f10faf493f3b760611bb2b040b2d6c4e0aeb87",
+      "sha256": "e583a29fc3e0a7cc4e0abc3f7a468183d2d70b6fa5f9a5501c126b185de162fe"
+    },
+    {
+      "id": "girafe_rot_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "bfc6718d810122a62c6c3abe1049dfc81d7e248fd818e37fd20009d550b19b67",
+      "sha256": "3fd7bdb0865aa0db04db1a61732dcb91059678ca3e0d7b13cefa5e2d2e5b9fe6"
+    },
+    {
+      "id": "girafe_rot_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "5186c4a3e1bdf70189c39aaa96db6cc040c39fac637d07f7cc54313e08611835",
+      "sha256": "2b923affee089a55f62770c22fe20fa1cf1186b5e7cba6e41c408f38ef8166b9"
+    },
+    {
+      "id": "girafe_rot_queue",
+      "role": "queue",
+      "source_sha256": "cf6e896446e79eec318d89e1d8ed6869e6cf2740ef0bdd5d3f60e3f1c37abe50",
+      "sha256": "cd3bb1e3dc74b5e4c1456fc7200f415d33e11d34cf3cf98dae72923dd4c55a53"
+    },
+    {
+      "id": "girafe_rot_tete",
+      "role": "tete",
+      "source_sha256": "c601e47b8d986e90127b5128cf721dc8978913fa99dd64bb2c9fb9030850b17e",
+      "sha256": "2119c780ed30c1f513f5838a32cd9bb3dc4ecaeac975f639a5328dfdf2f78f00"
+    }
+  ]
+}
