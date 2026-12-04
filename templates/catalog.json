@@ -44809,6 +44809,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:hippopotame",
+      "slug": "hippopotame",
+      "family": "monsters",
+      "name": "hippopotame",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/hippopotame/v1.0.0/template.json",
+      "sha256": "bc8a71a3a187e856a63364cc191b167484cc51ba59e668903bf9cc013b192589",
+      "spec_checksum": "sha256:f75949a5fed487aa7ff80eb83a54b221b2ec6aebb306219808380c1b4d544caa",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "name": "humanoid-creature-0034",
       "kind": "monster-template",
       "version": "0.1.0",
@@ -50101,6 +50120,25 @@
       "file": "templates/monsters/perdrix-des-haies/v1.0.0/template.json",
       "sha256": "a595bc8eb28e699ba041e307d5a98a9fa6e0effc9f4b118362e3493cfbd72286",
       "spec_checksum": "sha256:672594483d33c49d9fc375c84887a0d55f172eb157567381880a323d74829e6d",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:phacochere",
+      "slug": "phacochere",
+      "family": "monsters",
+      "name": "phacochere",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/phacochere/v1.0.0/template.json",
+      "sha256": "3857341aadd39273b7032ac123c1b02d2e25ae6fcf4f5e825379e6585aad512e",
+      "spec_checksum": "sha256:9e559e3f7a42cc2adf2787b6a9d87e8769c4ea697f0c2eceb2e2128750ed7fcb",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -141468,6 +141506,44 @@
       "sha256": "2d7091c98af4045f1cc84e03e4bc8bf48aac41e8ec4bd3d23ab1027b0da25cb3"
     },
     {
+      "id": "xeno-editor:hippopotame-cuivre",
+      "slug": "hippopotame-cuivre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:bd09a6baccf19326ff838b8f11758bda44ccb332e6414af335db4aea408b8652",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "hippopotame-cuivre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/hippopotame-cuivre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "46885d613d6576a1527c4b7a6aeb253692db6472fbd7a0f6671b8bf6e9f9f1e3"
+    },
+    {
+      "id": "xeno-editor:hippopotame-vase",
+      "slug": "hippopotame-vase",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:4a33b2ab634bd17f61c75414a7414a88439a1dd9b3ef87c58098820797df52db",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "hippopotame-vase",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/hippopotame-vase/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "89790568d76477cad14aa7380b336dd4165eb117d8856869ac5e8d3e12aa4c03"
+    },
+    {
       "id": "xeno-editor:horned-oni-original",
       "slug": "horned-oni-original",
       "family": "xeno-editor",
@@ -142156,6 +142232,44 @@
       "file": "templates/xeno-editor/perdrix-des-haies-rousse/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "6b20a6b02de4e0cc81fc5ffd0fda9cc384225d54d16f9ecf18234116ece71fbf"
+    },
+    {
+      "id": "xeno-editor:phacochere-brousse",
+      "slug": "phacochere-brousse",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:3613c0ab8e75f6fc20d63f97d66ccd2e6d744a3544193467b72096b1aab10123",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "phacochere-brousse",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/phacochere-brousse/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "aba2f706bb45e3bee4f7ae9e39de6f1e739435d5501bba2e7b653d7df0cfc0eb"
+    },
+    {
+      "id": "xeno-editor:phacochere-schiste",
+      "slug": "phacochere-schiste",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:7664d265fc1184fb009198980ac86c8f0f53ef4815c6cb91be98194811ad2a83",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "phacochere-schiste",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/phacochere-schiste/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "760be085f951c964d71a35076b03151479e99764b83028106c0c58ca91a99159"
     },
     {
       "id": "xeno-editor:phalene-des-verrieres-ambre",

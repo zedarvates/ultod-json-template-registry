@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Phacochère | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/phacochere/v1.0.0/README.md) |
+| Hippopotame | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/hippopotame/v1.0.0/README.md) |
 | Dik-dik | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/dik-dik/v1.0.0/README.md) |
 | Bubale de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/bubale-de-savane/v1.0.0/README.md) |
 | Bestiaire celtique des gués et des sources | 1.0.0 | [Quatre variantes et preuves](bestiaire-celtique/v1.0.0/README.md) |

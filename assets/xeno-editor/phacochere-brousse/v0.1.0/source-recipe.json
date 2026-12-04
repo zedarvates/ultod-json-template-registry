@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "phacochere",
+  "variant": "brousse",
+  "display_name": "Phacochère",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brousse",
+    "palette": "Brun chaud",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "phaco_bro_harnachement",
+      "hue_deg": 75,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "phaco_bro_corps",
+      "role": "corps",
+      "source_sha256": "29e9cd1ca344525d5806f13fba05e00c12b098583d9cc3608b517f12e1512037",
+      "sha256": "b3162b1a6318849bd7f4d5451c287703d6b83f7271733af0143cc94624cca507"
+    },
+    {
+      "id": "phaco_bro_criniere",
+      "role": "criniere",
+      "source_sha256": "e4299ac52d53e1ae8ea50604815890d2bada4b52c6cbd3e77f84b28df82abf25",
+      "sha256": "fc722caba02dfbf9f60df870303e578088d5402be4476c4cd86bf42bcf0e3e6f"
+    },
+    {
+      "id": "phaco_bro_defenses",
+      "role": "defenses",
+      "source_sha256": "46dade58f6359bae4c436536b4b38c402ecdce64a5ba265f1ee26e9a3a91bc92",
+      "sha256": "c8288a259ee7d944cdcebda86797eda21c77189baa27d2505060e771b76557d1"
+    },
+    {
+      "id": "phaco_bro_harnachement",
+      "role": "harnachement",
+      "source_sha256": "66af9c2682c213c0eb296b36fb05f1db014c69d68d3a2adef30d9e86b37737a1",
+      "sha256": "0570e17f2fba7a30497b828703241da9fd175ab1c263a1e726f22fa2020c46ec"
+    },
+    {
+      "id": "phaco_bro_oreilles",
+      "role": "oreilles",
+      "source_sha256": "0a7cae9f58b05b76406847fdfc807d6d3feaf1bc1deefab9582f4bbe65624384",
+      "sha256": "a4f5343231ae04f2e08b8099378ca0c28ee88afd3eda3be12087940ed8e7f781"
+    },
+    {
+      "id": "phaco_bro_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "e80aa37bf017d93d56e1fe52581627e6dab3c1795e11bff35f4e2b78be6f6f7f",
+      "sha256": "a8f2410a80a92a9bdb983a3e664c613093518df8f58a127e2fdccdb5f982eede"
+    },
+    {
+      "id": "phaco_bro_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "13afb0f630503ebbf398624a687be9057629eaaecdf707640f99207b23c5848e",
+      "sha256": "b5f85e375351dfaa1de569289f95cff4db8e4bc6f6edfba9c06532541ccf0fe3"
+    },
+    {
+      "id": "phaco_bro_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "5d91713ee1abefb80d8311e9dfd2eb602ef22452a1adef1f9604f017e911ec02",
+      "sha256": "01186a8b10acac7769da2c68999c22789f74fbc060bba7d577cf43401195dabb"
+    },
+    {
+      "id": "phaco_bro_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "6c5f63fc3b4414e2d4279effda426d5124598e04198e90ed6d3e721cc856a5e9",
+      "sha256": "c44e96e96dd3a0d0009e038fa49eb5ec34b523aa388d5ff0cbb2ac7e999a47f6"
+    },
+    {
+      "id": "phaco_bro_queue",
+      "role": "queue",
+      "source_sha256": "7f861d46764a7989daadbb012a92e073d89b5a6b9d9083a70c1625b997812260",
+      "sha256": "d6420117eb9b9df447bd2b2f4301c1445e2b726ea5f648372fb8420014f518ee"
+    },
+    {
+      "id": "phaco_bro_tete",
+      "role": "tete",
+      "source_sha256": "02d29f8f7a1113960907a0e147b8d5530d506a013eb565f0b27ea08b3af08b5d",
+      "sha256": "9ee78c45dca15bd16ecacef27199fcfdc4c76de3e65c1a95dbf4bc4172e0075b"
+    }
+  ]
+}

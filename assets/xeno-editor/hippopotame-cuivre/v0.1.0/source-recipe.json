@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "hippopotame",
+  "variant": "cuivre",
+  "display_name": "Hippopotame",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cuivre",
+    "palette": "Brun cuivré",
+    "equipment": {
+      "name": "Sangle large à plaques teintées",
+      "editable_part": "hippo_cui_harnachement",
+      "hue_deg": -48,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "hippo_cui_corps",
+      "role": "corps",
+      "source_sha256": "3fd5dd4f387cebc294c4a13f4129838d5b0022ed6567a89d1c616e8e0efb45a0",
+      "sha256": "0f5a55b44f144ea572f82e4056e5d2a4cfc8570f5a4ad34a8d177f295c593617"
+    },
+    {
+      "id": "hippo_cui_harnachement",
+      "role": "harnachement",
+      "source_sha256": "479e6f696da9f260c02b629260fb6264f3bde31cb25cb37714f9c828655fa06a",
+      "sha256": "d3a91a8bd1aecf9cbe73586f0d17aeb394b7d8923cf084436a56cc1a89bdbea5"
+    },
+    {
+      "id": "hippo_cui_oreilles",
+      "role": "oreilles",
+      "source_sha256": "769a92975d1245bb4923b177d20db7f46b5feaa6952e66a468dae13ca560d093",
+      "sha256": "33e63aa9c945c31e2ac0a95b7f8fff6d0b31933fd6d8143d1eb554e21f035a49"
+    },
+    {
+      "id": "hippo_cui_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "1b10a0f02283bc3b0db743a75ef1883de94778c1693b42697a101c8e206990e1",
+      "sha256": "ca05c7c474fd26e81247f13dcd92a3e1d5564fb9b6439cb75331a37461bd65ac"
+    },
+    {
+      "id": "hippo_cui_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "07db3706d43127e446fcf5f4a3d73e16d243f4b4cc1b1ca955940eea771d5b43",
+      "sha256": "2eb09f4a7706cd77f47bb29c7714596e2de7587f4fdeea9db0e57c32cbf1cd23"
+    },
+    {
+      "id": "hippo_cui_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "d4c962df6601fefe4ced816423d4dbeb6d680ae9f419e43e8dfd54746133f0ae",
+      "sha256": "0c433c166a885bbfeb4308ec3fcbf5ed90beb019e3b5809b7e5b9862eea7ceed"
+    },
+    {
+      "id": "hippo_cui_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "1acff227b042c5c8f2057354caf2f963867dee970e1d4afa16dedcc63a0c6114",
+      "sha256": "cd3854a2e240d12e7b0a27469dbf0af137a984fc959e867628d03546313000e9"
+    },
+    {
+      "id": "hippo_cui_queue",
+      "role": "queue",
+      "source_sha256": "f449bfb906deadeee79f571c8acc03df5ce776ec8b773abde768119991bc7e9b",
+      "sha256": "3431b67882d78168b4ea3368d66064c0b9782714a563b55f35e96caefa19c0e7"
+    },
+    {
+      "id": "hippo_cui_tete",
+      "role": "tete",
+      "source_sha256": "ebaebb86bc20475fccc2727a055ab5c69edf6fa83a0166ee869ff35eb8b2fe1b",
+      "sha256": "7bacebadba49a7059d363115c0928c6708ac7ff13efd5e2be61d97847947240a"
+    }
+  ]
+}

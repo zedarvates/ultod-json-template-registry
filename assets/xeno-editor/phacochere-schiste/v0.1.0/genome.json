@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_phacochere_schiste",
+  "species_name": "Phacochère · Schiste",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.65,
+        0.4608
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        0.25984
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        0.05888
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        -0.14208
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        -0.34304
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.65,
+        -0.544
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "phaco_sch_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.05888
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_criniere",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.277816,
+        -0.223306
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_defenses",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.008134,
+        -0.372145
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.35804
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.241765,
+        0.050849
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.1638,
+        0.019017,
+        0.144178
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.1638,
+        0.019017,
+        0.144178
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.1638,
+        -0.0,
+        -0.04736
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.1638,
+        -0.0,
+        -0.04736
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0159,
+        -0.127572,
+        0.210967
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "phaco_sch_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.0146,
+        -0.2044
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:phacochere",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "38c9488fe962bc48df30f5ca617f95143015f808e45947060c041803c896d034",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

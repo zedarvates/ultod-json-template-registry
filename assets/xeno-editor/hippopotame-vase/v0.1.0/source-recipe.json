@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "hippopotame",
+  "variant": "vase",
+  "display_name": "Hippopotame",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Vase",
+    "palette": "Gris violacé",
+    "equipment": {
+      "name": "Sangle large à plaques teintées",
+      "editable_part": "hippo_vas_harnachement",
+      "hue_deg": 48,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "hippo_vas_corps",
+      "role": "corps",
+      "source_sha256": "daa9ced8b0dd4f3f5c88d74696f943e29227b53a5d16ef231da68c5569f16e6a",
+      "sha256": "63c318950d733b79bea2696f20832865a45eb8851d6084aba1e36c5a2cef286e"
+    },
+    {
+      "id": "hippo_vas_harnachement",
+      "role": "harnachement",
+      "source_sha256": "1f4c0fa2afe5a03eb31c49920fba032122af1ec423f9193c2cad259643b0b166",
+      "sha256": "2172ae56fd00c3fef6459b44a2e63cbe37fa40160c9c046b5c28a3f1b746cb7d"
+    },
+    {
+      "id": "hippo_vas_oreilles",
+      "role": "oreilles",
+      "source_sha256": "ac4657887444ab1689b97c7f2ccc9af34e6b8ffa31f0697c84294f4d6c1678d5",
+      "sha256": "c3be9ceabe66c6009e388883ace8bca68133a1eff96e1e8b0a086e8e08fed5bc"
+    },
+    {
+      "id": "hippo_vas_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "ac36fbfdefcfefb209a935b5098085d260924b7b2ebfc0d6e7fe27b0ff3ecedc",
+      "sha256": "bdb9fce5db01f223ec744ae6f2c29d85a40a7c61ae2b2507da3ca4d5a5576481"
+    },
+    {
+      "id": "hippo_vas_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "ae107268e67ae92465245beff06bf53dbb22d59a5a6d5d5cc1da01eef9b31727",
+      "sha256": "1c3a47330fb0806c38f84a752475c22021d69376ee4186e90c866f862c0256d1"
+    },
+    {
+      "id": "hippo_vas_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "9d09c8911555d30ec3fd76782dde1c9420192c92063c0203940e6db769bd1d9d",
+      "sha256": "e05ca9ca8e935a49468cc44ce905f5ffb0398263f8ce8ed138755693a2cf52b8"
+    },
+    {
+      "id": "hippo_vas_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "c52b08427b00f083b7dabf8213ba2e41060929a2a89deddbb1144447f488cea0",
+      "sha256": "633df15b3ecfc9917f1adb77d70023961f97e16d769910773da2003dee851272"
+    },
+    {
+      "id": "hippo_vas_queue",
+      "role": "queue",
+      "source_sha256": "540c1828a26cd937dfb974ddf88acbad939ee9247eba443e7ac115ca74ba1f03",
+      "sha256": "6bd7c6686ee08bae14d57b845e3df69e5a50b7b4650668d73e544e2019a6a751"
+    },
+    {
+      "id": "hippo_vas_tete",
+      "role": "tete",
+      "source_sha256": "48a13fb74d82d0b81b1b8027d74b64043ef8559190fd6ce57f0e13f6c07d53a6",
+      "sha256": "3c2e36264675b3edd9d6de12af5399a4f2c0599a37f3509601585399f3ec5975"
+    }
+  ]
+}

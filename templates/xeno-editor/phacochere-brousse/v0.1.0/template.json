@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:phacochere-brousse",
+  "slug": "phacochere-brousse",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:3613c0ab8e75f6fc20d63f97d66ccd2e6d744a3544193467b72096b1aab10123",
+  "spec": {
+    "display_name": "Phacochère · Brousse",
+    "reviewed_model_sha256": "982430386353fb044b47d7eb154d3f6f54adffc218da2d19f21d979d98c517ca",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/phacochere-brousse/v0.1.0/genome.json",
+    "genome_sha256": "5b1eda10c303a24fb2758285bd05e9f23508aa77c1f589856faf15d7ce77fbaa",
+    "source_recipe_file": "assets/xeno-editor/phacochere-brousse/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "db0bb2967e78808b9b94d1500046f215d986fe1e0478d1a29eba588b7f110cfe",
+    "registration_file": "assets/xeno-editor/phacochere-brousse/v0.1.0/registration.json",
+    "registration_sha256": "c3da26bd47b3d2d2b85c2fac178e192c2700b53ba17186c383ca45af84e1718d",
+    "preview_file": "assets/xeno-editor/phacochere-brousse/v0.1.0/preview.png",
+    "preview_sha256": "4b8d8b18056651331470408b3eeb083f231103ff82215b4f1ef2752bef9b3e2b",
+    "godot_preview_file": "assets/xeno-editor/phacochere-brousse/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "d111d72c59eb38ba3cc764ca3b9bf102e51efcd43f5683a2b8f37b9ce575954c",
+    "parts": [
+      {
+        "id": "phaco_bro_corps",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_corps.glb",
+        "sha256": "b3162b1a6318849bd7f4d5451c287703d6b83f7271733af0143cc94624cca507"
+      },
+      {
+        "id": "phaco_bro_criniere",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_criniere.glb",
+        "sha256": "fc722caba02dfbf9f60df870303e578088d5402be4476c4cd86bf42bcf0e3e6f"
+      },
+      {
+        "id": "phaco_bro_defenses",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_defenses.glb",
+        "sha256": "c8288a259ee7d944cdcebda86797eda21c77189baa27d2505060e771b76557d1"
+      },
+      {
+        "id": "phaco_bro_harnachement",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_harnachement.glb",
+        "sha256": "0570e17f2fba7a30497b828703241da9fd175ab1c263a1e726f22fa2020c46ec"
+      },
+      {
+        "id": "phaco_bro_oreilles",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_oreilles.glb",
+        "sha256": "a4f5343231ae04f2e08b8099378ca0c28ee88afd3eda3be12087940ed8e7f781"
+      },
+      {
+        "id": "phaco_bro_patte_arriere_d",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_patte_arriere_d.glb",
+        "sha256": "a8f2410a80a92a9bdb983a3e664c613093518df8f58a127e2fdccdb5f982eede"
+      },
+      {
+        "id": "phaco_bro_patte_arriere_g",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_patte_arriere_g.glb",
+        "sha256": "b5f85e375351dfaa1de569289f95cff4db8e4bc6f6edfba9c06532541ccf0fe3"
+      },
+      {
+        "id": "phaco_bro_patte_avant_d",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_patte_avant_d.glb",
+        "sha256": "01186a8b10acac7769da2c68999c22789f74fbc060bba7d577cf43401195dabb"
+      },
+      {
+        "id": "phaco_bro_patte_avant_g",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_patte_avant_g.glb",
+        "sha256": "c44e96e96dd3a0d0009e038fa49eb5ec34b523aa388d5ff0cbb2ac7e999a47f6"
+      },
+      {
+        "id": "phaco_bro_queue",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_queue.glb",
+        "sha256": "d6420117eb9b9df447bd2b2f4301c1445e2b726ea5f648372fb8420014f518ee"
+      },
+      {
+        "id": "phaco_bro_tete",
+        "file": "assets/xeno-editor/phacochere-brousse/v0.1.0/parts/phaco_bro_tete.glb",
+        "sha256": "9ee78c45dca15bd16ecacef27199fcfdc4c76de3e65c1a95dbf4bc4172e0075b"
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_hippopotame_vase",
+  "species_name": "Hippopotame · Vase",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.92,
+        0.8784
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.92,
+        0.49532
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.92,
+        0.11224
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.92,
+        -0.27084
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.92,
+        -0.65392
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.92,
+        -1.037
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "hippo_vas_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.11224
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.66892
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.434392,
+        0.102605
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.4284,
+        0.036769,
+        0.238394
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.4284,
+        0.036769,
+        0.238394
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.4284,
+        0.0,
+        -0.09028
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.4284,
+        0.0,
+        -0.09028
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.017295,
+        0.384632
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "hippo_vas_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.1132,
+        -0.20795
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:hippopotame",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "e9d644705b5115df6553793a9a851b41f35718071cc2b0c0d471662bb5523dc1",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

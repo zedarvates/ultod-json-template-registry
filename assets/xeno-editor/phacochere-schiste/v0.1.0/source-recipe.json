@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "phacochere",
+  "variant": "schiste",
+  "display_name": "Phacochère",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Schiste",
+    "palette": "Gris sombre",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "phaco_sch_harnachement",
+      "hue_deg": -35,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "phaco_sch_corps",
+      "role": "corps",
+      "source_sha256": "adb64278a29341dcd942bdc463f2277e4407e3772d97eea789d2d65fa66cfe53",
+      "sha256": "5006a8b2fc74d8612b540549d4bc50c2b085cb56c87226c83e7ecee32f567690"
+    },
+    {
+      "id": "phaco_sch_criniere",
+      "role": "criniere",
+      "source_sha256": "e4299ac52d53e1ae8ea50604815890d2bada4b52c6cbd3e77f84b28df82abf25",
+      "sha256": "fc722caba02dfbf9f60df870303e578088d5402be4476c4cd86bf42bcf0e3e6f"
+    },
+    {
+      "id": "phaco_sch_defenses",
+      "role": "defenses",
+      "source_sha256": "46dade58f6359bae4c436536b4b38c402ecdce64a5ba265f1ee26e9a3a91bc92",
+      "sha256": "c8288a259ee7d944cdcebda86797eda21c77189baa27d2505060e771b76557d1"
+    },
+    {
+      "id": "phaco_sch_harnachement",
+      "role": "harnachement",
+      "source_sha256": "522c396ba42a899a953ce75888631e404c9614cf9dcb452ae288bc6868a1d8f2",
+      "sha256": "ed6d027bffcaa141ffbb3a44dc522db92a481d3b24d46a8ec69dc6c3a2c97481"
+    },
+    {
+      "id": "phaco_sch_oreilles",
+      "role": "oreilles",
+      "source_sha256": "bbc4125c8244501ff7dd0256a2dc6a1e6e0f5a5443d1cc3eac2046e037a0b9eb",
+      "sha256": "9ba67bd2c77fafbf4923401e1e0cad1a6e68ad43023b30a32d010e8dd7bb82a9"
+    },
+    {
+      "id": "phaco_sch_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "3823961cda647bf39c48e176e950e497cdafcd02091aaee5f51711fa32c5478e",
+      "sha256": "98fc750174a21fa83887df053bc8ff7ac30c9a7860c6ce1e3518877781f08b21"
+    },
+    {
+      "id": "phaco_sch_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "96a58cde329243b157111c600485c7537e7d52d9d5d7812327f6c8f727937ebc",
+      "sha256": "5e72ab76e208be7d977625cb07be2306aa6cb94bd14be4f43e31026a4c0bdab4"
+    },
+    {
+      "id": "phaco_sch_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "68091277aa98f0ff6baaa8611a1a841980fc3311e5332e412f5aaf5a42b1a1d5",
+      "sha256": "ba3518d22fefae26cb552c48baa1b83ca1f14956659ad7765729e15020b1b30d"
+    },
+    {
+      "id": "phaco_sch_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "30e7186c1a116166dc9eb20beb34075d3ab280ba880a89a4b5de439822fe549b",
+      "sha256": "6ad8bc362fab1082636c3e781abf878866d88ae52eccca3f2e51582286d9e044"
+    },
+    {
+      "id": "phaco_sch_queue",
+      "role": "queue",
+      "source_sha256": "dff82cd396d8227959e4360299370947de816357ee6bd0fb61fdb1ad155ac37b",
+      "sha256": "00a6601c6c2f30579cc67917550939e2dc48221167370de2c5350e785128d41c"
+    },
+    {
+      "id": "phaco_sch_tete",
+      "role": "tete",
+      "source_sha256": "a92c8bcb13a06a0d3125a20707090e8c0bfecabf01cca07afce27c6a8e7449af",
+      "sha256": "97d96424f11f163c87574d1ad9d42ca4c7a40b5873e3198f9c3bb06ae0580b2a"
+    }
+  ]
+}
