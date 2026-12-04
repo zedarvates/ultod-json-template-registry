@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "topi-de-savane",
+  "variant": "cuivre",
+  "display_name": "Topi de savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cuivre",
+    "palette": "Robe cuivrée et épaules ardoise",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "topi_cui_harnachement",
+      "hue_deg": 33,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "topi_cui_cornes",
+      "role": "cornes",
+      "source_sha256": "4a064c9c300779fe23fef135bf91473ab4bad3d4d7692b90821b5c9ee416fce3",
+      "sha256": "85aed24ad0c0483697a8a2afc44f6173ebfac4ff6e9ee999dad7b6afaca62e6e"
+    },
+    {
+      "id": "topi_cui_corps",
+      "role": "corps",
+      "source_sha256": "f7d4e99de5e09b6647c2a66518c3d2d3e116853f8afe4af0a1aba02a93bc1a2e",
+      "sha256": "c757713064a85d1ea1622641a4a3b885f222303dc7b87c2ee2cfb68d1ba9cfbb"
+    },
+    {
+      "id": "topi_cui_cou",
+      "role": "cou",
+      "source_sha256": "e976cb76027b5d29079acb276af7f272c240ba437056bda5f7655d7945147612",
+      "sha256": "cc9541e97e7e94c76dc4773dd850a430df7618a0a78bf7bdedcdfd4d1ce0d270"
+    },
+    {
+      "id": "topi_cui_harnachement",
+      "role": "harnachement",
+      "source_sha256": "02993cd98dd434663617f1774d713e39c427118fd9e9b6bcd1ba9e722fcd92ea",
+      "sha256": "715d736a4e8ae1ec72b92b7b3c7c70659c8faad80d93687e3c69029c662fddcd"
+    },
+    {
+      "id": "topi_cui_oreilles",
+      "role": "oreilles",
+      "source_sha256": "6f15eb091f564dfc3c63ed0d93a585610cb9344919b980c8a72803eb7cfb398c",
+      "sha256": "41b332cb80a16de57aeaa1e594e575d4b20168e5cead2f7fccba1cdf36b899a8"
+    },
+    {
+      "id": "topi_cui_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "e97104e873eb52f4d4ae1a195aa3ffb0ca68c15c79286f6dcc75dee8fb683e21",
+      "sha256": "a5c1f05d68a6f10bdc6375561f18e4f738e76a7282d8fed6f014edd92c4fddb1"
+    },
+    {
+      "id": "topi_cui_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "7a4736f3f5d20e5fe4b3c35cb6d327c40c6a84af24e085592b309e0923087fef",
+      "sha256": "8eecb2d5279899bc268714ebf7f76c1435682c01d196bb8d6ce01260b7ce0374"
+    },
+    {
+      "id": "topi_cui_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "1246533bd7b5204380cb09623ecd0778bfbeef240a01bd5e328df624cae4f91e",
+      "sha256": "673ad049fd020b99ebfb87931b357b1f43ad49b2ec8ef5dafc90b2cd2c564d84"
+    },
+    {
+      "id": "topi_cui_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "00f9691b79964115ff5f60231435f21edec383a3e6713defcf4fc2a1b3b83f8a",
+      "sha256": "533a50eaabb5afa263128f803eda3f5a03fed254b3f5258788607276859bee55"
+    },
+    {
+      "id": "topi_cui_queue",
+      "role": "queue",
+      "source_sha256": "b4cbb1248aa1fcea7a4f68a85fd5884c5a603f92f1517a14a8d8ffa5d6cca015",
+      "sha256": "f56322291e470acd01d55e3ae0c3803e9316ce66b601941af3e1182a5fbbe051"
+    },
+    {
+      "id": "topi_cui_tete",
+      "role": "tete",
+      "source_sha256": "3a7315fd0e76badde2f60a379ccb3cf327ec7ee90c2152ce643936ebd97b95cc",
+      "sha256": "075c9b95e5c846ebfe25a24a9bab3a4875be4465122115cede63fdb146edc1af"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "topi-de-savane",
+  "variant": "terre",
+  "display_name": "Topi de savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Terre",
+    "palette": "Robe brun terre et cuisses sombres",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "topi_ter_harnachement",
+      "hue_deg": -24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "topi_ter_cornes",
+      "role": "cornes",
+      "source_sha256": "4a064c9c300779fe23fef135bf91473ab4bad3d4d7692b90821b5c9ee416fce3",
+      "sha256": "85aed24ad0c0483697a8a2afc44f6173ebfac4ff6e9ee999dad7b6afaca62e6e"
+    },
+    {
+      "id": "topi_ter_corps",
+      "role": "corps",
+      "source_sha256": "dc44de7184a11df51c96f4ed0bbbf54a7f6f5391826644dcc1c1e7b06ecf67fa",
+      "sha256": "a04bc06ea0334b6c7cc231740e65ce0b6d5ce536e218f530d5057f044deb3311"
+    },
+    {
+      "id": "topi_ter_cou",
+      "role": "cou",
+      "source_sha256": "106c9d5c851cd3bf1d524a98e18fac5df4a6c49437388f2f3f8d8534be385884",
+      "sha256": "9b9fdd6106dc19e7adffae3e2d241b56b7e17d40791032fedabe647a2b1123ac"
+    },
+    {
+      "id": "topi_ter_harnachement",
+      "role": "harnachement",
+      "source_sha256": "6865d3b8fe33b2b657105c92399a5bcd69706d5ef80ee26e67aeb78fc424b323",
+      "sha256": "3d808e005b625a52e8a816680e69f2157a810ff8a4f419cbb8571c5f982b7c0d"
+    },
+    {
+      "id": "topi_ter_oreilles",
+      "role": "oreilles",
+      "source_sha256": "1c1b92e0b2bdfb411992626d90085098842807d9c82b318af91a60588324998b",
+      "sha256": "2f5ab4764968bea04f55cca7c9a279e10bdcc32e472e9493b2019cff33298a73"
+    },
+    {
+      "id": "topi_ter_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "522b2d40455c39e715aa37f4281081c0adb31648ad12b4510240707fa6fdb37b",
+      "sha256": "1346a2a540371da83d1d1f7d8c0320e1a0bca97ea4c2db9162c825644cc140e2"
+    },
+    {
+      "id": "topi_ter_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "b4b2c3426251fe291fdaf9821b33db072ae7ec50ce6845efbd4f0ecfe39e5fc1",
+      "sha256": "0577fc152bae048017bbc48b60615a74acf9c5c47675dd878165e555abdfd9d8"
+    },
+    {
+      "id": "topi_ter_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "70428b83fb01d681d7631fa7365e3c0b2cfc550a6146708372901277eb8ee5b8",
+      "sha256": "95c3aa35ead1d05e35449d50367d0589757b922382f7835aa7c092225181001d"
+    },
+    {
+      "id": "topi_ter_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "d21d09da6f55f9f13081cd0aaf7780ef091da8ce727c4879c1aee6a50469bbef",
+      "sha256": "00f7cd49d2786444d0d59ba66c1ced344f75accbdb004babd3b88470db77fd12"
+    },
+    {
+      "id": "topi_ter_queue",
+      "role": "queue",
+      "source_sha256": "ad577cca400c9b228ff3b1b619a62e736f4001a2b73b2a3cbdca79a3fafbbc48",
+      "sha256": "1b05ae08997e8b36cd6c4705efcf636c43834be485f5f85b7fca7d8cf7baccb5"
+    },
+    {
+      "id": "topi_ter_tete",
+      "role": "tete",
+      "source_sha256": "49c482248efe7a0b2d4f914d6e8c4721b00b44293308429a3e7ed67a9d898613",
+      "sha256": "21c347daa6c6ba19c005ea4d52b2af60874541c9340c68c6e913eeb77d142df1"
+    }
+  ]
+}

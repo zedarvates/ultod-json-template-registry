@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_topi_de_savane_terre",
+  "species_name": "Topi de savane · Terre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.06,
+        0.520225
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.06,
+        0.293349
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.06,
+        0.066473
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.06,
+        -0.160403
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.06,
+        -0.387279
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.06,
+        -0.614155
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "topi_ter_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.749943,
+        -0.155522
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.066473
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.19159,
+        -0.151394
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.0,
+        0.403279
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.562417,
+        -0.160885
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.1827,
+        0.030394,
+        0.128687
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.1827,
+        0.030394,
+        0.128687
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.1827,
+        0.003783,
+        -0.036121
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.1827,
+        0.003783,
+        -0.036121
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0165,
+        -0.242158,
+        0.240463
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "topi_ter_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.45,
+        -0.276054
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:topi-de-savane",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "243fb7b23a0dc4368e8e2f5ff3ec83bf72a7cef8efd501d5a94285d4b35d5f1b",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

@@ -6,6 +6,26 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Topi de savane
+
+![Topi de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/topi-de-savane-cuivre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/topi-de-savane-cuivre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/topi-de-savane-cuivre/v0.1.0/source-recipe.json)
+
+Antilope rousse au garrot haut, aux marques sombres sur les épaules et les cuisses, aux cornes annelées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Oryx gazelle
+
+![Oryx gazelle — capture de l’éditeur Xéno](../../assets/xeno-editor/oryx-gazelle-dune/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/oryx-gazelle-dune/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/oryx-gazelle-dune/v0.1.0/source-recipe.json)
+
+Antilope au masque noir et ivoire, aux longues cornes droites et aux flancs bordés de sombre.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Éland du Cap
 
 ![Éland du Cap — capture de l’éditeur Xéno](../../assets/xeno-editor/eland-du-cap-ocre/v0.1.0/preview.png)

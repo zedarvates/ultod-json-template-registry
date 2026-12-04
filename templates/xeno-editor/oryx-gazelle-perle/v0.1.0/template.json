@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:oryx-gazelle-perle",
+  "slug": "oryx-gazelle-perle",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:61b67f1c3fcf2a48d359f0669c2b8f388150c5c952e93057c4c35611ac3b4144",
+  "spec": {
+    "display_name": "Oryx gazelle · Perle",
+    "reviewed_model_sha256": "948ddb45f416cee70a82797cfe40fae34adaad1baeb406324588dfce6151aad2",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/genome.json",
+    "genome_sha256": "c8be30fb402cfbd3d381ef7d7b9543c92747c0fdd815cdc055ef5f69defdcb72",
+    "source_recipe_file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "2f1962dcfbede9e1cd615af106fdf5fb64b93bc091a9e5dc155e20f47705ddb9",
+    "registration_file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/registration.json",
+    "registration_sha256": "4ad13d62310bb78c97dd0bbe90607b1928f56511e4776fb2794828563c2020e4",
+    "preview_file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/preview.png",
+    "preview_sha256": "72ff1744e5779c4f1b84deff83ecc7ad433c8f45398d7a692a8c63b19de949e7",
+    "godot_preview_file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "f681c20a45261ef1ee9795cc3eca633a5fb3a91c894e0c22f1e6ebbe888ed643",
+    "parts": [
+      {
+        "id": "oryx_per_cornes",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_cornes.glb",
+        "sha256": "5acdad0de249557c1c011fbf750d57c4e0d65f08dad6508c3c629aeafa81f694"
+      },
+      {
+        "id": "oryx_per_corps",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_corps.glb",
+        "sha256": "f88844741cf805bc3c047eeb15441f53246feeb89f65d3e1f27010588349bc21"
+      },
+      {
+        "id": "oryx_per_cou",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_cou.glb",
+        "sha256": "dbf498c0265dd49b5e305e4f0f3f4d5ad715b5ae6de0fed0afb3afffc079af8f"
+      },
+      {
+        "id": "oryx_per_harnachement",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_harnachement.glb",
+        "sha256": "557139a3185895b56d44413c12ecc16fceec33a68b703c9a4652a09c83c3714c"
+      },
+      {
+        "id": "oryx_per_oreilles",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_oreilles.glb",
+        "sha256": "7626fd49796f36eba18a181bbb6c691c7f1b767ae4df17e7d36c2ba7f92fd054"
+      },
+      {
+        "id": "oryx_per_patte_arriere_d",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_patte_arriere_d.glb",
+        "sha256": "c7b022bc6a8c44f0fce33cf8341223bc752095307c49142d0f90e4c2045b81ee"
+      },
+      {
+        "id": "oryx_per_patte_arriere_g",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_patte_arriere_g.glb",
+        "sha256": "8de1d9b6ec5a0090f650f24477b29e80fad3d2005aa0de73eb79086e4915d4ec"
+      },
+      {
+        "id": "oryx_per_patte_avant_d",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_patte_avant_d.glb",
+        "sha256": "69a04c2fe528acc68a96f1f811905e5f548cabbb13769a2d867858511b4d876b"
+      },
+      {
+        "id": "oryx_per_patte_avant_g",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_patte_avant_g.glb",
+        "sha256": "eededcb8005253a02a890f1147e3a81b1ec0877cecc044ff939d0bffd24e22be"
+      },
+      {
+        "id": "oryx_per_queue",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_queue.glb",
+        "sha256": "0e4f7bda716b386d98f835b16f36185f116f8e0e533558e700b8d1c88f434988"
+      },
+      {
+        "id": "oryx_per_tete",
+        "file": "assets/xeno-editor/oryx-gazelle-perle/v0.1.0/parts/oryx_per_tete.glb",
+        "sha256": "67351b7449408509366acdb011fa9bf54b4601b0750c957e4f7a8ed84875263e"
+      }
+    ]
+  }
+}

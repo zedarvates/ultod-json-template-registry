@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_oryx_gazelle_perle",
+  "species_name": "Oryx gazelle · Perle",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.1,
+        0.576
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.1,
+        0.3248
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.1,
+        0.0736
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.1,
+        -0.1776
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.1,
+        -0.4288
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.1,
+        -0.68
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "oryx_per_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.054277,
+        0.018893
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.0736
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.22398,
+        -0.124763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.4448
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.62227,
+        -0.115092
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.2016,
+        0.032402,
+        0.137644
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.2016,
+        0.032402,
+        0.137644
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.2016,
+        0.004023,
+        -0.0352
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.2016,
+        0.004023,
+        -0.0352
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0165,
+        -0.241486,
+        0.257154
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "oryx_per_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.51,
+        -0.253604
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:oryx-gazelle",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "2f1962dcfbede9e1cd615af106fdf5fb64b93bc091a9e5dc155e20f47705ddb9",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

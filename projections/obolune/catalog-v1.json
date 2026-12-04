@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "b2d79c756b3cacb780e296769667436cbc7a1330715976cd4fdc51084da11c9d",
+    "catalog_sha256": "4944a1cf77df7a336c66ed9150861692ba5e81037d3594d101f63601d9f3c475",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -50771,6 +50771,26 @@
       }
     },
     {
+      "ref": "monsters:oryx-gazelle@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "oryx-gazelle",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/oryx-gazelle/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/oryx-gazelle/v1.0.0/template.json",
+        "sha256": "d5907bd432dfe963a91a9dd057c6939d19cf027a2283a5a88ed0ac2c30369c56"
+      }
+    },
+    {
       "ref": "monsters:paon-des-jardins@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -52808,6 +52828,26 @@
       "source": {
         "file": "templates/monsters/temporal-undead-creature-0367/v1.0.0/template.json",
         "sha256": "cc562864c0454d89781dd59b1ea493b8f10adeebfa2ec003d09e34f16c1750b9"
+      }
+    },
+    {
+      "ref": "monsters:topi-de-savane@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "topi-de-savane",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/topi-de-savane/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/topi-de-savane/v1.0.0/template.json",
+        "sha256": "592777de27104447ebd66a5bcb6ac69939e2d45cfa3da4c7f12068ac2469fb59"
       }
     },
     {
@@ -149616,6 +149656,46 @@
       }
     },
     {
+      "ref": "xeno-editor:oryx-gazelle-dune@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "oryx-gazelle-dune",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/oryx-gazelle-dune/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/oryx-gazelle-dune/v0.1.0/template.json",
+        "sha256": "dbdf7b709fdbb958895ab610fcf3fbfe048f9b8d14265ff8efdb0ea1bfba91c1"
+      }
+    },
+    {
+      "ref": "xeno-editor:oryx-gazelle-perle@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "oryx-gazelle-perle",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/oryx-gazelle-perle/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/oryx-gazelle-perle/v0.1.0/template.json",
+        "sha256": "c2830265fab605372005e823a3f9f37f934bc0a6739449cbf56ebf5290479abc"
+      }
+    },
+    {
       "ref": "xeno-editor:paon-des-jardins-bleu@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -150493,6 +150573,46 @@
       "source": {
         "file": "templates/xeno-editor/taureau-roux/v0.1.0/template.json",
         "sha256": "6fa069eef8737c980bf25ab25c5e886541d12b482ff7e3738b2b3a29e27b9e1f"
+      }
+    },
+    {
+      "ref": "xeno-editor:topi-de-savane-cuivre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "topi-de-savane-cuivre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/topi-de-savane-cuivre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/topi-de-savane-cuivre/v0.1.0/template.json",
+        "sha256": "b7d24fb420370a5b7c383c8c6e79af2657ffd09821877bf720ec3dd67d05319e"
+      }
+    },
+    {
+      "ref": "xeno-editor:topi-de-savane-terre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "topi-de-savane-terre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/topi-de-savane-terre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/topi-de-savane-terre/v0.1.0/template.json",
+        "sha256": "df6e7e5ffdb2135196aeff3bf45438a4fe9e8897b1193ec0da5b41dbccffaf07"
       }
     },
     {

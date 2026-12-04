@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "oryx-gazelle",
+  "variant": "perle",
+  "display_name": "Oryx gazelle",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Perle",
+    "palette": "Pelage gris perle et masque sombre",
+    "equipment": {
+      "name": "Sangle à boucles teintées",
+      "editable_part": "oryx_per_harnachement",
+      "hue_deg": -32,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "oryx_per_cornes",
+      "role": "cornes",
+      "source_sha256": "cdbc10b58b2dc5f8461b9b920e08ee9d137e08b83cd62cfa30525934ab0e3318",
+      "sha256": "5acdad0de249557c1c011fbf750d57c4e0d65f08dad6508c3c629aeafa81f694"
+    },
+    {
+      "id": "oryx_per_corps",
+      "role": "corps",
+      "source_sha256": "8d4c26ea6d9e1bf9234ba788166434d8cbc17c6364c034fca372b7d4c6a954ab",
+      "sha256": "f88844741cf805bc3c047eeb15441f53246feeb89f65d3e1f27010588349bc21"
+    },
+    {
+      "id": "oryx_per_cou",
+      "role": "cou",
+      "source_sha256": "b28250fefcf1eca8618fdad56950f1a70d742841b50fb56c75a1fe0d64c2ee19",
+      "sha256": "dbf498c0265dd49b5e305e4f0f3f4d5ad715b5ae6de0fed0afb3afffc079af8f"
+    },
+    {
+      "id": "oryx_per_harnachement",
+      "role": "harnachement",
+      "source_sha256": "61001d2d5ae36990fc2a8abaeba792fedf4ab5354ade1cfeff59810e77025aab",
+      "sha256": "557139a3185895b56d44413c12ecc16fceec33a68b703c9a4652a09c83c3714c"
+    },
+    {
+      "id": "oryx_per_oreilles",
+      "role": "oreilles",
+      "source_sha256": "2eb67df7381472d356e432a262a483a31d43b64669c765c491bb8d43bdb4a08a",
+      "sha256": "7626fd49796f36eba18a181bbb6c691c7f1b767ae4df17e7d36c2ba7f92fd054"
+    },
+    {
+      "id": "oryx_per_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "e1d2e5639d9693b746779620b15cc3fd414324f972811d2eb9c549d2d59efb41",
+      "sha256": "c7b022bc6a8c44f0fce33cf8341223bc752095307c49142d0f90e4c2045b81ee"
+    },
+    {
+      "id": "oryx_per_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "9ce55a4adf07c192421d49d3ffaefa155463438b16491269db945352cf51b1dd",
+      "sha256": "8de1d9b6ec5a0090f650f24477b29e80fad3d2005aa0de73eb79086e4915d4ec"
+    },
+    {
+      "id": "oryx_per_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "9b42eada5200b6164a50cd39f8467b8f7a8755c10ec6dd895e79de989b041f25",
+      "sha256": "69a04c2fe528acc68a96f1f811905e5f548cabbb13769a2d867858511b4d876b"
+    },
+    {
+      "id": "oryx_per_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "42656c813c8f6070628b544c77081190f901a398b62cf6aea272c5a38de57cd7",
+      "sha256": "eededcb8005253a02a890f1147e3a81b1ec0877cecc044ff939d0bffd24e22be"
+    },
+    {
+      "id": "oryx_per_queue",
+      "role": "queue",
+      "source_sha256": "6f3f63677bbefb7f25f2460b0a17f12bc28997c61ad5d9b691146e5ae598513e",
+      "sha256": "0e4f7bda716b386d98f835b16f36185f116f8e0e533558e700b8d1c88f434988"
+    },
+    {
+      "id": "oryx_per_tete",
+      "role": "tete",
+      "source_sha256": "1077155d37927593d5ed888a68a08e5066b06f4e4c8fd79309d599ac4cfa1433",
+      "sha256": "67351b7449408509366acdb011fa9bf54b4601b0750c957e4f7a8ed84875263e"
+    }
+  ]
+}
