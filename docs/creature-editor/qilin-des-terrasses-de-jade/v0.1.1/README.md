@@ -45,3 +45,9 @@ Le génome et son fragment de catalogue servent à éditer les pièces en pose d
 Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Le cavalier animé, la couleur de la robe et les cinq couleurs du harnachement ont été contrôlés par le client observateur au trot, contre la traverse et dans le virage. Les deux robes ont également été montées dans une adaptation locale de l’enclos de test, avec hôte ENet et client observateur distinct. Le registre de test utilise le profil de monte horse_basic. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
 
 [Mesures de dégagement sur les poses échantillonnées](clearance.json)
+
+## Fermeture ENet du parcours à deux joueurs
+
+Les deux clients ont remis leur rapport avant de se déconnecter successivement. Les journaux du serveur, du cavalier et de l’observateur ont été contrôlés sans erreur ni avertissement.
+
+[Journal du serveur](server.log) · [Journal du cavalier](rider.log) · [Journal du joueur 2](observer.log) · [Vérification et empreintes](enet-verification.json)

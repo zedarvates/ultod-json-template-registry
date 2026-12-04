@@ -21,7 +21,7 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au tapis brodé.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Le cavalier animé, la couleur de la robe et les cinq couleurs du harnachement ont été contrôlés par le client observateur au trot, contre la traverse et dans le virage. Les deux robes ont également été montées dans une adaptation locale de l’enclos de test, avec hôte ENet et client observateur distinct. Le registre de test utilise le profil de monte horse_basic. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Le cavalier animé, la couleur de la robe et les cinq couleurs du harnachement ont été contrôlés par le client observateur au trot, contre la traverse et dans le virage. Les deux robes ont également été montées dans une adaptation locale de l’enclos de test, avec hôte ENet et client observateur distinct. Le registre de test utilise le profil de monte horse_basic. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno. Les deux clients ont remis leur rapport avant de se déconnecter successivement. Les journaux du serveur, du cavalier et de l’observateur ont été contrôlés sans erreur ni avertissement.
 
 ![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.1/xeno-celadon.png)
 

@@ -1,0 +1,43 @@
+{
+  "godot": "4.8.rc1",
+  "transport": "ENet loopback",
+  "reports_received": 2,
+  "disconnect_order": [
+    "observer",
+    "rider"
+  ],
+  "checks": {
+    "server": {
+      "logs_sha256": {
+        "server.log": "1f17242afe1492e94512cfdc87aee64b9ac6051434a43f07ba64b19c4fc9a333",
+        "server.console": "7753a545fc39a03c449ed94be1593e128c383959f578787d91671b2efe95a025"
+      },
+      "errors": 0,
+      "warnings": 0
+    },
+    "rider": {
+      "logs_sha256": {
+        "rider.log": "e60caaff6d451ba418feb437ffd0627bcb2baa0e305659eaaa716c458b79425a",
+        "rider.console": "db960f7448d3bfad5f97b4b534aed3b9cce23cbc0ff954d40bcdef1c9eec5e0f"
+      },
+      "errors": 0,
+      "warnings": 0
+    },
+    "observer": {
+      "logs_sha256": {
+        "observer.log": "285108e4acb21e3beb520e3b0ba7019ae116528b0f0aa71b87cc9e03f8d62f1f",
+        "observer.console": "91aa4e186e70cf4359957317ed8545d16318100c63a2b4098f3ce06da3e7cc73"
+      },
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "captures": {
+    "ambre-barriere": "5c5dff8d5e043be69f1de194047fedc93506e23fea418cd3903a97968aec6211",
+    "ambre-marche": "5ba5ff2ecb2addcda2a12d19ec10265f8be6dc3ed03541e813537f9bb879d115",
+    "ambre-virage": "7dd530d85a4472a731ad19a4381429198486a9ec7681f0655503132cc6149427",
+    "celadon-barriere": "efdc85e34f888cea23105e2d27c53109b58a750e7bde7772d88259cda9b32f4a",
+    "celadon-marche": "2ccc8615b8f6b93d8e10d84466f3f10cc00bc9264b53283fcfafbd7f0bdc7892",
+    "celadon-virage": "7a3958badc9f6048e8057b908147030126e68be839e30eee44655f2bb14f5ebd"
+  }
+}
