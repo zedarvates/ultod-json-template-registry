@@ -53,4 +53,6 @@ Un essai distinct a fait passer les deux robes par les vrais LoginServer et Game
 
 ![Descente du cavalier observée par le joueur 2](jeu/descente-2.png)
 
+Le dernier message du journal serveur est une erreur ENet à la fermeture de session (« Unable to send packet on channel 0, max channels: 0 »). Les deux descentes figurent dans le rapport du joueur 2 et les fichiers de résultats serveur et clients ont été écrits. La fermeture réseau reste à corriger.
+
 ![Corbeau, ailes repliees et en vol](Silhouettes-corbeau.png)

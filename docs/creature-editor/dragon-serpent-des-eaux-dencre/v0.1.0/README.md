@@ -33,3 +33,30 @@ Le génome et son fragment de catalogue servent à éditer les pièces en pose d
 Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
 
 [Mesures de dégagement sur les poses échantillonnées](clearance.json)
+
+## Rivière de test à deux joueurs
+
+Les deux robes ont nagé dans la rivière de test d’Ultimate Odycer devant deux clients ENet. Les deux clients ont suivi la même trajectoire sur 150 poses. Pour chaque robe, le joueur 2 a observé la nage, deux virages de 90° et le pendentif au repli du cou.
+
+Les mesures portent sur 25 poses par clip. Les matrices des os et la transformation du pendentif proviennent du client observateur. Les mesures et les empreintes des dix images figurent dans le [rapport](riviere/verification.json).
+
+![Joueur 2 · Encre · nage](riviere/encre-nage.png)
+
+![Joueur 2 · Encre · virage gauche](riviere/encre-meandre_gauche.png)
+
+![Joueur 2 · Encre · pendentif au repli gauche](riviere/encre-meandre_gauche-pendentif.png)
+
+![Joueur 2 · Encre · virage droit](riviere/encre-meandre_droit.png)
+
+![Joueur 2 · Encre · pendentif au repli droit](riviere/encre-meandre_droit-pendentif.png)
+
+![Joueur 2 · Porcelaine · nage](riviere/porcelaine-nage.png)
+
+![Joueur 2 · Porcelaine · virage gauche](riviere/porcelaine-meandre_gauche.png)
+
+![Joueur 2 · Porcelaine · pendentif au repli gauche](riviere/porcelaine-meandre_gauche-pendentif.png)
+
+![Joueur 2 · Porcelaine · virage droit](riviere/porcelaine-meandre_droit.png)
+
+![Joueur 2 · Porcelaine · pendentif au repli droit](riviere/porcelaine-meandre_droit-pendentif.png)
+
