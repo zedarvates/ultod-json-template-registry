@@ -1,5 +1,7 @@
 # Mammouth laineux et smilodon · v0.1.0
 
+[Réplication des robes et des teintes du mammouth](APPARENCES-MAMMOUTH.md)
+
 [Intégration du mammouth au registre et essai des deux sacoches](INTEGRATION-BAT-2026-12-04.md)
 
 [Essai de persistance du bât avec les régions du 4 décembre](PERSISTANCE-BAT-2026-12-04.md)
