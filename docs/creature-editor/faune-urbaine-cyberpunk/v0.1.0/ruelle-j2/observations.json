@@ -1,0 +1,252 @@
+{
+  "version": "Godot 4.8 RC1 mono",
+  "commande": "python work/nuit/run.py python <chemin absolu vers work/nuit/testcity.py>",
+  "clients": {
+    "J1": {
+      "code": 0,
+      "result": "Parcours terminé",
+      "scenes": [
+        "Splash",
+        "Loading",
+        "Intro",
+        "Loading",
+        "Login",
+        "Loading",
+        "SelectCharacter",
+        "Loading",
+        "Map1_Trammel"
+      ]
+    },
+    "J2": {
+      "code": 0,
+      "result": "Parcours terminé",
+      "scenes": [
+        "Splash",
+        "Loading",
+        "Intro",
+        "Loading",
+        "Login",
+        "Loading",
+        "SelectCharacter",
+        "Loading",
+        "Map1_Trammel"
+      ]
+    }
+  },
+  "observations": {
+    "graphite": {
+      "croisement": {
+        "au_minimum": "(0.0, 0.000129, -0.000004)",
+        "contacts_lateraux": [],
+        "debut": "(-2.699959, 0.000129, -0.000004)",
+        "fin": "(4.066605, 0.000129, -0.000004)",
+        "min_centres_m": 3.814697265625e-06,
+        "type_distant": "Node3D",
+        "capture_sha256": "3da94632995c9c2ace21e67c688ca208358f7c317076aeef6aa154884e54ea71"
+      },
+      "ouvert": {
+        "distance_m": 1.38022243976593,
+        "hues": {
+          "Equipement_30282a": "30282a",
+          "Peau_343c47": "343c47",
+          "Peinture_f09a40": "f09a40",
+          "Plaques_545c67": "545c67",
+          "Signaux_55e7ef": "55e7ef"
+        },
+        "latch": 0.0769999995827675,
+        "lid_angle": -1.29999995231628,
+        "open": true,
+        "pixel": "(696.9395, 296.5997)",
+        "ui_after": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "ui_before": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "capture_sha256": "5335582673b8a32dff1bb8022fdb132176a53d63bb89be32e28c32d4cc14be1a"
+      },
+      "verrou": {
+        "distance_m": 1.38022243976593,
+        "hues": {
+          "Equipement_30282a": "30282a",
+          "Peau_343c47": "343c47",
+          "Peinture_f09a40": "f09a40",
+          "Plaques_545c67": "545c67",
+          "Signaux_55e7ef": "55e7ef"
+        },
+        "latch": 0.136999994516373,
+        "lid_angle": 0.0,
+        "open": false,
+        "pixel": "(696.9395, 296.5997)",
+        "ui_after": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "ui_before": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "capture_sha256": "e325a50eb925cefe749e0d5ebe1cb649b32b4a1209bae02def893a3c3902cf55"
+      },
+      "pixels": {
+        "Peau": {
+          "pixels": 56881,
+          "mediane_sRGB": "1A1B20"
+        },
+        "Plaques": {
+          "pixels": 7427,
+          "mediane_sRGB": "1B1C20"
+        },
+        "Equipement": {
+          "pixels": 5909,
+          "mediane_sRGB": "120D0D"
+        },
+        "Peinture": {
+          "pixels": 1403,
+          "mediane_sRGB": "724217"
+        },
+        "Signaux": {
+          "pixels": 1001,
+          "mediane_sRGB": "5EFBFF"
+        }
+      }
+    },
+    "ceramique": {
+      "croisement": {
+        "au_minimum": "(0.0, 0.000129, -0.000004)",
+        "contacts_lateraux": [],
+        "debut": "(-2.699959, 0.000129, -0.000004)",
+        "fin": "(4.033272, 0.000129, -0.000004)",
+        "min_centres_m": 3.814697265625e-06,
+        "type_distant": "Node3D",
+        "capture_sha256": "14d442b2ae8adeb45f2ef9c65f4955a02b682b4e1a871fa65be5e1ec3dffd6fb"
+      },
+      "ouvert": {
+        "distance_m": 1.3468896150589,
+        "hues": {
+          "Equipement_483e44": "483e44",
+          "Peau_887364": "887364",
+          "Peinture_317a91": "317a91",
+          "Plaques_ebe7d8": "ebe7d8",
+          "Signaux_ef8751": "ef8751"
+        },
+        "latch": 0.0769999995827675,
+        "lid_angle": -1.29999995231628,
+        "open": true,
+        "pixel": "(396.3475, 390.7086)",
+        "ui_after": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "ui_before": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "capture_sha256": "6c4d97127be979a90b92682e4e1caf5b112d4a7b8e257220a4f9d350bef34569"
+      },
+      "verrou": {
+        "distance_m": 1.3468896150589,
+        "hues": {
+          "Equipement_483e44": "483e44",
+          "Peau_887364": "887364",
+          "Peinture_317a91": "317a91",
+          "Plaques_ebe7d8": "ebe7d8",
+          "Signaux_ef8751": "ef8751"
+        },
+        "latch": 0.136999994516373,
+        "lid_angle": 0.0,
+        "open": false,
+        "pixel": "(396.3475, 390.7086)",
+        "ui_after": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "ui_before": [
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1426",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1429",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1446",
+          "/root/Map1_Trammel/@Node3D@103/@CanvasLayer@1424/@Control@1425/@PanelContainer@1553"
+        ],
+        "capture_sha256": "385da4d7c3668ad7a3faa4488842df27aec6766b8bb18559ae815023f2158841"
+      },
+      "pixels": {
+        "Peau": {
+          "pixels": 49988,
+          "mediane_sRGB": "473830"
+        },
+        "Plaques": {
+          "pixels": 5377,
+          "mediane_sRGB": "4F4B49"
+        },
+        "Equipement": {
+          "pixels": 16459,
+          "mediane_sRGB": "20181A"
+        },
+        "Peinture": {
+          "pixels": 887,
+          "mediane_sRGB": "12333E"
+        },
+        "Signaux": {
+          "pixels": 124,
+          "mediane_sRGB": "FF9259"
+        }
+      }
+    }
+  },
+  "codes_sortie_banc": [
+    0,
+    0
+  ],
+  "passages": {
+    "acces_teintes": "Premier passage, J2 à côté de J1",
+    "collision": "Second passage, axe dégagé",
+    "clients_acces": {
+      "J1": {
+        "code": 0,
+        "result": "Parcours terminé",
+        "scenes": [
+          "Splash",
+          "Loading",
+          "Intro",
+          "Loading",
+          "Login",
+          "Loading",
+          "SelectCharacter",
+          "Loading",
+          "Map1_Trammel"
+        ]
+      },
+      "J2": {
+        "code": 0,
+        "result": "Parcours terminé",
+        "scenes": [
+          "Splash",
+          "Loading",
+          "Intro",
+          "Loading",
+          "Login",
+          "Loading",
+          "SelectCharacter",
+          "Loading",
+          "Map1_Trammel"
+        ]
+      }
+    }
+  }
+}
