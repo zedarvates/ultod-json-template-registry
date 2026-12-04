@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "lion-de-savane",
+  "variant": "pale",
+  "display_name": "Lion de Savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Pâle",
+    "palette": "Robe sable clair et crinière ivoire",
+    "equipment": {
+      "name": "Collier de cuir à médaillon solaire",
+      "editable_part": "lion_pal_harnachement",
+      "hue_deg": -33,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "lion_pal_corps",
+      "role": "corps",
+      "source_sha256": "945bbff212a52a5e0b21f565b4239bc3bb63877c3a814b71fc69d74cb6ed4de9",
+      "sha256": "7d6ae3dbae529794a0c4a3c40de13ce27a53f2c2c11608584f82e90714476cd2"
+    },
+    {
+      "id": "lion_pal_harnachement",
+      "role": "harnachement",
+      "source_sha256": "b0bb97480f022d381c70dba49a6598030811c38a543c7d75afd230b8c6e3f9c5",
+      "sha256": "423360e1d561b277ad8cbefac77ececf84d6eb464214453b2f508395ad8fbc6b"
+    },
+    {
+      "id": "lion_pal_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "6c771b19d970a5a10d55090991f58964604ad28dff277140db89fe5a26de20b1",
+      "sha256": "2d25ed1a06c1a3b2e3c97e0993cec92cce2888c4c745dc68790f8f16e61691f4"
+    },
+    {
+      "id": "lion_pal_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "3778748a4bcf4164e23c3cfb728443ed981f6b2922470c414a0fd84984dfd886",
+      "sha256": "c35edf8f3c3fa7453b529f63f4a6c0ad18c336beda22192d616d4f34fdaa947c"
+    },
+    {
+      "id": "lion_pal_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "ff8a3842f6b6d9943a14e978a94b5e596cd723bf5afb02f842c8fccd4668c05f",
+      "sha256": "90231ab2acd122bb2f7682817010f69831618722c92975b6931788c034d3d5a5"
+    },
+    {
+      "id": "lion_pal_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "22a7a997743edaddad7004665ea1bf262bcb3b89fce130a538195e5f3fb07a1d",
+      "sha256": "1d5a2fc31cf472a6f7f64ea4940c0a4d0ea59508180e7c4a5fac616c32b8d020"
+    },
+    {
+      "id": "lion_pal_queue",
+      "role": "queue",
+      "source_sha256": "7a5cbb0584282d3ff00d1440fc480a5776946b52e8cf10b1a026d628fd37f90d",
+      "sha256": "c6ec0115ed523102ff07cdad3ef4d5777a6707ddd2451a6d4c2741fd97c88cd7"
+    },
+    {
+      "id": "lion_pal_tete",
+      "role": "tete",
+      "source_sha256": "66d06e8670c5fcc99622e241bc7dfca99512eef557b5c256b22278b66a6a16ac",
+      "sha256": "14cad4bcfc119deadfb1831ce5316dcda0297779ae56a6aae6704ec29c8f9fde"
+    }
+  ]
+}

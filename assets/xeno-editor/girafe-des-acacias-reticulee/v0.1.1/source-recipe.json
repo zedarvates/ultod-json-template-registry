@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "girafe-des-acacias",
+  "variant": "reticulee",
+  "display_name": "Girafe des Acacias",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Réticulée",
+    "palette": "Robe fauve à larges mailles brunes",
+    "equipment": {
+      "name": "Harnais de cuir à pendentif d’acacia",
+      "editable_part": "girafe_ret_harnachement",
+      "hue_deg": 24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "girafe_ret_corps",
+      "role": "corps",
+      "source_sha256": "f5b45d8e84a0b7a28c7736442be2ee9dc3348394eb6696e7787f549a6e1d0c1f",
+      "sha256": "a5a174492c8eb8ee2ff0cd9490592b329027ba88ae2f078159cafddb82cb40bf"
+    },
+    {
+      "id": "girafe_ret_cou",
+      "role": "cou",
+      "source_sha256": "d199e7dc2f9ef44040db8b98480415b39aa28c4c0e4a366d87c9c9c8fd35a1f3",
+      "sha256": "0aa4ba3954ef7da9b8c0109f13f65485f0e1b1c4bf39b16899af751df8796831"
+    },
+    {
+      "id": "girafe_ret_harnachement",
+      "role": "harnachement",
+      "source_sha256": "50e38ef3b415736c73172165e637418967a4b809c8e002d35c693b277c55fcd9",
+      "sha256": "8eed925d4898e8337879d854e266ef5a6c7226d9fb9d9e982c3e327529eb64ff"
+    },
+    {
+      "id": "girafe_ret_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "c28ea76c59ced7a6b292160ac58af30fd2a66cc5488e2322519354311cc9275f",
+      "sha256": "f7eee149cd09593a0e3dd9658a1761bc3787a1417106a6628d8adcb0ff4ee6ed"
+    },
+    {
+      "id": "girafe_ret_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "f8c216f7cb97a735a46c386b94c7e349dd27ed163e3bbd950ccd59be7788a6fe",
+      "sha256": "3f098f8fca5f47fd069c9af63ed870635426d4020a95015d737a5992ef2bee8a"
+    },
+    {
+      "id": "girafe_ret_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "62736720fe5b008a06be2205c659c4e0c3e29c08e3788ae92a55cdf969ea05a4",
+      "sha256": "660cbbc040a66c54c02c7c476d7c678bc79e66f517e7460a44636f94caa2373a"
+    },
+    {
+      "id": "girafe_ret_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "81b20eee0f96da2139f295ac62e08862e375688e230f9a7bd83fe83263391231",
+      "sha256": "1df6dabd1c3fd10fcc53cd359be077fecf0087090bc150a96ec859d366a17efd"
+    },
+    {
+      "id": "girafe_ret_queue",
+      "role": "queue",
+      "source_sha256": "24b3ecd30f989786f32d267db448b70bead6b58a92c44f636f70db16ea0bfb31",
+      "sha256": "92275faaef9cfc9a7d0c6be6f9ad1955ff98c7bb8a4a10f5498a4aacd93040dc"
+    },
+    {
+      "id": "girafe_ret_tete",
+      "role": "tete",
+      "source_sha256": "a939ff6d03e8f165a723c782a5e2e293b177a7a2f5954bb68f2c360226ee1272",
+      "sha256": "dbcccdc3d6e65f0fba6677dbb0f4e907bcd5dff345f00f59483b773c891c12c0"
+    }
+  ]
+}

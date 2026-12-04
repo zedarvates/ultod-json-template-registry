@@ -1,0 +1,232 @@
+{
+  "species_id": "uo_lion_de_savane_pale",
+  "species_name": "Lion de Savane · Pâle",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.993021,
+        0.543551
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.993021,
+        0.29374
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.993021,
+        0.04393
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.993021,
+        -0.20588
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.993021,
+        -0.45569
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.993021,
+        -0.7055
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "lion_pal_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.081464
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.008,
+        0.156979,
+        -0.18431
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.23,
+        -0.119272,
+        0.214579
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.23,
+        -0.119272,
+        0.214579
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.23,
+        -0.14265,
+        0.037338
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.23,
+        -0.14265,
+        0.037338
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.037634,
+        -0.305249,
+        0.45416
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "lion_pal_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.156979,
+        -0.1045
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:lion-de-savane",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "a00d80464f845e9aa54fc3557ac3216e5ab7f5ed0965bc985d12960f100f1a72",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

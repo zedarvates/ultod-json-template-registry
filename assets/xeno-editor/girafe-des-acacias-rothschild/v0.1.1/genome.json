@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_girafe_des_acacias_rothschild",
+  "species_name": "Girafe des Acacias · Rothschild",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.129732,
+        0.60196
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.129732,
+        0.380239
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.129732,
+        0.158517
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.129732,
+        -0.063204
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.129732,
+        -0.284926
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.129732,
+        -0.506647
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "girafe_rot_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.038517
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.468275,
+        -0.271017
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.008,
+        0.430268,
+        -0.365074
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.23,
+        -0.070917,
+        0.137445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.23,
+        -0.070917,
+        0.137445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.23,
+        -0.083954,
+        -0.151114
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.23,
+        -0.083954,
+        -0.151114
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.025,
+        -0.251508,
+        0.374844
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "girafe_rot_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.195268,
+        -0.435253
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:girafe-des-acacias",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "a1d029bf7fbd56881bf8e0e0019f403bae8a4f38a34cc31e73a0ec188fd99381",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

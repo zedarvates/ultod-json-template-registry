@@ -1,0 +1,73 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "zebre-des-plaines",
+  "variant": "ombre",
+  "display_name": "Zèbre des Plaines",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ombre",
+    "palette": "Rayures brun nuit et robe ivoire",
+    "equipment": {
+      "name": "Bridon de cuir à anneau de bronze",
+      "editable_part": "zebre_omb_harnachement",
+      "hue_deg": -37,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "zebre_omb_corps",
+      "role": "corps",
+      "source_sha256": "863d4266a17a69850b55bdf950a1e89fcdffbd50a32b204f0f6b0f720b7994af",
+      "sha256": "70bd93ac271fee756d2df6f14d3ee331a277a070d80c3d66a14c8825551eb5b5"
+    },
+    {
+      "id": "zebre_omb_cou",
+      "role": "cou",
+      "source_sha256": "0ad45c3ffdaf52a84d761cec40e291e7273d514da50bf5ac5cc83f3806b9e992",
+      "sha256": "95a5fed0dad2fbf3c35b7c55e93de0019068d951f638eb3123eaced8509d4601"
+    },
+    {
+      "id": "zebre_omb_harnachement",
+      "role": "harnachement",
+      "source_sha256": "b9080f0983bf8843ef3dd3ee04e6427a114823cad00cb226e5d2054b89ca4c63",
+      "sha256": "5f19613ecbda16d67fe3264b714dc39eca4373959a12450b410a4836ee23ad32"
+    },
+    {
+      "id": "zebre_omb_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "68f3a8dad697fba4ddc5ad0da77ee9cc1f5254a1fd7fd689a27e7f892dc6a521",
+      "sha256": "0445a0f6ecd3e9a170f41ba704fd797907471a13ed3a1795ac35f85188804dcc"
+    },
+    {
+      "id": "zebre_omb_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "2b83b6254f28fbd7bcd0e07a097ac710eb8e386d68ce85425a62929011b5a11a",
+      "sha256": "13154703b7d0e6c8e985b58a8f8167cc9dbd7af7cb817f37a20b8ede9b6781c0"
+    },
+    {
+      "id": "zebre_omb_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "18ad53a3cedd4be43c06df895cb617ec9304db438d639f0c8bbb1b42a21e2a5b",
+      "sha256": "a9606f152fa527a8b2820785b6159f134f753ce0419263ec69d24a0e94070df5"
+    },
+    {
+      "id": "zebre_omb_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "9a95df814ad30e54eb50e01ec0cce9ec1ee89caf82bac63b70dd844593831d6e",
+      "sha256": "0fe7c4804d897fe362d962053004529360e212f8804587627b01ba13862dff06"
+    },
+    {
+      "id": "zebre_omb_queue",
+      "role": "queue",
+      "source_sha256": "fe8b89f86701d2ebd9ca3afcf98328efad41f1bd60e6fc4107bbf79ef58b4c8b",
+      "sha256": "ad577f220c393ec14e3cfc4798096a2da6e9e9951518d4f8011e7005396d4e81"
+    },
+    {
+      "id": "zebre_omb_tete",
+      "role": "tete",
+      "source_sha256": "ee1a26415954bba34ad9f6fbb590d9425c4557ba5ffe8a4a807d316126d540ac",
+      "sha256": "75d6b1ff5a563a4127c79864e9ab12302417f2b619543c1fa9112338c9ef30b3"
+    }
+  ]
+}

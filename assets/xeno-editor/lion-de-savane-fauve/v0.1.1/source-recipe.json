@@ -1,0 +1,67 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "lion-de-savane",
+  "variant": "fauve",
+  "display_name": "Lion de Savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Fauve",
+    "palette": "Robe dorée et crinière brun roux",
+    "equipment": {
+      "name": "Collier de cuir à médaillon solaire",
+      "editable_part": "lion_fau_harnachement",
+      "hue_deg": 28,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "lion_fau_corps",
+      "role": "corps",
+      "source_sha256": "579cc7e18887ec16bbc3fc5a164be481b4a3d481b116ce319a5dca978918f5b3",
+      "sha256": "e06ff7654e3e5b426423608ef01b2e017e7e85f0e6b54fca7af435a2026602c1"
+    },
+    {
+      "id": "lion_fau_harnachement",
+      "role": "harnachement",
+      "source_sha256": "6d5710f86ca544781ac67da0dd52b9a3867bf59fddffaaed6477d54d64854cea",
+      "sha256": "ebfa970417eabf8f9532dd5c349c09b12c943531a02019bc3a6ca9de5cfc6fd5"
+    },
+    {
+      "id": "lion_fau_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "937bf0ccd3610cd624a69c780cdacdae479663c64701ac0bf4839fc4524c6775",
+      "sha256": "99a288d890265b56c2bf137684885eedfd6b5ebe5121c2046d765a2fa6808c32"
+    },
+    {
+      "id": "lion_fau_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "a5fe9c1410de9a074ff60bd4b895ec6518b7e18eb43123667f6182fc4e371a55",
+      "sha256": "9fd968b8afdc3b3a5e1d50622953a8312121e85ac04bd5a938c881783f416d38"
+    },
+    {
+      "id": "lion_fau_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "77d9b281cb7ad8307261c40dfe33cf60a4f4eea21120e2dba6237cd6ecfd8e37",
+      "sha256": "b7e769e2ac968aec0c271181f313e971263f28d1b2fed36f164b6e54c5ef204c"
+    },
+    {
+      "id": "lion_fau_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "e39216f46f4402800fa5e2eb4fe73b76e59aa930dd49e9e7d429e12795bb9deb",
+      "sha256": "598c457c09550fa28c421a9aa7b5bfb96a4cdd2668da1d27abd6de29706e46c6"
+    },
+    {
+      "id": "lion_fau_queue",
+      "role": "queue",
+      "source_sha256": "0e80feccf10ebbeb1b46261dbcd5fa30315961e93c41fa6b363562d9b9dfb317",
+      "sha256": "90b861ddfd36aee9923709eab2ce4b44d8bbe5367e5a0eadba55a9bdde349217"
+    },
+    {
+      "id": "lion_fau_tete",
+      "role": "tete",
+      "source_sha256": "70c842fb4844f09e0639b93cea6ba66ffe0a233e0b081dcdca2f5d5a8d1e976d",
+      "sha256": "0d00a82b7efb25d997cf6a38025137e409b076ab5cfe04257804673758d9f7ce"
+    }
+  ]
+}
