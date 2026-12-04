@@ -1,0 +1,28 @@
+{
+  "runtime_isolated": true,
+  "passed": true,
+  "mount_pair": [
+    {
+      "template": "felin-graphite",
+      "actor": 132,
+      "mount_notices": 2,
+      "dismount_notices": 2
+    },
+    {
+      "template": "felin-ceramique",
+      "actor": 132,
+      "mount_notices": 2,
+      "dismount_notices": 2
+    },
+    {
+      "template": "horse_basic",
+      "actor": 132,
+      "mount_notices": 2,
+      "dismount_notices": 2
+    }
+  ],
+  "mount_template_sha256": {
+    "felin-graphite.json": "c1f76b272bcf6c30e140d619ef312d0543d51817e8bc898126acb3dfd714123b",
+    "felin-ceramique.json": "474164405f6daf22d7dcc7dd4d900faac8e70887e2c6c038ba0991c8ee483834"
+  }
+}

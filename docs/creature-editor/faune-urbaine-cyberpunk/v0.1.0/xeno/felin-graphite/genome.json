@@ -1,0 +1,91 @@
+{
+  "species_id": "uo_urban_felin_graphite",
+  "species_name": "Félin coursier des venelles · Graphite",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.1
+  },
+  "spine": [
+    {
+      "pos": [
+        0,
+        0.03,
+        0.24
+      ],
+      "radius": 0.012,
+      "flexibility": 0.35
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        0.12
+      ],
+      "radius": 0.012,
+      "flexibility": 0.42
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        0.0
+      ],
+      "radius": 0.012,
+      "flexibility": 0.55
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        -0.12
+      ],
+      "radius": 0.012,
+      "flexibility": 0.57
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        -0.24
+      ],
+      "radius": 0.012,
+      "flexibility": 0.45
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        -0.36
+      ],
+      "radius": 0.012,
+      "flexibility": 0.62
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "uo_urban_felin_graphite",
+      "attach_point": "spine:2",
+      "position": [
+        0,
+        -0.03,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false
+}

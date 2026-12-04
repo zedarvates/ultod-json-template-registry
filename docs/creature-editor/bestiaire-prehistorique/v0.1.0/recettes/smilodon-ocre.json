@@ -1,0 +1,64 @@
+{
+  "version": "0.1.0",
+  "espece": "smilodon",
+  "robe": "Ocre",
+  "palette_srgb": {
+    "fur": "c89150",
+    "shade": "70472e",
+    "dark": "302929",
+    "eye": "271c16",
+    "gold": "cda25a",
+    "ivory": "ebd9b6",
+    "cream": "d7c6a9",
+    "leather": "845035",
+    "cloth": "336f71",
+    "wood": "875e37",
+    "bone": "d1bd98"
+  },
+  "animations": [
+    "Repos",
+    "Marche",
+    "Course",
+    "Virage"
+  ],
+  "hierarchie": {
+    "Dos": null,
+    "Tete": "Dos",
+    "Collier": "Tete",
+    "AvantG": "Dos",
+    "AvantGBas": "AvantG",
+    "ArriereG": "Dos",
+    "ArriereGBas": "ArriereG",
+    "AvantD": "Dos",
+    "AvantDBas": "AvantD",
+    "ArriereD": "Dos",
+    "ArriereDBas": "ArriereD",
+    "Queue": "Dos"
+  },
+  "pieces": [
+    "Dos",
+    "Tete",
+    "Collier",
+    "AvantG",
+    "AvantGBas",
+    "ArriereG",
+    "ArriereGBas",
+    "AvantD",
+    "AvantDBas",
+    "ArriereD",
+    "ArriereDBas",
+    "Queue"
+  ],
+  "modele_sha256": "d7b8f96c00bde261f303179f9e0319a5472de88ac425029aeb2148448969adf0",
+  "siege": null,
+  "hues": {
+    "0": {
+      "file": "anime.glb",
+      "sha256": "d7b8f96c00bde261f303179f9e0319a5472de88ac425029aeb2148448969adf0"
+    },
+    "75": {
+      "file": "anime-hue75.glb",
+      "sha256": "89b251571d51ba1d8b0336831e3e3fa94586c2d31d1c94b9c0bde37292a54b4d"
+    }
+  }
+}

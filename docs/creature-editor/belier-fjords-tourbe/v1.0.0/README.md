@@ -2,8 +2,28 @@
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu. Parcours avec deux clients en attente.
+Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
 
 [Génome Xéno](genome.json) · [Recette](recipe.json) · [Pièces GLB](parts/) · [Catalogue des pièces](registration.json) · [Modèle animé](assembled.glb)
+
+![Vue Godot](godot-preview.png)
+
+![godot-Arret](godot-Arret.png)
+
+![godot-Marche](godot-Marche.png)
+
+![godot-Pente_12deg](godot-Pente_12deg.png)
+
+![godot-Tete_basse](godot-Tete_basse.png)
+
+![godot-Virage_droit](godot-Virage_droit.png)
+
+![godot-Virage_gauche](godot-Virage_gauche.png)
+
+![Joueur 2 · belier-fjords-tourbe-arret](belier-fjords-tourbe-arret.png)
+
+![Joueur 2 · belier-fjords-tourbe-montee](belier-fjords-tourbe-montee.png)
+
+![Joueur 2 · belier-fjords-tourbe-pente](belier-fjords-tourbe-pente.png)
 
 [Bestiaire et résultats des essais](../../bestiaire-nordique/v1.0.0/README.md)

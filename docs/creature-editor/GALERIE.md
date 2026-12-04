@@ -12,7 +12,13 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu. Parcours avec deux clients en attente.
+Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
+
+![Bélier géant des fjords · Tourbe — Joueur 2 · arret](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-arret.png)
+
+![Bélier géant des fjords · Tourbe — Joueur 2 · montee](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-montee.png)
+
+![Bélier géant des fjords · Tourbe — Joueur 2 · pente](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-pente.png)
 
 ## Bélier géant des fjords · Givre
 
@@ -20,7 +26,13 @@ Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échanti
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu. Parcours avec deux clients en attente.
+Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
+
+![Bélier géant des fjords · Givre — Joueur 2 · arret](belier-fjords-givre/v1.0.0/belier-fjords-givre-arret.png)
+
+![Bélier géant des fjords · Givre — Joueur 2 · montee](belier-fjords-givre/v1.0.0/belier-fjords-givre-montee.png)
+
+![Bélier géant des fjords · Givre — Joueur 2 · pente](belier-fjords-givre/v1.0.0/belier-fjords-givre-pente.png)
 
 ## Corbeau des neiges · Suie
 
@@ -28,7 +40,7 @@ Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échanti
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu.
+Contrôle Xéno en attente. Contrôle Godot réalisé.
 
 ## Corbeau des neiges · Argent
 
@@ -36,7 +48,47 @@ Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échanti
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot en attente. Import Godot et échantillonnage des clips réussis sans rendu.
+Contrôle Xéno en attente. Contrôle Godot réalisé.
+
+## Qilin des terrasses de jade
+
+![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.0/preview.png)
+
+[Fiche 0.1.0](qilin-des-terrasses-de-jade/v0.1.0/README.md) · [Recette JSON](qilin-des-terrasses-de-jade/v0.1.0/recipe.json)
+
+Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au tapis brodé.
+
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+
+![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.0/xeno-celadon.png)
+
+![Qilin des terrasses de jade — Godot · Céladon](qilin-des-terrasses-de-jade/v0.1.0/godot-celadon.png)
+
+![Qilin des terrasses de jade — Xéno · Ambre](qilin-des-terrasses-de-jade/v0.1.0/xeno-ambre.png)
+
+![Qilin des terrasses de jade — Godot · Ambre](qilin-des-terrasses-de-jade/v0.1.0/godot-ambre.png)
+
+## Dragon-serpent des eaux d’encre
+
+![Dragon-serpent des eaux d’encre — Xéno · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](dragon-serpent-des-eaux-dencre/v0.1.0/README.md) · [Recette JSON](dragon-serpent-des-eaux-dencre/v0.1.0/recipe.json)
+
+Dragon de rivière aux longues moustaches, à collier articulé et à nage ondulante.
+
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+
+![Dragon-serpent des eaux d’encre — Xéno · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-encre.png)
+
+![Dragon-serpent des eaux d’encre — Godot · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/godot-encre.png)
+
+![Dragon-serpent des eaux d’encre — Xéno · Porcelaine](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-porcelaine.png)
+
+![Dragon-serpent des eaux d’encre — Godot · Porcelaine](dragon-serpent-des-eaux-dencre/v0.1.0/godot-porcelaine.png)
+
+## Bestiaire préhistorique
+
+[Mammouth laineux de bât et de selle et smilodon terrestre · v0.1.0](bestiaire-prehistorique/v0.1.0/README.md)
 
 ## Topi de savane
 
@@ -1007,6 +1059,16 @@ Reconstruction de la recette téléchargée et revue Godot sur sol plat ; trois 
 Première base originale d’ours brun : épaules hautes, tête abaissée, oreilles rondes, pieds plantigrades à cinq doigts et griffes. Recette téléchargée puis reconstruite, avec captures Godot.
 
 Appuis et déformations mesurés sur sol plat dans l’éditeur et Godot isolés ; sculpture et fourrure encore en revue. Autres espèces d’ours, terrain, forces, gameplay et VR non qualifiés.
+
+## Faune urbaine cyberpunk
+
+![Faune urbaine cyberpunk — capture Xéno en lumière de jour](faune-urbaine-cyberpunk/v0.1.0/preview.png)
+
+[Fiche 0.1.0](faune-urbaine-cyberpunk/v0.1.0/README.md) · [Recette JSON](faune-urbaine-cyberpunk/v0.1.0/recipe.json)
+
+Félin coursier des venelles et gecko des gaines. Quatre apparences et cinq familles de matériaux.
+
+Quatre variantes vérifiées dans Xéno et dans une extension isolée de l’enclos Godot d’Ultimate Odycer. Les 18 captures du joueur 2 couvrent le parcours automatique avec deux clients ENet.
 
 ## Puma — tête continue et pelage nuancé
 
