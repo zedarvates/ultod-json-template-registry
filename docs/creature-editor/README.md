@@ -6,6 +6,9 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Buffle africain | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/buffle-africain/v1.0.0/README.md) |
+| Rhinocéros blanc | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/rhinoceros-blanc/v1.0.0/README.md) |
+| Éléphant de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/elephant-de-savane/v1.0.0/README.md) |
 | Zèbre des Plaines | 0.1.1 | [Deux variantes Xéno](../../templates/monsters/zebre-des-plaines/v1.0.0/README.md) |
 | Girafe des Acacias | 0.1.1 | [Deux variantes Xéno](../../templates/monsters/girafe-des-acacias/v1.0.0/README.md) |
 | Lion de Savane | 0.1.1 | [Deux variantes Xéno](../../templates/monsters/lion-de-savane/v1.0.0/README.md) |

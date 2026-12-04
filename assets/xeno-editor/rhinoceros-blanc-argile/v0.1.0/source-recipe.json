@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "rhinoceros-blanc",
+  "variant": "argile",
+  "display_name": "Rhinocéros blanc",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Argile",
+    "palette": "Peau brun argile",
+    "equipment": {
+      "name": "Sangle de cuir à boucles teintées",
+      "editable_part": "rhino_arg_harnachement",
+      "hue_deg": -27,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "rhino_arg_cornes",
+      "role": "cornes",
+      "source_sha256": "6374cf2e836c6e1e1cd169c81fdadcd4622b5eeda0bd9b2f4f0c958210a9c1ac",
+      "sha256": "a3857f6ef6642ca74561a326f30ff7700ebfa5011c02c50e488177eb5d5fe575"
+    },
+    {
+      "id": "rhino_arg_corps",
+      "role": "corps",
+      "source_sha256": "48fbdad255c5c6b25986515d2e85840a635f788bd786ead3019b8d5f6d3c784f",
+      "sha256": "d3c69ff13ea6e73b795455239742cbc8adcb94c68e81c660453117f1aa85dce8"
+    },
+    {
+      "id": "rhino_arg_harnachement",
+      "role": "harnachement",
+      "source_sha256": "7fcae0f4599ecd894484fba7b445ae5d170c1bb2601ce9ba7a6fd4285252bf7e",
+      "sha256": "652e1cc87a3675378ade4134d69258f1ab971c027f2d879c1dff4262707663ae"
+    },
+    {
+      "id": "rhino_arg_oreilles",
+      "role": "oreilles",
+      "source_sha256": "4d67ac5b540522568c73bab712ab709d47e2871cf5779d101b65b0773ef470eb",
+      "sha256": "51ec916d682d197fa30ba5a99d7d486a6e1c91c0ef9592eae615cfa1e116dbc6"
+    },
+    {
+      "id": "rhino_arg_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "2d2468ba8dfb4bf3ad8cdb6f29ae0500ee8114ecb48706e1a13bc4ee4c0829df",
+      "sha256": "bd4613cc99c17e543b3af543b3f4e89f6926a01de2725208e5fecccfa93ed254"
+    },
+    {
+      "id": "rhino_arg_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "5b9cec41c83e9b4eb918eadfbce291aab1715d84ed9bcfbe9f95fe5f9449a1c1",
+      "sha256": "dbb17a7eea8415c1fb9afde13c5509cafa9b70df2c56e9f4584862d80a4cc294"
+    },
+    {
+      "id": "rhino_arg_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "b8b718286c121aff80bc12e23bcb5e19092d9f1a8e07fbb2161794ed9197dff7",
+      "sha256": "5d8ff22847abc8c74fa41e307efde0c074a695e866c01bfe294a99587750277c"
+    },
+    {
+      "id": "rhino_arg_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "ea9592a37f0eb6e59695f813aa4c676ac09219fa3d71171d22ec8203a610d024",
+      "sha256": "023761419c7e7fc19d06d295f81a824ccb1a56b222cc028dbd406c645008d839"
+    },
+    {
+      "id": "rhino_arg_queue",
+      "role": "queue",
+      "source_sha256": "31a9302f8b2eeb5aaa6ee0040f51563272fee61dc374df1d6b7f90bb2e56a09a",
+      "sha256": "80654750399aeb6d54d7559028071612282d240fb21c034cb207f1497b70a9ba"
+    },
+    {
+      "id": "rhino_arg_tete",
+      "role": "tete",
+      "source_sha256": "b9709bfb496a339325e44836118cdbb00b3b86cced8082f54663b7008c209cca",
+      "sha256": "edaacb3e6b1b04310a2071e9b92a84d9102f5d0381ef1b5d7267e48618b4d194"
+    }
+  ]
+}

@@ -6,6 +6,36 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Buffle africain
+
+![Buffle africain — capture de l’éditeur Xéno](../../assets/xeno-editor/buffle-africain-ebene/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/buffle-africain-ebene/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/buffle-africain-ebene/v0.1.0/source-recipe.json)
+
+Cornes à base épaisse, recourbées vers le haut et mufle sombre.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Rhinocéros blanc
+
+![Rhinocéros blanc — capture de l’éditeur Xéno](../../assets/xeno-editor/rhinoceros-blanc-cendre/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/rhinoceros-blanc-cendre/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/rhinoceros-blanc-cendre/v0.1.0/source-recipe.json)
+
+Deux cornes nasales, mufle large et épaules hautes.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Éléphant de savane
+
+![Éléphant de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/elephant-de-savane-ardoise/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/source-recipe.json)
+
+Grandes oreilles en éventail, deux défenses et trompe recourbée.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
 ## Zèbre des Plaines
 
 ![Zèbre des Plaines — capture de l’éditeur Xéno](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.1/preview.png)

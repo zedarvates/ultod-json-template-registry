@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_elephant_de_savane_ardoise",
+  "species_name": "Éléphant de savane · Ardoise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        2.04395,
+        1.0296
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.04395,
+        0.568425
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.04395,
+        0.10725
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.04395,
+        -0.353925
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.04395,
+        -0.8151
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        2.04395,
+        -1.276275
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "eleph_ard_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.143
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_defenses",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.018197,
+        -0.753024
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.07395,
+        0.8351
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.37605,
+        0.134975
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.4914,
+        -0.005926,
+        0.320816
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.4914,
+        -0.005926,
+        0.320816
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.4914,
+        -0.057795,
+        -0.043084
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.4914,
+        -0.057795,
+        -0.043084
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.01,
+        -0.346119,
+        0.432721
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eleph_ard_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.115658,
+        -0.222485
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:elephant-de-savane",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "7d955badbf579ee3078c51bd80a271139f02877082e0f7200d2c7ee6d887162e",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

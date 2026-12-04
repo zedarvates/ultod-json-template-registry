@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_rhinoceros_blanc_argile",
+  "species_name": "Rhinocéros blanc · Argile",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.24975,
+        0.8352
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.24975,
+        0.4611
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.24975,
+        0.087
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.24975,
+        -0.2871
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.24975,
+        -0.6612
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.24975,
+        -1.0353
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "rhino_arg_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.165923,
+        -0.695
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.116
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.06975,
+        0.6812
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.25325,
+        -0.0795
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.3717,
+        0.013861,
+        0.269426
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.3717,
+        0.013861,
+        0.269426
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.3717,
+        -0.04929,
+        -0.042388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.3717,
+        -0.04929,
+        -0.042388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.01,
+        -0.345359,
+        0.349087
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "rhino_arg_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.14975,
+        -0.324343
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:rhinoceros-blanc",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "d005dc5934e49a085604b2fa1a55599c11500c163734b5c3d872348e875e33aa",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

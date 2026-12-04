@@ -40181,6 +40181,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:buffle-africain",
+      "slug": "buffle-africain",
+      "family": "monsters",
+      "name": "buffle-africain",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/buffle-africain/v1.0.0/template.json",
+      "sha256": "e5d347decaf40f2a8145d10d7e1c562f5ecd2a2b8d66ba526100d7a2c7dd8c07",
+      "spec_checksum": "sha256:5830a985e34656109c031e2726bce4f8e458cf8fc2259f5ed2adb80f910ab578",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:busard-des-marais",
       "slug": "busard-des-marais",
       "family": "monsters",
@@ -43195,6 +43214,25 @@
       "supersedes": [
         "monsters:elemental-creature-0157@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:elephant-de-savane",
+      "slug": "elephant-de-savane",
+      "family": "monsters",
+      "name": "elephant-de-savane",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/elephant-de-savane/v1.0.0/template.json",
+      "sha256": "aab317f001446e370a0f94e15c90250431e9c8e1e2db4701b7d9c2137f7558c2",
+      "spec_checksum": "sha256:3ead8af4ee179caa43e203b9592d55ca5b547f330799b66497cdc8e1a4fe5cde",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "id": "monsters:epervier-des-bocages",
@@ -50375,6 +50413,25 @@
       "file": "templates/monsters/raie-des-failles/v1.0.0/template.json",
       "sha256": "c08b1868f4a2030b145e6831d4778cb5f7135b7fa743484b6bad5cadf5db56b0",
       "spec_checksum": "sha256:5e1fdad191126fd61f4c82e25f9ff7966968b7a61779ea9a9ee523b0769fdd05",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:rhinoceros-blanc",
+      "slug": "rhinoceros-blanc",
+      "family": "monsters",
+      "name": "rhinoceros-blanc",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/rhinoceros-blanc/v1.0.0/template.json",
+      "sha256": "3fa45f94820f6f19f4082871dc1153d7ff8f7780d9a649b4d1ef9c513101c229",
+      "spec_checksum": "sha256:a7a4e365a07d2843edddfb6745c09cf8509e70c5341c629b860523abb22944c9",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -139635,6 +139692,44 @@
       "sha256": "b5719ef446c15d0b2fece0dfa8090491d63c9f693b589b7f10ff5159bcb0a40a"
     },
     {
+      "id": "xeno-editor:buffle-africain-brun",
+      "slug": "buffle-africain-brun",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:b4b7dfd9cfed9ab56847845a8116f23ca08af74e7bebfe4e13a477ae20c3772c",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "buffle-africain-brun",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/buffle-africain-brun/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "e219a0e7a41f115349fbe7056ee01fd05a4cd40f5c0f550101fedf99ef2d87dd"
+    },
+    {
+      "id": "xeno-editor:buffle-africain-ebene",
+      "slug": "buffle-africain-ebene",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:e2ef38bbc7af66165f3b9dabf421509fd6448b4a5d3b622e5ae4e7d69146370b",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "buffle-africain-ebene",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/buffle-africain-ebene/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "b691ea38bd56356659229a0d68f0668b032d9ef600437a8eecbd50460cef91f5"
+    },
+    {
       "id": "xeno-editor:busard-des-marais-brun",
       "slug": "busard-des-marais-brun",
       "family": "xeno-editor",
@@ -140184,6 +140279,44 @@
       "file": "templates/xeno-editor/doe-original/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "e2c92674cd87f7f55d91ea6a46d7c8d4d7af6475f3205d3fc514ebf837805eab"
+    },
+    {
+      "id": "xeno-editor:elephant-de-savane-ardoise",
+      "slug": "elephant-de-savane-ardoise",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:443c7c50b7141ce2623702748493b199f850ca6bbc5d263111359bd6eccd565d",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "elephant-de-savane-ardoise",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/elephant-de-savane-ardoise/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "dcc32e0c934d921795ac69121405f24aae4984d57ec335013a2c88dcb68b6e22"
+    },
+    {
+      "id": "xeno-editor:elephant-de-savane-laterite",
+      "slug": "elephant-de-savane-laterite",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:e5eeef9986d5c06026285fea2d264c208fe8bb66b7e9f787e059e0b9a4151663",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "elephant-de-savane-laterite",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/elephant-de-savane-laterite/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "41f9787af17009575f17672c1305c8925ceb0ced9407d86b5272f3b37c353c91"
     },
     {
       "id": "xeno-editor:epervier-des-bocages-bleu-roux",
@@ -141852,6 +141985,44 @@
       "file": "templates/xeno-editor/raie-des-failles-quartz/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "ea08c75f91c76fa133a3689827944f31b176c7e889d0a10a42fb5c5b50588814"
+    },
+    {
+      "id": "xeno-editor:rhinoceros-blanc-argile",
+      "slug": "rhinoceros-blanc-argile",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:64431e9416f0d588a68d162c6fe1e563ddec4db1b2125f17ae47b97e5afbe24b",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "rhinoceros-blanc-argile",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/rhinoceros-blanc-argile/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "5e854b53e43f8f9495a3855f58842cf471f4fe14be04e77f5cfec7ca5e9866fb"
+    },
+    {
+      "id": "xeno-editor:rhinoceros-blanc-cendre",
+      "slug": "rhinoceros-blanc-cendre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:2173951eb169a5473594bbdd72622a7a9d861ea58491d5ef9d27415ca66ab019",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "rhinoceros-blanc-cendre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/rhinoceros-blanc-cendre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "8fbabe05202ae66ece8746b8035ada0563b7d5cf63975e7134952bb27e7600aa"
     },
     {
       "id": "xeno-editor:roncepelage-chataigne",

@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "elephant-de-savane",
+  "variant": "ardoise",
+  "display_name": "Éléphant de savane",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Ardoise",
+    "palette": "Peau gris ardoise",
+    "equipment": {
+      "name": "Sangle de cuir à boucles teintées",
+      "editable_part": "eleph_ard_harnachement",
+      "hue_deg": 24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "eleph_ard_corps",
+      "role": "corps",
+      "source_sha256": "582a68563d8a42d2fc932168e50661ad68736aebed7384ac60cf4e586bbd1602",
+      "sha256": "e72f74e2ed5c10fc09cdc881eb8cd0fc0ebf9609bb98f44603805ac64f4dcef7"
+    },
+    {
+      "id": "eleph_ard_defenses",
+      "role": "defenses",
+      "source_sha256": "20630020615cb9d4a568b7a89d1f7bd2692d6c0e1940198a5cda0296ca96bde1",
+      "sha256": "f9c945be2b5bd7628e9442bc9bdd13d8515f96785e729ad5392c4967096dfb98"
+    },
+    {
+      "id": "eleph_ard_harnachement",
+      "role": "harnachement",
+      "source_sha256": "36f5db072c06e0ad66765493716460017e31946279967e85b66a8a067754a251",
+      "sha256": "5392d9bd589ba5907854eed9d261445ce52b65d801cebd8fb3dae15aba3ca91b"
+    },
+    {
+      "id": "eleph_ard_oreilles",
+      "role": "oreilles",
+      "source_sha256": "064b6a5142dabacbc1552c7294266ca32d8fd5fa73f0570274252550fd27fa02",
+      "sha256": "08ce1df54eb3e701ef648c637c67a818e324dddce5a019d2c3dea57d10c61307"
+    },
+    {
+      "id": "eleph_ard_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "02dddb9ec88ae26d2f4041c28918c090dfca2d6576ae065411c8ae2f7bce4c90",
+      "sha256": "e4608bcfa25c8ad4a56f3d05d42275e03674059d1e296842b7c920f97a1b92be"
+    },
+    {
+      "id": "eleph_ard_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "272d17beae4595d45f6901f72fb315bf1fcda47277dea482a341f19f45855e5a",
+      "sha256": "3a907584953cd35b0446165cf9a717a9b7bebb42f8c8c75579732ab5c3b8e2a3"
+    },
+    {
+      "id": "eleph_ard_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "cde29f30a8adfad75699be1797d24c561809994136a4944c285b54debc4981a6",
+      "sha256": "ed460f91ab2757ae247ba403d194e81ca9535c5bba768796079561c9ef0d1e77"
+    },
+    {
+      "id": "eleph_ard_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "444ee6a2c68d4566d157b428a24b7b4cd0b6e17989d2d04e668864437ccd77da",
+      "sha256": "fd575bc594cfcdf8dd616921787a5d61a901437b39b1f5157a02845acf3eb5ca"
+    },
+    {
+      "id": "eleph_ard_queue",
+      "role": "queue",
+      "source_sha256": "2b572be3d9822e6048c3469a8e63286d52d2cb5e3cdcb1be82f9bad7b9012849",
+      "sha256": "efe2fc58606430e881b47487498315fcf7de08292a305f2d21619a6d5cbe1846"
+    },
+    {
+      "id": "eleph_ard_tete",
+      "role": "tete",
+      "source_sha256": "96913f138a661a00e6b9b740045c3dd0365ca80c05a22d05adc4a63b407effa7",
+      "sha256": "847c8e5c20517661777f123dc3017883777e6dc49f9c3ef05f94362206c69f3e"
+    }
+  ]
+}

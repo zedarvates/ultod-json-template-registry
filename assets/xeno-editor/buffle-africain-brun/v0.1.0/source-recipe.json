@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "buffle-africain",
+  "variant": "brun",
+  "display_name": "Buffle africain",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brun",
+    "palette": "Robe brun acajou",
+    "equipment": {
+      "name": "Sangle de cuir à boucles teintées",
+      "editable_part": "buffle_bru_harnachement",
+      "hue_deg": -24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "buffle_bru_cornes",
+      "role": "cornes",
+      "source_sha256": "810a58d75b2c693ecd4b3a4c26fa317e143754f8978c1fca29af9c233d26118a",
+      "sha256": "ebad70f13a724fd5239e6bec62f3254529f630095ac418f6c9e469d2770d0dab"
+    },
+    {
+      "id": "buffle_bru_corps",
+      "role": "corps",
+      "source_sha256": "8aec289b4f8f611ecd7abea9672bfd662bddf2ec76ddbad90a1ad31113ef63ce",
+      "sha256": "3502df8a36079784cbeef1edd8096f1c533650cec93a7d3c39b0d82bbe68b105"
+    },
+    {
+      "id": "buffle_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "303392a166410277ecfd5dbb4099681f03388d66d39cc1c01be4bc3e3d32091c",
+      "sha256": "51d2d673796a40363d5785200afb34d8a8aa4f3d6a507640824c405b1f9cd995"
+    },
+    {
+      "id": "buffle_bru_oreilles",
+      "role": "oreilles",
+      "source_sha256": "31c2117b64d8e8045866784bc9ed55cc0688eb6f4e8a574ca6784634fe58d364",
+      "sha256": "b6bf96002b80f98b2ead8662bd96fdccb0ddc142ca94d9ff647a82c213b5107e"
+    },
+    {
+      "id": "buffle_bru_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "a15f8372a23e502f4eb145b48872bcc29a3979419ef65b73cf391fab19d7d43f",
+      "sha256": "cb3e10e9a2e2d468856019f31df07ffea89af79a43dba73ec34280e4a583cfaf"
+    },
+    {
+      "id": "buffle_bru_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "f562cfe3abfafe134bb6956a6732d35afd87070d063f8c4f5d6a5f97bdab7261",
+      "sha256": "50a8dbb407b382fe8fd31e1aa50139de5af554bffd9e27be6fe232cf524822ba"
+    },
+    {
+      "id": "buffle_bru_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "ae3d6f158f114ce367a93e6556d953fc149ec0b1d8be8408fb558b5577ff5fd2",
+      "sha256": "0aa735c9bfe14827ce7c2a38e09fd7527d9d4205b29c200205056271300e3d9f"
+    },
+    {
+      "id": "buffle_bru_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "841bbbcea3817c573731c257ea2d42c7eb514221d4597bc09c6a43db7be47f93",
+      "sha256": "75fe2bd7f65eb8f531802a8ee083583ba6e81c415306a8160c2af06fb6a44f8f"
+    },
+    {
+      "id": "buffle_bru_queue",
+      "role": "queue",
+      "source_sha256": "df61f31469f966bf7472dc885b200df98eef1ab97bb7826292e5f962a4e7d77a",
+      "sha256": "cb21dd28112339db53840d5bdca7b0573347ccfbaac1dc61e6218e8f012e3870"
+    },
+    {
+      "id": "buffle_bru_tete",
+      "role": "tete",
+      "source_sha256": "18bdbf450d41e66f55438b3894e01b1dc15878421e69dc4f4c373770344353d5",
+      "sha256": "d60e650a7b2537afc5535c2671ecd33023c48f166042897c00b0602023105add"
+    }
+  ]
+}
