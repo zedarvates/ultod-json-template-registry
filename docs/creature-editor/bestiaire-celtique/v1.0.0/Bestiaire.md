@@ -1,0 +1,14 @@
+# Bestiaire des landes et des gués
+
+Créatures originales pour Ultimate Odycer. Les inspirations ci-dessous servent à la création du jeu.
+
+| Créature | Inspiration et signe distinctif | Locomotion | Aptitude à la monte |
+|---|---|---|---|
+| Grand cerf des gués | Le cerf-guide des chasses merveilleuses. Au bord de l’eau, il gratte la première dalle immergée du sabot avant d’y poser son poids. Ses andouillers se divisent au-dessus du front. | Pas mesuré sous les chênes, foulées plus courtes sur les pierres, demi-tour en plusieurs appuis. | Monture forestière pour un cavalier. Le tapis épouse les flancs et l’assise recule derrière le garrot pour dégager la nuque. |
+| Loutre des sources | Les offrandes de bronze aux eaux vives. Une raie couleur de monnaie court de l’épaule vers la croupe quand elle plonge. | À terre, quatre appuis bas. À l’entrée de l’eau, les antérieurs se replient, le bassin puis la queue prennent le relais. | Trop petite. Sa piste dans l’eau est visible depuis la berge. |
+| Jument du reflux | Les chevaux d’eau des récits insulaires. Sa crinière garde la marque du niveau atteint par la dernière marée. | Trot dans les prés salés puis nage, les naseaux à fleur d’eau. | Monture de rive pour une traversée courte. Elle revient spontanément à son point de mise à l’eau au jusant. |
+| Verrat du gland noir | Le sanglier de la chasse impossible et les glandées sous les vieux chênes. La terre de ses boutis prend un reflet bleu à la tombée du jour. | Marche fouisseuse, accélération en ligne droite, virage large. | Inapte. Son dos plonge dès qu’il engage le groin sous une racine. |
+| Courlis des tertres | Le cri du courlis dans la lande et les portes de tertres qui s’ouvrent au crépuscule. Il sonde la tourbe juste avant qu’une source oubliée reparaisse. | Échassement dans les joncs, envol oblique puis long vol plané. | Inapte en raison de sa taille et de ses os fins. |
+| Chien de la lisière blanche | Les meutes de l’Autre Monde. Sous les branches basses, seules ses oreilles rousses restent visibles dans la brume. | Trot silencieux en file, bonds courts au-dessus des fossés. | Chien de piste. Son dos étroit et sa façon de se glisser sous les branches excluent la selle. |
+| Bœuf des pierres levées | Le bétail merveilleux et les chemins entre mégalithes. Le lichen de ses cornes porte la même couleur que la pierre où il a passé la nuit. | Pas lent, appuis larges dans la tourbe, arrêt avant les dalles branlantes. | Monture de bât pour charges équilibrées. Ses cornes horizontales limitent son passage entre deux chênes. |
+| Anguille du seuil | Le gué comme passage vers l’Autre Monde. Ses ocelles pâles semblent immobiles tandis que le reste du corps remonte le courant. | Ondulation latérale entre les racines noyées, reptation brève sur la vase humide. | Inapte. Elle se faufile dans des interstices de quelques doigts. |

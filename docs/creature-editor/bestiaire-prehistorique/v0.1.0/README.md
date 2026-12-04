@@ -1,5 +1,7 @@
 # Mammouth laineux et smilodon · v0.1.0
 
+[Essai de persistance du bât avec les régions du 4 décembre](PERSISTANCE-BAT-2026-12-04.md)
+
 [Bestiaire et places de monte](BESTIAIRE.md) · [Résultats détaillés](ESSAIS.md) · [Télécharger les quatre génomes, les recettes, les pièces et les clips](Bestiaire-Xeno-v0.1.0.zip)
 
 Le mammouth porte un tapis de laine et une selle à armature de bois derrière les épaules. Les deux sacoches se détachent séparément. Le smilodon porte un collier de cuir à plaques d’os. Les robes proposées sont Acajou, Givre, Ocre et Schiste. Chaque équipement possède deux palettes (rotation de teinte de 0° ou 75°).

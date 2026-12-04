@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "dik-dik",
+  "variant": "cannelle",
+  "display_name": "Dik-dik",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cannelle",
+    "palette": "Pelage brun cannelle",
+    "equipment": {
+      "name": "Sangle fine à boucles teintées",
+      "editable_part": "dikdik_can_harnachement",
+      "hue_deg": -28,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "dikdik_can_cornes",
+      "role": "cornes",
+      "source_sha256": "85df73b4c20011eb1083d32e03379ee6818076cee8db39e79242280b902692a6",
+      "sha256": "3c33d6b97458c44ec1d8cc97456914953aa326625892ab75287c4621c04f5da0"
+    },
+    {
+      "id": "dikdik_can_corps",
+      "role": "corps",
+      "source_sha256": "42cb6212c5ed1e01877c8a34a45d4d8192d62c246c18d375225af1f61ad551f2",
+      "sha256": "47e37edd066f67271e32750e7dcf96a399035578065545655daa189c3e5b34a8"
+    },
+    {
+      "id": "dikdik_can_cou",
+      "role": "cou",
+      "source_sha256": "d2a3596746a7f1f40c998fb5406720ce3b6677e7a4c04c0cfd2293b77dff7b90",
+      "sha256": "7b878e3cd071d930a0ee3453bc5f94da98d16655bf2bda7e323b16819dd63725"
+    },
+    {
+      "id": "dikdik_can_harnachement",
+      "role": "harnachement",
+      "source_sha256": "90096296961ce7db9b433a509d7f22282bd023804425702e8355c5ef62a510ff",
+      "sha256": "3cc914254f07b821eed6da1d0130999430201b78094da29963f67850fc2009f4"
+    },
+    {
+      "id": "dikdik_can_oreilles",
+      "role": "oreilles",
+      "source_sha256": "e87353c68d142a223b6909c7e9115eaa581cd6b611495948a4f1ad09f7638804",
+      "sha256": "aebeea87f8111fd1a8386627990f27b11735fe21c4d28e21f44cc5d675c94342"
+    },
+    {
+      "id": "dikdik_can_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "2e9c41bc5e6403db58a5eff23395a401ec3e65089fc7fa7fca1fa88796391e06",
+      "sha256": "0842ab02a9403f3d63d2cc85fdf9534fddac2190e6dcaaa0116880e28ed576a6"
+    },
+    {
+      "id": "dikdik_can_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "5d25f332f3e1e12adf352fc0281c7b1df826a9680db5dadad07cf2925aa19e17",
+      "sha256": "6335a4472a8eede2d3b1b5540a57c964a4750f430296edbfdb545fbfa7026cbb"
+    },
+    {
+      "id": "dikdik_can_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "13b04ea2b054e009c16c472e5c9b0866087576ef4a0696848e7aaa2ee30c3757",
+      "sha256": "6a994457eb0265282c74c073264a7802e6b0394ea0d6ed2d5cf64d6d4bdd538d"
+    },
+    {
+      "id": "dikdik_can_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "17a44d85a12e15271b8add649f9728c42815d8b2d7e039ae2995633d95fdca1b",
+      "sha256": "92e984c764d9cef9ba602f027a562b8f517a5b1bbda32f3b6c350a166efd2b94"
+    },
+    {
+      "id": "dikdik_can_queue",
+      "role": "queue",
+      "source_sha256": "10dac0f65cfe2e62029ccd1cdbafd8af23f492a585792c3d60485c2a880b4ddb",
+      "sha256": "59bb59d19d6622898ec7122e39b32608dc739bd5926ea69b2872055c905d18d1"
+    },
+    {
+      "id": "dikdik_can_tete",
+      "role": "tete",
+      "source_sha256": "4a50c7edb42585bd77805c98e89ea2be144023366f96a54defa3bf80463f3bec",
+      "sha256": "50721c449f6faf0b2b9481b1d5581fc1bb766d0f50ac87e5e9fd3aaa8ec2abbb"
+    }
+  ]
+}

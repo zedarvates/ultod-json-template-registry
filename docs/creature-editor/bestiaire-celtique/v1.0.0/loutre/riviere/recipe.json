@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "name": "Loutre des sources — Rivière",
+  "parts": [
+    {
+      "id": "source_riviere_corps",
+      "node": "corps",
+      "path": "parts/source_riviere_corps.glb",
+      "hues": {
+        "pelage": "#574538",
+        "reflet": "#b46a41"
+      }
+    },
+    {
+      "id": "source_riviere_amulette",
+      "node": "amulette",
+      "path": "parts/source_riviere_amulette.glb",
+      "hues": {
+        "bronze": "#b47f46",
+        "cordon": "#5b402e"
+      }
+    }
+  ],
+  "clips": [
+    "Marche",
+    "Entree_eau",
+    "Nage",
+    "Sortie_eau"
+  ],
+  "export_sha256": "5a1f4519d90d01a34e778a5da01bc906a86d68549418e013dab73eb929f6b915",
+  "neck_attachment": "Cou",
+  "wet_reflection": "Reflets_cuivres"
+}

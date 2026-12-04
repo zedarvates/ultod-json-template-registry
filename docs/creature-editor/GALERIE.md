@@ -8,11 +8,13 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ## Bélier géant des fjords · Tourbe
 
+![Bélier géant des fjords · Tourbe — capture Xéno](belier-fjords-tourbe/v1.0.0/preview.png)
+
 [Fiche 1.0.0](belier-fjords-tourbe/v1.0.0/README.md) · [Recette JSON](belier-fjords-tourbe/v1.0.0/recipe.json)
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
+Contrôle Xéno réalisé. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
 
 ![Bélier géant des fjords · Tourbe — Joueur 2 · arret](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-arret.png)
 
@@ -22,11 +24,13 @@ Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux client
 
 ## Bélier géant des fjords · Givre
 
+![Bélier géant des fjords · Givre — capture Xéno](belier-fjords-givre/v1.0.0/preview.png)
+
 [Fiche 1.0.0](belier-fjords-givre/v1.0.0/README.md) · [Recette JSON](belier-fjords-givre/v1.0.0/recipe.json)
 
 Monture des corniches de Skeld.
 
-Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
+Contrôle Xéno réalisé. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
 
 ![Bélier géant des fjords · Givre — Joueur 2 · arret](belier-fjords-givre/v1.0.0/belier-fjords-givre-arret.png)
 
@@ -36,37 +40,80 @@ Contrôle Xéno en attente. Contrôle Godot réalisé. Parcours avec deux client
 
 ## Corbeau des neiges · Suie
 
+![Corbeau des neiges · Suie — capture Xéno](corbeau-des-neiges-suie/v1.0.0/preview.png)
+
 [Fiche 1.0.0](corbeau-des-neiges-suie/v1.0.0/README.md) · [Recette JSON](corbeau-des-neiges-suie/v1.0.0/recipe.json)
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot réalisé.
+Contrôle Xéno réalisé. Contrôle Godot réalisé.
 
 ## Corbeau des neiges · Argent
+
+![Corbeau des neiges · Argent — capture Xéno](corbeau-des-neiges-argent/v1.0.0/preview.png)
 
 [Fiche 1.0.0](corbeau-des-neiges-argent/v1.0.0/README.md) · [Recette JSON](corbeau-des-neiges-argent/v1.0.0/recipe.json)
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot réalisé.
+Contrôle Xéno réalisé. Contrôle Godot réalisé.
+
+## Dik-dik
+
+![Dik-dik — capture de l’éditeur Xéno](../../assets/xeno-editor/dik-dik-grison/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/dik-dik-grison/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/dik-dik-grison/v0.1.0/source-recipe.json)
+
+Petite antilope au museau effilé, à touffe frontale et aux yeux cerclés de crème.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Bubale de savane
+
+![Bubale de savane — capture de l’éditeur Xéno](../../assets/xeno-editor/bubale-de-savane-laterite/v0.1.0/preview.png)
+
+[Fiche 0.1.0](../../templates/xeno-editor/bubale-de-savane-laterite/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/bubale-de-savane-laterite/v0.1.0/source-recipe.json)
+
+Antilope au garrot haut, au long chanfrein et aux cornes coudées.
+
+Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose statique.
+
+## Bestiaire celtique des gués et des sources
+
+[Bestiaire et essais, version 1.0.0](bestiaire-celtique/v1.0.0/README.md) · [Huit créatures et leurs aptitudes](bestiaire-celtique/v1.0.0/Bestiaire.md)
+
+![Grand cerf des gués dans Godot](bestiaire-celtique/v1.0.0/cerf/ecorce/godot.png)
+![Loutre des sources dans Godot](bestiaire-celtique/v1.0.0/loutre/cuivre/godot.png)
 
 ## Qilin des terrasses de jade
 
-![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.0/preview.png)
+![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.1/preview.png)
 
-[Fiche 0.1.0](qilin-des-terrasses-de-jade/v0.1.0/README.md) · [Recette JSON](qilin-des-terrasses-de-jade/v0.1.0/recipe.json)
+[Fiche 0.1.1](qilin-des-terrasses-de-jade/v0.1.1/README.md) · [Recette JSON](qilin-des-terrasses-de-jade/v0.1.1/recipe.json)
 
 Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au tapis brodé.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Le cavalier animé, la couleur de la robe et les cinq couleurs du harnachement ont été contrôlés par le client observateur au trot, contre la traverse et dans le virage. Les deux robes ont également été montées dans une adaptation locale de l’enclos de test, avec hôte ENet et client observateur distinct. Le registre de test utilise le profil de monte horse_basic. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno. Les deux clients ont remis leur rapport avant de se déconnecter successivement. Les journaux du serveur, du cavalier et de l’observateur ont été contrôlés sans erreur ni avertissement.
 
-![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.0/xeno-celadon.png)
+![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.1/xeno-celadon.png)
 
-![Qilin des terrasses de jade — Godot · Céladon](qilin-des-terrasses-de-jade/v0.1.0/godot-celadon.png)
+![Qilin des terrasses de jade — Godot · Céladon](qilin-des-terrasses-de-jade/v0.1.1/godot-celadon.png)
 
-![Qilin des terrasses de jade — Xéno · Ambre](qilin-des-terrasses-de-jade/v0.1.0/xeno-ambre.png)
+![Qilin des terrasses de jade — Joueur 2 · Céladon · trot](qilin-des-terrasses-de-jade/v0.1.1/celadon-marche.png)
 
-![Qilin des terrasses de jade — Godot · Ambre](qilin-des-terrasses-de-jade/v0.1.0/godot-ambre.png)
+![Qilin des terrasses de jade — Joueur 2 · Céladon · contact avec la clôture](qilin-des-terrasses-de-jade/v0.1.1/celadon-barriere.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Céladon · virage](qilin-des-terrasses-de-jade/v0.1.1/celadon-virage.png)
+
+![Qilin des terrasses de jade — Xéno · Ambre](qilin-des-terrasses-de-jade/v0.1.1/xeno-ambre.png)
+
+![Qilin des terrasses de jade — Godot · Ambre](qilin-des-terrasses-de-jade/v0.1.1/godot-ambre.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Ambre · trot](qilin-des-terrasses-de-jade/v0.1.1/ambre-marche.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Ambre · contact avec la clôture](qilin-des-terrasses-de-jade/v0.1.1/ambre-barriere.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Ambre · virage](qilin-des-terrasses-de-jade/v0.1.1/ambre-virage.png)
 
 ## Dragon-serpent des eaux d’encre
 
@@ -76,7 +123,7 @@ Deux robes, équipements éditables et trois animations exportées dans chaque G
 
 Dragon de rivière aux longues moustaches, à collier articulé et à nage ondulante.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
 
 ![Dragon-serpent des eaux d’encre — Xéno · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-encre.png)
 

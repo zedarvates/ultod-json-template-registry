@@ -2,9 +2,11 @@
 
 Éclaireur des nuits polaires, équipé pour le courrier.
 
-Contrôle Xéno en attente. Contrôle Godot réalisé.
+Contrôle Xéno réalisé. Contrôle Godot réalisé.
 
 [Génome Xéno](genome.json) · [Recette](recipe.json) · [Pièces GLB](parts/) · [Catalogue des pièces](registration.json) · [Modèle animé](assembled.glb)
+
+![Vue Xéno](preview.png)
 
 ![Vue Godot](godot-preview.png)
 

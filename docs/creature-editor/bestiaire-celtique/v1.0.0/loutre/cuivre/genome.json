@@ -1,0 +1,82 @@
+{
+  "species_id": "uo_loutre_sources_cuivre",
+  "species_name": "Loutre des sources — Cuivre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "radius": 0.015,
+      "flexibility": 0.25
+    },
+    {
+      "pos": [
+        0,
+        1,
+        -0.05
+      ],
+      "radius": 0.015,
+      "flexibility": 0.25
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "source_cuivre_corps",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "source_cuivre_amulette",
+      "attach_point": "spine:0",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:loutre-des-sources",
+    "recipe": "recipe.json",
+    "recipe_sha256": "e1ad7b2684a92bf790f873894eae134d9675dd587570f885690262a176f49586",
+    "server_sources": [],
+    "scope": "Pièces éditables et assemblage articulé de revue."
+  }
+}

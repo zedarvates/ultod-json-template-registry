@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_bubale_de_savane_paille",
+  "species_name": "Bubale de savane · Paille",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.08,
+        0.567971
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.08,
+        0.320273
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.08,
+        0.072574
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.08,
+        -0.175124
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.08,
+        -0.422823
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.08,
+        -0.670521
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "bubale_pai_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.942427,
+        -0.230176
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.072574
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.218163,
+        -0.188436
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.434823
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.649794,
+        -0.166002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.2048,
+        0.029097,
+        0.147717
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.2048,
+        0.029097,
+        0.147717
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.2048,
+        0.004275,
+        -0.041177
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.2048,
+        0.004275,
+        -0.041177
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.008,
+        -0.24779,
+        0.264614
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "bubale_pai_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.568566,
+        -0.308207
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:bubale-de-savane",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "077b9147c4c48f3ef38aaa44c79c53f74817e4e8a50a1b03be1066fe46c58f30",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
