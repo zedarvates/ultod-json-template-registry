@@ -1,0 +1,69 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "uo_urban_felin_graphite",
+      "name": "Félin coursier des venelles · Graphite",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "uo_urban_felin_graphite",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/uo_urban_felin_graphite.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "98146eee8f84820d518fe89cc768760a4474f1234add01d48c5e5f90cdb6e009",
+      "bytes": 121844,
+      "triangles": 2666,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive",
+        "source": "Félin coursier des venelles · Graphite"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "uo_urban_felin_graphite": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "Corps articulé équipé, matériaux distincts dans le GLB."
+      }
+    }
+  }
+}

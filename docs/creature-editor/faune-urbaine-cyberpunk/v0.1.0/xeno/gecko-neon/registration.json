@@ -1,0 +1,69 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "uo_urban_gecko_neon",
+      "name": "Gecko des gaines · Néon",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "uo_urban_gecko_neon",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/uo_urban_gecko_neon.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "3e6a14d2692ea8103df2ef2e0d39f5339e973ea5fc4455c8ae466ca8a9f35081",
+      "bytes": 109760,
+      "triangles": 2244,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive",
+        "source": "Gecko des gaines · Néon"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "uo_urban_gecko_neon": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "Corps articulé équipé, matériaux distincts dans le GLB."
+      }
+    }
+  }
+}

@@ -996,6 +996,14 @@ Première base originale d’ours brun : épaules hautes, tête abaissée, oreil
 
 Appuis et déformations mesurés sur sol plat dans l’éditeur et Godot isolés ; sculpture et fourrure encore en revue. Autres espèces d’ours, terrain, forces, gameplay et VR non qualifiés.
 
+## Faune urbaine cyberpunk
+
+[Fiche 0.1.0](faune-urbaine-cyberpunk/v0.1.0/README.md) · [Recette JSON](faune-urbaine-cyberpunk/v0.1.0/recipe.json)
+
+Félin coursier des venelles et gecko des gaines. Quatre apparences et cinq familles de matériaux.
+
+Les quatre GLB animés ont été mesurés. Les captures Xéno et la session Godot à deux joueurs sont en attente.
+
 ## Puma — tête continue et pelage nuancé
 
 ![Puma — tête continue et pelage nuancé — capture Godot de la recette reconstruite](cougar-original/v0.2.0/preview.png)
