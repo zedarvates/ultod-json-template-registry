@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "10d1c0e0792027d72d03b43fb7cd3ab66345066a99f4a056cdd472ddfd81a2fa",
+    "catalog_sha256": "9fed9e8262d6e300c268dc7c5358fb1acd843381d857f5b9861e4c967af57535",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -10384,6 +10384,198 @@
       }
     },
     {
+      "ref": "classes:warion-assassin@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-assassin",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-double-strike@1.0.0",
+        "spells:warion-blade-dance@1.0.0",
+        "spells:warion-shadow-jump@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-assassin/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-assassin/v1.0.0/template.json",
+        "sha256": "0a4cc3658494d3fabafe597e10bdcba4c6c82fcef800a5447ac9a47432224259"
+      }
+    },
+    {
+      "ref": "classes:warion-chanter@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-chanter",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-staff-strike@1.0.0",
+        "spells:warion-life-mantra@1.0.0",
+        "spells:warion-staff-sweep@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-chanter/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-chanter/v1.0.0/template.json",
+        "sha256": "8de560d7aae872e772ea158851ad07410ed17b5c9cf4684e7eb51157d7903560"
+      }
+    },
+    {
+      "ref": "classes:warion-cleric@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-cleric",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-light-strike@1.0.0",
+        "spells:warion-healing-blessing@1.0.0",
+        "spells:warion-smite@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-cleric/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-cleric/v1.0.0/template.json",
+        "sha256": "d67c1970da727a5fa125ed48417753298f38c6f55198d21c26591c88982758dc"
+      }
+    },
+    {
+      "ref": "classes:warion-elementalist@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-elementalist",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-ice-lance@1.0.0",
+        "spells:warion-lightning-bolt@1.0.0",
+        "spells:warion-elemental-nova@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-elementalist/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-elementalist/v1.0.0/template.json",
+        "sha256": "25de5ea5d2a3d939f65d3fc730e0be2bf7413efb6200080dcac9c5d1eaa6abd3"
+      }
+    },
+    {
+      "ref": "classes:warion-gladiator@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-gladiator",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-crush@1.0.0",
+        "spells:warion-whirlwind@1.0.0",
+        "spells:warion-leap@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-gladiator/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-gladiator/v1.0.0/template.json",
+        "sha256": "075c966b43484710916ca64a097ebde6f74482db67311df575477d4fc9645256"
+      }
+    },
+    {
+      "ref": "classes:warion-ranger@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-ranger",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-aimed-shot@1.0.0",
+        "spells:warion-piercing-arrow@1.0.0",
+        "spells:warion-arrow-volley@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-ranger/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-ranger/v1.0.0/template.json",
+        "sha256": "beab3676f9297ff12adc8f2aa64f306558e5602514710c36efffd416f938a843"
+      }
+    },
+    {
+      "ref": "classes:warion-sorcerer@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-sorcerer",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-flame-lash@1.0.0",
+        "spells:warion-fire-burst@1.0.0",
+        "spells:warion-inferno@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-sorcerer/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-sorcerer/v1.0.0/template.json",
+        "sha256": "bab3bf8f69dc318969ad6f30e78e4de28a4be07ef0455b2801c3c3121a98a613"
+      }
+    },
+    {
+      "ref": "classes:warion-templar@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "warion-templar",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:warion-shield-bash@1.0.0",
+        "spells:warion-holy-wave@1.0.0",
+        "spells:warion-divine-charge@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/warion-templar/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/warion-templar/v1.0.0/template.json",
+        "sha256": "a2790dc39fa7e9a13690024e40ef9012e31a27491ac836fe44927720cd700026"
+      }
+    },
+    {
       "ref": "classes:warlock@0.1.0",
       "kind": "class-template",
       "family": "classes",
@@ -10534,6 +10726,24 @@
       "source": {
         "file": "templates/schemas/classes/v1.1.0/schema.json",
         "sha256": "1f8be3964994943c16c06cb3b31f48d37ed833418f77509c586b64731f991a44"
+      }
+    },
+    {
+      "ref": "classes@1.2.0",
+      "kind": "json-schema",
+      "family": null,
+      "slug": null,
+      "version": "1.2.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-schema-v1",
+      "intended_consumers": [],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/schemas/classes/v1.2.0/schema.json",
+      "source": {
+        "file": "templates/schemas/classes/v1.2.0/schema.json",
+        "sha256": "2818896bca1ea18f8d274fb1489be691fcfae29ed4754e4d3e7de4ab457302ff"
       }
     },
     {
@@ -144714,6 +144924,486 @@
       }
     },
     {
+      "ref": "spells:warion-aimed-shot@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-aimed-shot",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-aimed-shot/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-aimed-shot/v1.0.0/template.json",
+        "sha256": "f031f72a9c784beb2bcec906478821d6035c63cef84c3cc6c9525abbcf300324"
+      }
+    },
+    {
+      "ref": "spells:warion-arrow-volley@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-arrow-volley",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-arrow-volley/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-arrow-volley/v1.0.0/template.json",
+        "sha256": "26c37957a6430d88b3f0f74d3dd029182bb454cd6b768c1680559712bc4633ef"
+      }
+    },
+    {
+      "ref": "spells:warion-blade-dance@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-blade-dance",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-blade-dance/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-blade-dance/v1.0.0/template.json",
+        "sha256": "0c9f0ad7d322f2d36d71cc26cd668a9f0d2bcab80984559465153039a20e772f"
+      }
+    },
+    {
+      "ref": "spells:warion-crush@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-crush",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-crush/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-crush/v1.0.0/template.json",
+        "sha256": "d4e447dea446710eacf228e8664581261f27ad4a6afadd9244dc5ea54ed7c46d"
+      }
+    },
+    {
+      "ref": "spells:warion-divine-charge@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-divine-charge",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-divine-charge/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-divine-charge/v1.0.0/template.json",
+        "sha256": "84b162c515410f544a4ce3daae10ba2ccdca69bacbdeec003436cf5601af8444"
+      }
+    },
+    {
+      "ref": "spells:warion-double-strike@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-double-strike",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-double-strike/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-double-strike/v1.0.0/template.json",
+        "sha256": "39e537ee87ab479ea9edd891348ee9f678a80d9bccd23c11ae5063a072234055"
+      }
+    },
+    {
+      "ref": "spells:warion-elemental-nova@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-elemental-nova",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-elemental-nova/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-elemental-nova/v1.0.0/template.json",
+        "sha256": "68baab038c58b464e61e6da3f5a41d89485e33a968b0bfd01305db3909c1cf2a"
+      }
+    },
+    {
+      "ref": "spells:warion-fire-burst@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-fire-burst",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-fire-burst/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-fire-burst/v1.0.0/template.json",
+        "sha256": "2ab1ad4d14e934d6e05d1c44f89b16acf557e6b6aeff181dfa288e2c9cdc512a"
+      }
+    },
+    {
+      "ref": "spells:warion-flame-lash@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-flame-lash",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-flame-lash/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-flame-lash/v1.0.0/template.json",
+        "sha256": "f8f164b7716bfed893802130a646dfbb7b463f938026f1658febe590a09f8121"
+      }
+    },
+    {
+      "ref": "spells:warion-healing-blessing@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-healing-blessing",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-healing-blessing/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-healing-blessing/v1.0.0/template.json",
+        "sha256": "8e612c692728100875bb10a845e88c47d950b1b9d822d752830ac0b53c2f7f10"
+      }
+    },
+    {
+      "ref": "spells:warion-holy-wave@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-holy-wave",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-holy-wave/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-holy-wave/v1.0.0/template.json",
+        "sha256": "97591d5d6e8912d91ba4ce727eb0bab8f3df00101beeb8e8c46458b8df89ee2b"
+      }
+    },
+    {
+      "ref": "spells:warion-ice-lance@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-ice-lance",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-ice-lance/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-ice-lance/v1.0.0/template.json",
+        "sha256": "dc30207bf59b482638813e39283626a60de1e3376f49cae13f9f27728f382318"
+      }
+    },
+    {
+      "ref": "spells:warion-inferno@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-inferno",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-inferno/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-inferno/v1.0.0/template.json",
+        "sha256": "b4e2424cbb4b9bbc9d72c25713616b439448d63679a231f069c9e42ba3ffa671"
+      }
+    },
+    {
+      "ref": "spells:warion-leap@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-leap",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-leap/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-leap/v1.0.0/template.json",
+        "sha256": "63d3a1b0297095c5f670a914f1b1c67da08488ca04285dbbf34f5539aa7e12fd"
+      }
+    },
+    {
+      "ref": "spells:warion-life-mantra@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-life-mantra",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-life-mantra/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-life-mantra/v1.0.0/template.json",
+        "sha256": "60e140b3a8974ae9a1a4bc8e762187fdf1113b09f818a95659f32da0d6587106"
+      }
+    },
+    {
+      "ref": "spells:warion-light-strike@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-light-strike",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-light-strike/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-light-strike/v1.0.0/template.json",
+        "sha256": "c10c161c6a876dd2127e7d5b16495f83ba0bc0a11f7e913c9bad98d028d37f63"
+      }
+    },
+    {
+      "ref": "spells:warion-lightning-bolt@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-lightning-bolt",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-lightning-bolt/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-lightning-bolt/v1.0.0/template.json",
+        "sha256": "85c0bb6477ff410b67d916d703da840b1d4222c7bb7f09f54441e4bc874940cd"
+      }
+    },
+    {
+      "ref": "spells:warion-piercing-arrow@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-piercing-arrow",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-piercing-arrow/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-piercing-arrow/v1.0.0/template.json",
+        "sha256": "3363f2d1113eea9a1866261f33207f26f40f8e47edccd2ae607bb10508e69361"
+      }
+    },
+    {
+      "ref": "spells:warion-shadow-jump@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-shadow-jump",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-shadow-jump/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-shadow-jump/v1.0.0/template.json",
+        "sha256": "60ad8ef0ab923d47a71b403f6dc62460005959d4e56d151c3ad99efd49f4db28"
+      }
+    },
+    {
+      "ref": "spells:warion-shield-bash@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-shield-bash",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-shield-bash/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-shield-bash/v1.0.0/template.json",
+        "sha256": "29ab79ddf3bff9805aa8f810267fcf95c57109af7cd4a4f18eba7d9191ec1ee6"
+      }
+    },
+    {
+      "ref": "spells:warion-smite@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-smite",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-smite/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-smite/v1.0.0/template.json",
+        "sha256": "cf8187d783c7dc1fadc63c51bbbce6c0d18128c00282a2beadf6308a197b3179"
+      }
+    },
+    {
+      "ref": "spells:warion-staff-strike@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-staff-strike",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-staff-strike/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-staff-strike/v1.0.0/template.json",
+        "sha256": "9dbb725929b941411a2a5d2b28d161751a306286fe358aad569b9c9e8dd6bc97"
+      }
+    },
+    {
+      "ref": "spells:warion-staff-sweep@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-staff-sweep",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-staff-sweep/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-staff-sweep/v1.0.0/template.json",
+        "sha256": "947bff79d0e0ceb695dd8642077913b6b98d88a3d1ff9b89501fcf20dec3a1cb"
+      }
+    },
+    {
+      "ref": "spells:warion-whirlwind@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "warion-whirlwind",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/warion-whirlwind/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/warion-whirlwind/v1.0.0/template.json",
+        "sha256": "d174753069361604700292a58ed6e0d65ea0a70881220be9a31ef1f99d4ad786"
+      }
+    },
+    {
       "ref": "spells:weapon-master-spell-spell-1571@0.1.0",
       "kind": "spell-template",
       "family": "spells",
@@ -145605,6 +146295,24 @@
       "source": {
         "file": "templates/schemas/spells/v1.1.0/schema.json",
         "sha256": "210e81356f5e3030c90fdb75ae6ad1b23b46e937557f7d3500b32bcab7071b55"
+      }
+    },
+    {
+      "ref": "spells@1.2.0",
+      "kind": "json-schema",
+      "family": null,
+      "slug": null,
+      "version": "1.2.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-schema-v1",
+      "intended_consumers": [],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/schemas/spells/v1.2.0/schema.json",
+      "source": {
+        "file": "templates/schemas/spells/v1.2.0/schema.json",
+        "sha256": "659cda1819739f27a50cb1f58000e4eb86a131ebca3f205550d9e0832568e990"
       }
     },
     {

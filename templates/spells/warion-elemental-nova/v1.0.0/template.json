@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-elemental-nova",
+  "slug": "warion-elemental-nova",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:f487f56e58f31faa76bd0924a5c266179e564f507038954343d1e45fda65102b",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "elemental_nova",
+    "display_name": "Nova élémentaire",
+    "short": "Nova",
+    "icon": "ICON_EL_SKILL_003",
+    "sfx": "sk_elemental_nova",
+    "anim": "GF_Elementalist_OR_Skill003",
+    "shape": "Whirlwind",
+    "duration": 1.33,
+    "hit_time": 0.6,
+    "cooldown": 10.0,
+    "mana_cost": 24.0,
+    "damage_mult": 1.6,
+    "range": 4.0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-inferno",
+  "slug": "warion-inferno",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:91631d36549371d8c440f9caf2d1a88cc95bb91094751a4c639b910401fd68c9",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 80.0,
+    "id": "inferno",
+    "display_name": "Enfer",
+    "short": "Enfer",
+    "icon": "ICON_SO_SKILL_003",
+    "sfx": "sk_inferno",
+    "anim": "GF_Sorcerer_MB_Skill004_Fire",
+    "shape": "Target",
+    "duration": 2.07,
+    "hit_time": 1.2,
+    "cooldown": 14.0,
+    "mana_cost": 34.0,
+    "damage_mult": 3.5,
+    "range": 11.0
+  }
+}

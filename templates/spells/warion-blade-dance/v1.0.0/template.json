@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:warion-blade-dance",
+  "slug": "warion-blade-dance",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:b46e67be7ea71341ddfdcfb10f870d2ce8264e4881b39575574216c9c96daac6",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "heal_mult": 0,
+    "arc_deg": 140,
+    "id": "blade_dance",
+    "display_name": "Danse des lames",
+    "short": "Danse",
+    "icon": "ICON_AS_SKILL_002",
+    "sfx": "sk_blade_dance",
+    "anim": "GF_Assassin_DA_Skill002",
+    "shape": "Whirlwind",
+    "duration": 1.83,
+    "hit_time": 0.6,
+    "cooldown": 7.0,
+    "mana_cost": 14.0,
+    "damage_mult": 1.3,
+    "range": 3.2
+  }
+}
