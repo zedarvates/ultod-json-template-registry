@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "leopard",
+  "variant": "obsidienne",
+  "display_name": "Léopard",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Obsidienne",
+    "palette": "Robe sombre à rosettes ton sur ton",
+    "equipment": {
+      "name": "Sangle de cuir à plaques teintées",
+      "editable_part": "leop_obs_harnachement",
+      "hue_deg": -90,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "leop_obs_corps",
+      "role": "corps",
+      "source_sha256": "ea16d7c6766dfdcd6777eb0932995f7f58a124b80aade4309658afee987f35fb",
+      "sha256": "9e60e1675bf2d95955d308556770a969f1c875cab30b616cc025ac71b7a1de26"
+    },
+    {
+      "id": "leop_obs_cou",
+      "role": "cou",
+      "source_sha256": "b1a4026695e1059a10b302ae62ef323e3c873b7267a03db9c5c8e64739a103b5",
+      "sha256": "8198dece54af03e7a50a4d7dadf01cda2b3b11c856cab6b9835880f55d2f47fa"
+    },
+    {
+      "id": "leop_obs_harnachement",
+      "role": "harnachement",
+      "source_sha256": "a64031255039a8fc77eb6626e22d6e744459ceb790cba7f55a5fc3eec6de4917",
+      "sha256": "658cbadeb73a95167112402b17ef63cb667929133fcc70c9d6c9821b57f78f69"
+    },
+    {
+      "id": "leop_obs_oreilles",
+      "role": "oreilles",
+      "source_sha256": "4f9aac19c0a929d45c8dae2ece9690b46eadc8afb993aa5d7fa3238e1a8c67d9",
+      "sha256": "96d2907a5f74599fb3d2752cfa1085bb6fc2eaf136645353cad932a6083059f9"
+    },
+    {
+      "id": "leop_obs_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "a73e585c530aaa0803eec87dd68103731c0dd47aa000cf2b8bdebd8ed6db7c60",
+      "sha256": "45891e476d14b675c25a2083fd29718a865fb1c860c8729a5933757aedcd7dfe"
+    },
+    {
+      "id": "leop_obs_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "c5419d4b439387b7283df44abb852a19cc52aee068b81b2cc83dd100cd45331a",
+      "sha256": "f95f491145fa56ac75653135464f6e77ab786b0b4e97a7d8cc057af6577b0a18"
+    },
+    {
+      "id": "leop_obs_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "99e468a0e658f4048e70fec0661821b4631043be4927c843b90830da800be36f",
+      "sha256": "fdd06c031168889661ff0036e8c48203617b778f1ad020b591f228633f8cd0c8"
+    },
+    {
+      "id": "leop_obs_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "6e551b5ad9e2fde70be97cc781b6550ba36c70627457b9f4fe7ccbd33ee9446b",
+      "sha256": "e9fc46babcb92f3b80f758bba2eed03eefe78c9300ee002c7a0cdcfd6a750ebb"
+    },
+    {
+      "id": "leop_obs_queue",
+      "role": "queue",
+      "source_sha256": "9b94173dda25d184ce156d304c8e2a4aaf4fa9c3e2b2a77de5536c6de861fcba",
+      "sha256": "2cd4c9eb181f791ac8591789181cf567874b09b1ed9a4386b22e5df84bb01b44"
+    },
+    {
+      "id": "leop_obs_tete",
+      "role": "tete",
+      "source_sha256": "c26440ed1df3c021bb3d7dd6012648c01431e98bd18b29c1d9f0b925eb69c1ab",
+      "sha256": "fdc8d87e5f58419f1e21328229674bc22dc2b343a1e6b5c78136e69ce623da46"
+    }
+  ]
+}

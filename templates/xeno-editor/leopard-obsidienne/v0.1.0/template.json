@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:leopard-obsidienne",
+  "slug": "leopard-obsidienne",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:d6f3b66a68cca2f7ebcfbc7b4db6804769ab0bfb9857ddd96433ea1de6ce88e1",
+  "spec": {
+    "display_name": "Léopard · Obsidienne",
+    "reviewed_model_sha256": "8160eee74bcfc0a9c71360286998abc1a4de9ac59e01460200c27ddcb632d411",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/genome.json",
+    "genome_sha256": "89a4cb02b6fff1e100c1085ef03c6da7d2d359423d82beabe5e452b336d1a492",
+    "source_recipe_file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "bee4f3e60d2a2ae58c40d74849634c98b8140cb7372a58c1554f35acbe365d18",
+    "registration_file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/registration.json",
+    "registration_sha256": "e6124783287212ad76a7e2102bf9c8621d202d3a4b11d942e4e78a1cbcd9f74b",
+    "preview_file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/preview.png",
+    "preview_sha256": "9bf9a9ca569ce2d627e1b53b050ef39d8f3302dbaba88648d4641b2fa5799c35",
+    "godot_preview_file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "3804c26d258c868f93627b5e19b9873c1e95e20ccf46a8e07ec898f51c95658a",
+    "parts": [
+      {
+        "id": "leop_obs_corps",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_corps.glb",
+        "sha256": "9e60e1675bf2d95955d308556770a969f1c875cab30b616cc025ac71b7a1de26"
+      },
+      {
+        "id": "leop_obs_cou",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_cou.glb",
+        "sha256": "8198dece54af03e7a50a4d7dadf01cda2b3b11c856cab6b9835880f55d2f47fa"
+      },
+      {
+        "id": "leop_obs_harnachement",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_harnachement.glb",
+        "sha256": "658cbadeb73a95167112402b17ef63cb667929133fcc70c9d6c9821b57f78f69"
+      },
+      {
+        "id": "leop_obs_oreilles",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_oreilles.glb",
+        "sha256": "96d2907a5f74599fb3d2752cfa1085bb6fc2eaf136645353cad932a6083059f9"
+      },
+      {
+        "id": "leop_obs_patte_arriere_d",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_patte_arriere_d.glb",
+        "sha256": "45891e476d14b675c25a2083fd29718a865fb1c860c8729a5933757aedcd7dfe"
+      },
+      {
+        "id": "leop_obs_patte_arriere_g",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_patte_arriere_g.glb",
+        "sha256": "f95f491145fa56ac75653135464f6e77ab786b0b4e97a7d8cc057af6577b0a18"
+      },
+      {
+        "id": "leop_obs_patte_avant_d",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_patte_avant_d.glb",
+        "sha256": "fdd06c031168889661ff0036e8c48203617b778f1ad020b591f228633f8cd0c8"
+      },
+      {
+        "id": "leop_obs_patte_avant_g",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_patte_avant_g.glb",
+        "sha256": "e9fc46babcb92f3b80f758bba2eed03eefe78c9300ee002c7a0cdcfd6a750ebb"
+      },
+      {
+        "id": "leop_obs_queue",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_queue.glb",
+        "sha256": "2cd4c9eb181f791ac8591789181cf567874b09b1ed9a4386b22e5df84bb01b44"
+      },
+      {
+        "id": "leop_obs_tete",
+        "file": "assets/xeno-editor/leopard-obsidienne/v0.1.0/parts/leop_obs_tete.glb",
+        "sha256": "fdc8d87e5f58419f1e21328229674bc22dc2b343a1e6b5c78136e69ce623da46"
+      }
+    ]
+  }
+}

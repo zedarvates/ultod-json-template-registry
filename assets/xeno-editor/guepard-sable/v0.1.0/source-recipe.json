@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "guepard",
+  "variant": "sable",
+  "display_name": "Guépard",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Sable",
+    "palette": "Robe sable à pois sombres",
+    "equipment": {
+      "name": "Sangle légère à médaillon teinté",
+      "editable_part": "guep_sab_harnachement",
+      "hue_deg": 110,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "guep_sab_corps",
+      "role": "corps",
+      "source_sha256": "74dfec2d6dc4f782c6e69d3c5af5f7e442f03b8c46bf42b1942f77219b067fd8",
+      "sha256": "3e25dab16699eba29addc95ab575357fd72ad04f007605b9ea632e745c9583ad"
+    },
+    {
+      "id": "guep_sab_cou",
+      "role": "cou",
+      "source_sha256": "ecadef11493fcf8ce2dfed20c89885c87bde249fce5acfce6c4370b6c6a28022",
+      "sha256": "e6b1838ab7e4015de1c3719a55a4f827bdee77548b20aa3803ce34216a3a6f3c"
+    },
+    {
+      "id": "guep_sab_harnachement",
+      "role": "harnachement",
+      "source_sha256": "0aaefc51f328e5d01d5b0cbd68fe60f66c3cae9a16b5538f757d163ca77570ad",
+      "sha256": "a9ff06482a8c1b1c8956d1dc86bd357131650433553a6987919a0aa52a0dd760"
+    },
+    {
+      "id": "guep_sab_oreilles",
+      "role": "oreilles",
+      "source_sha256": "0cb711b1cc04b5867e93c2aa88d5dd49d2b43fde7117a4d9224732f9f08ef318",
+      "sha256": "da7f25e82deb89bcd421da63622384cb374fc5315851b682da1f869f15b37fde"
+    },
+    {
+      "id": "guep_sab_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "d43c456f888fb5e82a376362884faec3d14bba375583530178d154c2e7411cd0",
+      "sha256": "4ccd9d011c222ecadb01b8fc74cc548e75c63feb0e719a20a6c214da0bdd6573"
+    },
+    {
+      "id": "guep_sab_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "0c72764672fd62e6a686805744bb4cc2c2df2997af22c0a19a2923193834e51e",
+      "sha256": "ad0a2810a84bc279fac115d9a982d81225952ad1bc7c011c1d12f858033bc0ca"
+    },
+    {
+      "id": "guep_sab_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "73b60ef4265f56d3c79dd3562542126a853a477ff8ce765e1d642ca0a668fd88",
+      "sha256": "8a1f926412720d2052068019eb523ff86027eec5e1331ccf4d5626cbd7f725a1"
+    },
+    {
+      "id": "guep_sab_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "2ed7c9aca737df318b7dae07d1c348b8de73620cc06df1fc294cc16c4df52061",
+      "sha256": "609c50cd879c17e37395e9d5b7c92a5c74bf2bf1a69a3acf64e7eee23d1b6d72"
+    },
+    {
+      "id": "guep_sab_queue",
+      "role": "queue",
+      "source_sha256": "10eef22cde7a97d057a44d418333f085593dee2ee9a5e6f7bfe35a57ab1fbe81",
+      "sha256": "31073771661e2a320d2bee483a412fc3e29e0f2054894ae9263cfb454e61a089"
+    },
+    {
+      "id": "guep_sab_tete",
+      "role": "tete",
+      "source_sha256": "3be4e60b8b4134d44779c0f0017e6604d937e2fa3778da695c8ae60e727dc9a6",
+      "sha256": "92407f73b964f3387d62ebd2e951d9d6feee16d97c48b53e4642ecdc806ed051"
+    }
+  ]
+}

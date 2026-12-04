@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "fbfaa2e477448cbd5f15adf55be342913974569dfc48b4240baa50ccbd8ac2ee",
+    "catalog_sha256": "10d1c0e0792027d72d03b43fb7cd3ab66345066a99f4a056cdd472ddfd81a2fa",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -45561,6 +45561,26 @@
       }
     },
     {
+      "ref": "monsters:guepard@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "guepard",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/guepard/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/guepard/v1.0.0/template.json",
+        "sha256": "0125302ab977e46bd6ecc8d862467fcf21173fc7a55416d7129627e537aaba30"
+      }
+    },
+    {
       "ref": "monsters:hibou-des-sapins@1.0.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -47510,6 +47530,26 @@
       "source": {
         "file": "templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
         "sha256": "85d2ab0023ab35a735ab8a0695080acb39587cfb0a150197f41938436a8d787d"
+      }
+    },
+    {
+      "ref": "monsters:leopard@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "leopard",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/leopard/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/leopard/v1.0.0/template.json",
+        "sha256": "f572367da2c322e124ef3775ec5f36ba85ef1de6464612b3bda86621926cfd02"
       }
     },
     {
@@ -149216,6 +149256,46 @@
       }
     },
     {
+      "ref": "xeno-editor:guepard-ambre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "guepard-ambre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/guepard-ambre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/guepard-ambre/v0.1.0/template.json",
+        "sha256": "bf6597795369ec1b14bb84952306610b574c9922b07ae7cc7ae0ce4f80bf57e3"
+      }
+    },
+    {
+      "ref": "xeno-editor:guepard-sable@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "guepard-sable",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/guepard-sable/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/guepard-sable/v0.1.0/template.json",
+        "sha256": "283c1fe782fd51d1a70b463bb94c62c1b470106a5c26996f660be95ad52ed9dd"
+      }
+    },
+    {
       "ref": "xeno-editor:hibou-des-sapins-ardoise@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -149533,6 +149613,46 @@
       "source": {
         "file": "templates/xeno-editor/lapin-de-garenne/v0.1.0/template.json",
         "sha256": "0d67fac4adbf5b6f2f649732ebda3bc77f3c2c94597fa0074105f20b7d4095e9"
+      }
+    },
+    {
+      "ref": "xeno-editor:leopard-obsidienne@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "leopard-obsidienne",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/leopard-obsidienne/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/leopard-obsidienne/v0.1.0/template.json",
+        "sha256": "bf74cfaaa684aeeb356e3f88164436b670a82f5d8c7cbc529a6ab51d95d8f6c2"
+      }
+    },
+    {
+      "ref": "xeno-editor:leopard-or@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "leopard-or",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/leopard-or/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/leopard-or/v0.1.0/template.json",
+        "sha256": "b9ece195faddda7d8b70c0969f55c14f775a2c869034f3bfa39d95d02a6b2106"
       }
     },
     {
