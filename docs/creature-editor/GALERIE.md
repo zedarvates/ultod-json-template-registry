@@ -8,9 +8,9 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ## Zèbre des Plaines
 
-![Zèbre des Plaines — capture de l’éditeur Xéno](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.0/preview.png)
+![Zèbre des Plaines — capture de l’éditeur Xéno](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.1/preview.png)
 
-[Fiche 0.1.0](../../templates/xeno-editor/zebre-des-plaines-classique/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.0/source-recipe.json)
+[Fiche 0.1.1](../../templates/xeno-editor/zebre-des-plaines-classique/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.1/source-recipe.json)
 
 Équidé compact à robe blanche rayée de bandes noires qui se prolongent sur les membres.
 
@@ -18,9 +18,9 @@ Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose st
 
 ## Girafe des Acacias
 
-![Girafe des Acacias — capture de l’éditeur Xéno](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/preview.png)
+![Girafe des Acacias — capture de l’éditeur Xéno](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.1/preview.png)
 
-[Fiche 0.1.0](../../templates/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.0/source-recipe.json)
+[Fiche 0.1.1](../../templates/xeno-editor/girafe-des-acacias-reticulee/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.1/source-recipe.json)
 
 Girafe élancée au long cou, aux petites ossicônes et aux grandes taches polygonales.
 
@@ -28,9 +28,9 @@ Deux skins équipés, importés dans Xéno et réimportés dans Godot en pose st
 
 ## Lion de Savane
 
-![Lion de Savane — capture de l’éditeur Xéno](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.0/preview.png)
+![Lion de Savane — capture de l’éditeur Xéno](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.1/preview.png)
 
-[Fiche 0.1.0](../../templates/xeno-editor/lion-de-savane-fauve/v0.1.0/README.md) · [Recette JSON](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.0/source-recipe.json)
+[Fiche 0.1.1](../../templates/xeno-editor/lion-de-savane-fauve/v0.1.1/README.md) · [Recette JSON](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.1/source-recipe.json)
 
 Grand félin à crinière épaisse, épaules hautes et longue queue terminée par un pinceau.
 

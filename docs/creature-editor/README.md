@@ -6,9 +6,9 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
-| Zèbre des Plaines | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/zebre-des-plaines/v1.0.0/README.md) |
-| Girafe des Acacias | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/girafe-des-acacias/v1.0.0/README.md) |
-| Lion de Savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/lion-de-savane/v1.0.0/README.md) |
+| Zèbre des Plaines | 0.1.1 | [Deux variantes Xéno](../../templates/monsters/zebre-des-plaines/v1.0.0/README.md) |
+| Girafe des Acacias | 0.1.1 | [Deux variantes Xéno](../../templates/monsters/girafe-des-acacias/v1.0.0/README.md) |
+| Lion de Savane | 0.1.1 | [Deux variantes Xéno](../../templates/monsters/lion-de-savane/v1.0.0/README.md) |
 | Moineau des Toits | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/moineau-des-toits/v1.0.0/README.md) |
 | Rouge-gorge des Haies | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/rouge-gorge-des-haies/v1.0.0/README.md) |
 | Rougequeue des Murets | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/rougequeue-des-murets/v1.0.0/README.md) |

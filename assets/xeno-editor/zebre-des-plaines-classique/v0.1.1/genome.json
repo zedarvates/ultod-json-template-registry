@@ -1,0 +1,251 @@
+{
+  "species_id": "uo_zebre_des_plaines_classique",
+  "species_name": "Zèbre des Plaines · Classique",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.899646,
+        0.560372
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.899646,
+        0.340314
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.899646,
+        0.120256
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.899646,
+        -0.099802
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.899646,
+        -0.319861
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.899646,
+        -0.539919
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "zebre_cla_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.048708
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.213687,
+        -0.25462
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.008,
+        0.500354,
+        -0.730139
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.23,
+        -0.061869,
+        0.176525
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.23,
+        -0.061869,
+        0.176525
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.23,
+        -0.08265,
+        -0.117011
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.23,
+        -0.08265,
+        -0.117011
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0,
+        -0.260606,
+        0.39264
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "zebre_cla_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.664139,
+        -0.453381
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:zebre-des-plaines",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "1db270c5d4bce1028835760595b77c5322a1726f8bc4d07013225df6aa136540",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

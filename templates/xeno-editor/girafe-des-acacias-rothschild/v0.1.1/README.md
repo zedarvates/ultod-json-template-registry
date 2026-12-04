@@ -1,0 +1,20 @@
+# Girafe des Acacias · Rothschild
+
+Girafe élancée au long cou, aux petites ossicônes et aux grandes taches polygonales.
+
+![Girafe des Acacias · Rothschild dans Xéno](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/preview.png)
+
+| Skin | Palette | Rotation de teinte du métal |
+| --- | --- | ---: |
+| Réticulée | Robe fauve à larges mailles brunes | +24° |
+| Rothschild | Robe dorée à taches brunes séparées | -29° |
+
+Harnais de cuir à pendentif d’acacia. L’équipement est réglable séparément dans Xéno. L’éditeur a chargé les 9 pièces dans la pose de revue et l’assemblage GLB exporté a été réimporté dans Godot.
+
+La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec ses matériaux d’origine.
+Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les pièces exportées par Xéno gardent leur géométrie et leur placement.
+
+
+[Variantes](../../../../templates/monsters/girafe-des-acacias/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/genome.json) · [Recette](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/registration.json) · [Export GLB](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/assembled.glb) · [Vérification](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/validation.json)
+
+![Girafe des Acacias · Rothschild réimporté dans Godot](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/godot-preview.png)
