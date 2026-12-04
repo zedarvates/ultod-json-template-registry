@@ -1,5 +1,8 @@
 # Bestiaire des longues nuits · Ultimate Odycer
 
+**Nouvel essai à deux joueurs.** [Glissement des quatre sabots sur moraine et fermeture ENet corrigée](../appuis-moraine-v1/README.md).
+
+
 À l’entrée de l’hiver, les passeurs du fjord de Skeld tirent leurs barques au sec. Le courrier gagne alors les cols à dos de bélier. Au dernier cairn, une fois la vallée plongée dans l’ombre, le corbeau prend le relais.
 
 | Espèce | Milieu et signe de piste | Selle | Bât | Traîneau |
@@ -45,7 +48,7 @@ La scène Col de Skeld du projet de test ultody-2 reprend l’enclos de monte et
 | Givre | 8.81 m | 105 | 40 | `#9ab8c1` / `#cdb19a` |
 | Tourbe | 8.78 m | 105 | 40 | `#bd9a8b` / `#9fc0c4` |
 
-Pour chaque robe, le joueur 2 a vu la montée, le franchissement du passage de **1,54 m** avec une enveloppe de **1,20 m** de large, la pente de **12°**, l’arrêt contre la traverse et la descente. Le serveur a mesuré un gain d’altitude de **1,03 m**. La laine de selle, les boucles, les sangles et les rênes ont conservé les couleurs attendues sur le second client. Les collisions utilisent l’enveloppe simplifiée du cavalier et du bélier. Le glissement de chaque sabot sur terrain irrégulier reste à mesurer.
+Pour chaque robe, le joueur 2 a vu la montée, le franchissement du passage de **1,54 m** avec une enveloppe de **1,20 m** de large, la pente de **12°**, l’arrêt contre la traverse et la descente. Le serveur a mesuré un gain d’altitude de **1,03 m**. La laine de selle, les boucles, les sangles et les rênes ont conservé les couleurs attendues sur le second client. Les collisions utilisent l’enveloppe simplifiée du cavalier et du bélier. Le relevé des quatre sabots sur terrain irrégulier figure dans le nouvel essai.
 
 Un essai distinct a fait passer les deux robes par les vrais LoginServer et GameServer de la version de test. Pour chaque robe, les deux sessions TLS ont reçu les annonces de montée et de descente. Le premier démarrage avec les régions courantes avait échoué sur un type inconnu du binaire. L’essai réussi utilise la projection régionale qualifiée pour ce binaire du 1er décembre.
 
@@ -53,6 +56,6 @@ Un essai distinct a fait passer les deux robes par les vrais LoginServer et Game
 
 ![Descente du cavalier observée par le joueur 2](jeu/descente-2.png)
 
-Le dernier message du journal serveur est une erreur ENet à la fermeture de session (« Unable to send packet on channel 0, max channels: 0 »). Les deux descentes figurent dans le rapport du joueur 2 et les fichiers de résultats serveur et clients ont été écrits. La fermeture réseau reste à corriger.
+Le dernier message du journal serveur est une erreur ENet à la fermeture de session (« Unable to send packet on channel 0, max channels: 0 »). Les deux descentes figurent dans le rapport du joueur 2 et les fichiers de résultats serveur et clients ont été écrits. Le nouvel essai documente la correction et son contrôle.
 
 ![Corbeau, ailes repliees et en vol](Silhouettes-corbeau.png)
