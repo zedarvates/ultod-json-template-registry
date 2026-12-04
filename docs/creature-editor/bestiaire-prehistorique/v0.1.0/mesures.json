@@ -6,8 +6,8 @@
   "migration": 113,
   "animal": 1,
   "j2_avant": {
-    "entity": 129,
-    "frame": "010000000000000081033f8000000000000000000000",
+    "entity": 134,
+    "frame": "010000000000000086033f8000000000000000000000",
     "pose": [
       3,
       1.0,
@@ -18,13 +18,13 @@
   "avant": {
     "1": [
       [
-        2607580022,
+        559901103,
         5
       ]
     ],
     "2": [
       [
-        1425559028,
+        2281917057,
         1
       ]
     ]
@@ -32,38 +32,38 @@
   "postgres_avant": [
     [
       1,
-      2607580022,
+      559901103,
       5
     ],
     [
       2,
-      1425559028,
+      2281917057,
       1
     ]
   ],
-  "monte_avant": "000000000000007f006d616d6d6f7574682d6c61696e657578",
+  "monte_avant": "0000000000000080006d616d6d6f7574682d6c61696e657578",
   "capture_avant": "ok",
   "j2_deconnexion": {
-    "entity": 129,
+    "entity": 134,
     "frame": "00",
     "pose": null
   },
   "postgres_hors_ligne": [
     [
       1,
-      2607580022,
+      559901103,
       5
     ],
     [
       2,
-      1425559028,
+      2281917057,
       1
     ]
   ],
   "capture_absence": "ok",
   "j2_apres": {
-    "entity": 142,
-    "frame": "01000000000000008e033f8000000000000000000000",
+    "entity": 147,
+    "frame": "010000000000000093033f8000000000000000000000",
     "pose": [
       3,
       1.0,
@@ -74,15 +74,26 @@
   "apres": {
     "1": [
       [
-        2607580022,
+        559901103,
         5
       ]
     ],
     "2": [
       [
-        1425559028,
+        2281917057,
         1
       ]
     ]
-  }
+  },
+  "monte_apres": "0000000000000080006d616d6d6f7574682d6c61696e657578",
+  "capture_apres": "ok",
+  "descente_j2": "000000000000008003",
+  "dechargement": true,
+  "gameserver_sha256": "b8304e03e7f69804529d51f2eddc16ae6be3beb45a274d5dbaf72ff3ed0b62f5",
+  "postgres_durabilite": {
+    "fsync": "on",
+    "synchronous_commit": "on"
+  },
+  "monde": "trammel",
+  "rendu": "Godot instrumenté, GLB Acajou teinte 0. La pose et la présence viennent du pair TLS J2, la robe est choisie localement."
 }
