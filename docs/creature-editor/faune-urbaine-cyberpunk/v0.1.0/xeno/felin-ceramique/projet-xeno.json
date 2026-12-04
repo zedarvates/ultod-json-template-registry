@@ -1,0 +1,198 @@
+{
+  "format": "uo.creature-authoring",
+  "schema_version": 1,
+  "document_id": "project_e22b6609-8127-413f-b588-b208fe1fc548",
+  "genome_fields": {
+    "species_id": "uo_urban_felin_ceramique",
+    "species_name": "Félin coursier des venelles · Céramique",
+    "chemistry": "water_carbon",
+    "base_traits": {
+      "scale": 1,
+      "diet": "carnivore",
+      "locomotion_preference": "walking",
+      "aggressiveness": 0.1
+    },
+    "spine": [
+      {
+        "pos": [
+          0,
+          0.03,
+          0.24
+        ],
+        "radius": 0.012,
+        "flexibility": 0.35
+      },
+      {
+        "pos": [
+          0,
+          0.03,
+          0.12
+        ],
+        "radius": 0.012,
+        "flexibility": 0.42
+      },
+      {
+        "pos": [
+          0,
+          0.03,
+          0
+        ],
+        "radius": 0.012,
+        "flexibility": 0.55
+      },
+      {
+        "pos": [
+          0,
+          0.03,
+          -0.12
+        ],
+        "radius": 0.012,
+        "flexibility": 0.57
+      },
+      {
+        "pos": [
+          0,
+          0.03,
+          -0.24
+        ],
+        "radius": 0.012,
+        "flexibility": 0.45
+      },
+      {
+        "pos": [
+          0,
+          0.03,
+          -0.36
+        ],
+        "radius": 0.012,
+        "flexibility": 0.62
+      }
+    ],
+    "delivery": "review_only",
+    "review_only": true,
+    "server_authoritative": false,
+    "procedural_locomotion": {
+      "schema_version": 1,
+      "appendices": {
+        "appendix_type": "leg4",
+        "ik_profile": "quadruped",
+        "count": 4,
+        "step": {
+          "step_length": 0.65,
+          "step_height": 0.22,
+          "step_threshold": 0.42,
+          "step_duration": 0.24
+        },
+        "body": {
+          "body_clearance": 0.8,
+          "slope_compensation": 0.85,
+          "balance_mode": "planted",
+          "pelvis_stabilizer": 0.7,
+          "hip_offset": 0.45,
+          "shoulder_offset": 0.45,
+          "torque_compensation": 0.5,
+          "balance_threshold": 0.18
+        },
+        "visual": {
+          "mesh_template": "",
+          "material_template": "",
+          "scale": 1,
+          "surface_profile": {
+            "id": "short_fur_brown",
+            "label": "Chat - poil court brun",
+            "animal_family": "feline",
+            "surface_type": "fur",
+            "base_color": "#705e4d",
+            "secondary_color": "#b99a75",
+            "fiber_length_mm": 12,
+            "fiber_density": 0.78,
+            "fiber_scale": 46,
+            "pattern_strength": 0.18,
+            "roughness": 0.72,
+            "sheen_strength": 0.22,
+            "normal_strength": 0.055
+          }
+        }
+      },
+      "gait": {
+        "pattern": "alternating4",
+        "frequency": 1.8,
+        "phase_offset": 0.5,
+        "stability_mode": "stable"
+      },
+      "variants": {},
+      "appendage_groups": []
+    },
+    "soft_layers": {
+      "per_vertebra": [
+        {
+          "muscle": 0.5,
+          "fat": 0.2
+        },
+        {
+          "muscle": 0.5,
+          "fat": 0.2
+        },
+        {
+          "muscle": 0.5,
+          "fat": 0.2
+        },
+        {
+          "muscle": 0.5,
+          "fat": 0.2
+        },
+        {
+          "muscle": 0.5,
+          "fat": 0.2
+        },
+        {
+          "muscle": 0.5,
+          "fat": 0.2
+        }
+      ],
+      "jiggle": {
+        "stiffness_scale": 1,
+        "damping_scale": 1
+      }
+    }
+  },
+  "instances": [
+    {
+      "id": "project_e22b6609-8127-413f-b588-b208fe1fc548_p1",
+      "part_id": "uo_urban_felin_ceramique",
+      "asset_sha256": "1f2bb0c96d75942a81d7feaacda00785737e2d38ac9be433daffcf0196a554da",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -0.03,
+          0
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {
+        "material": {
+          "tint": "#ffffff",
+          "roughness": null,
+          "emissive": "#000000",
+          "emissiveIntensity": 0
+        },
+        "material_lib": null
+      }
+    }
+  ]
+}
