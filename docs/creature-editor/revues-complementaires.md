@@ -32,3 +32,7 @@
 ## Bélier de Skeld · Correction des appuis sur moraine
 
 [Médianes et maxima avant et après correction, par robe et par sabot](bestiaire-nordique/appuis-moraine-v2/README.md). Le joueur 2 a relevé les appuis de Tourbe et Givre sur les mêmes 13 m de moraine.
+
+## Bélier de Skeld · Virage, dévers et arrêt
+
+[Comparaison par sabot, relevés du joueur 2 et captures des deux robes](bestiaire-nordique/manoeuvres-moraine-v1/README.md).
