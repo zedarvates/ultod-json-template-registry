@@ -1,0 +1,151 @@
+{
+  "scene": "res://scenes/ultimate_odycer/dragon_river_test/DragonRiver.tscn",
+  "network": "ENet loopback, two independent clients",
+  "matched_snapshots": 150,
+  "results": {
+    "encre": {
+      "sha256": "9ee3b563edb82053205b0d551d323ca62ff077b2ea83b12368e7ad76f3c023a8",
+      "clips": {
+        "Nage": {
+          "poses": 25,
+          "distance_m": 1.87200152873992,
+          "heading_change_deg": 0.0,
+          "tail_lateral_range_m": 0.74642550945282,
+          "pendant_swing_range_deg": 18.329546883064985,
+          "neck_angle_midclip_deg": 10.8818172583029,
+          "minimum_guaranteed_body_pendant_gap_m": 0.028384102508666065,
+          "minimum_sampled_vertex_surface_m": 0.029427722969119677
+        },
+        "Meandre_gauche": {
+          "poses": 25,
+          "distance_m": 1.8720000021232979,
+          "heading_change_deg": 90.0000000000002,
+          "tail_lateral_range_m": 1.225298911333084,
+          "pendant_swing_range_deg": 21.644428932568953,
+          "neck_angle_midclip_deg": -53.9120969680688,
+          "minimum_guaranteed_body_pendant_gap_m": 0.027688010827110133,
+          "minimum_sampled_vertex_surface_m": 0.02871679225960473
+        },
+        "Meandre_droit": {
+          "poses": 25,
+          "distance_m": 1.8719999438178452,
+          "heading_change_deg": -90.0000000000002,
+          "tail_lateral_range_m": 0.43451277166605,
+          "pendant_swing_range_deg": 16.334030704304443,
+          "neck_angle_midclip_deg": 75.6757297771274,
+          "minimum_guaranteed_body_pendant_gap_m": 0.02809538605585992,
+          "minimum_sampled_vertex_surface_m": 0.02912560589302379
+        }
+      }
+    },
+    "porcelaine": {
+      "sha256": "ab9e8a1d7ca711f0a7c7c50e59e76c728d4b5b3b131fca71ca03ddd91fe86b46",
+      "clips": {
+        "Nage": {
+          "poses": 25,
+          "distance_m": 1.87200152873992,
+          "heading_change_deg": 0.0,
+          "tail_lateral_range_m": 0.74642550945282,
+          "pendant_swing_range_deg": 18.329546883064985,
+          "neck_angle_midclip_deg": 10.8818172583029,
+          "minimum_guaranteed_body_pendant_gap_m": 0.028384102508666065,
+          "minimum_sampled_vertex_surface_m": 0.029427722969119677
+        },
+        "Meandre_gauche": {
+          "poses": 25,
+          "distance_m": 1.8720000021232979,
+          "heading_change_deg": 90.0000000000002,
+          "tail_lateral_range_m": 1.225298911333084,
+          "pendant_swing_range_deg": 21.644428932568953,
+          "neck_angle_midclip_deg": -53.9120969680688,
+          "minimum_guaranteed_body_pendant_gap_m": 0.027688010827110133,
+          "minimum_sampled_vertex_surface_m": 0.02871679225960473
+        },
+        "Meandre_droit": {
+          "poses": 25,
+          "distance_m": 1.8719999438178452,
+          "heading_change_deg": -90.0000000000002,
+          "tail_lateral_range_m": 0.43451277166605,
+          "pendant_swing_range_deg": 16.334030704304443,
+          "neck_angle_midclip_deg": 75.6757297771274,
+          "minimum_guaranteed_body_pendant_gap_m": 0.02809538605585992,
+          "minimum_sampled_vertex_surface_m": 0.02912560589302379
+        }
+      }
+    }
+  },
+  "logs": {
+    "server.log": {
+      "sha256": "a702ae6e0bb038c8ed36d44d75bb7fb9000822e6ea69de890ce7bb0156045506",
+      "warnings": []
+    },
+    "server.console": {
+      "sha256": "2b929f4a4ec6f20411476d010b8917604165f496ce47865945a50db2579c3b79",
+      "warnings": [
+        "WARNING: Extension class 'SignalProxy' is still registered at exit; its GDExtension did not unregister it."
+      ]
+    },
+    "rider.log": {
+      "sha256": "e60caaff6d451ba418feb437ffd0627bcb2baa0e305659eaaa716c458b79425a",
+      "warnings": []
+    },
+    "rider.console": {
+      "sha256": "4bb69400260342d6e1fcf9a0739a0d79e8ab9536515bd709b23c3e0fb384da28",
+      "warnings": [
+        "WARNING: Extension class 'SignalProxy' is still registered at exit; its GDExtension did not unregister it."
+      ]
+    },
+    "observer.log": {
+      "sha256": "285108e4acb21e3beb520e3b0ba7019ae116528b0f0aa71b87cc9e03f8d62f1f",
+      "warnings": []
+    },
+    "observer.console": {
+      "sha256": "b820b0a2079c697c923215b0c2c4e5b2a2464d23567b12fd29bb5192cf751316",
+      "warnings": [
+        "WARNING: Extension class 'SignalProxy' is still registered at exit; its GDExtension did not unregister it."
+      ]
+    }
+  },
+  "captures": {
+    "encre-meandre_droit": {
+      "snapshot": 60,
+      "sha256": "0cb2a53f95aa01630003215bf1be818446b1360470002cdeb39918f0aa144aa4"
+    },
+    "encre-meandre_droit-pendentif": {
+      "snapshot": 62,
+      "sha256": "7d44676d649720b86563684834070cbff4be2a5aade32956eca28f8916c524c5"
+    },
+    "encre-meandre_gauche": {
+      "snapshot": 35,
+      "sha256": "0329245944145d4aad5254abb523caace55f995280124e355439567244f2ffed"
+    },
+    "encre-meandre_gauche-pendentif": {
+      "snapshot": 37,
+      "sha256": "223e4ceb5ef046551e20e560b50937a35cff2360d9af9a037f47d63c6667106e"
+    },
+    "encre-nage": {
+      "snapshot": 7,
+      "sha256": "00266cf45d561f2b35ea29fd980af7d693c1241a19c83a6e9017b920d1f9d1ca"
+    },
+    "porcelaine-meandre_droit": {
+      "snapshot": 135,
+      "sha256": "a57574d23405d133d0fd07372f9b40857ff7869b4b14ea952a9ef39c22fc5232"
+    },
+    "porcelaine-meandre_droit-pendentif": {
+      "snapshot": 137,
+      "sha256": "d4eeedbbc6228c15c7a524927864dabe36dcb61937e0be4a0bd137fe2892e5c9"
+    },
+    "porcelaine-meandre_gauche": {
+      "snapshot": 110,
+      "sha256": "816f4aa9a57688956f35877fea9c587acf4b4afb081026d874cf55bf5ba84ac5"
+    },
+    "porcelaine-meandre_gauche-pendentif": {
+      "snapshot": 112,
+      "sha256": "962a86097816ba3a0a2d66fb81c360320265933cdb6b36f5c20fa2b0c97cabe4"
+    },
+    "porcelaine-nage": {
+      "snapshot": 82,
+      "sha256": "22bf28431a689ec91c2d705f80d9b3655b70def651c232bee05e3ae75ae7855e"
+    }
+  }
+}

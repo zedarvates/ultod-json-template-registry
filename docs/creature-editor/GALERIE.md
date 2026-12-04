@@ -71,7 +71,7 @@ Deux robes, équipements éditables et trois animations exportées dans chaque G
 
 Dragon de rivière aux longues moustaches, à collier articulé et à nage ondulante.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno. Les deux robes ont nagé dans la rivière de test d’Ultimate Odycer devant deux clients ENet. Les deux clients ont suivi la même trajectoire sur 150 poses. Pour chaque robe, le joueur 2 a observé la nage, deux virages de 90° et le pendentif au repli du cou.
 
 ![Dragon-serpent des eaux d’encre — Xéno · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-encre.png)
 
@@ -80,6 +80,26 @@ Deux robes, équipements éditables et trois animations exportées dans chaque G
 ![Dragon-serpent des eaux d’encre — Xéno · Porcelaine](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-porcelaine.png)
 
 ![Dragon-serpent des eaux d’encre — Godot · Porcelaine](dragon-serpent-des-eaux-dencre/v0.1.0/godot-porcelaine.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Encre · nage](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/encre-nage.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Encre · virage gauche](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/encre-meandre_gauche.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Encre · pendentif au repli gauche](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/encre-meandre_gauche-pendentif.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Encre · virage droit](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/encre-meandre_droit.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Encre · pendentif au repli droit](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/encre-meandre_droit-pendentif.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Porcelaine · nage](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/porcelaine-nage.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Porcelaine · virage gauche](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/porcelaine-meandre_gauche.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Porcelaine · pendentif au repli gauche](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/porcelaine-meandre_gauche-pendentif.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Porcelaine · virage droit](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/porcelaine-meandre_droit.png)
+
+![Dragon-serpent des eaux d’encre — Joueur 2 · Porcelaine · pendentif au repli droit](dragon-serpent-des-eaux-dencre/v0.1.0/riviere/porcelaine-meandre_droit-pendentif.png)
 
 ## Bestiaire préhistorique
 
