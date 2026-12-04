@@ -1,0 +1,91 @@
+{
+  "species_id": "uo_urban_gecko_patine",
+  "species_name": "Gecko des gaines · Patine",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.1
+  },
+  "spine": [
+    {
+      "pos": [
+        0,
+        0.03,
+        0.056
+      ],
+      "radius": 0.012,
+      "flexibility": 0.35
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        0.028
+      ],
+      "radius": 0.012,
+      "flexibility": 0.42
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        0.0
+      ],
+      "radius": 0.012,
+      "flexibility": 0.55
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        -0.028
+      ],
+      "radius": 0.012,
+      "flexibility": 0.57
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        -0.056
+      ],
+      "radius": 0.012,
+      "flexibility": 0.45
+    },
+    {
+      "pos": [
+        0,
+        0.03,
+        -0.084
+      ],
+      "radius": 0.012,
+      "flexibility": 0.62
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "uo_urban_gecko_patine",
+      "attach_point": "spine:2",
+      "position": [
+        0,
+        -0.03,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false
+}

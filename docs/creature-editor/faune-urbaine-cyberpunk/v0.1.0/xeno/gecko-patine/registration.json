@@ -1,0 +1,69 @@
+{
+  "schema": "uo.creature-editor-review-parts-fragment/v1",
+  "delivery": "review_only",
+  "parts": [
+    {
+      "part_id": "uo_urban_gecko_patine",
+      "name": "Gecko des gaines · Patine",
+      "category": "armor",
+      "review_only": true,
+      "server_authoritative": false,
+      "human_reviewed": false,
+      "implementation_status": "real_mesh_review",
+      "stats": {
+        "hp_bonus": 0,
+        "attack_bonus": 0,
+        "defense_bonus": 0,
+        "speed_bonus": 0,
+        "intelligence_bonus": 0,
+        "energy_cost": 0
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "uo_urban_gecko_patine",
+      "kind": "xeno_part",
+      "relative_path": "XenoParts/uo_urban_gecko_patine.glb",
+      "status": "ready",
+      "review_only": true,
+      "human_reviewed": false,
+      "sha256": "c42b9e4f40dea4bedb1f4d70f70093289f15f6b0d663ac255e9451775f354b80",
+      "bytes": 109724,
+      "triangles": 2244,
+      "metadata": {
+        "category": "armor",
+        "part_role": "primitive",
+        "source": "Gecko des gaines · Patine"
+      }
+    }
+  ],
+  "design": {
+    "parts": {
+      "uo_urban_gecko_patine": {
+        "role": "primitive",
+        "status": "ready",
+        "cardinality": {
+          "default": 1,
+          "max": 1,
+          "source_max": 1
+        },
+        "mirror": {
+          "allowed": false
+        },
+        "mount": {
+          "anatomy": "armor",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "render": {
+          "replaces_body": true
+        },
+        "audit": "Corps articulé équipé, matériaux distincts dans le GLB."
+      }
+    }
+  }
+}
