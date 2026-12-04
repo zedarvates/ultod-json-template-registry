@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:eland-du-cap-ocre",
+  "slug": "eland-du-cap-ocre",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:06390952cdff66a1e941397febf572d6225a9a852c3daf295be88269a730aa22",
+  "spec": {
+    "display_name": "Éland du Cap · Ocre",
+    "reviewed_model_sha256": "96a894ddb71899fbe1da761ea9af022396f452594b5d589763a82f22ca3f0ad7",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/genome.json",
+    "genome_sha256": "388fe91ea9578ec951b4e98d46f26eb1d5be581efbdfa4088c217eef47592ffb",
+    "source_recipe_file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "6b708ba39b5a0d494fc17800ca47dbb89fa52c504435ae01a322249868ea8756",
+    "registration_file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/registration.json",
+    "registration_sha256": "8695125b9d8b01eefa73786fc80da2bce5d06fc44f4eca3e2f89bb8b05703684",
+    "preview_file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/preview.png",
+    "preview_sha256": "b8eb46969c4c3305f4d8228b99395d90983b1043da1a9e0f026b755f75548f72",
+    "godot_preview_file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "b1f76b54b26c0b5da594acc8b8b9f715592ebd7edb2f069bc3799a345f104392",
+    "parts": [
+      {
+        "id": "eland_ocr_cornes",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_cornes.glb",
+        "sha256": "8f383c244de6dc3a8e79d0bf21173d8e71ab29e9f8d4ed56497d04d16b85a455"
+      },
+      {
+        "id": "eland_ocr_corps",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_corps.glb",
+        "sha256": "e07c11a0d6cf03b44c7d844b72b0d03eff0807993540fbab949b31e3384287f7"
+      },
+      {
+        "id": "eland_ocr_cou",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_cou.glb",
+        "sha256": "cc4d8fd955b3ff26431aa18f159773fd26b68271ea4bf56f03643100d6dc822a"
+      },
+      {
+        "id": "eland_ocr_harnachement",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_harnachement.glb",
+        "sha256": "ccdc37e9c6277a77be6b79b20306ee161b4e7be27817eae963fa3587e6205a4e"
+      },
+      {
+        "id": "eland_ocr_oreilles",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_oreilles.glb",
+        "sha256": "4abe6f277ed7f270ec0b095f8cd64a8bfce86cac416ee7875bd692d314d560f9"
+      },
+      {
+        "id": "eland_ocr_patte_arriere_d",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_patte_arriere_d.glb",
+        "sha256": "ab7efdcec75e8a2999348c1c7bd5eef6cb1152669d47f197cd8c1badfbb6a94c"
+      },
+      {
+        "id": "eland_ocr_patte_arriere_g",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_patte_arriere_g.glb",
+        "sha256": "1fd658a95dd5d1418b8b53a389c61beffc9041cebcb99714bfa33449ff46ba13"
+      },
+      {
+        "id": "eland_ocr_patte_avant_d",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_patte_avant_d.glb",
+        "sha256": "01a6fc88bad872159d9be3a6eec6db477ff0f92a1076bbb5dc4aea35b575da5a"
+      },
+      {
+        "id": "eland_ocr_patte_avant_g",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_patte_avant_g.glb",
+        "sha256": "ff2ff57e59d979f496b4fd7525e0a4792b6ceda55ac336d31e080322876e0556"
+      },
+      {
+        "id": "eland_ocr_queue",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_queue.glb",
+        "sha256": "7ac9a58e4939fe4c7b328e986a9b7b9f1ce9505322c12af7bc6e50257a4300ed"
+      },
+      {
+        "id": "eland_ocr_tete",
+        "file": "assets/xeno-editor/eland-du-cap-ocre/v0.1.0/parts/eland_ocr_tete.glb",
+        "sha256": "0a990f4c334ac5b5d6153407b02def0b76b2687c74ef0503933c755a893c0baa"
+      }
+    ]
+  }
+}

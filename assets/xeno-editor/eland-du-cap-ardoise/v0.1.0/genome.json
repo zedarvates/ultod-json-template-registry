@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_eland_du_cap_ardoise",
+  "species_name": "Éland du Cap · Ardoise",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.27,
+        0.7056
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.27,
+        0.39788
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.27,
+        0.09016
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.27,
+        -0.21756
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.27,
+        -0.52528
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.27,
+        -0.833
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "eland_ard_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.676738,
+        -0.125943
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.09016
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.100445,
+        -0.154765
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.54128
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.449874,
+        -0.111894
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.2898,
+        0.043589,
+        0.165786
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.2898,
+        0.043589,
+        0.165786
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.2898,
+        0.005367,
+        -0.04312
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.2898,
+        0.005367,
+        -0.04312
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0145,
+        -0.216802,
+        0.303365
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "eland_ard_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.33,
+        -0.26145
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:eland-du-cap",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "23482bc48b84ab439745c63033da0d41ba41b09c07b5bb1791fcf20ff3b25838",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

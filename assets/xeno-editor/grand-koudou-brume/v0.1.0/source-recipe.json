@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "grand-koudou",
+  "variant": "brume",
+  "display_name": "Grand koudou",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Brume",
+    "palette": "Robe gris brun rayée",
+    "equipment": {
+      "name": "Sangle à boucles teintées",
+      "editable_part": "koudou_bru_harnachement",
+      "hue_deg": 24,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "koudou_bru_cornes",
+      "role": "cornes",
+      "source_sha256": "7eb3e59b505a008629447bdddd48c22447e17eaa70437de1f12280dcb762e189",
+      "sha256": "23abef0b65089a39a81f39cb7705c52b1aa68130ed22632196dec3e95380ebad"
+    },
+    {
+      "id": "koudou_bru_corps",
+      "role": "corps",
+      "source_sha256": "d1897450aa762f9c30566ce1b7265e96e0abc5c67e138347c20bf2eccec0974f",
+      "sha256": "d5ec7cdd31986eb5a4b27516d8fee70cf5d7fc331bcad342a1122a85b7f55e7f"
+    },
+    {
+      "id": "koudou_bru_cou",
+      "role": "cou",
+      "source_sha256": "e88cc94e1750b0ffe0395465681ad56137ba7e46aa96ad09f8ff35bbd802296d",
+      "sha256": "94defc7ed73058ddf159fad25587bfcf1a0a2b3e407be480a8f143fdaae095a9"
+    },
+    {
+      "id": "koudou_bru_harnachement",
+      "role": "harnachement",
+      "source_sha256": "765aa89f0b4c56f953c623407c1d2795102aae19759a6c83678b283ea3588006",
+      "sha256": "5f6873f7154dd77f61a32bb133b120f507cfd8981efd045fc3fa69f3621c8cb6"
+    },
+    {
+      "id": "koudou_bru_oreilles",
+      "role": "oreilles",
+      "source_sha256": "6bf78b9b4579a79c305d9e5f0dc59d0fa3e20a016f740fcbb17b09f14409b35c",
+      "sha256": "acc9445ee2779ec7d4ccb64ff19016cc64a06a69e4d6cdbfa651f95f59aabc17"
+    },
+    {
+      "id": "koudou_bru_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "1e790e62461b7e758bed089759aaa4ee66b25f6edadd44f793649e1bf156c0f8",
+      "sha256": "1054f7fa38edb04e394bc0f536448c61274afc4c0d735c76187f8a5a9d93a691"
+    },
+    {
+      "id": "koudou_bru_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "23dc176e59da5ebc22ec2be96cae26dd5c0178f9dee4c818031968af00215eed",
+      "sha256": "61dbeae9dbbc360b3509af5be0559f30ce8e9c250f4ca2419274e224ea4aeb70"
+    },
+    {
+      "id": "koudou_bru_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "8e9d1ab56a7a00a530863df20d44238ec5dc106fd644bf4be76fa90a029fa7b7",
+      "sha256": "0911e7a08ee398ccee248a148e7b00d7a4441555bbac97fa1c2b41255321ec9b"
+    },
+    {
+      "id": "koudou_bru_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "13cf3ac0ddaf9b52ec7624365d90ffdc4ad996bfc5c9092f357f75010bef22a9",
+      "sha256": "3bfe47c3ef36ca49b00ea6dd07646d4fe90a377e673996e3c14e4cde53d3693f"
+    },
+    {
+      "id": "koudou_bru_queue",
+      "role": "queue",
+      "source_sha256": "9297fa8ec7d3b82e5e8544eff459f1941b09a671cf1a2f2467f6ec135ad1ba0d",
+      "sha256": "d9003a4eb5c4235a6288e9596fb0735be4eb392481bec1d8b082ab4f2ae14a3d"
+    },
+    {
+      "id": "koudou_bru_tete",
+      "role": "tete",
+      "source_sha256": "197e8a01613ab09a3cc497e52620d9885a1811034da44cf860f541fb9e2d98e3",
+      "sha256": "7b387a35aa6325be96402beab3cbc63f615541a7a4e9898f729abc794048acd6"
+    }
+  ]
+}

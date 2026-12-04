@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "7df55a0f527a8bb8175fe7d26f0447779d3875c1ad709c2d6e18e53591d161df",
+    "catalog_sha256": "b2d79c756b3cacb780e296769667436cbc7a1330715976cd4fdc51084da11c9d",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -43820,6 +43820,26 @@
       }
     },
     {
+      "ref": "monsters:eland-du-cap@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "eland-du-cap",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/eland-du-cap/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/eland-du-cap/v1.0.0/template.json",
+        "sha256": "c6eb874e1e2ddcf15519ac3512395aa5a6aed8063b16971f2b9a325e6ebd3bf0"
+      }
+    },
+    {
       "ref": "monsters:elemental-creature-0013@0.1.0",
       "kind": "monster-template",
       "family": "monsters",
@@ -45478,6 +45498,26 @@
       "source": {
         "file": "templates/monsters/gnou-bleu/v1.0.0/template.json",
         "sha256": "7c0d180fcc991e000e6e28ad016edecd2560d1176a2abaa19a9983285e26a27e"
+      }
+    },
+    {
+      "ref": "monsters:grand-koudou@1.0.0",
+      "kind": "monster-template",
+      "family": "monsters",
+      "slug": "grand-koudou",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/monsters/grand-koudou/v1.0.0/template.json",
+      "source": {
+        "file": "templates/monsters/grand-koudou/v1.0.0/template.json",
+        "sha256": "6edcc5896c789d37ccbcda8aeba1dec128f98ee7266fa24b03ae2946aff24a0e"
       }
     },
     {
@@ -148056,6 +148096,46 @@
       }
     },
     {
+      "ref": "xeno-editor:eland-du-cap-ardoise@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "eland-du-cap-ardoise",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/eland-du-cap-ardoise/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/eland-du-cap-ardoise/v0.1.0/template.json",
+        "sha256": "65b36464ed67e65a5096887162e1f3800105224bdbcc07d5b79d18384e831932"
+      }
+    },
+    {
+      "ref": "xeno-editor:eland-du-cap-ocre@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "eland-du-cap-ocre",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/eland-du-cap-ocre/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/eland-du-cap-ocre/v0.1.0/template.json",
+        "sha256": "93d8ae24683105c2415fcf1d9591bfb689701ef812a5fb47dcc4bee108e4c205"
+      }
+    },
+    {
       "ref": "xeno-editor:elephant-de-savane-ardoise@0.1.0",
       "kind": "xeno-editor-template",
       "family": "xeno-editor",
@@ -148693,6 +148773,46 @@
       "source": {
         "file": "templates/xeno-editor/gnou-bleu-terre/v0.1.0/template.json",
         "sha256": "0be7912cec14ac62c6b37a49443d39a4d1d17523e4a746e968e948fc79eadf40"
+      }
+    },
+    {
+      "ref": "xeno-editor:grand-koudou-acajou@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "grand-koudou-acajou",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/grand-koudou-acajou/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/grand-koudou-acajou/v0.1.0/template.json",
+        "sha256": "8da507db650abdabae7429c9dcced0f8dc1ff165ec10fac9cd1fc929d9c43533"
+      }
+    },
+    {
+      "ref": "xeno-editor:grand-koudou-brume@0.1.0",
+      "kind": "xeno-editor-template",
+      "family": "xeno-editor",
+      "slug": "grand-koudou-brume",
+      "version": "0.1.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/xeno-editor/grand-koudou-brume/v0.1.0/template.json",
+      "source": {
+        "file": "templates/xeno-editor/grand-koudou-brume/v0.1.0/template.json",
+        "sha256": "af904a44725f5b24f58b0c32a618062e5583c92c6e17e88170b8166e91a0ea46"
       }
     },
     {

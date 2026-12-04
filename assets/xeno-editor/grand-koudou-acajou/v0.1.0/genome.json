@@ -1,0 +1,289 @@
+{
+  "species_id": "uo_grand_koudou_acajou",
+  "species_name": "Grand koudou · Acajou",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.22,
+        0.576
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.22,
+        0.3248
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.22,
+        0.0736
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.22,
+        -0.1776
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.22,
+        -0.4288
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.22,
+        -0.68
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "koudou_aca_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        1.032804,
+        -0.082437
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.0736
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.229563,
+        -0.124038
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.4448
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.640306,
+        -0.114915
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.2016,
+        0.031499,
+        0.136444
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.2016,
+        0.031499,
+        0.136444
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.2016,
+        0.003886,
+        -0.0352
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.2016,
+        0.003886,
+        -0.0352
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.0145,
+        -0.218473,
+        0.248281
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "koudou_aca_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.52,
+        -0.250016
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:grand-koudou",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "7e8230ba7962001c3d0115fa37eabdb8257e7db322bdfbe58be6cc1b9bbdd9bb",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

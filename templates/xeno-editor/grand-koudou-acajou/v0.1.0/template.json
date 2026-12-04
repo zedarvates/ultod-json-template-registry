@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:grand-koudou-acajou",
+  "slug": "grand-koudou-acajou",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:5c646b2e2b48cf213f536301cc4a14d5535b025dbe410da76b64cfbcc9ad684a",
+  "spec": {
+    "display_name": "Grand koudou · Acajou",
+    "reviewed_model_sha256": "2f34f1c7c69508a79ed935424c3aafba7c39686a442ab1c8d0d00f58bdb402d7",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/genome.json",
+    "genome_sha256": "e87cf4a175802f206d6d7d39da483b6e1737145eee9034ceaa2f72122f7c12db",
+    "source_recipe_file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "7e8230ba7962001c3d0115fa37eabdb8257e7db322bdfbe58be6cc1b9bbdd9bb",
+    "registration_file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/registration.json",
+    "registration_sha256": "e662281a63da54521bd5d5f2fbb6e5f8614b9e04e396eefbab462949bdcdfb18",
+    "preview_file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/preview.png",
+    "preview_sha256": "2c2da80123410b1ceba82217f2f458343bab8d8fabe4254b2dd062208abc3b95",
+    "godot_preview_file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "817987b408c9ff906bc0510cbf66c3d46deef085728c2d1f5e3f76a51c969f93",
+    "parts": [
+      {
+        "id": "koudou_aca_cornes",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_cornes.glb",
+        "sha256": "23abef0b65089a39a81f39cb7705c52b1aa68130ed22632196dec3e95380ebad"
+      },
+      {
+        "id": "koudou_aca_corps",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_corps.glb",
+        "sha256": "5b788c7f3caa414bfce39b8c3a68bfae63316cae65a438eda4f8d8259427f323"
+      },
+      {
+        "id": "koudou_aca_cou",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_cou.glb",
+        "sha256": "ec587cd18d4276c4c9032c20d6426431a9bea785ccf05abc3d0a0c922dd1897f"
+      },
+      {
+        "id": "koudou_aca_harnachement",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_harnachement.glb",
+        "sha256": "da1f6a0ab2f4d45071a64cdbca6bb76c8da3ae9716cd621d75853c56dae1e608"
+      },
+      {
+        "id": "koudou_aca_oreilles",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_oreilles.glb",
+        "sha256": "d6fead59f593814dd94af912a2891d23bb8f4898ad1d8cfd85bb8d499a02b252"
+      },
+      {
+        "id": "koudou_aca_patte_arriere_d",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_patte_arriere_d.glb",
+        "sha256": "bfd387a1252314f54acf9864d840ffd5fbf8dcc310cc7d92be7640e79d68194f"
+      },
+      {
+        "id": "koudou_aca_patte_arriere_g",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_patte_arriere_g.glb",
+        "sha256": "2a38ecdf95f2924b80525b17c4fac80e535a202df78daf927dfd0e8796f0884b"
+      },
+      {
+        "id": "koudou_aca_patte_avant_d",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_patte_avant_d.glb",
+        "sha256": "e2ae0b955710d2c7e844bbc519469b8f1514c3a5cf3c9e948c08b8850901f4ac"
+      },
+      {
+        "id": "koudou_aca_patte_avant_g",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_patte_avant_g.glb",
+        "sha256": "bafee8e7116b80ad5cca3e4194ed66c359cc5443c70a213933daa9df532bc272"
+      },
+      {
+        "id": "koudou_aca_queue",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_queue.glb",
+        "sha256": "bc4f84e97ca03aa138988c02da3c16a88abd8bf897b04ea1c1014b9a1580fe46"
+      },
+      {
+        "id": "koudou_aca_tete",
+        "file": "assets/xeno-editor/grand-koudou-acajou/v0.1.0/parts/koudou_aca_tete.glb",
+        "sha256": "0e93537f289423cec89dd2d0259e46b62f117e67cfb78253287bf371e4de415d"
+      }
+    ]
+  }
+}
