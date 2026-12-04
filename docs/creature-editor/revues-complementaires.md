@@ -24,3 +24,7 @@
 ![Gelée dans Godot](gelee-bleue-morphes-20261107/preview.png)
 
 [Recette, captures et mesures](gelee-bleue-morphes-20261107/README.md)
+
+## Bélier de Skeld · Appuis sur moraine
+
+[Glissement par sabot, contrôle de la fermeture ENet et captures du joueur 2](bestiaire-nordique/appuis-moraine-v1/README.md). Les deux robes ont parcouru le col dans le projet de test ultody-2.

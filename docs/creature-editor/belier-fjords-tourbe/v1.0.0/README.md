@@ -1,5 +1,8 @@
 # Bélier géant des fjords · Tourbe
 
+**Nouvel essai à deux joueurs.** [Glissement des quatre sabots sur moraine et fermeture ENet corrigée](../../bestiaire-nordique/appuis-moraine-v1/README.md).
+
+
 Monture des corniches de Skeld.
 
 Contrôle Xéno réalisé. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
