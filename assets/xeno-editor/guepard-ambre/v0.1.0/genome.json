@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_guepard_ambre",
+  "species_name": "Guépard · Ambre",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.68,
+        0.396
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.68,
+        0.2233
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.68,
+        0.0506
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.68,
+        -0.1221
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.68,
+        -0.2948
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.68,
+        -0.4675
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "guep_amb_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.0506
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.103415,
+        -0.136979
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.2948
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.32285,
+        -0.089265
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.10395,
+        0.11125,
+        0.103448
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.10395,
+        0.11125,
+        0.103448
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.10395,
+        0.11125,
+        -0.042829
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.10395,
+        0.11125,
+        -0.042829
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.099802,
+        -0.151442,
+        0.436864
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "guep_amb_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.22,
+        -0.14186
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:guepard",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "1e5acbdca4017bc145e22bb4bb41286bde54e244f6ba9701b3c22b78b5c5a250",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}

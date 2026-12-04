@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Léopard | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/leopard/v1.0.0/README.md) |
+| Guépard | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/guepard/v1.0.0/README.md) |
 | Phacochère | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/phacochere/v1.0.0/README.md) |
 | Hippopotame | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/hippopotame/v1.0.0/README.md) |
 | Dik-dik | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/dik-dik/v1.0.0/README.md) |

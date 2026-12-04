@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:guepard-ambre",
+  "slug": "guepard-ambre",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:507e469090c75976c615cbd3142333f380b3200bead8b20282f88c96d98e296d",
+  "spec": {
+    "display_name": "Guépard · Ambre",
+    "reviewed_model_sha256": "4e505f24f7a0d4209b664bec562569a660756b600dfb15665f38dacf41bf6e29",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/guepard-ambre/v0.1.0/genome.json",
+    "genome_sha256": "42268ec2104ae1ddfcaabe1f95790538d6e61c5b86abb7350f88d0d61338ae41",
+    "source_recipe_file": "assets/xeno-editor/guepard-ambre/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "1e5acbdca4017bc145e22bb4bb41286bde54e244f6ba9701b3c22b78b5c5a250",
+    "registration_file": "assets/xeno-editor/guepard-ambre/v0.1.0/registration.json",
+    "registration_sha256": "95cc8f280940bd0018c53f5a46ff35c156432911fe8bdb0a650d752640950d3b",
+    "preview_file": "assets/xeno-editor/guepard-ambre/v0.1.0/preview.png",
+    "preview_sha256": "da414c6867092bec934ffb3f5149316d8461f8769a5408fbbb23befeb6a59def",
+    "godot_preview_file": "assets/xeno-editor/guepard-ambre/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "642f68499a52fbb2743a3a800e3a3dd10eeccbb692ad250cbf6b025edacc0fc4",
+    "parts": [
+      {
+        "id": "guep_amb_corps",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_corps.glb",
+        "sha256": "baed06d007bef218961443f69b54e01e88d80e7d06ca6e4eb94669a97d01b09d"
+      },
+      {
+        "id": "guep_amb_cou",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_cou.glb",
+        "sha256": "14a1ef9c6d7d9e03b8c2f4333bdd7d95feed3805881b19d82acca367ec166d8e"
+      },
+      {
+        "id": "guep_amb_harnachement",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_harnachement.glb",
+        "sha256": "fc7afbfea7632c0b50f56b24182a815d78f32d3717233b178c08d0d18f720e93"
+      },
+      {
+        "id": "guep_amb_oreilles",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_oreilles.glb",
+        "sha256": "93e688371425d9799259522d1bd59637ddb9f8554912e16df00c338b3f6084b7"
+      },
+      {
+        "id": "guep_amb_patte_arriere_d",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_patte_arriere_d.glb",
+        "sha256": "7df89dcf6926ce38336697f39d50f7e03da13ffc9948de35344301fac3bc6bb9"
+      },
+      {
+        "id": "guep_amb_patte_arriere_g",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_patte_arriere_g.glb",
+        "sha256": "27fb73e88cd38c6b5d120d7f9fa9a28e919c94d99823a37f116e9d4f214c6ed7"
+      },
+      {
+        "id": "guep_amb_patte_avant_d",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_patte_avant_d.glb",
+        "sha256": "e5b494d3b9b597bbbde37c713d2254dff72d72a816b15de293649966432c32c2"
+      },
+      {
+        "id": "guep_amb_patte_avant_g",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_patte_avant_g.glb",
+        "sha256": "b10e250d692bbd4df01e50cbf8da122b8081c84064e4107bb649ab74609acfa2"
+      },
+      {
+        "id": "guep_amb_queue",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_queue.glb",
+        "sha256": "88d18d85f8d3c966cae0a5210c0599c7b2811f660ae8f4930d076d8183529df2"
+      },
+      {
+        "id": "guep_amb_tete",
+        "file": "assets/xeno-editor/guepard-ambre/v0.1.0/parts/guep_amb_tete.glb",
+        "sha256": "19679eafc0e5e4b72939f7343c10a2f82ef9276cb3cbcdd06354c4a4bac5eca3"
+      }
+    ]
+  }
+}

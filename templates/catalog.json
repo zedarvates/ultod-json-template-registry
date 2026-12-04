@@ -44790,6 +44790,25 @@
       "compatibility": []
     },
     {
+      "id": "monsters:guepard",
+      "slug": "guepard",
+      "family": "monsters",
+      "name": "guepard",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/guepard/v1.0.0/template.json",
+      "sha256": "0125302ab977e46bd6ecc8d862467fcf21173fc7a55416d7129627e537aaba30",
+      "spec_checksum": "sha256:f38fefd6275ebb331e8339494607a962c9d0788777ec6729c9403cfdee332c09",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:hibou-des-sapins",
       "slug": "hibou-des-sapins",
       "family": "monsters",
@@ -46732,6 +46751,25 @@
       "file": "templates/monsters/lanterneux-des-lisieres/v1.0.0/template.json",
       "sha256": "85d2ab0023ab35a735ab8a0695080acb39587cfb0a150197f41938436a8d787d",
       "spec_checksum": "sha256:f3bc094bd0e5467c7e176239f234b4d0f7e627f20e94ca19fa1436bf35c36ea5",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "monsters:leopard",
+      "slug": "leopard",
+      "family": "monsters",
+      "name": "leopard",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/leopard/v1.0.0/template.json",
+      "sha256": "f572367da2c322e124ef3775ec5f36ba85ef1de6464612b3bda86621926cfd02",
+      "spec_checksum": "sha256:be53d7e5efb407238c7e084f9e589b582e168b00b6225c92ba4ab431d7342e69",
       "intended_consumers": [
         "llm-pipeline"
       ],
@@ -141468,6 +141506,44 @@
       "sha256": "1e8ea4105298fc6fa90fa1384088c9124f6f3825d7ac7ca4b2f8c70f53e9ab4c"
     },
     {
+      "id": "xeno-editor:guepard-ambre",
+      "slug": "guepard-ambre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:507e469090c75976c615cbd3142333f380b3200bead8b20282f88c96d98e296d",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "guepard-ambre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/guepard-ambre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "bf6597795369ec1b14bb84952306610b574c9922b07ae7cc7ae0ce4f80bf57e3"
+    },
+    {
+      "id": "xeno-editor:guepard-sable",
+      "slug": "guepard-sable",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:1e47c0a13505e68065a2bd2143bf2b8c117839094d238c8609793f589c1605ee",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "guepard-sable",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/guepard-sable/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "283c1fe782fd51d1a70b463bb94c62c1b470106a5c26996f660be95ad52ed9dd"
+    },
+    {
       "id": "xeno-editor:hibou-des-sapins-ardoise",
       "slug": "hibou-des-sapins-ardoise",
       "family": "xeno-editor",
@@ -141770,6 +141846,44 @@
       "file": "templates/xeno-editor/lapin-de-garenne/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "0d67fac4adbf5b6f2f649732ebda3bc77f3c2c94597fa0074105f20b7d4095e9"
+    },
+    {
+      "id": "xeno-editor:leopard-obsidienne",
+      "slug": "leopard-obsidienne",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:d6f3b66a68cca2f7ebcfbc7b4db6804769ab0bfb9857ddd96433ea1de6ce88e1",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "leopard-obsidienne",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/leopard-obsidienne/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "bf74cfaaa684aeeb356e3f88164436b670a82f5d8c7cbc529a6ab51d95d8f6c2"
+    },
+    {
+      "id": "xeno-editor:leopard-or",
+      "slug": "leopard-or",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:7901b067f39671fd83ec80176c34af284702f7d45bf6c7793d601a6c42475e27",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "leopard-or",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/leopard-or/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "b9ece195faddda7d8b70c0969f55c14f775a2c869034f3bfa39d95d02a6b2106"
     },
     {
       "id": "xeno-editor:lion-de-savane-fauve",

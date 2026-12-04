@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_leopard_or",
+  "species_name": "Léopard · Or",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "carnivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        0.6,
+        0.4104
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.6,
+        0.23142
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.6,
+        0.05244
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.6,
+        -0.12654
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.6,
+        -0.30552
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        0.6,
+        -0.4845
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "leop_or_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        0.0,
+        -0.05244
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_cou",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        0.080508,
+        -0.138469
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.0,
+        0.30552
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.32005,
+        -0.121145
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.1386,
+        0.14525,
+        0.105051
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.1386,
+        0.14525,
+        0.105051
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.1386,
+        0.14525,
+        -0.042519
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.1386,
+        0.14525,
+        -0.042519
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.098649,
+        -0.151278,
+        0.44375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "leop_or_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.19,
+        -0.17998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:leopard",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "0ee616ccf581bf7aa8bfa465faf9273742813261fdebf3360a610dcbe8366b8f",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
