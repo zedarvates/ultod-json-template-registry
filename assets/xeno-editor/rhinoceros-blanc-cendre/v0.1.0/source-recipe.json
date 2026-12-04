@@ -1,0 +1,79 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "rhinoceros-blanc",
+  "variant": "cendre",
+  "display_name": "Rhinocéros blanc",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Cendre",
+    "palette": "Peau gris cendré",
+    "equipment": {
+      "name": "Sangle de cuir à boucles teintées",
+      "editable_part": "rhino_cen_harnachement",
+      "hue_deg": 30,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "rhino_cen_cornes",
+      "role": "cornes",
+      "source_sha256": "6374cf2e836c6e1e1cd169c81fdadcd4622b5eeda0bd9b2f4f0c958210a9c1ac",
+      "sha256": "a3857f6ef6642ca74561a326f30ff7700ebfa5011c02c50e488177eb5d5fe575"
+    },
+    {
+      "id": "rhino_cen_corps",
+      "role": "corps",
+      "source_sha256": "350f78eac8961205617cb5ad120593424c9ae94ab70f3f1a19c9625d1a837a4b",
+      "sha256": "0802fd950db50b39906f230cc8ad8197f6cc79d9bc411d392220c57772e72fbf"
+    },
+    {
+      "id": "rhino_cen_harnachement",
+      "role": "harnachement",
+      "source_sha256": "7e4c17ddad41b3837e12233b1985a2e71e97673e308fa7ed5bc78cd5c511dcda",
+      "sha256": "c3c0794979cdec82c021d52c2a99d2d8fec66cf9eeb3562a2cb19072950ecde1"
+    },
+    {
+      "id": "rhino_cen_oreilles",
+      "role": "oreilles",
+      "source_sha256": "4bc96b27651066b24b7cc113aed5a8b76e8f6095033dd5542af94edeb7077f00",
+      "sha256": "19f38f12cbccf5cae7afddb94c93e795dafb5d5a90a2808c0fd2c6a80b967e0f"
+    },
+    {
+      "id": "rhino_cen_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "b672f161da721d33b3b9409f0bf491fb3a4b2df9317bc212b3f326a61c2441d0",
+      "sha256": "f3e5a2b0c2d74cbc20b6d03fb4ea02cbea07bc14d4a8ccf5fd9517ede60d321b"
+    },
+    {
+      "id": "rhino_cen_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "965a49c1a8dcd6abba0c460bacb812159d687ed748a17c99c5e234fa33ca354a",
+      "sha256": "b4f72ba5a55b7201b81dc93d174770100bcd05fab840b8537ef14ae817aea5cf"
+    },
+    {
+      "id": "rhino_cen_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "612f11d6bfab090f4b158df46580ca6e9887eaf0a915ff8b6ffbb228daa738fc",
+      "sha256": "db6822bb90f55392eb1369137480d5024f6cdf9e9421523e9b3a65d1e1607e0d"
+    },
+    {
+      "id": "rhino_cen_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "70d6588bcad3c7025538b04a1c890e7f691e9c2edc15b91af90b46ed7e602b27",
+      "sha256": "6c30be003a69bbc481d95aa0bc948ad679480effbddc8b394f404882619de76d"
+    },
+    {
+      "id": "rhino_cen_queue",
+      "role": "queue",
+      "source_sha256": "77c4f1b3b22d94a0e83ca7b52741d1018c6257784fce1a22f4093da061c65edc",
+      "sha256": "750fa1e8bdd96ca6e02944a756320845f33ba0c414595641fc56e1f3be21bcc4"
+    },
+    {
+      "id": "rhino_cen_tete",
+      "role": "tete",
+      "source_sha256": "ee69ac7d3e1a9f01461de19da93969ca7f9eb257b3e9abd7e6bcb3aca7ee8504",
+      "sha256": "362c82741c76ed17c59221ec24b1a301e3d8e0deb9cd267a1639049750a333c3"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "species_id": "uo_buffle_africain_ebene",
+  "species_name": "Buffle africain · Ébène",
+  "chemistry": "water_carbon",
+  "base_traits": {
+    "scale": 1,
+    "diet": "herbivore",
+    "locomotion_preference": "walking",
+    "aggressiveness": 0.22
+  },
+  "spine": [
+    {
+      "pos": [
+        0.0,
+        1.18885,
+        0.6984
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.18885,
+        0.385575
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.18885,
+        0.07275
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.18885,
+        -0.240075
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.18885,
+        -0.5529
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    },
+    {
+      "pos": [
+        0.0,
+        1.18885,
+        -0.865725
+      ],
+      "radius": 0.018,
+      "flexibility": 0.26
+    }
+  ],
+  "delivery": "review_only",
+  "review_only": true,
+  "server_authoritative": false,
+  "parts": [
+    {
+      "part_id": "buffle_ebe_cornes",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.10561,
+        -0.293375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_corps",
+      "attach_point": "spine:2",
+      "position": [
+        0.0,
+        -0.0,
+        -0.097
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_harnachement",
+      "attach_point": "spine:4",
+      "position": [
+        0.0,
+        -0.06885,
+        0.5729
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_oreilles",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        0.21695,
+        -0.053375
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_patte_arriere_d",
+      "attach_point": "spine:1",
+      "position": [
+        0.3087,
+        -0.006588,
+        0.233981
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_patte_arriere_g",
+      "attach_point": "spine:1",
+      "position": [
+        -0.3087,
+        -0.006588,
+        0.233981
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_patte_avant_d",
+      "attach_point": "spine:4",
+      "position": [
+        0.3087,
+        -0.053539,
+        -0.043206
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_patte_avant_g",
+      "attach_point": "spine:4",
+      "position": [
+        -0.3087,
+        -0.053539,
+        -0.043206
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_queue",
+      "attach_point": "spine:0",
+      "position": [
+        0.01,
+        -0.347389,
+        0.290238
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "part_id": "buffle_ebe_tete",
+      "attach_point": "spine:5",
+      "position": [
+        0.0,
+        -0.14885,
+        -0.202595
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "bestiary_provenance": {
+    "schema": "uo.bestiary-provenance/v1",
+    "entry_id": "original:buffle-africain",
+    "recipe": "source-recipe.json",
+    "recipe_sha256": "7a3d748048aa47159398769bec4c44c8ebae7ed0cae454f8961a25d437309607",
+    "server_sources": [],
+    "scope": "Assemblage statique de revue."
+  }
+}
