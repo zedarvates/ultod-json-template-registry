@@ -6,6 +6,14 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Faune urbaine cyberpunk
+
+[Fiche 0.1.0](faune-urbaine-cyberpunk/v0.1.0/README.md) · [Recette JSON](faune-urbaine-cyberpunk/v0.1.0/recipe.json)
+
+Félin coursier des venelles et gecko des gaines. Quatre apparences et cinq familles de matériaux.
+
+Les quatre GLB animés ont été mesurés. Les captures Xéno et la session Godot à deux joueurs sont en attente.
+
 ## Bestiaire préhistorique
 
 [Mammouth laineux de bât et de selle et smilodon terrestre · v0.1.0](bestiaire-prehistorique/v0.1.0/README.md)
