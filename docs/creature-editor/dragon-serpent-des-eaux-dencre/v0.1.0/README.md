@@ -30,6 +30,6 @@ Dragon de rivière aux longues moustaches, à collier articulé et à nage ondul
 
 Le génome et son fragment de catalogue servent à éditer les pièces en pose de repos. Le GLB de revue conserve le rig et les clips.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
 
 [Mesures de dégagement sur les poses échantillonnées](clearance.json)

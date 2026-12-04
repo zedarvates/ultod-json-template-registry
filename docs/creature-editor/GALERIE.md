@@ -8,21 +8,33 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 ## Qilin des terrasses de jade
 
-![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.0/preview.png)
+![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.1/preview.png)
 
-[Fiche 0.1.0](qilin-des-terrasses-de-jade/v0.1.0/README.md) · [Recette JSON](qilin-des-terrasses-de-jade/v0.1.0/recipe.json)
+[Fiche 0.1.1](qilin-des-terrasses-de-jade/v0.1.1/README.md) · [Recette JSON](qilin-des-terrasses-de-jade/v0.1.1/recipe.json)
 
 Monture terrestre aux sabots fendus, aux épaules couvertes d’écailles et au tapis brodé.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Le cavalier animé, la couleur de la robe et les cinq couleurs du harnachement ont été contrôlés par le client observateur au trot, contre la traverse et dans le virage. Les deux robes ont également été montées dans une adaptation locale de l’enclos de test, avec hôte ENet et client observateur distinct. Le registre de test utilise le profil de monte horse_basic. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
 
-![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.0/xeno-celadon.png)
+![Qilin des terrasses de jade — Xéno · Céladon](qilin-des-terrasses-de-jade/v0.1.1/xeno-celadon.png)
 
-![Qilin des terrasses de jade — Godot · Céladon](qilin-des-terrasses-de-jade/v0.1.0/godot-celadon.png)
+![Qilin des terrasses de jade — Godot · Céladon](qilin-des-terrasses-de-jade/v0.1.1/godot-celadon.png)
 
-![Qilin des terrasses de jade — Xéno · Ambre](qilin-des-terrasses-de-jade/v0.1.0/xeno-ambre.png)
+![Qilin des terrasses de jade — Joueur 2 · Céladon · trot](qilin-des-terrasses-de-jade/v0.1.1/celadon-marche.png)
 
-![Qilin des terrasses de jade — Godot · Ambre](qilin-des-terrasses-de-jade/v0.1.0/godot-ambre.png)
+![Qilin des terrasses de jade — Joueur 2 · Céladon · contact avec la clôture](qilin-des-terrasses-de-jade/v0.1.1/celadon-barriere.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Céladon · virage](qilin-des-terrasses-de-jade/v0.1.1/celadon-virage.png)
+
+![Qilin des terrasses de jade — Xéno · Ambre](qilin-des-terrasses-de-jade/v0.1.1/xeno-ambre.png)
+
+![Qilin des terrasses de jade — Godot · Ambre](qilin-des-terrasses-de-jade/v0.1.1/godot-ambre.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Ambre · trot](qilin-des-terrasses-de-jade/v0.1.1/ambre-marche.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Ambre · contact avec la clôture](qilin-des-terrasses-de-jade/v0.1.1/ambre-barriere.png)
+
+![Qilin des terrasses de jade — Joueur 2 · Ambre · virage](qilin-des-terrasses-de-jade/v0.1.1/ambre-virage.png)
 
 ## Dragon-serpent des eaux d’encre
 
@@ -32,7 +44,7 @@ Deux robes, équipements éditables et trois animations exportées dans chaque G
 
 Dragon de rivière aux longues moustaches, à collier articulé et à nage ondulante.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno.
 
 ![Dragon-serpent des eaux d’encre — Xéno · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-encre.png)
 
