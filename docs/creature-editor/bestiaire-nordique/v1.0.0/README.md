@@ -1,5 +1,8 @@
 # Bestiaire des longues nuits · Ultimate Odycer
 
+**Correction des appuis.** [Comparaison avant et après pour les quatre sabots de Tourbe et Givre](../appuis-moraine-v2/README.md).
+
+
 **Nouvel essai à deux joueurs.** [Glissement des quatre sabots sur moraine et fermeture ENet corrigée](../appuis-moraine-v1/README.md).
 
 

@@ -1299,3 +1299,7 @@ La version statique du [scorpion 0.1.0](scorpion-original/v0.1.0/README.md) et l
 ## Bélier de Skeld · Appuis sur moraine
 
 [Glissement par sabot, contrôle de la fermeture ENet et captures du joueur 2](bestiaire-nordique/appuis-moraine-v1/README.md). Les deux robes ont parcouru le col dans le projet de test ultody-2.
+
+## Bélier de Skeld · Correction des appuis sur moraine
+
+[Médianes et maxima avant et après correction, par robe et par sabot](bestiaire-nordique/appuis-moraine-v2/README.md). Le joueur 2 a relevé les appuis de Tourbe et Givre sur les mêmes 13 m de moraine.
