@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:oryx-gazelle-dune",
+  "slug": "oryx-gazelle-dune",
+  "family": "xeno-editor",
+  "version": "0.1.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:8aed06a7a23cc898c2c2292c2ff8fad95cb83b18b416cb40676fbd2713ad1faf",
+  "spec": {
+    "display_name": "Oryx gazelle · Dune",
+    "reviewed_model_sha256": "2607da5d1dfba1416efe38cfd228b3b5b6261bbab7ca3bf7000742166cee23d1",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/genome.json",
+    "genome_sha256": "2e60164d1de5eaefdc909fb5f095c2004ae96dc899399df3b5c821cda3c80c97",
+    "source_recipe_file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "a8825d4caed12fd81f3779a7208590134e38b44c2edc7aaefbb3ab42914ef67c",
+    "registration_file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/registration.json",
+    "registration_sha256": "e41049de6c37a448dd55bbfc693323016faee81580421c5dafa1647f1a2e9f82",
+    "preview_file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/preview.png",
+    "preview_sha256": "a18aca83342fbfbc36336f1fdc3e1b1081a2b538c5b402d4ea9820643b76ab79",
+    "godot_preview_file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "47d77dfc1e683df5c5ab7c28343912c1ff536ebf41faed78b4c4158c105c2fdc",
+    "parts": [
+      {
+        "id": "oryx_dun_cornes",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_cornes.glb",
+        "sha256": "5acdad0de249557c1c011fbf750d57c4e0d65f08dad6508c3c629aeafa81f694"
+      },
+      {
+        "id": "oryx_dun_corps",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_corps.glb",
+        "sha256": "82f62e56e5dafbed39535437de7416eb7506467d75028d22772968ec4ceba03f"
+      },
+      {
+        "id": "oryx_dun_cou",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_cou.glb",
+        "sha256": "818d8f2ba9ff167ad7b5ebecca70b27e3d5e45c6647488ec324f6a6a1bc53db8"
+      },
+      {
+        "id": "oryx_dun_harnachement",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_harnachement.glb",
+        "sha256": "c6b5449a61317711bbeb0ef15e10944e0e872b01bcf079b49a88057144eddb09"
+      },
+      {
+        "id": "oryx_dun_oreilles",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_oreilles.glb",
+        "sha256": "ad9945af408e1670669d2d8ddeadd3d545052d043fa974ec519069ff968a9e71"
+      },
+      {
+        "id": "oryx_dun_patte_arriere_d",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_patte_arriere_d.glb",
+        "sha256": "7541b86acfa174a6710b2e6ba8502892829ebc28d4587f2799445a0c68c9b4a4"
+      },
+      {
+        "id": "oryx_dun_patte_arriere_g",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_patte_arriere_g.glb",
+        "sha256": "0977a79ca28f1ebc2f688ebf0f040a8bd3e32411804e95cc5e71612f704aab91"
+      },
+      {
+        "id": "oryx_dun_patte_avant_d",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_patte_avant_d.glb",
+        "sha256": "b76671009596a7fc8959e22d6ab4ea337b52eb456bab8b53657db0170cd2832a"
+      },
+      {
+        "id": "oryx_dun_patte_avant_g",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_patte_avant_g.glb",
+        "sha256": "770f56d8e584266f713cc07ad6d5974b9d1b1e6b6cd1e00a393c2c4ee5a679a2"
+      },
+      {
+        "id": "oryx_dun_queue",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_queue.glb",
+        "sha256": "d59e5ff6f4e0491731b14dfbf256b66e43b02620989ffd0eb9abd0495885e4f8"
+      },
+      {
+        "id": "oryx_dun_tete",
+        "file": "assets/xeno-editor/oryx-gazelle-dune/v0.1.0/parts/oryx_dun_tete.glb",
+        "sha256": "385eda3b320344d2113f90bb1b87081768b5fb631c0d10e4b640572099c4d1b7"
+      }
+    ]
+  }
+}

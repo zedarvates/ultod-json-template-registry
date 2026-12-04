@@ -1,0 +1,85 @@
+{
+  "schema": "uo.xeno-original-creature/v1",
+  "creature": "oryx-gazelle",
+  "variant": "dune",
+  "display_name": "Oryx gazelle",
+  "scope": "Assemblage statique original",
+  "appearance": {
+    "skin": "Dune",
+    "palette": "Pelage sable et masque ivoire",
+    "equipment": {
+      "name": "Sangle à boucles teintées",
+      "editable_part": "oryx_dun_harnachement",
+      "hue_deg": 25,
+      "hue_model": "rotation HSV sur le métal de l’équipement"
+    }
+  },
+  "parts": [
+    {
+      "id": "oryx_dun_cornes",
+      "role": "cornes",
+      "source_sha256": "cdbc10b58b2dc5f8461b9b920e08ee9d137e08b83cd62cfa30525934ab0e3318",
+      "sha256": "5acdad0de249557c1c011fbf750d57c4e0d65f08dad6508c3c629aeafa81f694"
+    },
+    {
+      "id": "oryx_dun_corps",
+      "role": "corps",
+      "source_sha256": "9d4890e97c9c0d1328acc68db6cd9217ca5426f88a54dbb8882c0edcd5a8b442",
+      "sha256": "82f62e56e5dafbed39535437de7416eb7506467d75028d22772968ec4ceba03f"
+    },
+    {
+      "id": "oryx_dun_cou",
+      "role": "cou",
+      "source_sha256": "098a2e646edd9fc71a254e7decc82ea230cabd8dd34278426e967570cb23c7c1",
+      "sha256": "818d8f2ba9ff167ad7b5ebecca70b27e3d5e45c6647488ec324f6a6a1bc53db8"
+    },
+    {
+      "id": "oryx_dun_harnachement",
+      "role": "harnachement",
+      "source_sha256": "7cb82c71f472cf065eeab749da2be95251677a0eded80b9ae3af0a8ddae78aa1",
+      "sha256": "c6b5449a61317711bbeb0ef15e10944e0e872b01bcf079b49a88057144eddb09"
+    },
+    {
+      "id": "oryx_dun_oreilles",
+      "role": "oreilles",
+      "source_sha256": "7850497952a36c01dab0553906a720b7fed0678b6964c43991874046384f7df0",
+      "sha256": "ad9945af408e1670669d2d8ddeadd3d545052d043fa974ec519069ff968a9e71"
+    },
+    {
+      "id": "oryx_dun_patte_arriere_d",
+      "role": "patte_arriere_d",
+      "source_sha256": "db4927fc9bfe926f460c1105a7d0f7629484f62d332eabe5ea71c3b6bf3427cc",
+      "sha256": "7541b86acfa174a6710b2e6ba8502892829ebc28d4587f2799445a0c68c9b4a4"
+    },
+    {
+      "id": "oryx_dun_patte_arriere_g",
+      "role": "patte_arriere_g",
+      "source_sha256": "bfc1db01c7e0bd9d534e67a0a76a61e0d2cee061affb387b6d2727074a26a083",
+      "sha256": "0977a79ca28f1ebc2f688ebf0f040a8bd3e32411804e95cc5e71612f704aab91"
+    },
+    {
+      "id": "oryx_dun_patte_avant_d",
+      "role": "patte_avant_d",
+      "source_sha256": "eeed4a55e93a3a12347835efca0716c4dfed96039a4a073e9ff0c713e439f105",
+      "sha256": "b76671009596a7fc8959e22d6ab4ea337b52eb456bab8b53657db0170cd2832a"
+    },
+    {
+      "id": "oryx_dun_patte_avant_g",
+      "role": "patte_avant_g",
+      "source_sha256": "00e747da57501aabce3c18d3112ec1716a7840adf648df2dc62bc1406151707e",
+      "sha256": "770f56d8e584266f713cc07ad6d5974b9d1b1e6b6cd1e00a393c2c4ee5a679a2"
+    },
+    {
+      "id": "oryx_dun_queue",
+      "role": "queue",
+      "source_sha256": "618f9d5659e3c5f31586c772adab5cbd8185f7b4c75489f0cbd3064195345151",
+      "sha256": "d59e5ff6f4e0491731b14dfbf256b66e43b02620989ffd0eb9abd0495885e4f8"
+    },
+    {
+      "id": "oryx_dun_tete",
+      "role": "tete",
+      "source_sha256": "1e9bf388d642455d578be46513030fa19215ece353f6bcd304b2950c9e0ffe35",
+      "sha256": "385eda3b320344d2113f90bb1b87081768b5fb631c0d10e4b640572099c4d1b7"
+    }
+  ]
+}

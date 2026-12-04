@@ -49993,6 +49993,25 @@
       ]
     },
     {
+      "id": "monsters:oryx-gazelle",
+      "slug": "oryx-gazelle",
+      "family": "monsters",
+      "name": "oryx-gazelle",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/oryx-gazelle/v1.0.0/template.json",
+      "sha256": "d5907bd432dfe963a91a9dd057c6939d19cf027a2283a5a88ed0ac2c30369c56",
+      "spec_checksum": "sha256:724d5b79bacf3ee77d09d42b5f74cceb40f2351ea3d2f4d847a18fb5607ae057",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
+    },
+    {
       "id": "monsters:paon-des-jardins",
       "slug": "paon-des-jardins",
       "family": "monsters",
@@ -52009,6 +52028,25 @@
       "supersedes": [
         "monsters:temporal-undead-creature-0367@0.1.0"
       ]
+    },
+    {
+      "id": "monsters:topi-de-savane",
+      "slug": "topi-de-savane",
+      "family": "monsters",
+      "name": "topi-de-savane",
+      "kind": "monster-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/monsters/v1.0.0/schema.json",
+      "file": "templates/monsters/topi-de-savane/v1.0.0/template.json",
+      "sha256": "592777de27104447ebd66a5bcb6ac69939e2d45cfa3da4c7f12068ac2469fb59",
+      "spec_checksum": "sha256:72d8dbbf83537c85dc3465f072d564c9de34fcf641c67801186db51ea36befd5",
+      "intended_consumers": [
+        "llm-pipeline"
+      ],
+      "compatibility": []
     },
     {
       "id": "monsters:tourterelle-des-jardins",
@@ -141854,6 +141892,44 @@
       "sha256": "e0d2d80c568e116e9c18493c480ad3d8bef32a00383c6c8ffdd70b7d876a15e7"
     },
     {
+      "id": "xeno-editor:oryx-gazelle-dune",
+      "slug": "oryx-gazelle-dune",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:8aed06a7a23cc898c2c2292c2ff8fad95cb83b18b416cb40676fbd2713ad1faf",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "oryx-gazelle-dune",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/oryx-gazelle-dune/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "dbdf7b709fdbb958895ab610fcf3fbfe048f9b8d14265ff8efdb0ea1bfba91c1"
+    },
+    {
+      "id": "xeno-editor:oryx-gazelle-perle",
+      "slug": "oryx-gazelle-perle",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:61b67f1c3fcf2a48d359f0669c2b8f388150c5c952e93057c4c35611ac3b4144",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "oryx-gazelle-perle",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/oryx-gazelle-perle/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "c2830265fab605372005e823a3f9f37f934bc0a6739449cbf56ebf5290479abc"
+    },
+    {
       "id": "xeno-editor:paon-des-jardins-bleu",
       "slug": "paon-des-jardins-bleu",
       "family": "xeno-editor",
@@ -142688,6 +142764,44 @@
       "file": "templates/xeno-editor/taureau-roux/v0.1.0/template.json",
       "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
       "sha256": "6fa069eef8737c980bf25ab25c5e886541d12b482ff7e3738b2b3a29e27b9e1f"
+    },
+    {
+      "id": "xeno-editor:topi-de-savane-cuivre",
+      "slug": "topi-de-savane-cuivre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:0941ea8dfa053e47ed05a56c71a2510bc0d2817d0950e37eb17101342e5dd154",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "topi-de-savane-cuivre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/topi-de-savane-cuivre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "b7d24fb420370a5b7c383c8c6e79af2657ffd09821877bf720ec3dd67d05319e"
+    },
+    {
+      "id": "xeno-editor:topi-de-savane-terre",
+      "slug": "topi-de-savane-terre",
+      "family": "xeno-editor",
+      "version": "0.1.0",
+      "contract_version": "1.0.0",
+      "spec_checksum": "sha256:0f9c068672b394e4581382241ba10aaab087578c9826fc4adc82147810c9ef81",
+      "intended_consumers": [
+        "xeno-editor"
+      ],
+      "compatibility": [],
+      "name": "topi-de-savane-terre",
+      "kind": "xeno-editor-template",
+      "status": "experimental",
+      "validation_profile": "strict-v1",
+      "file": "templates/xeno-editor/topi-de-savane-terre/v0.1.0/template.json",
+      "schema_file": "templates/schemas/xeno-editor/v1.2.0/schema.json",
+      "sha256": "df6e7e5ffdb2135196aeff3bf45438a4fe9e8897b1193ec0da5b41dbccffaf07"
     },
     {
       "id": "xeno-editor:tourterelle-des-jardins-perle",

@@ -6,6 +6,8 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 
 | Créature | Version | Recette et capture |
 | --- | --- | --- |
+| Topi de savane | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/topi-de-savane/v1.0.0/README.md) |
+| Oryx gazelle | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/oryx-gazelle/v1.0.0/README.md) |
 | Éland du Cap | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/eland-du-cap/v1.0.0/README.md) |
 | Grand koudou | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/grand-koudou/v1.0.0/README.md) |
 | Springbok | 0.1.0 | [Deux variantes Xéno](../../templates/monsters/springbok/v1.0.0/README.md) |
