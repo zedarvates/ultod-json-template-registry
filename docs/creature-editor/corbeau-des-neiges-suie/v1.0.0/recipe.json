@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "role": "Éclaireur",
+  "skin": "suie",
+  "base": "Corbeau des Hauteurs · Charbon cendré",
+  "animations": [
+    "Decollage",
+    "Pose"
+  ],
+  "equipment": {
+    "bague": "hue_bague",
+    "etui": "hue_etui"
+  },
+  "clearance_folded_vertical_m": 0.11655,
+  "model": "assembled.glb",
+  "equipment_slots": {
+    "bague": {
+      "part_id": "neiges_suie_bague",
+      "file": "parts/neiges_suie_bague.glb",
+      "material": "hue_bague",
+      "removable": true,
+      "swatch_srgb": "#ceba91",
+      "hue_deg": 40.0,
+      "base_color_linear": [
+        0.6196078431372549,
+        0.49019607843137253,
+        0.2823529411764706
+      ]
+    },
+    "etui": {
+      "part_id": "neiges_suie_etui",
+      "file": "parts/neiges_suie_etui.glb",
+      "material": "hue_etui",
+      "removable": true,
+      "swatch_srgb": "#ad9080",
+      "hue_deg": 21.4,
+      "base_color_linear": [
+        0.41568627450980394,
+        0.2784313725490196,
+        0.21568627450980393
+      ]
+    }
+  },
+  "genome": "genome.json",
+  "registration": "registration.json",
+  "animated_model": "assembled.glb",
+  "animated_model_sha256": "92dd85c4972290d17790b3cd231c99813f3f17ce4c2fca2c0ff165985b110d47"
+}

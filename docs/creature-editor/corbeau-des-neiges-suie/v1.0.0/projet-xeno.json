@@ -1,0 +1,367 @@
+{
+  "format": "uo.creature-authoring",
+  "schema_version": 1,
+  "document_id": "corbeau-des-neiges-suie",
+  "genome_fields": {
+    "species_id": "uo_corbeau_des_neiges_suie",
+    "species_name": "Corbeau des neiges · Suie",
+    "chemistry": "water_carbon",
+    "base_traits": {
+      "scale": 1,
+      "diet": "omnivore",
+      "locomotion_preference": "flying",
+      "aggressiveness": 0.22
+    },
+    "spine": [
+      {
+        "pos": [
+          0,
+          0.280974,
+          0.174596
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          0.112763
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          0.050931
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          -0.010902
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          -0.072735
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          -0.134567
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      }
+    ],
+    "delivery": "review_only",
+    "review_only": true,
+    "server_authoritative": false
+  },
+  "instances": [
+    {
+      "id": "corbeau-des-neiges-suie_p1",
+      "part_id": "neiges_suie_aile_d",
+      "asset_sha256": "3220ab56666423b50a801d6fa0ab885bb4eb1565f47e8420f367e1443d7b8b9c",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:3"
+      },
+      "pose": {
+        "position": [
+          0.089827,
+          0.04161,
+          -0.047951
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p2",
+      "part_id": "neiges_suie_aile_g",
+      "asset_sha256": "9091e531668afdf431eba857d5f2a06a29239d3aa305a0b1a1ea0091ac8c84af",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:3"
+      },
+      "pose": {
+        "position": [
+          -0.089827,
+          0.04161,
+          -0.047951
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p3",
+      "part_id": "neiges_suie_corps",
+      "asset_sha256": "9b0a2b02d208c249119499c0e384128862ffb430b606053d5f52342959d7e3c5",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          0,
+          -0.008841
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p4",
+      "part_id": "neiges_suie_cou",
+      "asset_sha256": "87c7def207ccfbb5bcf481cc5be4228af51920170b07313fb8c024a1f20470e5",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:5"
+      },
+      "pose": {
+        "position": [
+          0,
+          0.070947,
+          0.005605
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p5",
+      "part_id": "neiges_suie_patte_d",
+      "asset_sha256": "2b8420e48e8172dfe72dc1384eaa227d719d1462414ba628284a8d4db6881d72",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0.055137,
+          -0.051431,
+          -0.021634
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p6",
+      "part_id": "neiges_suie_patte_g",
+      "asset_sha256": "6e640f5bd7b4652737e0a78aa3e3f5ad525b7dd029d3fb44e426c7e64c4e1638",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          -0.055137,
+          -0.051431,
+          -0.061162
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p7",
+      "part_id": "neiges_suie_queue",
+      "asset_sha256": "40a61358c4073d5beef4e8a09de914f25c0c91ce4eed9e72ee519c374312258f",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:0"
+      },
+      "pose": {
+        "position": [
+          0,
+          0.042072,
+          0.114816
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p8",
+      "part_id": "neiges_suie_tete",
+      "asset_sha256": "3aa47ce4a26e69bf79d5f951dc367c45acd398bfdcc5e689ce29adbf65b55e76",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:5"
+      },
+      "pose": {
+        "position": [
+          0,
+          0.162984,
+          -0.118737
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p9",
+      "part_id": "neiges_suie_bague",
+      "asset_sha256": "1ad5d5abcfffea6c5ade0e98d35024d656c89fcbb33a517b74b6fa4a60a8e5e0",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0.0583,
+          -0.200974,
+          0.001169
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-suie_p10",
+      "part_id": "neiges_suie_etui",
+      "asset_sha256": "5287add043ffb83d8e633c4b68541df7cbc54528fff5976ac47370d94b3dff9a",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0.082,
+          -0.205974,
+          0.001069
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    }
+  ]
+}

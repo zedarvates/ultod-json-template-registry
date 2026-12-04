@@ -1,0 +1,367 @@
+{
+  "format": "uo.creature-authoring",
+  "schema_version": 1,
+  "document_id": "corbeau-des-neiges-argent",
+  "genome_fields": {
+    "species_id": "uo_corbeau_des_neiges_argent",
+    "species_name": "Corbeau des neiges · Argent",
+    "chemistry": "water_carbon",
+    "base_traits": {
+      "scale": 1,
+      "diet": "omnivore",
+      "locomotion_preference": "flying",
+      "aggressiveness": 0.22
+    },
+    "spine": [
+      {
+        "pos": [
+          0,
+          0.280974,
+          0.174596
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          0.112763
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          0.050931
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          -0.010902
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          -0.072735
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          0.280974,
+          -0.134567
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      }
+    ],
+    "delivery": "review_only",
+    "review_only": true,
+    "server_authoritative": false
+  },
+  "instances": [
+    {
+      "id": "corbeau-des-neiges-argent_p1",
+      "part_id": "neiges_argent_aile_d",
+      "asset_sha256": "c4841f5802843d418116baa6b73c9ebb670dbe5f86c36da6b9363db188f87fef",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:3"
+      },
+      "pose": {
+        "position": [
+          0.089827,
+          0.04161,
+          -0.047951
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p2",
+      "part_id": "neiges_argent_aile_g",
+      "asset_sha256": "6c2a03b6a39c9210538f3e74b24f45fdde717cbd36455cf18ed2567d10748322",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:3"
+      },
+      "pose": {
+        "position": [
+          -0.089827,
+          0.04161,
+          -0.047951
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p3",
+      "part_id": "neiges_argent_corps",
+      "asset_sha256": "1ad087f780ac8d6bf2bf978893b4975a308475aea6c451ec5855dec8df20d229",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          0,
+          -0.008841
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p4",
+      "part_id": "neiges_argent_cou",
+      "asset_sha256": "fc84838b0c1fbc870a8218970192139a1c01231139243bd2b57587ce579496bf",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:5"
+      },
+      "pose": {
+        "position": [
+          0,
+          0.070947,
+          0.005605
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p5",
+      "part_id": "neiges_argent_patte_d",
+      "asset_sha256": "d83fc16ad0e3569a7942c21557d22c5ccd5f9013a22d76ce1762df2c41dbf845",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0.055137,
+          -0.051431,
+          -0.021634
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p6",
+      "part_id": "neiges_argent_patte_g",
+      "asset_sha256": "59ac631b2e24b8007beaf91a9ba84cb92d47c9ad9b38d15f9e4842c9f0d03fee",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          -0.055137,
+          -0.051431,
+          -0.061162
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p7",
+      "part_id": "neiges_argent_queue",
+      "asset_sha256": "7d2af2ed00541cd9bb8a069fafb3547d3f62d31b5427a3f0cd480d6873e854c9",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:0"
+      },
+      "pose": {
+        "position": [
+          0,
+          0.042072,
+          0.114816
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p8",
+      "part_id": "neiges_argent_tete",
+      "asset_sha256": "df9c4f4d60d724b49ca9361072d1833b8129c4eafa3ceba0a2880f829356c07f",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:5"
+      },
+      "pose": {
+        "position": [
+          0,
+          0.162984,
+          -0.118737
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p9",
+      "part_id": "neiges_argent_bague",
+      "asset_sha256": "daa901044495ae98fb0940649aaff7324292fe639b6b621de0ce77d3711cc9a4",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0.0583,
+          -0.200974,
+          0.001169
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "corbeau-des-neiges-argent_p10",
+      "part_id": "neiges_argent_etui",
+      "asset_sha256": "fc7b4849da7ce7ae941b921e41f5de8772abd8a171673a54c0cf2b35dd51e6b6",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0.082,
+          -0.205974,
+          0.001069
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    }
+  ]
+}

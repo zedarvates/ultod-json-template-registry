@@ -1,0 +1,396 @@
+{
+  "format": "uo.creature-authoring",
+  "schema_version": 1,
+  "document_id": "belier-fjords-tourbe",
+  "genome_fields": {
+    "species_id": "uo_belier_fjords_tourbe",
+    "species_name": "Bélier géant des fjords · Tourbe",
+    "chemistry": "water_carbon",
+    "base_traits": {
+      "scale": 1,
+      "diet": "herbivore",
+      "locomotion_preference": "walking",
+      "aggressiveness": 0.22
+    },
+    "spine": [
+      {
+        "pos": [
+          0,
+          1.08,
+          0.72
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          0.41
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          0.09999999999999998
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          -0.20999999999999996
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          -0.52
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      },
+      {
+        "pos": [
+          0,
+          1.08,
+          -0.8300000000000001
+        ],
+        "radius": 0.018,
+        "flexibility": 0.26
+      }
+    ],
+    "delivery": "review_only",
+    "review_only": true,
+    "server_authoritative": false
+  },
+  "instances": [
+    {
+      "id": "belier-fjords-tourbe_p1",
+      "part_id": "fjords_tourbe_toison",
+      "asset_sha256": "5dc04ca40866476602080d75689ec41c5625104d068c47b055bac8d100b6aab3",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p2",
+      "part_id": "fjords_tourbe_tete",
+      "asset_sha256": "872c280bc083728f9821d2039d62c97efadfb11bc1b3a94491a7f5eeeb0ce1d2",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:5"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          0.83
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p3",
+      "part_id": "fjords_tourbe_frontl",
+      "asset_sha256": "db69bbed879c9d197ebdc9d973d55e7bf9d8a7c23b8f081279d1ec413a627abd",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p4",
+      "part_id": "fjords_tourbe_frontr",
+      "asset_sha256": "7fc67bbf1e704301f26ad7ce18013b6c43ac2a3e61e51c8f4b148f9a48c9b467",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p5",
+      "part_id": "fjords_tourbe_hindl",
+      "asset_sha256": "0b9cd6e0f062814f73bc9acc38ac9cbff643c93b0ad14b001f9dc2c66120560a",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p6",
+      "part_id": "fjords_tourbe_hindr",
+      "asset_sha256": "c64b9138c47c29edf8e2d70f32de3aa2a220bd086d336e1bdab253c575c1ae68",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p7",
+      "part_id": "fjords_tourbe_cornes",
+      "asset_sha256": "2b303689e06078ea11d44f560e5f9fc32dcdc6a6aa20773d0ae821ab6bb18784",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:5"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          0.83
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p8",
+      "part_id": "fjords_tourbe_selle",
+      "asset_sha256": "1ba0743bfa6ae7895ec4be4467cf4dc732aabc22378f7c65fd7c3c4bf422abe7",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p9",
+      "part_id": "fjords_tourbe_sangles",
+      "asset_sha256": "1adcf311d81cd671264ccab006ce9c9367c63f328037acf87ef72cc391c147ba",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p10",
+      "part_id": "fjords_tourbe_boucles",
+      "asset_sha256": "3a67d21e7b77603972096b0cd322be74b2c10d17584c1ae4b25e1fe398cb7821",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    },
+    {
+      "id": "belier-fjords-tourbe_p11",
+      "part_id": "fjords_tourbe_renes",
+      "asset_sha256": "95e83ade21bfc82b0e2374bab4cb74cf84a95440fda8f3654e14cba71ae71fb0",
+      "attachment": {
+        "kind": "skeleton_socket",
+        "socket": "spine:2"
+      },
+      "pose": {
+        "position": [
+          0,
+          -1.08,
+          -0.1
+        ],
+        "rotation_degrees": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "mirror_x": false,
+      "shape_controls": [],
+      "legacy_fields": {}
+    }
+  ]
+}

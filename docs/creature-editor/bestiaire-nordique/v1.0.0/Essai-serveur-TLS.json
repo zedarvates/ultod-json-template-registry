@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "mode": "Deux sessions TLS sur LoginServer et GameServer de test",
+  "region_fixture": "Projection régionale compatible avec le binaire du 1er décembre",
+  "profiles": {
+    "belier-fjords-tourbe.json": "8c3ce384a35cbabe0e7b7dbeefec31d163e6eccd53b35d511cc6994095c0d211",
+    "belier-fjords-givre.json": "8bfa4d82c004c6592db7daddfa6a5bb3704f785215b0a1f5e58f93f1c2d84029"
+  },
+  "events": [
+    {
+      "template": "belier-fjords-tourbe",
+      "actor": 127,
+      "mount_notices": 2,
+      "dismount_notices": 2
+    },
+    {
+      "template": "belier-fjords-givre",
+      "actor": 127,
+      "mount_notices": 2,
+      "dismount_notices": 2
+    },
+    {
+      "template": "horse_basic",
+      "actor": 127,
+      "mount_notices": 2,
+      "dismount_notices": 2
+    }
+  ]
+}

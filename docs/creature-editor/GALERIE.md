@@ -6,6 +6,58 @@ Les images montrent des prototypes locaux et les variantes précisées dans chaq
 
 [Index des recettes](README.md) · [Index lisible par les outils](gallery-index.json) · [Skins et teintes](../appearance-recipes/v1/README.md)
 
+## Bélier géant des fjords · Tourbe
+
+![Bélier géant des fjords · Tourbe — capture Xéno](belier-fjords-tourbe/v1.0.0/preview.png)
+
+[Fiche 1.0.0](belier-fjords-tourbe/v1.0.0/README.md) · [Recette JSON](belier-fjords-tourbe/v1.0.0/recipe.json)
+
+Monture des corniches de Skeld.
+
+Contrôle Xéno réalisé. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
+
+![Bélier géant des fjords · Tourbe — Joueur 2 · arret](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-arret.png)
+
+![Bélier géant des fjords · Tourbe — Joueur 2 · montee](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-montee.png)
+
+![Bélier géant des fjords · Tourbe — Joueur 2 · pente](belier-fjords-tourbe/v1.0.0/belier-fjords-tourbe-pente.png)
+
+## Bélier géant des fjords · Givre
+
+![Bélier géant des fjords · Givre — capture Xéno](belier-fjords-givre/v1.0.0/preview.png)
+
+[Fiche 1.0.0](belier-fjords-givre/v1.0.0/README.md) · [Recette JSON](belier-fjords-givre/v1.0.0/recipe.json)
+
+Monture des corniches de Skeld.
+
+Contrôle Xéno réalisé. Contrôle Godot réalisé. Parcours avec deux clients réalisé.
+
+![Bélier géant des fjords · Givre — Joueur 2 · arret](belier-fjords-givre/v1.0.0/belier-fjords-givre-arret.png)
+
+![Bélier géant des fjords · Givre — Joueur 2 · montee](belier-fjords-givre/v1.0.0/belier-fjords-givre-montee.png)
+
+![Bélier géant des fjords · Givre — Joueur 2 · pente](belier-fjords-givre/v1.0.0/belier-fjords-givre-pente.png)
+
+## Corbeau des neiges · Suie
+
+![Corbeau des neiges · Suie — capture Xéno](corbeau-des-neiges-suie/v1.0.0/preview.png)
+
+[Fiche 1.0.0](corbeau-des-neiges-suie/v1.0.0/README.md) · [Recette JSON](corbeau-des-neiges-suie/v1.0.0/recipe.json)
+
+Éclaireur des nuits polaires, équipé pour le courrier.
+
+Contrôle Xéno réalisé. Contrôle Godot réalisé.
+
+## Corbeau des neiges · Argent
+
+![Corbeau des neiges · Argent — capture Xéno](corbeau-des-neiges-argent/v1.0.0/preview.png)
+
+[Fiche 1.0.0](corbeau-des-neiges-argent/v1.0.0/README.md) · [Recette JSON](corbeau-des-neiges-argent/v1.0.0/recipe.json)
+
+Éclaireur des nuits polaires, équipé pour le courrier.
+
+Contrôle Xéno réalisé. Contrôle Godot réalisé.
+
 ## Dik-dik
 
 ![Dik-dik — capture de l’éditeur Xéno](../../assets/xeno-editor/dik-dik-grison/v0.1.0/preview.png)
