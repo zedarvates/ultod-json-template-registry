@@ -60,3 +60,9 @@ Les mesures portent sur 25 poses par clip. Les matrices des os et la transformat
 
 ![Joueur 2 · Porcelaine · pendentif au repli droit](riviere/porcelaine-meandre_droit-pendentif.png)
 
+
+### Contrôle de fermeture du 4 décembre 2026
+
+Après correction du chargement de Xogot Modeler dans le jeu, le serveur et les deux clients ont terminé le parcours sans erreur ni avertissement dans leurs journaux et consoles. Xogot Modeler est réservé à la session d’édition avec le tag Godot `editor_hint`. Terrain3D reste chargé dans le jeu.
+
+[Console du serveur](riviere/server.console) · [Console du joueur 1](riviere/rider.console) · [Console du joueur 2](riviere/observer.console) · [Empreintes et mesures](riviere/verification.json)

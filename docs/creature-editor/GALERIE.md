@@ -123,7 +123,7 @@ Deux robes, équipements éditables et trois animations exportées dans chaque G
 
 Dragon de rivière aux longues moustaches, à collier articulé et à nage ondulante.
 
-Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno. Les deux robes ont nagé dans la rivière de test d’Ultimate Odycer devant deux clients ENet. Les deux clients ont suivi la même trajectoire sur 150 poses. Pour chaque robe, le joueur 2 a observé la nage, deux virages de 90° et le pendentif au repli du cou.
+Deux robes, équipements éditables et trois animations exportées dans chaque GLB. Les vues Xéno et Godot utilisent les mêmes empreintes SHA-256. Import du génome vérifié avec toutes ses pièces dans le catalogue de revue Xéno. Les deux robes ont nagé dans la rivière de test d’Ultimate Odycer devant deux clients ENet. Les deux clients ont suivi la même trajectoire sur 150 poses. Pour chaque robe, le joueur 2 a observé la nage, deux virages de 90° et le pendentif au repli du cou. Après correction du chargement de Xogot Modeler dans le jeu, le serveur et les deux clients ont terminé le parcours sans erreur ni avertissement dans leurs journaux et consoles.
 
 ![Dragon-serpent des eaux d’encre — Xéno · Encre](dragon-serpent-des-eaux-dencre/v0.1.0/xeno-encre.png)
 
