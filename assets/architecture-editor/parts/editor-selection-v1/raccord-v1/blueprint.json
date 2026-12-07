@@ -1,0 +1,59 @@
+{
+  "blueprint_id": "raccord_dalle_porte",
+  "name": "Raccord dalle et porte",
+  "lot": {
+    "width": 8,
+    "depth": 8,
+    "cell_size": 1,
+    "floor_height": 3
+  },
+  "floors": [
+    {
+      "level": 0,
+      "tiles": [
+        {
+          "x": 2,
+          "z": 3,
+          "part_id": "sol_dalle_pierre"
+        },
+        {
+          "x": 3,
+          "z": 3,
+          "part_id": "sol_dalle_pierre"
+        }
+      ],
+      "walls": [
+        {
+          "x": 2,
+          "z": 3,
+          "edge": "N",
+          "part_id": "mur_pierre"
+        },
+        {
+          "x": 3,
+          "z": 3,
+          "edge": "N",
+          "part_id": "porte_bois"
+        }
+      ]
+    }
+  ],
+  "roof": [
+    {
+      "x": 2,
+      "z": 3,
+      "part_id": "toit_pan_tuiles",
+      "rotation": 0
+    }
+  ],
+  "props": [],
+  "ornaments": [],
+  "garden": [],
+  "sub_basement": {
+    "enabled": false,
+    "height": 2
+  },
+  "building_params": {
+    "roof_pitch_deg": 35
+  }
+}

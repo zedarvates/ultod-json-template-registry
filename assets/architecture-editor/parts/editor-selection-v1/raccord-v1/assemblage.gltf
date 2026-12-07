@@ -1,0 +1,681 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Ultimate Odycer — assemblage de revue"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "sol_dalle_pierre_0",
+      "mesh": 0,
+      "matrix": [
+        1.0000100136805952,
+        0,
+        0,
+        0,
+        0,
+        2.220468284087829e-16,
+        -1.141850638576019,
+        0,
+        0,
+        1.0000100136805952,
+        2.5354177392600685e-16,
+        0,
+        -1.5,
+        0.027352089145837914,
+        -0.5,
+        1
+      ]
+    },
+    {
+      "name": "sol_dalle_pierre_1",
+      "mesh": 0,
+      "matrix": [
+        1.0000100136805952,
+        0,
+        0,
+        0,
+        0,
+        2.220468284087829e-16,
+        -1.141850638576019,
+        0,
+        0,
+        1.0000100136805952,
+        2.5354177392600685e-16,
+        0,
+        -0.5,
+        0.027352089145837914,
+        -0.5,
+        1
+      ]
+    },
+    {
+      "name": "mur_pierre_2",
+      "mesh": 1,
+      "matrix": [
+        1.0000100136805952,
+        0,
+        0,
+        0,
+        0,
+        3.233552290700517,
+        0,
+        0,
+        0,
+        0,
+        0.3712624632714466,
+        0,
+        -1.5,
+        1.4959959358668744,
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "porte_bois_3",
+      "mesh": 2,
+      "matrix": [
+        1.0903068274413723,
+        0,
+        -0.0010005971097562692,
+        0,
+        0,
+        2.1403930842419836,
+        0,
+        0,
+        0.0010005971097562692,
+        0,
+        1.0903068274413723,
+        0,
+        -0.5001268958848171,
+        1.1289056959300765,
+        -0.999778544564026,
+        1
+      ]
+    },
+    {
+      "name": "Montant gauche",
+      "mesh": 3,
+      "translation": [
+        -0.96,
+        1.1,
+        -1
+      ],
+      "scale": [
+        0.09,
+        2.2,
+        0.16
+      ]
+    },
+    {
+      "name": "Montant droit",
+      "mesh": 3,
+      "translation": [
+        -0.04,
+        1.1,
+        -1
+      ],
+      "scale": [
+        0.09,
+        2.2,
+        0.16
+      ]
+    },
+    {
+      "name": "Linteau",
+      "mesh": 3,
+      "translation": [
+        -0.5,
+        2.29,
+        -1
+      ],
+      "scale": [
+        1,
+        0.18,
+        0.2
+      ]
+    },
+    {
+      "name": "Seuil de pierre",
+      "mesh": 4,
+      "translation": [
+        -0.5,
+        0.029352089145837756,
+        -1
+      ],
+      "scale": [
+        0.9,
+        0.05870417829167551,
+        0.32
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5125,
+      "type": "SCALAR",
+      "bufferView": 0,
+      "count": 2418,
+      "max": [
+        893
+      ],
+      "min": [
+        0
+      ]
+    },
+    {
+      "componentType": 5126,
+      "type": "VEC3",
+      "byteOffset": 0,
+      "bufferView": 1,
+      "count": 894,
+      "max": [
+        0.49999499320983887,
+        0.4378856420516968,
+        0.02735181525349617
+      ],
+      "min": [
+        -0.49999499320983887,
+        -0.4378856420516968,
+        -0.02735181525349617
+      ]
+    },
+    {
+      "componentType": 5126,
+      "type": "VEC2",
+      "byteOffset": 0,
+      "bufferView": 4,
+      "count": 894,
+      "max": [
+        0.9995039701461792,
+        0.9994949698448181
+      ],
+      "min": [
+        0.0004960317746736109,
+        0.0005050301551818848
+      ]
+    },
+    {
+      "componentType": 5126,
+      "count": 894,
+      "type": "VEC3",
+      "byteOffset": 0,
+      "bufferView": 5,
+      "max": [
+        0.9991416335105896,
+        0.9999659061431885,
+        0.9999963045120239
+      ],
+      "min": [
+        -0.999821126461029,
+        -0.9998186826705933,
+        -0.9999999403953552
+      ]
+    },
+    {
+      "componentType": 5125,
+      "type": "SCALAR",
+      "bufferView": 6,
+      "count": 4887,
+      "max": [
+        2101
+      ],
+      "min": [
+        0
+      ]
+    },
+    {
+      "componentType": 5126,
+      "type": "VEC3",
+      "byteOffset": 0,
+      "bufferView": 7,
+      "count": 2102,
+      "max": [
+        0.49999499320983887,
+        0.4651243984699249,
+        0.4713646471500397
+      ],
+      "min": [
+        -0.49999499320983887,
+        -0.46264782547950745,
+        -0.4713646471500397
+      ]
+    },
+    {
+      "componentType": 5126,
+      "type": "VEC2",
+      "byteOffset": 0,
+      "bufferView": 10,
+      "count": 2102,
+      "max": [
+        0.9995291829109192,
+        0.9995313882827759
+      ],
+      "min": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "componentType": 5126,
+      "count": 2102,
+      "type": "VEC3",
+      "byteOffset": 0,
+      "bufferView": 11,
+      "max": [
+        1.0,
+        0.9993515610694885,
+        0.9999893307685852
+      ],
+      "min": [
+        -0.9999958276748657,
+        -0.9999260306358337,
+        -0.999994158744812
+      ]
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 845,
+      "max": [
+        0.39441192150115967,
+        0.5004194378852844,
+        0.09682723134756088
+      ],
+      "min": [
+        -0.3941787779331207,
+        -0.5000023245811462,
+        -0.09723324328660965
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 845,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 845,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5123,
+      "count": 2163,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 36,
+      "type": "VEC3",
+      "bufferView": 18,
+      "min": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "componentType": 5126,
+      "count": 36,
+      "type": "VEC3",
+      "bufferView": 19
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 2680684,
+      "uri": "../sol_dalle_pierre.glb"
+    },
+    {
+      "byteLength": 2897528,
+      "uri": "../mur_pierre.glb"
+    },
+    {
+      "byteLength": 2299112,
+      "uri": "../porte_bois.glb"
+    },
+    {
+      "byteLength": 864,
+      "uri": "data:application/octet-stream;base64,AAAAvwAAAL8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAL8AAAA/AAAAvwAAAL8AAAC/AAAAvwAAAL8AAAC/AAAAvwAAAD8AAAA/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAL8AAAC/AAAAvwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAPwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAL8AAAA/AAAAvwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAL8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAC/AACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAA"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 1788,
+      "byteLength": 9672
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11460,
+      "byteLength": 10728
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22188,
+      "byteLength": 1947644
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1969832,
+      "byteLength": 692972
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2662804,
+      "byteLength": 7152
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2669956,
+      "byteLength": 10728
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 1744,
+      "byteLength": 19548
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 21292,
+      "byteLength": 25224
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 46516,
+      "byteLength": 2163428
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 2209944,
+      "byteLength": 645544
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 2855488,
+      "byteLength": 16816
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 2872304,
+      "byteLength": 25224
+    },
+    {
+      "buffer": 2,
+      "byteLength": 10140,
+      "byteOffset": 1556,
+      "target": 34962
+    },
+    {
+      "buffer": 2,
+      "byteLength": 10140,
+      "byteOffset": 11696,
+      "target": 34962
+    },
+    {
+      "buffer": 2,
+      "byteLength": 6760,
+      "byteOffset": 21836,
+      "target": 34962
+    },
+    {
+      "buffer": 2,
+      "byteLength": 4326,
+      "byteOffset": 28596,
+      "target": 34963
+    },
+    {
+      "buffer": 2,
+      "byteLength": 1532912,
+      "byteOffset": 32924
+    },
+    {
+      "buffer": 2,
+      "byteLength": 733276,
+      "byteOffset": 1565836
+    },
+    {
+      "buffer": 3,
+      "byteOffset": 0,
+      "byteLength": 432,
+      "target": 34962
+    },
+    {
+      "buffer": 3,
+      "byteOffset": 432,
+      "byteLength": 432,
+      "target": 34962
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "roughnessFactor": 1.0,
+        "metallicFactor": 1.0,
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "roughnessFactor": 1.0,
+        "metallicFactor": 1.0,
+        "metallicRoughnessTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "doubleSided": true,
+      "name": "Material_0.109",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      }
+    },
+    {
+      "name": "Bois du dormant",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.22,
+          0.11,
+          0.052,
+          1
+        ],
+        "roughnessFactor": 0.85,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "Pierre du seuil",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.165,
+          0.138,
+          0.098,
+          1
+        ],
+        "roughnessFactor": 0.9,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "sol_dalle_pierre",
+      "extras": {},
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "TEXCOORD_0": 2,
+            "NORMAL": 3
+          },
+          "indices": 0,
+          "mode": 4,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "mur_pierre",
+      "extras": {},
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "TEXCOORD_0": 6,
+            "NORMAL": 7
+          },
+          "indices": 4,
+          "mode": 4,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "porte_bois",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "indices": 11,
+          "material": 2
+        }
+      ]
+    },
+    {
+      "name": "Profil du dormant",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13
+          },
+          "material": 3
+        }
+      ]
+    },
+    {
+      "name": "Seuil de pierre",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13
+          },
+          "material": 4
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    },
+    {
+      "source": 1
+    },
+    {
+      "source": 2
+    },
+    {
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ],
+  "images": [
+    {
+      "bufferView": 2,
+      "mimeType": "image/png"
+    },
+    {
+      "bufferView": 3,
+      "mimeType": "image/png"
+    },
+    {
+      "bufferView": 8,
+      "mimeType": "image/png"
+    },
+    {
+      "bufferView": 9,
+      "mimeType": "image/png"
+    },
+    {
+      "bufferView": 16,
+      "mimeType": "image/png",
+      "name": "Image_0"
+    },
+    {
+      "bufferView": 17,
+      "mimeType": "image/png",
+      "name": "Image_1"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ]
+}
