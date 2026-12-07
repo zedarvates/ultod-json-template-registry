@@ -19,6 +19,8 @@ En essai local isolé, les six GLB ont été chargés avec un manifeste temporai
 
 **Revue des raccords, sur un assemblage isolé :** les dalles présentent des saillies pointues et recouvrent visuellement le bas des ouvertures ; le mur et ses jonctions montrent des bandes et des discontinuités, et la colonne apparaît séparée du mur. Les transitions entre encadrements et pierre demandent une revue. Ces vues ne permettent pas de séparer les défauts du modèle de ceux du placement ou de la normalisation ; elles ne valident pas les collisions ni la modularité finale.
 
+[Voir le raccord corrigé en 3D, télécharger le plan et comparer les hauteurs du seuil.](raccord-v1/README.md)
+
 ## Repères pour assembler une porte au niveau du sol
 
 Dimensions de la boîte englobante dans les axes de la scène glTF, après application des transformations des nœuds et avant placement sur la grille. Les mesures sont arrondies au millième de mètre.
