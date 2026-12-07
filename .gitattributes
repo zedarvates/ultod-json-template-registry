@@ -16,3 +16,8 @@ assets/xeno-editor/**/*.png binary
 *.glb binary
 *.png binary
 *.jpg binary
+
+# PlantLab records include byte-level profile checksums.
+assets/plantlab-editor/**/*.json -text
+templates/plantlab-editor/**/*.json text eol=lf
+templates/schemas/plantlab-editor/**/*.json text eol=lf
