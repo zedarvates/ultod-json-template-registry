@@ -1,8 +1,10 @@
 # Lion de Savane · Pâle
 
+![Lion de Savane · Pâle dans Xéno](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/preview.png)
+
 Grand félin à crinière épaisse, épaules hautes et longue queue terminée par un pinceau.
 
-![Lion de Savane · Pâle dans Xéno](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/preview.png)
+[Lion de Savane · Pâle dans Xéno](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/lion-de-savane/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/genome.json) · [Recette](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/registration.json) · [Export GLB](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/assembled.glb) · [Vérification](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/validation.json)
 
-![Lion de Savane · Pâle réimporté dans Godot](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/godot-preview.png)
+[Lion de Savane · Pâle réimporté dans Godot](../../../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/godot-preview.png)

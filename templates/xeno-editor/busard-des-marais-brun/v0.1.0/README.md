@@ -1,8 +1,10 @@
 # Busard des Marais · Brun
 
+![Busard des Marais · Brun dans Xéno](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.1/preview.png)
+
 Rapace élancé à longues ailes relevées et au croupion clair.
 
-![Busard des Marais · Brun dans Xéno](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/preview.png)
+[Busard des Marais · Brun dans Xéno](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,4 +18,4 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/busard-des-marais/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/validation.json)
 
-![Busard des Marais · Brun réimporté dans Godot](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/godot-preview.png)
+[Busard des Marais · Brun réimporté dans Godot](../../../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/godot-preview.png)

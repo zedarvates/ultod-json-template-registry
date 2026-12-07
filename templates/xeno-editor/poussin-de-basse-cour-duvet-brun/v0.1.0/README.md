@@ -1,8 +1,10 @@
 # Poussin de basse-cour · Duvet brun
 
+![Poussin de basse-cour · Duvet brun dans Xéno](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.1/preview.png)
+
 Petit gabarit, tête ronde, courtes ailes de duvet et bague de patte indépendante.
 
-![Poussin de basse-cour · Duvet brun dans Xéno](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/preview.png)
+[Poussin de basse-cour · Duvet brun dans Xéno](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,4 +18,4 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/poussin-de-basse-cour/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/validation.json)
 
-![Poussin de basse-cour · Duvet brun réimporté dans Godot](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/godot-preview.png)
+[Poussin de basse-cour · Duvet brun réimporté dans Godot](../../../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/godot-preview.png)

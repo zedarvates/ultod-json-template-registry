@@ -124,7 +124,7 @@ Ces instantanés proviennent des ateliers de l’éditeur de créatures. Les rec
 | Kraken — huit bras et ventouses | 0.1.0 | [Recette, implantation native et rendus Godot](kraken-original/v0.1.0/README.md) |
 | Squelette — crâne affiné et mâchoire articulée | 0.2.0 | [Recette, comparaison et Godot](skeleton-original/v0.2.0/README.md) · [Version 0.1 conservée](skeleton-original/v0.1.0/README.md) |
 
-La galerie est régénérable avec `python scripts/generate_creature_gallery.py` depuis la racine du dépôt. Ajouter une version documentaire dans `gallery-index.json` conserve les anciennes recettes et images. Les nouvelles fiches associent les SHA-256 de la recette, de l’image et du modèle capturé dans `provenance.json`.
+La galerie est régénérable avec `python scripts/generate_creature_gallery.py` depuis la racine du dépôt. Les vignettes des templates suivent les versions du catalogue. Les [revues documentaires](REVUES.md) conservent leurs captures et leur index `gallery-index.json`. Les nouvelles fiches associent les SHA-256 de la recette, de l’image et du modèle capturé dans `provenance.json`.
 
 Les versions documentaires sont propres à ces fiches ; elles ne remplacent pas les versions du catalogue Xeno. Le [génome d’araignée déjà catalogué en 0.2.0](../../templates/xeno-editor/giant-spider-eight-legs/v0.2.0/README.md) reste inchangé.
 

@@ -1,8 +1,10 @@
 # Zèbre des Plaines · Ombre
 
+![Zèbre des Plaines · Ombre dans Xéno](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/preview.png)
+
 Équidé compact à robe blanche rayée de bandes noires qui se prolongent sur les membres.
 
-![Zèbre des Plaines · Ombre dans Xéno](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/preview.png)
+[Zèbre des Plaines · Ombre dans Xéno](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/zebre-des-plaines/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/genome.json) · [Recette](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/registration.json) · [Export GLB](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/assembled.glb) · [Vérification](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/validation.json)
 
-![Zèbre des Plaines · Ombre réimporté dans Godot](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/godot-preview.png)
+[Zèbre des Plaines · Ombre réimporté dans Godot](../../../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/godot-preview.png)

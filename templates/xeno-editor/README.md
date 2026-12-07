@@ -1,27 +1,182 @@
-# Éditeur Xeno : génomes de revue
+# Templates de l’éditeur Xéno
 
-Les entrées décrivent des génomes conservés pour revue. Les assets et générateurs nécessaires à leur rendu ne sont pas inclus ; aucun fonctionnement en jeu n’est certifié.
+[Galerie en images](../../docs/creature-editor/GALERIE.md) · [Versions précédentes](../../docs/creature-editor/VERSIONS.md)
 
-- [Araignée géante à huit pattes v0.1.0 — pose statique](giant-spider-eight-legs/v0.1.0/README.md)
-- [Araignée géante à huit pattes v0.2.0 — marche sur terrain plat](giant-spider-eight-legs/v0.2.0/README.md)
-- [Scarabée géant à six pattes v0.1.0 — antenne originale](giant-beetle-six-legs/v0.1.0/README.md)
-- [Scorpion original à huit pattes v0.1.0](giant-scorpion-original/v0.1.0/README.md)
-- [Gazer original à trois yeux v0.1.0](gazer-original-three-eyes/v0.1.0/README.md)
-- [Serpent original v0.1.0](serpent-original/v0.1.0/README.md)
-- [Chauve-souris géante originale v0.1.0](giant-bat-original/v0.1.0/README.md)
-- [Rat géant original v0.1.0](giant-rat-original/v0.1.0/README.md)
-- [Crabe géant original v0.1.0](giant-crab-original/v0.1.0/README.md)
-- [Requin original v0.1.0](shark-original/v0.1.0/README.md)
-- [Golem ancien original v0.1.0](ancient-golem-original/v0.1.0/README.md)
-- [Sanglier géant original v0.1.0](giant-boar-original/v0.1.0/README.md)
-- [Grenouille originale v0.1.0](frog-original/v0.1.0/README.md)
-- [Kraken original v0.1.0](kraken-original/v0.1.0/README.md)
-- [Crocodile original v0.1.0](crocodile-original/v0.1.0/README.md)
-- [Lapin original v0.1.0](rabbit-original/v0.1.0/README.md)
-- [Ours brun original v0.1.0](brown-bear-original/v0.1.0/README.md)
-- [Biche originale v0.1.0](doe-original/v0.1.0/README.md)
-- [Cerf original v0.1.0](stag-original/v0.1.0/README.md)
-- [Mante religieuse géante v0.1.2 — capture dans l’éditeur](giant-mantis-original/v0.1.2/README.md)
-- [Corbeau géant v0.1.2 — capture dans l’éditeur](giant-raven-original/v0.1.2/README.md)
-- [Griffon v0.1.9 — capture dans l’éditeur](griffon-original/v0.1.9/README.md)
-- [Oni cornu v0.1.3 — capture dans l’éditeur](horned-oni-original/v0.1.3/README.md)
+Ouvrez la fiche de la variante pour obtenir le génome à importer et ses pièces. Certaines recettes historiques utilisent aussi la bibliothèque native de Xéno.
+
+| Créature | Version | Fichiers |
+| --- | --- | --- |
+| [Aigle des Cimes · Brun doré](aigle-des-cimes-brun-dore/v0.1.1/README.md) | 0.1.1 | [Template](aigle-des-cimes-brun-dore/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/aigle-des-cimes-brun-dore/v0.1.0/genome.json) |
+| [Aigle des Cimes · Tête claire](aigle-des-cimes-tete-claire/v0.1.1/README.md) | 0.1.1 | [Template](aigle-des-cimes-tete-claire/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/aigle-des-cimes-tete-claire/v0.1.0/genome.json) |
+| [Araignée géante — huit pattes](giant-spider-eight-legs/v0.2.1/README.md) | 0.2.1 | [Template](giant-spider-eight-legs/v0.2.1/template.json) · [Génome](../../assets/xeno-editor/giant-spider-eight-legs/v0.2.0/genome.json) |
+| [Autour des Forêts · Brun strié](autour-des-forets-brun-strie/v0.1.1/README.md) | 0.1.1 | [Template](autour-des-forets-brun-strie/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/genome.json) |
+| [Autour des Forêts · Gris perle](autour-des-forets-gris-perle/v0.1.1/README.md) | 0.1.1 | [Template](autour-des-forets-gris-perle/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/autour-des-forets-gris-perle/v0.1.0/genome.json) |
+| [Balbuzard des Rivages · Ardoise](balbuzard-des-rivages-ardoise/v0.1.1/README.md) | 0.1.1 | [Template](balbuzard-des-rivages-ardoise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/balbuzard-des-rivages-ardoise/v0.1.0/genome.json) |
+| [Balbuzard des Rivages · Brun et blanc](balbuzard-des-rivages-brun-blanc/v0.1.1/README.md) | 0.1.1 | [Template](balbuzard-des-rivages-brun-blanc/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/balbuzard-des-rivages-brun-blanc/v0.1.0/genome.json) |
+| [Basset hound · Fauve et blanc](basset-hound-fauve-blanc/v0.1.0/README.md) | 0.1.0 | [Template](basset-hound-fauve-blanc/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/basset-hound-fauve-blanc/v0.1.0/genome.json) |
+| [Basset hound · Tricolore](basset-hound-tricolore/v0.1.0/README.md) | 0.1.0 | [Template](basset-hound-tricolore/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/basset-hound-tricolore/v0.1.0/genome.json) |
+| [Berger allemand · Noir et feu](berger-allemand-noir-feu/v0.1.0/README.md) | 0.1.0 | [Template](berger-allemand-noir-feu/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/berger-allemand-noir-feu/v0.1.0/genome.json) |
+| [Berger allemand · Sable](berger-allemand-sable/v0.1.0/README.md) | 0.1.0 | [Template](berger-allemand-sable/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/berger-allemand-sable/v0.1.0/genome.json) |
+| [Biche originale](doe-original/v0.1.1/README.md) | 0.1.1 | [Template](doe-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/doe-original/v0.1.0/genome.json) |
+| [Bouc des roches](bouc-des-roches/v0.1.0/README.md) | 0.1.0 | [Template](bouc-des-roches/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/bouc-des-roches/v0.1.0/genome.json) |
+| [Brebis bise](brebis-bise/v0.1.0/README.md) | 0.1.0 | [Template](brebis-bise/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/brebis-bise/v0.1.0/genome.json) |
+| [Brisevasque · Jade](brisevasque-jade/v0.1.1/README.md) | 0.1.1 | [Template](brisevasque-jade/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/brisevasque-jade/v0.1.0/genome.json) |
+| [Brisevasque · Rouille](brisevasque-rouille/v0.1.1/README.md) | 0.1.1 | [Template](brisevasque-rouille/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/brisevasque-rouille/v0.1.0/genome.json) |
+| [Bubale de savane · Latérite](bubale-de-savane-laterite/v0.1.0/README.md) | 0.1.0 | [Template](bubale-de-savane-laterite/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/bubale-de-savane-laterite/v0.1.0/genome.json) |
+| [Bubale de savane · Paille](bubale-de-savane-paille/v0.1.0/README.md) | 0.1.0 | [Template](bubale-de-savane-paille/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/bubale-de-savane-paille/v0.1.0/genome.json) |
+| [Buffle africain · Brun](buffle-africain-brun/v0.1.0/README.md) | 0.1.0 | [Template](buffle-africain-brun/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/buffle-africain-brun/v0.1.0/genome.json) |
+| [Buffle africain · Ébène](buffle-africain-ebene/v0.1.0/README.md) | 0.1.0 | [Template](buffle-africain-ebene/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/buffle-africain-ebene/v0.1.0/genome.json) |
+| [Busard des Marais · Brun](busard-des-marais-brun/v0.1.1/README.md) | 0.1.1 | [Template](busard-des-marais-brun/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/busard-des-marais-brun/v0.1.0/genome.json) |
+| [Busard des Marais · Cendré](busard-des-marais-cendre/v0.1.1/README.md) | 0.1.1 | [Template](busard-des-marais-cendre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/busard-des-marais-cendre/v0.1.0/genome.json) |
+| [Buse des Prés · Brune](buse-des-pres-brune/v0.1.1/README.md) | 0.1.1 | [Template](buse-des-pres-brune/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/genome.json) |
+| [Buse des Prés · Claire](buse-des-pres-claire/v0.1.1/README.md) | 0.1.1 | [Template](buse-des-pres-claire/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/buse-des-pres-claire/v0.1.0/genome.json) |
+| [Caille des Chaumes · Isabelle](caille-des-chaumes-isabelle/v0.1.1/README.md) | 0.1.1 | [Template](caille-des-chaumes-isabelle/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/caille-des-chaumes-isabelle/v0.1.0/genome.json) |
+| [Caille des Chaumes · Sauvage](caille-des-chaumes-sauvage/v0.1.1/README.md) | 0.1.1 | [Template](caille-des-chaumes-sauvage/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/genome.json) |
+| [Canard des Bassins · Brun de Rouen](canard-des-bassins-rouen/v0.1.1/README.md) | 0.1.1 | [Template](canard-des-bassins-rouen/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/canard-des-bassins-rouen/v0.1.0/genome.json) |
+| [Canard des Bassins · Colvert](canard-des-bassins-colvert/v0.1.1/README.md) | 0.1.1 | [Template](canard-des-bassins-colvert/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/canard-des-bassins-colvert/v0.1.0/genome.json) |
+| [Cendrecou des Crêtes · Basalte](cendrecou-des-cretes-basalte/v0.1.1/README.md) | 0.1.1 | [Template](cendrecou-des-cretes-basalte/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/cendrecou-des-cretes-basalte/v0.1.0/genome.json) |
+| [Cendrecou des Crêtes · Ocre](cendrecou-des-cretes-ocre/v0.1.1/README.md) | 0.1.1 | [Template](cendrecou-des-cretes-ocre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/cendrecou-des-cretes-ocre/v0.1.0/genome.json) |
+| [Cerf original](stag-original/v0.1.1/README.md) | 0.1.1 | [Template](stag-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/stag-original/v0.1.0/genome.json) |
+| [Chauve-souris géante originale](giant-bat-original/v0.1.1/README.md) | 0.1.1 | [Template](giant-bat-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/giant-bat-original/v0.1.0/genome.json) |
+| [Chouette des Granges · Dorée](chouette-des-granges-doree/v0.1.1/README.md) | 0.1.1 | [Template](chouette-des-granges-doree/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/chouette-des-granges-doree/v0.1.0/genome.json) |
+| [Chouette des Granges · Ivoire](chouette-des-granges-ivoire/v0.1.1/README.md) | 0.1.1 | [Template](chouette-des-granges-ivoire/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/chouette-des-granges-ivoire/v0.1.0/genome.json) |
+| [Chèvre des haies](chevre-des-haies/v0.1.0/README.md) | 0.1.0 | [Template](chevre-des-haies/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/chevre-des-haies/v0.1.0/genome.json) |
+| [Cochon des clos](cochon-des-clos/v0.1.0/README.md) | 0.1.0 | [Template](cochon-des-clos/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/cochon-des-clos/v0.1.0/genome.json) |
+| [Coq de basse-cour · Argenté](coq-de-basse-cour-argente/v0.1.1/README.md) | 0.1.1 | [Template](coq-de-basse-cour-argente/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/coq-de-basse-cour-argente/v0.1.0/genome.json) |
+| [Coq de basse-cour · Doré](coq-de-basse-cour-dore/v0.1.1/README.md) | 0.1.1 | [Template](coq-de-basse-cour-dore/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/coq-de-basse-cour-dore/v0.1.0/genome.json) |
+| [Corbeau des Hauteurs · Charbon cendré](corbeau-des-hauteurs-cendre/v0.1.1/README.md) | 0.1.1 | [Template](corbeau-des-hauteurs-cendre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/genome.json) |
+| [Corbeau des Hauteurs · Noir bleuté](corbeau-des-hauteurs-bleute/v0.1.1/README.md) | 0.1.1 | [Template](corbeau-des-hauteurs-bleute/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/corbeau-des-hauteurs-bleute/v0.1.0/genome.json) |
+| [Corbeau géant](giant-raven-original/v0.1.3/README.md) | 0.1.3 | [Template](giant-raven-original/v0.1.3/template.json) · [Génome](../../assets/xeno-editor/giant-raven-original/v0.1.2/genome.json) |
+| [Coursier des aurores](coursier-des-aurores/v0.1.1/README.md) | 0.1.1 | [Template](coursier-des-aurores/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/coursier-des-aurores/v0.1.0/genome.json) |
+| [Crabe géant original](giant-crab-original/v0.1.1/README.md) | 0.1.1 | [Template](giant-crab-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/giant-crab-original/v0.1.0/genome.json) |
+| [Crapaud des Orgues · Soufre](crapaud-des-orgues-soufre/v0.1.0/README.md) | 0.1.0 | [Template](crapaud-des-orgues-soufre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/crapaud-des-orgues-soufre/v0.1.0/genome.json) |
+| [Crapaud des Orgues · Tourbe](crapaud-des-orgues-tourbe/v0.1.0/README.md) | 0.1.0 | [Template](crapaud-des-orgues-tourbe/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/crapaud-des-orgues-tourbe/v0.1.0/genome.json) |
+| [Crocodile original](crocodile-original/v0.1.1/README.md) | 0.1.1 | [Template](crocodile-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/crocodile-original/v0.1.0/genome.json) |
+| [Cygne des Étangs · Blanc](cygne-des-etangs-blanc/v0.1.0/README.md) | 0.1.0 | [Template](cygne-des-etangs-blanc/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/cygne-des-etangs-blanc/v0.1.0/genome.json) |
+| [Cygne des Étangs · Noir](cygne-des-etangs-noir/v0.1.0/README.md) | 0.1.0 | [Template](cygne-des-etangs-noir/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/cygne-des-etangs-noir/v0.1.0/genome.json) |
+| [Dik-dik · Cannelle](dik-dik-cannelle/v0.1.1/README.md) | 0.1.1 | [Template](dik-dik-cannelle/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/dik-dik-cannelle/v0.1.0/genome.json) |
+| [Dik-dik · Grison](dik-dik-grison/v0.1.1/README.md) | 0.1.1 | [Template](dik-dik-grison/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/dik-dik-grison/v0.1.0/genome.json) |
+| [Dinde de basse-cour · Blanche](dinde-de-basse-cour-blanche/v0.1.1/README.md) | 0.1.1 | [Template](dinde-de-basse-cour-blanche/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/dinde-de-basse-cour-blanche/v0.1.0/genome.json) |
+| [Dinde de basse-cour · Fauve](dinde-de-basse-cour-fauve/v0.1.1/README.md) | 0.1.1 | [Template](dinde-de-basse-cour-fauve/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/dinde-de-basse-cour-fauve/v0.1.0/genome.json) |
+| [Dindon de basse-cour · Bronzé](dindon-de-basse-cour-bronze/v0.1.0/README.md) | 0.1.0 | [Template](dindon-de-basse-cour-bronze/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/dindon-de-basse-cour-bronze/v0.1.0/genome.json) |
+| [Dindon de basse-cour · Noir](dindon-de-basse-cour-noir/v0.1.0/README.md) | 0.1.0 | [Template](dindon-de-basse-cour-noir/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/dindon-de-basse-cour-noir/v0.1.0/genome.json) |
+| [Faisan des Lisières · Cuivré](faisan-des-lisieres-cuivre/v0.1.1/README.md) | 0.1.1 | [Template](faisan-des-lisieres-cuivre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/genome.json) |
+| [Faisan des Lisières · Sombre](faisan-des-lisieres-sombre/v0.1.1/README.md) | 0.1.1 | [Template](faisan-des-lisieres-sombre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/genome.json) |
+| [Faucon des Falaises · Ardoise](faucon-des-falaises-ardoise/v0.1.1/README.md) | 0.1.1 | [Template](faucon-des-falaises-ardoise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/faucon-des-falaises-ardoise/v0.1.0/genome.json) |
+| [Faucon des Falaises · Sable](faucon-des-falaises-sable/v0.1.1/README.md) | 0.1.1 | [Template](faucon-des-falaises-sable/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/faucon-des-falaises-sable/v0.1.0/genome.json) |
+| [Gazelle de Thomson · Miel](gazelle-de-thomson-miel/v0.1.0/README.md) | 0.1.0 | [Template](gazelle-de-thomson-miel/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/gazelle-de-thomson-miel/v0.1.0/genome.json) |
+| [Gazelle de Thomson · Roux](gazelle-de-thomson-roux/v0.1.0/README.md) | 0.1.0 | [Template](gazelle-de-thomson-roux/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/gazelle-de-thomson-roux/v0.1.0/genome.json) |
+| [Gazer original — trois yeux](gazer-original-three-eyes/v0.1.1/README.md) | 0.1.1 | [Template](gazer-original-three-eyes/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/gazer-original-three-eyes/v0.1.0/genome.json) |
+| [Girafe des Acacias · Rothschild](girafe-des-acacias-rothschild/v0.1.1/README.md) | 0.1.1 | [Template](girafe-des-acacias-rothschild/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/genome.json) |
+| [Girafe des Acacias · Réticulée](girafe-des-acacias-reticulee/v0.1.1/README.md) | 0.1.1 | [Template](girafe-des-acacias-reticulee/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/girafe-des-acacias-reticulee/v0.1.1/genome.json) |
+| [Gnou bleu · Bleuté](gnou-bleu-bleute/v0.1.0/README.md) | 0.1.0 | [Template](gnou-bleu-bleute/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/gnou-bleu-bleute/v0.1.0/genome.json) |
+| [Gnou bleu · Terre](gnou-bleu-terre/v0.1.0/README.md) | 0.1.0 | [Template](gnou-bleu-terre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/genome.json) |
+| [Golem ancien original](ancient-golem-original/v0.1.1/README.md) | 0.1.1 | [Template](ancient-golem-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/ancient-golem-original/v0.1.0/genome.json) |
+| [Grand koudou · Acajou](grand-koudou-acajou/v0.1.0/README.md) | 0.1.0 | [Template](grand-koudou-acajou/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/genome.json) |
+| [Grand koudou · Brume](grand-koudou-brume/v0.1.0/README.md) | 0.1.0 | [Template](grand-koudou-brume/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/grand-koudou-brume/v0.1.0/genome.json) |
+| [Grenouille originale](frog-original/v0.1.1/README.md) | 0.1.1 | [Template](frog-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/frog-original/v0.1.0/genome.json) |
+| [Griffon](griffon-original/v0.1.10/README.md) | 0.1.10 | [Template](griffon-original/v0.1.10/template.json) · [Génome](../../assets/xeno-editor/griffon-original/v0.1.9/genome.json) |
+| [Guépard · Ambre](guepard-ambre/v0.1.0/README.md) | 0.1.0 | [Template](guepard-ambre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/guepard-ambre/v0.1.0/genome.json) |
+| [Guépard · Sable](guepard-sable/v0.1.0/README.md) | 0.1.0 | [Template](guepard-sable/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/guepard-sable/v0.1.0/genome.json) |
+| [Hibou des Sapins · Ardoise](hibou-des-sapins-ardoise/v0.1.1/README.md) | 0.1.1 | [Template](hibou-des-sapins-ardoise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/genome.json) |
+| [Hibou des Sapins · Fauve](hibou-des-sapins-fauve/v0.1.1/README.md) | 0.1.1 | [Template](hibou-des-sapins-fauve/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/hibou-des-sapins-fauve/v0.1.0/genome.json) |
+| [Hippopotame · Cuivre](hippopotame-cuivre/v0.1.1/README.md) | 0.1.1 | [Template](hippopotame-cuivre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/genome.json) |
+| [Hippopotame · Vase](hippopotame-vase/v0.1.1/README.md) | 0.1.1 | [Template](hippopotame-vase/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/hippopotame-vase/v0.1.0/genome.json) |
+| [Impala de savane · Cuivre](impala-de-savane-cuivre/v0.1.0/README.md) | 0.1.0 | [Template](impala-de-savane-cuivre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/genome.json) |
+| [Impala de savane · Sable](impala-de-savane-sable/v0.1.0/README.md) | 0.1.0 | [Template](impala-de-savane-sable/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/impala-de-savane-sable/v0.1.0/genome.json) |
+| [Kraken original](kraken-original/v0.1.1/README.md) | 0.1.1 | [Template](kraken-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/kraken-original/v0.1.0/genome.json) |
+| [Lama de bât](lama-de-bat/v0.1.0/README.md) | 0.1.0 | [Template](lama-de-bat/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/lama-de-bat/v0.1.0/genome.json) |
+| [Lama des hauts prés](lama-des-hauts-pres/v0.1.1/README.md) | 0.1.1 | [Template](lama-des-hauts-pres/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/lama-des-hauts-pres/v0.1.0/genome.json) |
+| [Lanterneux des Lisières · Braise](lanterneux-des-lisieres-braise/v0.1.1/README.md) | 0.1.1 | [Template](lanterneux-des-lisieres-braise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/lanterneux-des-lisieres-braise/v0.1.0/genome.json) |
+| [Lanterneux des Lisières · Mousse](lanterneux-des-lisieres-mousse/v0.1.1/README.md) | 0.1.1 | [Template](lanterneux-des-lisieres-mousse/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/lanterneux-des-lisieres-mousse/v0.1.0/genome.json) |
+| [Lapin de garenne](lapin-de-garenne/v0.1.0/README.md) | 0.1.0 | [Template](lapin-de-garenne/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/lapin-de-garenne/v0.1.0/genome.json) |
+| [Lapin original](rabbit-original/v0.1.1/README.md) | 0.1.1 | [Template](rabbit-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rabbit-original/v0.1.0/genome.json) |
+| [Lion de Savane · Fauve](lion-de-savane-fauve/v0.1.1/README.md) | 0.1.1 | [Template](lion-de-savane-fauve/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/lion-de-savane-fauve/v0.1.1/genome.json) |
+| [Lion de Savane · Pâle](lion-de-savane-pale/v0.1.1/README.md) | 0.1.1 | [Template](lion-de-savane-pale/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/lion-de-savane-pale/v0.1.1/genome.json) |
+| [Léopard · Obsidienne](leopard-obsidienne/v0.1.0/README.md) | 0.1.0 | [Template](leopard-obsidienne/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/leopard-obsidienne/v0.1.0/genome.json) |
+| [Léopard · Or](leopard-or/v0.1.0/README.md) | 0.1.0 | [Template](leopard-or/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/leopard-or/v0.1.0/genome.json) |
+| [Mante religieuse géante](giant-mantis-original/v0.1.3/README.md) | 0.1.3 | [Template](giant-mantis-original/v0.1.3/template.json) · [Génome](../../assets/xeno-editor/giant-mantis-original/v0.1.2/genome.json) |
+| [Milan des Vallées · Noir](milan-des-vallees-noir/v0.1.1/README.md) | 0.1.1 | [Template](milan-des-vallees-noir/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/genome.json) |
+| [Milan des Vallées · Royal](milan-des-vallees-royal/v0.1.1/README.md) | 0.1.1 | [Template](milan-des-vallees-royal/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/milan-des-vallees-royal/v0.1.0/genome.json) |
+| [Moineau des Toits · Bavette](moineau-des-toits-bavette/v0.1.1/README.md) | 0.1.1 | [Template](moineau-des-toits-bavette/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/genome.json) |
+| [Moineau des Toits · Sable](moineau-des-toits-sable/v0.1.1/README.md) | 0.1.1 | [Template](moineau-des-toits-sable/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/moineau-des-toits-sable/v0.1.0/genome.json) |
+| [Mule de bât](mule-de-bat/v0.1.1/README.md) | 0.1.1 | [Template](mule-de-bat/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/mule-de-bat/v0.1.0/genome.json) |
+| [Mule des cols](mule-des-cols/v0.1.1/README.md) | 0.1.1 | [Template](mule-des-cols/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/mule-des-cols/v0.1.0/genome.json) |
+| [Mésange bleue des Jardins · Azur](mesange-bleue-des-jardins-azur/v0.1.1/README.md) | 0.1.1 | [Template](mesange-bleue-des-jardins-azur/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/genome.json) |
+| [Mésange bleue des Jardins · Pastel](mesange-bleue-des-jardins-pastel/v0.1.1/README.md) | 0.1.1 | [Template](mesange-bleue-des-jardins-pastel/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/mesange-bleue-des-jardins-pastel/v0.1.0/genome.json) |
+| [Nacrelume des Gouffres · Nocturne](nacrelume-des-gouffres-nocturne/v0.1.1/README.md) | 0.1.1 | [Template](nacrelume-des-gouffres-nocturne/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/nacrelume-des-gouffres-nocturne/v0.1.0/genome.json) |
+| [Nacrelume des Gouffres · Opaline](nacrelume-des-gouffres-opaline/v0.1.1/README.md) | 0.1.1 | [Template](nacrelume-des-gouffres-opaline/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/nacrelume-des-gouffres-opaline/v0.1.0/genome.json) |
+| [Oie de basse-cour · Blanche](oie-de-basse-cour-blanche/v0.1.0/README.md) | 0.1.0 | [Template](oie-de-basse-cour-blanche/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/oie-de-basse-cour-blanche/v0.1.0/genome.json) |
+| [Oie de basse-cour · Cendrée](oie-de-basse-cour-cendree/v0.1.0/README.md) | 0.1.0 | [Template](oie-de-basse-cour-cendree/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/oie-de-basse-cour-cendree/v0.1.0/genome.json) |
+| [Oni cornu](horned-oni-original/v0.1.4/README.md) | 0.1.4 | [Template](horned-oni-original/v0.1.4/template.json) · [Génome](../../assets/xeno-editor/horned-oni-original/v0.1.3/genome.json) |
+| [Oryx gazelle · Dune](oryx-gazelle-dune/v0.1.0/README.md) | 0.1.0 | [Template](oryx-gazelle-dune/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/oryx-gazelle-dune/v0.1.0/genome.json) |
+| [Oryx gazelle · Perle](oryx-gazelle-perle/v0.1.0/README.md) | 0.1.0 | [Template](oryx-gazelle-perle/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/oryx-gazelle-perle/v0.1.0/genome.json) |
+| [Ours brun original](brown-bear-original/v0.1.1/README.md) | 0.1.1 | [Template](brown-bear-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/brown-bear-original/v0.1.0/genome.json) |
+| [Paon des Jardins · Bleu](paon-des-jardins-bleu/v0.1.0/README.md) | 0.1.0 | [Template](paon-des-jardins-bleu/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/genome.json) |
+| [Paon des Jardins · Opale](paon-des-jardins-opale/v0.1.0/README.md) | 0.1.0 | [Template](paon-des-jardins-opale/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/paon-des-jardins-opale/v0.1.0/genome.json) |
+| [Paonne des Jardins · Brune](paonne-des-jardins-brune/v0.1.1/README.md) | 0.1.1 | [Template](paonne-des-jardins-brune/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/paonne-des-jardins-brune/v0.1.0/genome.json) |
+| [Paonne des Jardins · Ivoire](paonne-des-jardins-ivoire/v0.1.1/README.md) | 0.1.1 | [Template](paonne-des-jardins-ivoire/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/paonne-des-jardins-ivoire/v0.1.0/genome.json) |
+| [Perdrix des Haies · Grise](perdrix-des-haies-grise/v0.1.1/README.md) | 0.1.1 | [Template](perdrix-des-haies-grise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/perdrix-des-haies-grise/v0.1.0/genome.json) |
+| [Perdrix des Haies · Rousse](perdrix-des-haies-rousse/v0.1.1/README.md) | 0.1.1 | [Template](perdrix-des-haies-rousse/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/genome.json) |
+| [Phacochère · Brousse](phacochere-brousse/v0.1.0/README.md) | 0.1.0 | [Template](phacochere-brousse/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/phacochere-brousse/v0.1.0/genome.json) |
+| [Phacochère · Schiste](phacochere-schiste/v0.1.0/README.md) | 0.1.0 | [Template](phacochere-schiste/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/phacochere-schiste/v0.1.0/genome.json) |
+| [Phalène des Verrières · Ambre](phalene-des-verrieres-ambre/v0.1.1/README.md) | 0.1.1 | [Template](phalene-des-verrieres-ambre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/phalene-des-verrieres-ambre/v0.1.0/genome.json) |
+| [Phalène des Verrières · Azuré](phalene-des-verrieres-azure/v0.1.1/README.md) | 0.1.1 | [Template](phalene-des-verrieres-azure/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/phalene-des-verrieres-azure/v0.1.0/genome.json) |
+| [Pie des Haies · Brune et ivoire](pie-des-haies-brune-ivoire/v0.1.1/README.md) | 0.1.1 | [Template](pie-des-haies-brune-ivoire/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/pie-des-haies-brune-ivoire/v0.1.0/genome.json) |
+| [Pie des Haies · Noir et blanc](pie-des-haies-noir-et-blanc/v0.1.1/README.md) | 0.1.1 | [Template](pie-des-haies-noir-et-blanc/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/genome.json) |
+| [Pigeon des Toits · Bleu barré](pigeon-des-toits-bleu-barre/v0.1.1/README.md) | 0.1.1 | [Template](pigeon-des-toits-bleu-barre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/genome.json) |
+| [Pigeon des Toits · Roux](pigeon-des-toits-roux/v0.1.1/README.md) | 0.1.1 | [Template](pigeon-des-toits-roux/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/pigeon-des-toits-roux/v0.1.0/genome.json) |
+| [Pintade de basse-cour · Lavande](pintade-de-basse-cour-lavande/v0.1.1/README.md) | 0.1.1 | [Template](pintade-de-basse-cour-lavande/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/pintade-de-basse-cour-lavande/v0.1.0/genome.json) |
+| [Pintade de basse-cour · Perlée](pintade-de-basse-cour-perlee/v0.1.1/README.md) | 0.1.1 | [Template](pintade-de-basse-cour-perlee/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/pintade-de-basse-cour-perlee/v0.1.0/genome.json) |
+| [Piquebrise des Falaises · Granit](piquebrise-des-falaises-granit/v0.1.0/README.md) | 0.1.0 | [Template](piquebrise-des-falaises-granit/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/piquebrise-des-falaises-granit/v0.1.0/genome.json) |
+| [Piquebrise des Falaises · Latérite](piquebrise-des-falaises-laterite/v0.1.0/README.md) | 0.1.0 | [Template](piquebrise-des-falaises-laterite/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/piquebrise-des-falaises-laterite/v0.1.0/genome.json) |
+| [Poule de basse-cour · Herminée](poule-de-basse-cour-erminee/v0.1.1/README.md) | 0.1.1 | [Template](poule-de-basse-cour-erminee/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/poule-de-basse-cour-erminee/v0.1.0/genome.json) |
+| [Poule de basse-cour · Rousse](poule-de-basse-cour-rousse/v0.1.1/README.md) | 0.1.1 | [Template](poule-de-basse-cour-rousse/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/poule-de-basse-cour-rousse/v0.1.0/genome.json) |
+| [Poussin de basse-cour · Duvet brun](poussin-de-basse-cour-duvet-brun/v0.1.1/README.md) | 0.1.1 | [Template](poussin-de-basse-cour-duvet-brun/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/poussin-de-basse-cour-duvet-brun/v0.1.0/genome.json) |
+| [Poussin de basse-cour · Duvet jaune](poussin-de-basse-cour-duvet-jaune/v0.1.1/README.md) | 0.1.1 | [Template](poussin-de-basse-cour-duvet-jaune/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/poussin-de-basse-cour-duvet-jaune/v0.1.0/genome.json) |
+| [Raie des Failles · Abysse](raie-des-failles-abysse/v0.1.1/README.md) | 0.1.1 | [Template](raie-des-failles-abysse/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/raie-des-failles-abysse/v0.1.0/genome.json) |
+| [Raie des Failles · Quartz](raie-des-failles-quartz/v0.1.1/README.md) | 0.1.1 | [Template](raie-des-failles-quartz/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/genome.json) |
+| [Rat géant original](giant-rat-original/v0.1.1/README.md) | 0.1.1 | [Template](giant-rat-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/giant-rat-original/v0.1.0/genome.json) |
+| [Requin original](shark-original/v0.1.1/README.md) | 0.1.1 | [Template](shark-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/shark-original/v0.1.0/genome.json) |
+| [Rhinocéros blanc · Argile](rhinoceros-blanc-argile/v0.1.1/README.md) | 0.1.1 | [Template](rhinoceros-blanc-argile/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/genome.json) |
+| [Rhinocéros blanc · Cendre](rhinoceros-blanc-cendre/v0.1.1/README.md) | 0.1.1 | [Template](rhinoceros-blanc-cendre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rhinoceros-blanc-cendre/v0.1.0/genome.json) |
+| [Roncepelage · Châtaigne](roncepelage-chataigne/v0.1.0/README.md) | 0.1.0 | [Template](roncepelage-chataigne/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/genome.json) |
+| [Roncepelage · Lierre](roncepelage-lierre/v0.1.0/README.md) | 0.1.0 | [Template](roncepelage-lierre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/roncepelage-lierre/v0.1.0/genome.json) |
+| [Ronge-braise](ronge-braise/v0.1.1/README.md) | 0.1.1 | [Template](ronge-braise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/ronge-braise/v0.1.0/genome.json) |
+| [Rouge-gorge des Haies · Abricot](rouge-gorge-des-haies-abricot/v0.1.1/README.md) | 0.1.1 | [Template](rouge-gorge-des-haies-abricot/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rouge-gorge-des-haies-abricot/v0.1.0/genome.json) |
+| [Rouge-gorge des Haies · Cuivre](rouge-gorge-des-haies-cuivre/v0.1.1/README.md) | 0.1.1 | [Template](rouge-gorge-des-haies-cuivre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rouge-gorge-des-haies-cuivre/v0.1.0/genome.json) |
+| [Rougequeue des Murets · Brun](rougequeue-des-murets-brun/v0.1.1/README.md) | 0.1.1 | [Template](rougequeue-des-murets-brun/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rougequeue-des-murets-brun/v0.1.0/genome.json) |
+| [Rougequeue des Murets · Charbon](rougequeue-des-murets-charbon/v0.1.1/README.md) | 0.1.1 | [Template](rougequeue-des-murets-charbon/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/genome.json) |
+| [Sanglier géant original](giant-boar-original/v0.1.1/README.md) | 0.1.1 | [Template](giant-boar-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/giant-boar-original/v0.1.0/genome.json) |
+| [Scarabée géant — six pattes](giant-beetle-six-legs/v0.1.1/README.md) | 0.1.1 | [Template](giant-beetle-six-legs/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/giant-beetle-six-legs/v0.1.0/genome.json) |
+| [Scorpion original — huit pattes](giant-scorpion-original/v0.1.1/README.md) | 0.1.1 | [Template](giant-scorpion-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/giant-scorpion-original/v0.1.0/genome.json) |
+| [Serpent original — corps et tête](serpent-original/v0.1.1/README.md) | 0.1.1 | [Template](serpent-original/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/serpent-original/v0.1.0/genome.json) |
+| [Silexeur des Ruines · Calcaire](silexeur-des-ruines-calcaire/v0.1.1/README.md) | 0.1.1 | [Template](silexeur-des-ruines-calcaire/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/silexeur-des-ruines-calcaire/v0.1.0/genome.json) |
+| [Silexeur des Ruines · Scorie](silexeur-des-ruines-scorie/v0.1.1/README.md) | 0.1.1 | [Template](silexeur-des-ruines-scorie/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/silexeur-des-ruines-scorie/v0.1.0/genome.json) |
+| [Spitz nain · Crème](spitz-nain-creme/v0.1.1/README.md) | 0.1.1 | [Template](spitz-nain-creme/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/spitz-nain-creme/v0.1.0/genome.json) |
+| [Spitz nain · Orange](spitz-nain-orange/v0.1.1/README.md) | 0.1.1 | [Template](spitz-nain-orange/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/spitz-nain-orange/v0.1.0/genome.json) |
+| [Springbok · Fauve](springbok-fauve/v0.1.0/README.md) | 0.1.0 | [Template](springbok-fauve/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/springbok-fauve/v0.1.0/genome.json) |
+| [Springbok · Isabelle](springbok-isabelle/v0.1.0/README.md) | 0.1.0 | [Template](springbok-isabelle/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/springbok-isabelle/v0.1.0/genome.json) |
+| [Suaire des Ruines · Encre](suaire-des-ruines-encre/v0.1.0/README.md) | 0.1.0 | [Template](suaire-des-ruines-encre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/suaire-des-ruines-encre/v0.1.0/genome.json) |
+| [Suaire des Ruines · Ivoire](suaire-des-ruines-ivoire/v0.1.0/README.md) | 0.1.0 | [Template](suaire-des-ruines-ivoire/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/suaire-des-ruines-ivoire/v0.1.0/genome.json) |
+| [Taureau roux](taureau-roux/v0.1.1/README.md) | 0.1.1 | [Template](taureau-roux/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/taureau-roux/v0.1.0/genome.json) |
+| [Topi de savane · Cuivre](topi-de-savane-cuivre/v0.1.0/README.md) | 0.1.0 | [Template](topi-de-savane-cuivre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/topi-de-savane-cuivre/v0.1.0/genome.json) |
+| [Topi de savane · Terre](topi-de-savane-terre/v0.1.0/README.md) | 0.1.0 | [Template](topi-de-savane-terre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/genome.json) |
+| [Tourterelle des Jardins · Perle](tourterelle-des-jardins-perle/v0.1.1/README.md) | 0.1.1 | [Template](tourterelle-des-jardins-perle/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/tourterelle-des-jardins-perle/v0.1.0/genome.json) |
+| [Tourterelle des Jardins · Sable](tourterelle-des-jardins-sable/v0.1.1/README.md) | 0.1.1 | [Template](tourterelle-des-jardins-sable/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/genome.json) |
+| [Truie des vergers](truie-des-vergers/v0.1.0/README.md) | 0.1.0 | [Template](truie-des-vergers/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/truie-des-vergers/v0.1.0/genome.json) |
+| [Vache pie](vache-pie/v0.1.1/README.md) | 0.1.1 | [Template](vache-pie/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/vache-pie/v0.1.0/genome.json) |
+| [Vespertil de la Brèche · Ardoise](vespertil-de-la-breche-ardoise/v0.1.1/README.md) | 0.1.1 | [Template](vespertil-de-la-breche-ardoise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/vespertil-de-la-breche-ardoise/v0.1.0/genome.json) |
+| [Vespertil de la Brèche · Cendre](vespertil-de-la-breche-cendre/v0.1.1/README.md) | 0.1.1 | [Template](vespertil-de-la-breche-cendre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/vespertil-de-la-breche-cendre/v0.1.0/genome.json) |
+| [Vrilleur des Sables · Dune](vrilleur-des-sables-dune/v0.1.1/README.md) | 0.1.1 | [Template](vrilleur-des-sables-dune/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/vrilleur-des-sables-dune/v0.1.0/genome.json) |
+| [Vrilleur des Sables · Mirage](vrilleur-des-sables-mirage/v0.1.1/README.md) | 0.1.1 | [Template](vrilleur-des-sables-mirage/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/vrilleur-des-sables-mirage/v0.1.0/genome.json) |
+| [Zèbre des Plaines · Classique](zebre-des-plaines-classique/v0.1.1/README.md) | 0.1.1 | [Template](zebre-des-plaines-classique/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/zebre-des-plaines-classique/v0.1.1/genome.json) |
+| [Zèbre des Plaines · Ombre](zebre-des-plaines-ombre/v0.1.1/README.md) | 0.1.1 | [Template](zebre-des-plaines-ombre/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/zebre-des-plaines-ombre/v0.1.1/genome.json) |
+| [Âne de bât](ane-de-bat/v0.1.1/README.md) | 0.1.1 | [Template](ane-de-bat/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/ane-de-bat/v0.1.0/genome.json) |
+| [Âne des prés](ane-des-pres/v0.1.1/README.md) | 0.1.1 | [Template](ane-des-pres/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/ane-des-pres/v0.1.0/genome.json) |
+| [Éland du Cap · Ardoise](eland-du-cap-ardoise/v0.1.0/README.md) | 0.1.0 | [Template](eland-du-cap-ardoise/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/genome.json) |
+| [Éland du Cap · Ocre](eland-du-cap-ocre/v0.1.0/README.md) | 0.1.0 | [Template](eland-du-cap-ocre/v0.1.0/template.json) · [Génome](../../assets/xeno-editor/eland-du-cap-ocre/v0.1.0/genome.json) |
+| [Éléphant de savane · Ardoise](elephant-de-savane-ardoise/v0.1.1/README.md) | 0.1.1 | [Template](elephant-de-savane-ardoise/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/genome.json) |
+| [Éléphant de savane · Latérite](elephant-de-savane-laterite/v0.1.1/README.md) | 0.1.1 | [Template](elephant-de-savane-laterite/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/elephant-de-savane-laterite/v0.1.0/genome.json) |
+| [Épervier des Bocages · Bleu et roux](epervier-des-bocages-bleu-roux/v0.1.1/README.md) | 0.1.1 | [Template](epervier-des-bocages-bleu-roux/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/genome.json) |
+| [Épervier des Bocages · Brun](epervier-des-bocages-brun/v0.1.1/README.md) | 0.1.1 | [Template](epervier-des-bocages-brun/v0.1.1/template.json) · [Génome](../../assets/xeno-editor/epervier-des-bocages-brun/v0.1.0/genome.json) |

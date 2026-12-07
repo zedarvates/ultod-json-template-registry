@@ -1,8 +1,10 @@
 # Impala de savane · Cuivre
 
+![Impala de savane · Cuivre dans Xéno](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/preview.png)
+
 Antilope élancée à ventre clair et longues cornes en lyre.
 
-![Impala de savane · Cuivre dans Xéno](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/preview.png)
+[Impala de savane · Cuivre dans Xéno](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,8 +19,8 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/impala-de-savane/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/validation.json)
 
-![Impala de savane · Cuivre réimporté dans Godot](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/godot-preview.png)
+[Impala de savane · Cuivre réimporté dans Godot](../../../../assets/xeno-editor/impala-de-savane-cuivre/v0.1.0/godot-preview.png)
 
 ## Variante Sable
 
-![Impala de savane · Sable dans Xéno](../../../../assets/xeno-editor/impala-de-savane-sable/v0.1.0/preview.png)
+[Impala de savane · Sable dans Xéno](../../../../assets/xeno-editor/impala-de-savane-sable/v0.1.0/preview.png)

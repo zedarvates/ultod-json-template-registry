@@ -1,8 +1,10 @@
 # Perdrix des Haies · Rousse
 
+![Perdrix des Haies · Rousse dans Xéno](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.1/preview.png)
+
 Perdrix trapue à queue courte, aux flancs barrés et à la bavette marquée.
 
-![Perdrix des Haies · Rousse dans Xéno](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/preview.png)
+[Perdrix des Haies · Rousse dans Xéno](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,4 +18,4 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/perdrix-des-haies/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/validation.json)
 
-![Perdrix des Haies · Rousse réimporté dans Godot](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/godot-preview.png)
+[Perdrix des Haies · Rousse réimporté dans Godot](../../../../assets/xeno-editor/perdrix-des-haies-rousse/v0.1.0/godot-preview.png)

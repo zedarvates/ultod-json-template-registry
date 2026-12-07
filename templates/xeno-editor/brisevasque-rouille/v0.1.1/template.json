@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schemas/xeno-editor/v1.2.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "xeno-editor:brisevasque-rouille",
+  "slug": "brisevasque-rouille",
+  "family": "xeno-editor",
+  "version": "0.1.1",
+  "authority": "declarative",
+  "intended_consumers": [
+    "xeno-editor"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:853ba56cafc2070ce2927f2f6a9fb0a040f9475a25525061a4efd49bf0290a58",
+  "spec": {
+    "display_name": "Brisevasque · Rouille",
+    "reviewed_model_sha256": "f4454221efdedff03b05ba0020a2da71efd6e52600c67bd35e4cef4c0f36679e",
+    "review_status": "review-only",
+    "evidence_scope": "editor-export-and-static-godot-import",
+    "genome_file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/genome.json",
+    "genome_sha256": "5555e928000f4ebcda4f6ee6ceb62434836c7a18490a6e74f50340593a2525ee",
+    "source_recipe_file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/source-recipe.json",
+    "source_recipe_sha256": "cf2aed950bd1443c5145cbc8ab3881b6aad9531b1748125c4edc2e5e101c24b9",
+    "registration_file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/registration.json",
+    "registration_sha256": "3291d0475cf8c4ee200dc180d9bd8ca30623912cae6dffbaf71fba3ed5afeec6",
+    "preview_file": "assets/xeno-editor/brisevasque-rouille/v0.1.1/preview.png",
+    "preview_sha256": "89715274d072656c0f9d73ba331d45503d8907a224f3667d23c5951c0d3d6d10",
+    "godot_preview_file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/godot-preview.png",
+    "godot_preview_sha256": "8eb02342739154eee607e57cea52d8fb3725a6be5e38d3dae8d67677e727823a",
+    "parts": [
+      {
+        "id": "brisev_rou_corps",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_corps.glb",
+        "sha256": "62bdd88e32ab6b47007cb8b3c4a80a2fb029a9402bcc75f248f0d20a7961b354"
+      },
+      {
+        "id": "brisev_rou_harnachement",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_harnachement.glb",
+        "sha256": "224bb5430d17db2b2964c8f74a21d95b8e698e2df6734da251915057e2037525"
+      },
+      {
+        "id": "brisev_rou_patte_arriere_d",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_patte_arriere_d.glb",
+        "sha256": "ddd5ea0b53bd82b59e56e12cc75ca1728e0d922ba0832f2bc7fad88024f4edd4"
+      },
+      {
+        "id": "brisev_rou_patte_arriere_g",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_patte_arriere_g.glb",
+        "sha256": "8c6155ae5ae31e2ceb618280ebea836184f97e3694a6448d1e2a36ab0ac414fa"
+      },
+      {
+        "id": "brisev_rou_patte_avant_d",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_patte_avant_d.glb",
+        "sha256": "3d045c663061867883ee79effd2603cdf8eb57ca742519152b0a31f1e9ec8b8e"
+      },
+      {
+        "id": "brisev_rou_patte_avant_g",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_patte_avant_g.glb",
+        "sha256": "df799cf54b483373ac46ba89b277bb3556ac6832d1e797fb0f0de7c3df6045f5"
+      },
+      {
+        "id": "brisev_rou_patte_milieu_d",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_patte_milieu_d.glb",
+        "sha256": "de6397a6eb3d196f2423258e06ff5db074111528207b6a4eb3cc023fe40e36c3"
+      },
+      {
+        "id": "brisev_rou_patte_milieu_g",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_patte_milieu_g.glb",
+        "sha256": "0f039e542394f49bade07a5a1c355e5a66ffad3632aa6cfda5ddd18046e2f06c"
+      },
+      {
+        "id": "brisev_rou_pince_d",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_pince_d.glb",
+        "sha256": "2795f9b586b4faf999ece7c8cb6c669944381af9a1807c2f754c3d933ef07e78"
+      },
+      {
+        "id": "brisev_rou_pince_g",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_pince_g.glb",
+        "sha256": "6a85503c2bc9668b6614978d17012164182d625bc1a9c4cfc5b842a3d642a0db"
+      },
+      {
+        "id": "brisev_rou_tete",
+        "file": "assets/xeno-editor/brisevasque-rouille/v0.1.0/parts/brisev_rou_tete.glb",
+        "sha256": "520a288ab532ff800a7dec63c1d8082d46769567cab660889b33192c84854bd7"
+      }
+    ]
+  }
+}

@@ -1,8 +1,10 @@
 # Autour des Forêts · Brun strié
 
+![Autour des Forêts · Brun strié dans Xéno](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.1/preview.png)
+
 Rapace trapu à large poitrine, au sourcil clair et à queue étagée.
 
-![Autour des Forêts · Brun strié dans Xéno](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/preview.png)
+[Autour des Forêts · Brun strié dans Xéno](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,4 +18,4 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/autour-des-forets/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/validation.json)
 
-![Autour des Forêts · Brun strié réimporté dans Godot](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/godot-preview.png)
+[Autour des Forêts · Brun strié réimporté dans Godot](../../../../assets/xeno-editor/autour-des-forets-brun-strie/v0.1.0/godot-preview.png)

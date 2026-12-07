@@ -1,8 +1,10 @@
 # Buffle africain · Brun
 
+![Buffle africain · Brun dans Xéno](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/preview.png)
+
 Cornes à base épaisse, recourbées vers le haut et mufle sombre.
 
-![Buffle africain · Brun dans Xéno](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/preview.png)
+[Buffle africain · Brun dans Xéno](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/buffle-africain/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/validation.json)
 
-![Buffle africain · Brun réimporté dans Godot](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/godot-preview.png)
+[Buffle africain · Brun réimporté dans Godot](../../../../assets/xeno-editor/buffle-africain-brun/v0.1.0/godot-preview.png)

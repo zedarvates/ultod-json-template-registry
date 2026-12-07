@@ -1,8 +1,10 @@
 # Corbeau des Hauteurs · Charbon cendré
 
+![Corbeau des Hauteurs · Charbon cendré dans Xéno](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.1/preview.png)
+
 Corbeau au bec épais, à gorge ébouriffée et à queue cunéiforme.
 
-![Corbeau des Hauteurs · Charbon cendré dans Xéno](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/preview.png)
+[Corbeau des Hauteurs · Charbon cendré dans Xéno](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,4 +18,4 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/corbeau-des-hauteurs/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/validation.json)
 
-![Corbeau des Hauteurs · Charbon cendré réimporté dans Godot](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/godot-preview.png)
+[Corbeau des Hauteurs · Charbon cendré réimporté dans Godot](../../../../assets/xeno-editor/corbeau-des-hauteurs-cendre/v0.1.0/godot-preview.png)
