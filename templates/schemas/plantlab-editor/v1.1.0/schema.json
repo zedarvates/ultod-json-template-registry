@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ultimateodycer.com/schemas/plantlab-editor/1.1.0",
+  "title": "PlantLab editor profile",
+  "allOf": [
+    {
+      "$ref": "https://ultimateodycer.com/schemas/template-contract/1.0.0"
+    },
+    {
+      "properties": {
+        "spec": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "display_name",
+            "profile_file",
+            "profile_sha256"
+          ],
+          "properties": {
+            "display_name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "profile_file": {
+              "type": "string",
+              "pattern": "^assets/plantlab-editor/[a-z0-9./_-]+\\.json$"
+            },
+            "model_file": {
+              "type": "string",
+              "pattern": "^assets/plantlab-editor/[a-z0-9./_-]+\\.glb$"
+            },
+            "profile_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "model_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "age_file": {
+              "type": "string",
+              "pattern": "^assets/plantlab-editor/[a-z0-9./_-]+\\.plantage$"
+            },
+            "age_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "base_model_file": {
+              "type": "string",
+              "pattern": "^assets/plantlab-editor/[a-z0-9./_-]+\\.glb$"
+            },
+            "base_model_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          "dependentRequired": {
+            "model_file": [
+              "model_sha256"
+            ],
+            "model_sha256": [
+              "model_file"
+            ],
+            "age_file": [
+              "age_sha256"
+            ],
+            "age_sha256": [
+              "age_file"
+            ],
+            "base_model_file": [
+              "base_model_sha256"
+            ],
+            "base_model_sha256": [
+              "base_model_file"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Feuillu clair",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "aion_leafy_light",
+      "seed": 202610114,
+      "habit": "tree",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 6.577671798706054,
+        "radiusBase": 0.11839809237670897,
+        "radiusTip": 0.017759713856506345,
+        "curvature": 0.025,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 8,
+        "lengthSegments": 12
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.15,
+          "endRatio": 0.92,
+          "density": 10,
+          "branchAngleDegrees": 44,
+          "lengthScale": 0.4,
+          "radiusScale": 0.35,
+          "gravitropism": 0.06
+        },
+        {
+          "level": 2,
+          "startRatio": 0.2,
+          "endRatio": 0.95,
+          "density": 5,
+          "branchAngleDegrees": 40,
+          "lengthScale": 0.55,
+          "radiusScale": 0.4,
+          "gravitropism": 0.1
+        }
+      ],
+      "foliage": {
+        "placementOrder": 2,
+        "cardType": "crossQuad",
+        "leafScale": 0.36177194892883296,
+        "densityPerBranch": 8,
+        "normalMode": "sphericalOutward"
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.986650769805908,
+        "spreadRadius": 1.4307136154174804,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.39466030792236323
+      },
+      "habitat": {
+        "targetBiomes": [
+          "grassland",
+          "temperate_forest"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 1,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610114,
+    "state": "mature",
+    "wind": 0.25
+  },
+  "foliageColor": {
+    "r": 0.25,
+    "g": 0.48,
+    "b": 0.19
+  },
+  "stemColor": {
+    "r": 0.42,
+    "g": 0.29,
+    "b": 0.18
+  },
+  "detailLevel": 0
+}

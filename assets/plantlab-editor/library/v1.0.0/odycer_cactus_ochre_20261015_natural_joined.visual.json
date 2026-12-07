@@ -1,0 +1,109 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Cactus ocre raccord doux",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "odycer_cactus_ochre_20261015_natural_joined",
+      "seed": 202610200,
+      "habit": "shrub",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 3.8,
+        "radiusBase": 0.25,
+        "radiusTip": 0.17,
+        "curvature": 0.04,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 24,
+        "lengthSegments": 32
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.22,
+          "endRatio": 0.62,
+          "density": 3,
+          "branchAngleDegrees": 58,
+          "lengthScale": 0.65,
+          "radiusScale": 0.72,
+          "gravitropism": 0.82
+        }
+      ],
+      "foliage": {
+        "placementOrder": 0,
+        "cardType": "spineCluster",
+        "leafScale": 0.09,
+        "densityPerBranch": 18,
+        "normalMode": "sphericalOutward",
+        "leafHabit": "evergreen",
+        "crownShape": "rounded",
+        "clusterDensity": 1,
+        "clusterScale": 1
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.95,
+        "spreadRadius": 1.71,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.304
+      },
+      "habitat": {
+        "targetBiomes": [
+          "desert"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 0.4,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      },
+      "cactus": {
+        "ribCount": 8,
+        "ribDepth": 0.11,
+        "armUplift": 0.9,
+        "armFullness": 0.9,
+        "skinVariation": 0.55,
+        "skinRoughness": 0.8,
+        "junctionBlend": 0.6,
+        "junctionWidth": 1.0
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610200,
+    "state": "mature",
+    "wind": 0.15
+  },
+  "foliageColor": {
+    "r": 0.87,
+    "g": 0.74,
+    "b": 0.51
+  },
+  "stemColor": {
+    "r": 0.52,
+    "g": 0.47,
+    "b": 0.27
+  },
+  "detailLevel": 0
+}

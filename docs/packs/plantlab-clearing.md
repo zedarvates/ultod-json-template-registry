@@ -1,5 +1,7 @@
 # PlantLab · Clairière / Clearing
 
+[Collection et GLB de la fougère / Full collection and fern model](plantlab-library.md)
+
 | Plante / Plant | Profil PlantLab / Editable profile | Modèle / Model |
 | --- | --- | --- |
 | [Pin adulte / Mature pine](../../templates/plantlab-editor/mature-pine/v1.0.0/template.json) | [JSON](../../assets/plantlab-editor/clearing/v1.0.0/clairiere_adulte.workshop.json) | [GLB](../../assets/plantlab-editor/clearing/v1.0.0/clairiere_adulte.glb) |
