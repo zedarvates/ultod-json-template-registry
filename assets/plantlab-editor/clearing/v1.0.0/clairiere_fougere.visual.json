@@ -1,0 +1,100 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Fougère de clairière",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "clairiere_fougere",
+      "seed": 641213,
+      "habit": "herb",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 0.78,
+        "radiusBase": 0.008,
+        "radiusTip": 0.002465598851287912,
+        "curvature": 0.12,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 5,
+        "lengthSegments": 10
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.015,
+          "endRatio": 0.1,
+          "density": 11,
+          "branchAngleDegrees": 52,
+          "lengthScale": 0.9,
+          "radiusScale": 0.5,
+          "gravitropism": -0.18
+        }
+      ],
+      "foliage": {
+        "placementOrder": 1,
+        "cardType": "pinnateFrond",
+        "leafScale": 0.28,
+        "densityPerBranch": 1,
+        "normalMode": "hemisphericalUp",
+        "leafHabit": "seasonalHerb",
+        "crownShape": "rounded",
+        "clusterDensity": 1,
+        "clusterScale": 1
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.2585625911456462,
+        "spreadRadius": 0.6806232737547575,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.10342503645825848
+      },
+      "habitat": {
+        "targetBiomes": [
+          "grassland",
+          "temperate_forest"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 1,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 641213,
+    "state": "mature",
+    "wind": 0.25
+  },
+  "foliageColor": {
+    "r": 0.22,
+    "g": 0.46,
+    "b": 0.19
+  },
+  "stemColor": {
+    "r": 0.28,
+    "g": 0.39,
+    "b": 0.13
+  },
+  "detailLevel": 0
+}
