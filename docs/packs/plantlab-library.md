@@ -1,25 +1,13 @@
 # PlantLab · Bibliothèque / Library
 
-62 profils et variantes pour prototyper des environnements. Ouvrez le JSON dans PlantLab pour modifier la plante. Le GLB donne sa forme statique en 3D. Conservez les fichiers compagnons indiqués à côté du JSON.
+50 profils et variantes du catalogue public pour prototyper des environnements. La galerie web présente les 62 profils de la bibliothèque de référence. Ouvrez le JSON dans PlantLab pour modifier la plante. Le GLB donne sa forme statique en 3D. Conservez les fichiers compagnons indiqués à côté du JSON.
 
-62 editable profiles and variants. Open the JSON in PlantLab to edit the plant, or import its static GLB into a 3D scene. Keep companion files next to the profile.
+50 editable profiles and variants in the public registry. The web gallery covers all 62 reference profiles. Open the JSON in PlantLab to edit the plant, or import its static GLB into a 3D scene. Keep companion files next to the profile.
 
 [Galerie 3D en français](https://www.ultimateodycer.com/fr/templates/plantlab/) · [US 3D gallery](https://www.ultimateodycer.com/templates/plantlab/)
 
 | Profil / Profile | Registre / Registry | Modèle / Model | Fichiers compagnons / Companion files |
 | --- | --- | --- | --- |
-| [Cactus compact / Compact cactus](../../assets/plantlab-editor/library/v1.0.0/aion_cactus_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-cactus-dark/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_cactus_dark-preview.glb) | — |
-| [Cactus ramifié / Branching cactus](../../assets/plantlab-editor/library/v1.0.0/aion_cactus_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-cactus-light/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_cactus_light-preview.glb) | — |
-| [Fougère claire / Light fern](../../assets/plantlab-editor/library/v1.0.0/aion_fern_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-fern-light/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_fern_light-preview.glb) | — |
-| [Fleurs claires / Pale flowers](../../assets/plantlab-editor/library/v1.0.0/aion_flower_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-flower-light/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_flower_light-preview.glb) | — |
-| [Fleurs claires affinées / Pale flowers, refined](../../assets/plantlab-editor/library/v1.0.0/aion_flower_light_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-flower-light-refined/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_flower_light_refined-preview.glb) | — |
-| [Feuillu clair / Light broadleaf](../../assets/plantlab-editor/library/v1.0.0/aion_leafy_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-leafy-light/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_leafy_light-preview.glb) | — |
-| [Feuillu clair affiné / Light broadleaf, refined](../../assets/plantlab-editor/library/v1.0.0/aion_leafy_light_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-leafy-light-refined/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_leafy_light_refined-preview.glb) | — |
-| [Chêne clair / Light oak](../../assets/plantlab-editor/library/v1.0.0/aion_oak_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-oak-light/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_oak_light-preview.glb) | — |
-| [Roseaux sombres / Dark reeds](../../assets/plantlab-editor/library/v1.0.0/aion_reed_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-reed-dark/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_reed_dark-preview.glb) | — |
-| [Roseaux sombres affinés / Dark reeds, refined](../../assets/plantlab-editor/library/v1.0.0/aion_reed_dark_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-reed-dark-refined/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_reed_dark_refined-preview.glb) | — |
-| [Arbuste sombre / Dark shrub](../../assets/plantlab-editor/library/v1.0.0/aion_shrub_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-shrub-dark/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_shrub_dark-preview.glb) | — |
-| [Arbuste sombre affiné / Dark shrub, refined](../../assets/plantlab-editor/library/v1.0.0/aion_shrub_dark_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/aion-shrub-dark-refined/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/aion_shrub_dark_refined-preview.glb) | — |
 | [Buisson sombre / Dark bush](../../assets/plantlab-editor/library/v1.0.0/bush_dark.preset.json) | [v1.0.0](../../templates/plantlab-editor/bush-dark/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/bush_dark-preview.glb) | — |
 | [Pin adulte de clairière / Mature clearing pine](../../assets/plantlab-editor/clearing/v1.0.0/clairiere_adulte.workshop.json) | [v1.0.0](../../templates/plantlab-editor/mature-pine/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/clearing/v1.0.0/clairiere_adulte.glb) | — |
 | [Pin élancé de clairière / Slender clearing pine](../../assets/plantlab-editor/library/v1.0.0/clairiere_elance.workshop.json) | [v1.0.0](../../templates/plantlab-editor/clairiere-elance/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/clairiere_elance-preview.glb) | — |
