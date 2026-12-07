@@ -1,6 +1,6 @@
 # UltOd JSON Template Registry
 
-> Registre central versionné des templates et schémas JSON expérimentaux de l'écosystème Ultimate Odycer : fondations déclaratives, production-ready, pour le client MMORPG VR Godot, le client Classic 3D Godot, le client web Three.js 2.5D et FoveaCore. Local-first, serveur-autoritaire. La présence dans le registre ne certifie aucune intégration en jeu ; `compatibility` vide signifie non prouvé.
+> Registre central versionné des templates et schémas JSON expérimentaux de l'écosystème Ultimate Odycer : données déclaratives versionnées, pour le client MMORPG VR Godot, le client Classic 3D Godot, le client web Three.js 2.5D et FoveaCore. Local-first, serveur-autoritaire. La présence dans le registre ne certifie aucune intégration en jeu ; `compatibility` vide signifie non prouvé.
 
 ## Contrats et spécifications
 
@@ -11,7 +11,7 @@
 
 ## Surfaces de données
 
-- [templates/catalog.json](templates/catalog.json): source de vérité, 7 199 entrées, SHA-256 intégral
+- [templates/catalog.json](templates/catalog.json): source de vérité versionnée, empreinte SHA-256 par entrée
 - [projections/obolune/catalog-v1.json](projections/obolune/catalog-v1.json): projection catalogue générée, lecture seule, pour Obolune
 - [lifecycle/sidecar-v1.json](lifecycle/sidecar-v1.json): sidecar de cycle de vie généré (draft/experimental/stable/deprecated, supersession, preuves consommateur)
 - [lifecycle/release-notes-v1.json](lifecycle/release-notes-v1.json): entrée curatoriale opt-in (notes de version, promotions de stage)

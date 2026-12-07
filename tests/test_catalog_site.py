@@ -35,6 +35,16 @@ class CatalogSiteTest(unittest.TestCase):
             self.assertTrue(entry[7].startswith("https://github.com/"))
             break
 
+    def test_missing_family_keeps_reference_searchable(self) -> None:
+        data = build_site(REPO)
+        ref = "00949ba65a63@0.1.0"
+        row = next(entry for entry in data["entries"] if entry[0] == ref)
+        self.assertEqual(row[1], "Famille non renseignée")
+        self.assertNotIn("00949ba65a63", data["families"])
+        self.assertEqual(data["family_count"], len(data["families"]) - 1)
+        proven = next(entry for entry in data["entries"] if entry[1] == "material-instance" and entry[6])
+        self.assertIn("python-strict-loader 1.0.0", proven[8])
+
     def test_html_contains_counters(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             import subprocess

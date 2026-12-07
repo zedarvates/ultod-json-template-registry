@@ -21,6 +21,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 
+NO_FAMILY = "Famille non renseignée"
+
 HTML = """<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -68,9 +70,10 @@ button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-
 <body>
 <header>
   <h1>UltOd <span>JSON Template Registry</span> — galerie</h1>
-  <div class="sub">Surface de navigation générée depuis la projection Obolune et le sidecar
-  lifecycle. Source de vérité : le dépôt GitHub. La présence ici ne certifie aucune
-  intégration en jeu ; « non prouvé » ne signifie jamais « compatible ».</div>
+  <p class="sub">Recherchez une entrée JSON par référence, famille ou version publiée.
+  La dernière colonne indique quel consommateur a vérifié les données.</p>
+  <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/architecture-editor/GALERIE.md">Maisons sur grille</a>
+  · <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/assets/architecture-editor/architecture-moderne-contemporaine/README.md">Bâtiments modernes hors catalogue</a> ·
   <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/docs/creature-editor/GALERIE.md">Galerie des créatures en images</a>
   · <a href="./appearance/">Recettes avec skins et teintes</a>
 </header>
@@ -92,7 +95,7 @@ button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-
 <main>
   <table>
     <thead><tr><th>Référence</th><th>Famille</th><th>Version</th>
-    <th>Stade</th><th>Profil</th><th>Preuve</th></tr></thead>
+    <th>Stade</th><th>Profil</th><th>Consommateur vérifié</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
   <button id="more">Afficher plus</button>
@@ -104,8 +107,8 @@ Voir AGENTS.md et TEMPLATE-SPEC.md pour les règles du registre.</footer>
 const DATA = JSON.parse(document.getElementById('data').textContent);
 const families = DATA.families;
 document.getElementById('stats').innerHTML = [
-  ['__TOTAL__', 'entrées'], ['__FAMCOUNT__', 'familles'],
-  ['__PROVEN__', 'preuves'], ['__DEPRECATED__', 'dépréciées']
+  ['__TOTAL__', 'entrées'], ['__FAMCOUNT__', 'familles déclarées'],
+  ['__PROVEN__', 'entrées avec preuve'], ['__DEPRECATED__', 'dépréciées']
 ].map(([v, l]) => `<div class="stat"><b>${v}</b><small>${l}</small></div>`).join('');
 const famSel = document.getElementById('fam');
 Object.keys(families).sort().forEach(f => {
@@ -142,7 +145,7 @@ function render() {
       <td>${esc(e[1])}</td><td>${esc(e[3])}</td>
       <td><span class="badge b-${e[4]}">${e[4]}</span></td>
       <td>${esc(e[5])}</td>
-      <td>${e[6] ? '<span class="b-proven">oui</span>' : 'non'}</td>`;
+      <td>${e[6] ? `<span class="b-proven">${esc(e[8])}</span>` : 'Aucune preuve publiée'}</td>`;
     frag.appendChild(tr);
   });
   rowsEl.appendChild(frag);
@@ -177,7 +180,7 @@ def build_site(root: Path) -> dict:
         ref = entry["ref"]
         record = stage_by_ref.get(ref)
         stage = record["stage"] if record else entry["maturity"]
-        family = entry["family"] or (entry["ref"].split("@", 1)[0].split(":", 1)[0])
+        family = entry["family"] or NO_FAMILY
         families[family] = families.get(family, 0) + 1
         has_proof = 1 if entry["compatibility"] else 0
         proven += has_proof
@@ -193,11 +196,13 @@ def build_site(root: Path) -> dict:
                 entry["validation_profile"],
                 has_proof,
                 entry["docs_url"] or "",
+                ", ".join(f'{proof["consumer"]} {proof["version"]}' for proof in entry["compatibility"]),
             ]
         )
     return {
         "generated_from": projection["source_of_truth"],
         "total": len(entries),
+        "family_count": len(families.keys() - {NO_FAMILY}),
         "families": families,
         "proven": proven,
         "deprecated": deprecated,
@@ -218,7 +223,7 @@ def main() -> int:
     html = (
         HTML.replace("__DATA__", json.dumps(compact, ensure_ascii=False, separators=(",", ":")))
         .replace("__TOTAL__", str(data["total"]))
-        .replace("__FAMCOUNT__", str(len(data["families"])))
+        .replace("__FAMCOUNT__", str(data["family_count"]))
         .replace("__PROVEN__", str(data["proven"]))
         .replace("__DEPRECATED__", str(data["deprecated"]))
     )
@@ -234,7 +239,7 @@ def main() -> int:
     shutil.copyfile(edition / "viewer.html", appearance / "index.html")
     print(
         f"wrote {args.output / 'index.html'}: {data['total']} entries, "
-        f"{len(data['families'])} families, {data['proven']} proven, {data['deprecated']} deprecated"
+        f"{data['family_count']} declared families, {data['proven']} proven, {data['deprecated']} deprecated"
     )
     return 0
 
