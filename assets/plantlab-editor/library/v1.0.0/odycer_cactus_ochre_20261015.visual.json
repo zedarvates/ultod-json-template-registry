@@ -1,0 +1,99 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Cactus ramifié ocre",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "odycer_cactus_ochre_20261015",
+      "seed": 202610150,
+      "habit": "shrub",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 3.8,
+        "radiusBase": 0.25,
+        "radiusTip": 0.17,
+        "curvature": 0.035,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 16,
+        "lengthSegments": 24
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.18,
+          "endRatio": 0.74,
+          "density": 5,
+          "branchAngleDegrees": 58,
+          "lengthScale": 0.68,
+          "radiusScale": 0.64,
+          "gravitropism": 0.82
+        }
+      ],
+      "foliage": {
+        "placementOrder": 0,
+        "cardType": "spineCluster",
+        "leafScale": 0.09,
+        "densityPerBranch": 18,
+        "normalMode": "sphericalOutward",
+        "leafHabit": "evergreen",
+        "crownShape": "rounded",
+        "clusterDensity": 1,
+        "clusterScale": 1
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.95,
+        "spreadRadius": 1.71,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.304
+      },
+      "habitat": {
+        "targetBiomes": [
+          "desert"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 0.4,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610150,
+    "state": "mature",
+    "wind": 0.15
+  },
+  "foliageColor": {
+    "r": 0.87,
+    "g": 0.74,
+    "b": 0.51
+  },
+  "stemColor": {
+    "r": 0.52,
+    "g": 0.47,
+    "b": 0.27
+  },
+  "detailLevel": 0
+}

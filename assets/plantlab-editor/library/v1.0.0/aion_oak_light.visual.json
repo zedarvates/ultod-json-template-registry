@@ -1,0 +1,110 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Chêne clair",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "aion_oak_light",
+      "seed": 202610121,
+      "habit": "tree",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 4.501072911590021,
+        "radiusBase": 0.15753755190565075,
+        "radiusTip": 0.018004291646360086,
+        "curvature": 0.06,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 8,
+        "lengthSegments": 12
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.23,
+          "endRatio": 0.76,
+          "density": 7,
+          "branchAngleDegrees": 66,
+          "lengthScale": 0.6,
+          "radiusScale": 0.55,
+          "gravitropism": 0.08
+        },
+        {
+          "level": 2,
+          "startRatio": 0.15,
+          "endRatio": 0.95,
+          "density": 5,
+          "branchAngleDegrees": 48,
+          "lengthScale": 0.6,
+          "radiusScale": 0.4,
+          "gravitropism": 0.1
+        }
+      ],
+      "foliage": {
+        "placementOrder": 2,
+        "cardType": "crossQuad",
+        "leafScale": 0.3150751038113015,
+        "densityPerBranch": 16,
+        "normalMode": "sphericalOutward",
+        "leafHabit": "marcescent",
+        "crownShape": "rounded",
+        "clusterDensity": 0.9,
+        "clusterScale": 1.12
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.986650769805908,
+        "spreadRadius": 1.4307136154174804,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.39466030792236323
+      },
+      "habitat": {
+        "targetBiomes": [
+          "grassland",
+          "temperate_forest"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 1,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610121,
+    "state": "mature",
+    "wind": 0.25
+  },
+  "foliageColor": {
+    "r": 0.33,
+    "g": 0.46,
+    "b": 0.18
+  },
+  "stemColor": {
+    "r": 0.38,
+    "g": 0.27,
+    "b": 0.16
+  },
+  "detailLevel": 0
+}

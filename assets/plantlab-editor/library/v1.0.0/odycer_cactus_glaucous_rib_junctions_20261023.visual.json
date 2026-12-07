@@ -1,0 +1,110 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Cactus glauque attaches souples",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "odycer_cactus_glaucous_20261015_natural_joined",
+      "seed": 202610201,
+      "habit": "shrub",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 0.85,
+        "radiusBase": 0.25,
+        "radiusTip": 0.23,
+        "curvature": 0.025,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 24,
+        "lengthSegments": 32
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.12,
+          "endRatio": 0.32,
+          "density": 3,
+          "branchAngleDegrees": 48,
+          "lengthScale": 0.95,
+          "radiusScale": 0.68,
+          "gravitropism": 0.72
+        }
+      ],
+      "foliage": {
+        "placementOrder": 0,
+        "cardType": "spineCluster",
+        "leafScale": 0.022,
+        "densityPerBranch": 18,
+        "normalMode": "sphericalOutward",
+        "leafHabit": "evergreen",
+        "crownShape": "rounded",
+        "clusterDensity": 1,
+        "clusterScale": 1
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.1625,
+        "spreadRadius": 0.29250000000000004,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.052000000000000005
+      },
+      "habitat": {
+        "targetBiomes": [
+          "desert"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 0.4,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      },
+      "cactus": {
+        "ribCount": 7,
+        "ribDepth": 0.11,
+        "armUplift": 0.8,
+        "armFullness": 0.9,
+        "skinVariation": 0.35,
+        "skinRoughness": 0.7,
+        "junctionBlend": 0.6,
+        "junctionWidth": 1.0,
+        "junctionRibSoftening": 0.85
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610201,
+    "state": "mature",
+    "wind": 0.15
+  },
+  "foliageColor": {
+    "r": 0.88,
+    "g": 0.84,
+    "b": 0.61
+  },
+  "stemColor": {
+    "r": 0.3,
+    "g": 0.55,
+    "b": 0.53
+  },
+  "detailLevel": 0
+}

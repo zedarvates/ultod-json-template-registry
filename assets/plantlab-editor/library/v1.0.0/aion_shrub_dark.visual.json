@@ -1,0 +1,96 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Arbuste sombre",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "aion_shrub_dark",
+      "seed": 202610112,
+      "habit": "shrub",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 7.068654090957366,
+        "radiusBase": 0.12723577363723257,
+        "radiusTip": 0.019085366045584886,
+        "curvature": 0.1,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 5,
+        "lengthSegments": 6
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.06,
+          "endRatio": 0.8,
+          "density": 16,
+          "branchAngleDegrees": 53,
+          "lengthScale": 0.68,
+          "radiusScale": 0.48,
+          "gravitropism": -0.2
+        }
+      ],
+      "foliage": {
+        "placementOrder": 1,
+        "cardType": "crossQuad",
+        "leafScale": 0.9189250318244576,
+        "densityPerBranch": 6,
+        "normalMode": "sphericalOutward"
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 1.0602981136436047,
+        "spreadRadius": 1.9049529720715315,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.4241192454574419
+      },
+      "habitat": {
+        "targetBiomes": [
+          "grassland",
+          "temperate_forest"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 1,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610112,
+    "state": "mature",
+    "wind": 0.25
+  },
+  "foliageColor": {
+    "r": 0.23,
+    "g": 0.4,
+    "b": 0.22
+  },
+  "stemColor": {
+    "r": 0.38,
+    "g": 0.28,
+    "b": 0.17
+  },
+  "detailLevel": 0
+}
