@@ -1,8 +1,10 @@
 # Spitz nain · Orange
 
+![Spitz nain · Orange dans Xéno](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.1/preview.png)
+
 Petit chien au poil fourni, aux oreilles triangulaires et à la queue en panache.
 
-![Spitz nain · Orange dans Xéno](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/preview.png)
+[Spitz nain · Orange dans Xéno](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -14,4 +16,4 @@ Collier de cuir à médaille. L’équipement est réglable séparément dans X�
 
 [Variantes](../../../../templates/monsters/spitz-nain/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/validation.json)
 
-![Spitz nain · Orange réimporté dans Godot](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/godot-preview.png)
+[Spitz nain · Orange réimporté dans Godot](../../../../assets/xeno-editor/spitz-nain-orange/v0.1.0/godot-preview.png)

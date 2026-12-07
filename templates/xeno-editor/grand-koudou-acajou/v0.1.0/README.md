@@ -1,8 +1,10 @@
 # Grand koudou · Acajou
 
+![Grand koudou · Acajou dans Xéno](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/preview.png)
+
 Antilope à longues cornes spiralées, chevron facial et fines rayures claires.
 
-![Grand koudou · Acajou dans Xéno](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/preview.png)
+[Grand koudou · Acajou dans Xéno](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/grand-koudou/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/validation.json)
 
-![Grand koudou · Acajou réimporté dans Godot](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/godot-preview.png)
+[Grand koudou · Acajou réimporté dans Godot](../../../../assets/xeno-editor/grand-koudou-acajou/v0.1.0/godot-preview.png)

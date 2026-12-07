@@ -19,6 +19,11 @@ import argparse
 import json
 from pathlib import Path
 
+if __package__:
+    from .generate_creature_gallery import catalog_creatures, editions
+else:
+    from generate_creature_gallery import catalog_creatures, editions
+
 REPO = Path(__file__).resolve().parents[1]
 
 NO_FAMILY = "Famille non renseignée"
@@ -74,7 +79,7 @@ button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-
   La dernière colonne indique quel consommateur a vérifié les données.</p>
   <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/architecture-editor/GALERIE.md">Maisons sur grille</a>
   · <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/assets/architecture-editor/architecture-moderne-contemporaine/README.md">Bâtiments modernes hors catalogue</a> ·
-  <a href="https://github.com/zedarvates/ultod-json-template-registry/blob/main/docs/creature-editor/GALERIE.md">Galerie des créatures en images</a>
+  <a href="./xeno/">Galerie des créatures en images</a>
   · <a href="./appearance/">Recettes avec skins et teintes</a>
 </header>
 <div class="stats" id="stats"></div>
@@ -146,6 +151,12 @@ function render() {
       <td><span class="badge b-${e[4]}">${e[4]}</span></td>
       <td>${esc(e[5])}</td>
       <td>${e[6] ? `<span class="b-proven">${esc(e[8])}</span>` : 'Aucune preuve publiée'}</td>`;
+    if (e[9]) {
+      const link = document.createElement('a'), image = document.createElement('img');
+      link.href = e[9]; image.src = e[9]; image.loading = 'lazy'; image.width = 80;
+      image.alt = e[2] + ' dans Xéno'; link.appendChild(image);
+      tr.cells[0].prepend(link, document.createElement('br'));
+    }
     frag.appendChild(tr);
   });
   rowsEl.appendChild(frag);
@@ -210,12 +221,57 @@ def build_site(root: Path) -> dict:
     }
 
 
+def publish_xeno(root: Path, output: Path, rows: list[dict]) -> None:
+    from html import escape
+    from urllib.parse import quote
+
+    directory = output / 'xeno'
+    directory.mkdir(exist_ok=True)
+    current, _ = editions(rows)
+    for row in rows:
+        if not row['import_error']:
+            target = directory / xeno_filename(row)
+            shutil.copyfile(root / row['image'], target)
+    cards = []
+    for row in current:
+        name = escape(row['name'])
+        asset = quote(xeno_filename(row))
+        source = 'https://github.com/zedarvates/ultod-json-template-registry/blob/main/'
+        fiche = source + str(Path(row['file']).with_name('README.md').as_posix())
+        cards.append(f'<article><a href="{asset}"><img loading="lazy" src="{asset}" '
+                     f'width="830" height="930" alt="{name} dans Xéno"></a>'
+                     f'<h2><a href="{fiche}">{name}</a></h2><p>v{row["version"]} · '
+                     f'<a href="{source}{row["genome"]}">Génome</a></p></article>')
+    html = ('<!doctype html><html lang="fr"><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>Galerie des templates Xéno</title><style>'
+            '*{box-sizing:border-box}body{margin:0 auto;padding:24px;max-width:1440px;'
+            'background:#14171c;color:#ecedef;font:16px/1.45 system-ui}h1{margin:.4em 0}'
+            'main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:20px}'
+            'article{background:#20242c;border-radius:6px;overflow:hidden}img{width:100%;height:auto;display:block}'
+            'h2,p{margin:8px 12px}h2{font-size:17px}a{color:#c6dcf3}header{margin-bottom:20px}'
+            '</style><header><a href="../index.html">Catalogue</a><h1>Galerie des templates Xéno</h1>'
+            f'{len(current)} créatures et variantes</header><main>' + ''.join(cards) + '</main></html>')
+    (directory/'index.html').write_bytes(html.encode('utf-8'))
+
+
+def xeno_filename(row: dict) -> str:
+    return f"{row['slug']}-v{row['version']}.png"
+
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=REPO)
     parser.add_argument("--output", type=Path, default=REPO / "_site")
     args = parser.parse_args()
     data = build_site(args.root)
+    xeno = catalog_creatures(args.root)
+    previews = {f"xeno-editor:{r['slug']}@{r['version']}": './xeno/' + xeno_filename(r)
+                for r in xeno if not r['import_error']}
+    for entry in data['entries']:
+        if entry[0] in previews:
+            entry.append(previews[entry[0]])
     compact = {
         "families": data["families"],
         "entries": data["entries"],
@@ -229,6 +285,7 @@ def main() -> int:
     )
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "index.html").write_text(html, encoding="utf-8")
+    publish_xeno(args.root, args.output, xeno)
     appearance = args.output / "appearance"
     appearance.mkdir(exist_ok=True)
     edition = args.root / "docs/appearance-recipes/v1"

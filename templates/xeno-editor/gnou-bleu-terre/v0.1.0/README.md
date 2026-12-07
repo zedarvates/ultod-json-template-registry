@@ -1,8 +1,10 @@
 # Gnou bleu · Terre
 
+![Gnou bleu · Terre dans Xéno](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/preview.png)
+
 Avant-train puissant, barbe sombre et cornes recourbées vers le haut.
 
-![Gnou bleu · Terre dans Xéno](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/preview.png)
+[Gnou bleu · Terre dans Xéno](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/gnou-bleu/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/validation.json)
 
-![Gnou bleu · Terre réimporté dans Godot](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/godot-preview.png)
+[Gnou bleu · Terre réimporté dans Godot](../../../../assets/xeno-editor/gnou-bleu-terre/v0.1.0/godot-preview.png)

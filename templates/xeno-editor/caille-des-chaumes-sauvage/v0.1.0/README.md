@@ -1,8 +1,10 @@
 # Caille des Chaumes · Sauvage
 
+![Caille des Chaumes · Sauvage dans Xéno](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.1/preview.png)
+
 Caille trapue à queue courte, aux sourcils clairs et au plumage rayé.
 
-![Caille des Chaumes · Sauvage dans Xéno](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/preview.png)
+[Caille des Chaumes · Sauvage dans Xéno](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/caille-des-chaumes/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/validation.json)
 
-![Caille des Chaumes · Sauvage réimporté dans Godot](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/godot-preview.png)
+[Caille des Chaumes · Sauvage réimporté dans Godot](../../../../assets/xeno-editor/caille-des-chaumes-sauvage/v0.1.0/godot-preview.png)
 
 ## Variante Isabelle
 
-![Caille des Chaumes · Isabelle dans Xéno](../../../../assets/xeno-editor/caille-des-chaumes-isabelle/v0.1.0/preview.png)
+[Caille des Chaumes · Isabelle dans Xéno](../../../../assets/xeno-editor/caille-des-chaumes-isabelle/v0.1.0/preview.png)

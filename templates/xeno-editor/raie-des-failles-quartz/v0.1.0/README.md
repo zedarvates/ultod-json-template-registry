@@ -1,8 +1,10 @@
 # Raie des Failles · Quartz
 
+![Raie des Failles · Quartz dans Xéno](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.1/preview.png)
+
 Créature cavernicole à larges nageoires nervurées et à queue annelée. Un harnais de cuir retient un cristal taillé sur son dos.
 
-![Raie des Failles · Quartz dans Xéno](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/preview.png)
+[Raie des Failles · Quartz dans Xéno](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -13,4 +15,4 @@ Harnais de cuir à monture porte-cristal. L’équipement est réglable séparé
 
 [Variantes](../../../../templates/monsters/raie-des-failles/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/validation.json)
 
-![Raie des Failles · Quartz réimporté dans Godot](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/godot-preview.png)
+[Raie des Failles · Quartz réimporté dans Godot](../../../../assets/xeno-editor/raie-des-failles-quartz/v0.1.0/godot-preview.png)

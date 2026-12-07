@@ -1,8 +1,10 @@
 # Épervier des Bocages · Bleu et roux
 
+![Épervier des Bocages · Bleu et roux dans Xéno](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.1/preview.png)
+
 Petit rapace élancé à ailes courtes et à longue queue barrée.
 
-![Épervier des Bocages · Bleu et roux dans Xéno](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/preview.png)
+[Épervier des Bocages · Bleu et roux dans Xéno](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/epervier-des-bocages/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/validation.json)
 
-![Épervier des Bocages · Bleu et roux réimporté dans Godot](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/godot-preview.png)
+[Épervier des Bocages · Bleu et roux réimporté dans Godot](../../../../assets/xeno-editor/epervier-des-bocages-bleu-roux/v0.1.0/godot-preview.png)
 
 ## Variante Brun
 
-![Épervier des Bocages · Brun dans Xéno](../../../../assets/xeno-editor/epervier-des-bocages-brun/v0.1.0/preview.png)
+[Épervier des Bocages · Brun dans Xéno](../../../../assets/xeno-editor/epervier-des-bocages-brun/v0.1.0/preview.png)

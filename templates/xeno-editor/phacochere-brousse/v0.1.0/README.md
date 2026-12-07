@@ -1,8 +1,10 @@
 # Phacochère · Brousse
 
+![Phacochère · Brousse dans Xéno](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/preview.png)
+
 Herbivore des herbes sèches à crinière sombre et défenses recourbées.
 
-![Phacochère · Brousse dans Xéno](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/preview.png)
+[Phacochère · Brousse dans Xéno](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,8 +19,8 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/phacochere/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/validation.json)
 
-![Phacochère · Brousse réimporté dans Godot](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/godot-preview.png)
+[Phacochère · Brousse réimporté dans Godot](../../../../assets/xeno-editor/phacochere-brousse/v0.1.0/godot-preview.png)
 
 ## Variante Schiste
 
-![Phacochère · Schiste dans Xéno](../../../../assets/xeno-editor/phacochere-schiste/v0.1.0/preview.png)
+[Phacochère · Schiste dans Xéno](../../../../assets/xeno-editor/phacochere-schiste/v0.1.0/preview.png)

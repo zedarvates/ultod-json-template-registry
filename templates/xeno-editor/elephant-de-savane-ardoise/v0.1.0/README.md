@@ -1,8 +1,10 @@
 # Éléphant de savane · Ardoise
 
+![Éléphant de savane · Ardoise dans Xéno](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.1/preview.png)
+
 Grandes oreilles en éventail, deux défenses et trompe recourbée.
 
-![Éléphant de savane · Ardoise dans Xéno](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/preview.png)
+[Éléphant de savane · Ardoise dans Xéno](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,8 +19,8 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/elephant-de-savane/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/validation.json)
 
-![Éléphant de savane · Ardoise réimporté dans Godot](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/godot-preview.png)
+[Éléphant de savane · Ardoise réimporté dans Godot](../../../../assets/xeno-editor/elephant-de-savane-ardoise/v0.1.0/godot-preview.png)
 
 ## Variante Latérite
 
-![Éléphant de savane · Latérite dans Xéno](../../../../assets/xeno-editor/elephant-de-savane-laterite/v0.1.0/preview.png)
+[Éléphant de savane · Latérite dans Xéno](../../../../assets/xeno-editor/elephant-de-savane-laterite/v0.1.0/preview.png)

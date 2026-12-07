@@ -1,8 +1,10 @@
 # Guépard · Ambre
 
+![Guépard · Ambre dans Xéno](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/preview.png)
+
 Félin élancé à taches pleines, aux longues pattes et aux larmes sombres.
 
-![Guépard · Ambre dans Xéno](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/preview.png)
+[Guépard · Ambre dans Xéno](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/guepard/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/validation.json)
 
-![Guépard · Ambre réimporté dans Godot](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/godot-preview.png)
+[Guépard · Ambre réimporté dans Godot](../../../../assets/xeno-editor/guepard-ambre/v0.1.0/godot-preview.png)

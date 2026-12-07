@@ -1,8 +1,10 @@
 # Girafe des Acacias · Rothschild
 
+![Girafe des Acacias · Rothschild dans Xéno](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/preview.png)
+
 Girafe élancée au long cou, aux petites ossicônes et aux grandes taches polygonales.
 
-![Girafe des Acacias · Rothschild dans Xéno](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/preview.png)
+[Girafe des Acacias · Rothschild dans Xéno](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/girafe-des-acacias/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/genome.json) · [Recette](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/registration.json) · [Export GLB](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/assembled.glb) · [Vérification](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/validation.json)
 
-![Girafe des Acacias · Rothschild réimporté dans Godot](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/godot-preview.png)
+[Girafe des Acacias · Rothschild réimporté dans Godot](../../../../assets/xeno-editor/girafe-des-acacias-rothschild/v0.1.1/godot-preview.png)

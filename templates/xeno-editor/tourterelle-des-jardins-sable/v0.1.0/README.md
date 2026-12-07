@@ -1,8 +1,10 @@
 # Tourterelle des Jardins · Sable
 
+![Tourterelle des Jardins · Sable dans Xéno](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.1/preview.png)
+
 Tourterelle élancée à longue queue et demi-collier sombre.
 
-![Tourterelle des Jardins · Sable dans Xéno](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/preview.png)
+[Tourterelle des Jardins · Sable dans Xéno](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/tourterelle-des-jardins/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/validation.json)
 
-![Tourterelle des Jardins · Sable réimporté dans Godot](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/godot-preview.png)
+[Tourterelle des Jardins · Sable réimporté dans Godot](../../../../assets/xeno-editor/tourterelle-des-jardins-sable/v0.1.0/godot-preview.png)
 
 ## Variante Perle
 
-![Tourterelle des Jardins · Perle dans Xéno](../../../../assets/xeno-editor/tourterelle-des-jardins-perle/v0.1.0/preview.png)
+[Tourterelle des Jardins · Perle dans Xéno](../../../../assets/xeno-editor/tourterelle-des-jardins-perle/v0.1.0/preview.png)

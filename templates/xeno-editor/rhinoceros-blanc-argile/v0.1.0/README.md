@@ -1,8 +1,10 @@
 # Rhinocéros blanc · Argile
 
+![Rhinocéros blanc · Argile dans Xéno](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.1/preview.png)
+
 Deux cornes nasales, mufle large et épaules hautes.
 
-![Rhinocéros blanc · Argile dans Xéno](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/preview.png)
+[Rhinocéros blanc · Argile dans Xéno](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/rhinoceros-blanc/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/validation.json)
 
-![Rhinocéros blanc · Argile réimporté dans Godot](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/godot-preview.png)
+[Rhinocéros blanc · Argile réimporté dans Godot](../../../../assets/xeno-editor/rhinoceros-blanc-argile/v0.1.0/godot-preview.png)

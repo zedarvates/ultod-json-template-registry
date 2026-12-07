@@ -1,8 +1,10 @@
 # Topi de savane · Terre
 
+![Topi de savane · Terre dans Xéno](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/preview.png)
+
 Antilope rousse au garrot haut, aux marques sombres sur les épaules et les cuisses, aux cornes annelées.
 
-![Topi de savane · Terre dans Xéno](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/preview.png)
+[Topi de savane · Terre dans Xéno](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/topi-de-savane/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/validation.json)
 
-![Topi de savane · Terre réimporté dans Godot](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/godot-preview.png)
+[Topi de savane · Terre réimporté dans Godot](../../../../assets/xeno-editor/topi-de-savane-terre/v0.1.0/godot-preview.png)

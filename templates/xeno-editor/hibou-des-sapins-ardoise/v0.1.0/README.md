@@ -1,8 +1,10 @@
 # Hibou des Sapins · Ardoise
 
+![Hibou des Sapins · Ardoise dans Xéno](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.1/preview.png)
+
 Hibou aux aigrettes hautes, aux disques faciaux ronds et aux yeux ambrés.
 
-![Hibou des Sapins · Ardoise dans Xéno](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/preview.png)
+[Hibou des Sapins · Ardoise dans Xéno](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,4 +18,4 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/hibou-des-sapins/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/validation.json)
 
-![Hibou des Sapins · Ardoise réimporté dans Godot](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/godot-preview.png)
+[Hibou des Sapins · Ardoise réimporté dans Godot](../../../../assets/xeno-editor/hibou-des-sapins-ardoise/v0.1.0/godot-preview.png)

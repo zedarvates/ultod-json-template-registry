@@ -1,8 +1,10 @@
 # Pigeon des Toits · Bleu barré
 
+![Pigeon des Toits · Bleu barré dans Xéno](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.1/preview.png)
+
 Pigeon au cou irisé, aux ailes barrées et à la queue droite.
 
-![Pigeon des Toits · Bleu barré dans Xéno](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/preview.png)
+[Pigeon des Toits · Bleu barré dans Xéno](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/pigeon-des-toits/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/validation.json)
 
-![Pigeon des Toits · Bleu barré réimporté dans Godot](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/godot-preview.png)
+[Pigeon des Toits · Bleu barré réimporté dans Godot](../../../../assets/xeno-editor/pigeon-des-toits-bleu-barre/v0.1.0/godot-preview.png)
 
 ## Variante Roux
 
-![Pigeon des Toits · Roux dans Xéno](../../../../assets/xeno-editor/pigeon-des-toits-roux/v0.1.0/preview.png)
+[Pigeon des Toits · Roux dans Xéno](../../../../assets/xeno-editor/pigeon-des-toits-roux/v0.1.0/preview.png)

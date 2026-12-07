@@ -1,8 +1,10 @@
 # Buse des Prés · Brune
 
+![Buse des Prés · Brune dans Xéno](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.1/preview.png)
+
 Buse trapue aux ailes larges, à la poitrine mouchetée et à la queue arrondie.
 
-![Buse des Prés · Brune dans Xéno](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/preview.png)
+[Buse des Prés · Brune dans Xéno](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/buse-des-pres/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/validation.json)
 
-![Buse des Prés · Brune réimporté dans Godot](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/godot-preview.png)
+[Buse des Prés · Brune réimporté dans Godot](../../../../assets/xeno-editor/buse-des-pres-brune/v0.1.0/godot-preview.png)
 
 ## Variante Claire
 
-![Buse des Prés · Claire dans Xéno](../../../../assets/xeno-editor/buse-des-pres-claire/v0.1.0/preview.png)
+[Buse des Prés · Claire dans Xéno](../../../../assets/xeno-editor/buse-des-pres-claire/v0.1.0/preview.png)

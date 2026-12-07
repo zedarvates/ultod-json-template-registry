@@ -1,8 +1,10 @@
 # Éland du Cap · Ardoise
 
+![Éland du Cap · Ardoise dans Xéno](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/preview.png)
+
 Grande antilope au tronc massif, au fanon marqué et aux cornes torsadées.
 
-![Éland du Cap · Ardoise dans Xéno](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/preview.png)
+[Éland du Cap · Ardoise dans Xéno](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/eland-du-cap/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/validation.json)
 
-![Éland du Cap · Ardoise réimporté dans Godot](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/godot-preview.png)
+[Éland du Cap · Ardoise réimporté dans Godot](../../../../assets/xeno-editor/eland-du-cap-ardoise/v0.1.0/godot-preview.png)

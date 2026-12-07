@@ -1,8 +1,10 @@
 # Rougequeue des Murets · Charbon
 
+![Rougequeue des Murets · Charbon dans Xéno](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.1/preview.png)
+
 Passereau élancé à bec fin et à queue rousse nettement détachée de la silhouette.
 
-![Rougequeue des Murets · Charbon dans Xéno](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/preview.png)
+[Rougequeue des Murets · Charbon dans Xéno](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -18,8 +20,8 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/rougequeue-des-murets/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/validation.json)
 
-![Rougequeue des Murets · Charbon réimporté dans Godot](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/godot-preview.png)
+[Rougequeue des Murets · Charbon réimporté dans Godot](../../../../assets/xeno-editor/rougequeue-des-murets-charbon/v0.1.0/godot-preview.png)
 
 ## Variante Brun
 
-![Rougequeue des Murets · Brun dans Xéno](../../../../assets/xeno-editor/rougequeue-des-murets-brun/v0.1.0/preview.png)
+[Rougequeue des Murets · Brun dans Xéno](../../../../assets/xeno-editor/rougequeue-des-murets-brun/v0.1.0/preview.png)

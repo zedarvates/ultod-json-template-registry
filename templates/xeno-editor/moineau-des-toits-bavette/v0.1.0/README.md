@@ -1,8 +1,10 @@
 # Moineau des Toits · Bavette
 
+![Moineau des Toits · Bavette dans Xéno](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.1/preview.png)
+
 Petit passereau trapu au bec conique, aux ailes barrées et à queue courte.
 
-![Moineau des Toits · Bavette dans Xéno](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/preview.png)
+[Moineau des Toits · Bavette dans Xéno](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -18,8 +20,8 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/moineau-des-toits/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/validation.json)
 
-![Moineau des Toits · Bavette réimporté dans Godot](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/godot-preview.png)
+[Moineau des Toits · Bavette réimporté dans Godot](../../../../assets/xeno-editor/moineau-des-toits-bavette/v0.1.0/godot-preview.png)
 
 ## Variante Sable
 
-![Moineau des Toits · Sable dans Xéno](../../../../assets/xeno-editor/moineau-des-toits-sable/v0.1.0/preview.png)
+[Moineau des Toits · Sable dans Xéno](../../../../assets/xeno-editor/moineau-des-toits-sable/v0.1.0/preview.png)

@@ -1,8 +1,10 @@
 # Pie des Haies · Noir et blanc
 
+![Pie des Haies · Noir et blanc dans Xéno](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.1/preview.png)
+
 Pie aux épaules claires, au bec fin et à longue queue étagée.
 
-![Pie des Haies · Noir et blanc dans Xéno](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/preview.png)
+[Pie des Haies · Noir et blanc dans Xéno](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/pie-des-haies/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/validation.json)
 
-![Pie des Haies · Noir et blanc réimporté dans Godot](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/godot-preview.png)
+[Pie des Haies · Noir et blanc réimporté dans Godot](../../../../assets/xeno-editor/pie-des-haies-noir-et-blanc/v0.1.0/godot-preview.png)
 
 ## Variante Brune et ivoire
 
-![Pie des Haies · Brune et ivoire dans Xéno](../../../../assets/xeno-editor/pie-des-haies-brune-ivoire/v0.1.0/preview.png)
+[Pie des Haies · Brune et ivoire dans Xéno](../../../../assets/xeno-editor/pie-des-haies-brune-ivoire/v0.1.0/preview.png)

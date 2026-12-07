@@ -1,8 +1,10 @@
 # Milan des Vallées · Noir
 
+![Milan des Vallées · Noir dans Xéno](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.1/preview.png)
+
 Milan élancé aux ailes entrouvertes, à tête claire ou sombre et à queue fourchue.
 
-![Milan des Vallées · Noir dans Xéno](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/preview.png)
+[Milan des Vallées · Noir dans Xéno](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,6 +18,6 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/milan-des-vallees/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/validation.json)
 
-![Milan des Vallées · Noir réimporté dans Godot](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/godot-preview.png)
+[Milan des Vallées · Noir réimporté dans Godot](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/godot-preview.png)
 
-![Milan des Vallées · Noir vu de dos dans Godot](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/godot-tail-preview.png)
+[Milan des Vallées · Noir vu de dos dans Godot](../../../../assets/xeno-editor/milan-des-vallees-noir/v0.1.0/godot-tail-preview.png)

@@ -1,8 +1,10 @@
 # Faisan des Lisières · Cuivré
 
+![Faisan des Lisières · Cuivré dans Xéno](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.1/preview.png)
+
 Faisan à longue queue barrée, à col clair et au masque rouge.
 
-![Faisan des Lisières · Cuivré dans Xéno](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/preview.png)
+[Faisan des Lisières · Cuivré dans Xéno](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/faisan-des-lisieres/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/validation.json)
 
-![Faisan des Lisières · Cuivré réimporté dans Godot](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/godot-preview.png)
+[Faisan des Lisières · Cuivré réimporté dans Godot](../../../../assets/xeno-editor/faisan-des-lisieres-cuivre/v0.1.0/godot-preview.png)
 
 ## Variante Sombre
 
-![Faisan des Lisières · Sombre dans Xéno](../../../../assets/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/preview.png)
+[Faisan des Lisières · Sombre dans Xéno](../../../../assets/xeno-editor/faisan-des-lisieres-sombre/v0.1.0/preview.png)

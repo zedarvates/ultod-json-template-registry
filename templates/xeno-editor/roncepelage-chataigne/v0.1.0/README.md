@@ -1,8 +1,10 @@
 # Roncepelage · Châtaigne
 
+![Roncepelage · Châtaigne dans Xéno](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/preview.png)
+
 Félin des sous-bois à crinière d’épines, au pelage rayé et à longue queue recourbée. Son collier renforcé porte un médaillon.
 
-![Roncepelage · Châtaigne dans Xéno](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/preview.png)
+[Roncepelage · Châtaigne dans Xéno](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -13,4 +15,4 @@ Collier de cuir renforcé à médaillon. L’équipement est réglable séparém
 
 [Variantes](../../../../templates/monsters/roncepelage/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/validation.json)
 
-![Roncepelage · Châtaigne réimporté dans Godot](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/godot-preview.png)
+[Roncepelage · Châtaigne réimporté dans Godot](../../../../assets/xeno-editor/roncepelage-chataigne/v0.1.0/godot-preview.png)

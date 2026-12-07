@@ -1,8 +1,10 @@
 # Hippopotame · Cuivre
 
+![Hippopotame · Cuivre dans Xéno](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.1/preview.png)
+
 Grand herbivore des mares, au large mufle et aux yeux saillants.
 
-![Hippopotame · Cuivre dans Xéno](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/preview.png)
+[Hippopotame · Cuivre dans Xéno](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/hippopotame/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/validation.json)
 
-![Hippopotame · Cuivre réimporté dans Godot](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/godot-preview.png)
+[Hippopotame · Cuivre réimporté dans Godot](../../../../assets/xeno-editor/hippopotame-cuivre/v0.1.0/godot-preview.png)

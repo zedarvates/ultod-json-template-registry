@@ -1,8 +1,10 @@
 # Paon des Jardins · Bleu
 
+![Paon des Jardins · Bleu dans Xéno](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/preview.png)
+
 Paon à aigrette et à longue traîne déployée en deux rangées de plumes à ocelles.
 
-![Paon des Jardins · Bleu dans Xéno](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/preview.png)
+[Paon des Jardins · Bleu dans Xéno](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -16,8 +18,8 @@ La capture Xéno montre le GLB à taille réelle dans la vue 3D statique, avec s
 
 [Variantes](../../../../templates/monsters/paon-des-jardins/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/validation.json)
 
-![Paon des Jardins · Bleu réimporté dans Godot](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/godot-preview.png)
+[Paon des Jardins · Bleu réimporté dans Godot](../../../../assets/xeno-editor/paon-des-jardins-bleu/v0.1.0/godot-preview.png)
 
 ## Variante Opale
 
-![Paon des Jardins · Opale dans Xéno](../../../../assets/xeno-editor/paon-des-jardins-opale/v0.1.0/preview.png)
+[Paon des Jardins · Opale dans Xéno](../../../../assets/xeno-editor/paon-des-jardins-opale/v0.1.0/preview.png)

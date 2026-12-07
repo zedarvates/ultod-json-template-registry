@@ -1,8 +1,10 @@
 # Mésange bleue des Jardins · Azur
 
+![Mésange bleue des Jardins · Azur dans Xéno](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.1/preview.png)
+
 Petite mésange à calotte bleue, joues claires et ventre jaune.
 
-![Mésange bleue des Jardins · Azur dans Xéno](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/preview.png)
+[Mésange bleue des Jardins · Azur dans Xéno](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -18,8 +20,8 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/mesange-bleue-des-jardins/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/validation.json)
 
-![Mésange bleue des Jardins · Azur réimporté dans Godot](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/godot-preview.png)
+[Mésange bleue des Jardins · Azur réimporté dans Godot](../../../../assets/xeno-editor/mesange-bleue-des-jardins-azur/v0.1.0/godot-preview.png)
 
 ## Variante Pastel
 
-![Mésange bleue des Jardins · Pastel dans Xéno](../../../../assets/xeno-editor/mesange-bleue-des-jardins-pastel/v0.1.0/preview.png)
+[Mésange bleue des Jardins · Pastel dans Xéno](../../../../assets/xeno-editor/mesange-bleue-des-jardins-pastel/v0.1.0/preview.png)

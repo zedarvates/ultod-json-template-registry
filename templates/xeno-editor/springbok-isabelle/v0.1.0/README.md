@@ -1,8 +1,10 @@
 # Springbok · Isabelle
 
+![Springbok · Isabelle dans Xéno](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/preview.png)
+
 Antilope au masque clair, à bande dorsale blanche et aux cornes recourbées vers l’intérieur.
 
-![Springbok · Isabelle dans Xéno](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/preview.png)
+[Springbok · Isabelle dans Xéno](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/preview.png)
 
 | Skin | Palette | Rotation de teinte du métal |
 | --- | --- | ---: |
@@ -17,4 +19,4 @@ Le gabarit de corps de l’éditeur a été retiré du GLB de présentation. Les
 
 [Variantes](../../../../templates/monsters/springbok/v1.0.0/README.md) · [Génome](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/genome.json) · [Recette](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/source-recipe.json) · [Catalogue des pièces](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/registration.json) · [Export GLB](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/assembled.glb) · [Vérification](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/validation.json)
 
-![Springbok · Isabelle réimporté dans Godot](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/godot-preview.png)
+[Springbok · Isabelle réimporté dans Godot](../../../../assets/xeno-editor/springbok-isabelle/v0.1.0/godot-preview.png)
