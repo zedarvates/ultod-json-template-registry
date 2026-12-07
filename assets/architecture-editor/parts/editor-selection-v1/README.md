@@ -18,3 +18,15 @@ Ces fichiers sont des instantanés de l’éditeur : vérifier échelle, orienta
 En essai local isolé, les six GLB ont été chargés avec un manifeste temporaire dans une copie de l’éditeur comportant une correction candidate des lambrequins. Un assemblage exporté en JSON puis réimporté conserve les identifiants, coordonnées, arêtes et rotations contrôlés. Une capture après activation du rendu montre l’assemblage rouvert ; elle ne qualifie pas les raccords visuels, qui restent à examiner. Il ne prouve ni l’intégration permanente ni le fonctionnement serveur.
 
 **Revue des raccords, sur un assemblage isolé :** les dalles présentent des saillies pointues et recouvrent visuellement le bas des ouvertures ; le mur et ses jonctions montrent des bandes et des discontinuités, et la colonne apparaît séparée du mur. Les transitions entre encadrements et pierre demandent une revue. Ces vues ne permettent pas de séparer les défauts du modèle de ceux du placement ou de la normalisation ; elles ne valident pas les collisions ni la modularité finale.
+
+## Repères pour assembler une porte au niveau du sol
+
+Dimensions de la boîte englobante dans les axes de la scène glTF, après application des transformations des nœuds et avant placement sur la grille. Les mesures sont arrondies au millième de mètre.
+
+| Pièce | X (m) | Y (m) | Z (m) |
+| --- | ---: | ---: | ---: |
+| `mur_pierre` | 1,000 | 0,928 | 0,943 |
+| `porte_bois` | 0,789 | 1,000 | 0,194 |
+| `sol_dalle_pierre` | 1,000 | 0,876 | 0,055 |
+
+La dalle est mince sur Z. Dans un éditeur où Y est vertical, vérifier dans la vue de côté que le placement amène cette épaisseur sur Y. La porte brute est centrée autour de son origine, avec son bas à Y = −0,500 m. Vérifier la hauteur du seuil après mise à l’échelle et placement de la porte.

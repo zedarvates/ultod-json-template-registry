@@ -61,7 +61,7 @@ python scripts/generate_lifecycle_sidecar.py   # après tout changement de catal
 
 ## Cartographie rapide
 
-- `templates/catalog.json` — source de vérité (7 199+ entrées) ;
+- `templates/catalog.json` — source de vérité pour le nombre d’entrées ;
 - `templates/schemas/README.md` — familles actives vs archives legacy ;
 - `projections/obolune/catalog-v1.json` — projection lue par Obolune ;
 - `lifecycle/sidecar-v1.json` — cycle de vie (draft/experimental/stable/deprecated) ;
