@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "dd5c79952e241a3d52e5285656725c931bdf0cee18d99b58450715a0ae14626d",
+    "catalog_sha256": "67d5f20a1b50ee068f2128a4c81b329fbf1d41008f31a2421d62e42afbd4107e",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -7569,6 +7569,66 @@
       "source": {
         "file": "templates/divine-system/buddhist-sacred-locations/v0.1.0/template.json",
         "sha256": "e085193fa357bc42ec9645d06f51f248718765dc25b85cf7a7a6c2bf25878026"
+      }
+    },
+    {
+      "ref": "buffs:flame-burn@1.0.0",
+      "kind": "buffs-template",
+      "family": "buffs",
+      "slug": "flame-burn",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "game-server",
+        "client-runtime"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/buffs/flame-burn/v1.0.0/template.json",
+      "source": {
+        "file": "templates/buffs/flame-burn/v1.0.0/template.json",
+        "sha256": "42e985c86dea6a986c79e626dc3a4584917125159f7d494e2119d19ba432efef"
+      }
+    },
+    {
+      "ref": "buffs:haste-elixir@1.0.0",
+      "kind": "buffs-template",
+      "family": "buffs",
+      "slug": "haste-elixir",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "game-server",
+        "client-runtime"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/buffs/haste-elixir/v1.0.0/template.json",
+      "source": {
+        "file": "templates/buffs/haste-elixir/v1.0.0/template.json",
+        "sha256": "423fda65c90894c6adf9710560a693d73f16c7e7768f15f2db3f423f19a04848"
+      }
+    },
+    {
+      "ref": "buffs@1.0.0",
+      "kind": "json-schema",
+      "family": null,
+      "slug": null,
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-schema-v1",
+      "intended_consumers": [],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/schemas/buffs/v1.0.0/schema.json",
+      "source": {
+        "file": "templates/schemas/buffs/v1.0.0/schema.json",
+        "sha256": "ef274c6bc1cdd3f58b3eaa1244967435923a3acec0964bde06d1724b879ff826"
       }
     },
     {
@@ -83143,6 +83203,45 @@
       "source": {
         "file": "templates/prologues/soldat-tombe/v0.1.0/template.json",
         "sha256": "3c85ac96763c52c6ae6696442e7de1a6d8daa04dd6f9a8dfaa83b886628be4f1"
+      }
+    },
+    {
+      "ref": "spawns:example-zone-spawns@1.0.0",
+      "kind": "spawns-template",
+      "family": "spawns",
+      "slug": "example-zone-spawns",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "game-server",
+        "client-editor"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spawns/example-zone-spawns/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spawns/example-zone-spawns/v1.0.0/template.json",
+        "sha256": "71958e5313780b11ab4c848204cba6bc159b2f1e307a79179c86e6c4e36c9677"
+      }
+    },
+    {
+      "ref": "spawns@1.0.0",
+      "kind": "json-schema",
+      "family": null,
+      "slug": null,
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-schema-v1",
+      "intended_consumers": [],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/schemas/spawns/v1.0.0/schema.json",
+      "source": {
+        "file": "templates/schemas/spawns/v1.0.0/schema.json",
+        "sha256": "c79fc8eb0e282e813fa5cf59e792a265f9475a0a7ef58116afe34bb9dac10553"
       }
     },
     {

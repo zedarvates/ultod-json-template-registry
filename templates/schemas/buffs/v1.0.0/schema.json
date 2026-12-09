@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ultimateodycer.com/schemas/buffs/1.0.0",
+  "title": "Generic status effect / buff definition",
+  "allOf": [
+    {
+      "$ref": "https://ultimateodycer.com/schemas/template-contract/1.0.0"
+    },
+    {
+      "properties": {
+        "spec": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "is_debuff": {
+              "type": "boolean"
+            },
+            "stat": {
+              "type": "string",
+              "enum": [
+                "attack_mult",
+                "speed_mult",
+                "defense_mult",
+                "dot",
+                "hot"
+              ]
+            },
+            "magnitude": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "duration": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "icon": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "label",
+            "is_debuff",
+            "stat",
+            "magnitude",
+            "duration"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}
