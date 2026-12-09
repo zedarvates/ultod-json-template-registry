@@ -6879,6 +6879,57 @@
       "contract_version": null
     },
     {
+      "id": "buffs:flame-burn",
+      "slug": "flame-burn",
+      "family": "buffs",
+      "name": "flame-burn",
+      "kind": "buffs-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/buffs/v1.0.0/schema.json",
+      "file": "templates/buffs/flame-burn/v1.0.0/template.json",
+      "sha256": "42e985c86dea6a986c79e626dc3a4584917125159f7d494e2119d19ba432efef",
+      "spec_checksum": "sha256:3f8fc271ad1fe14501712d20e4d84ecb09c06c95eb04ea5eadf810b652339d18",
+      "intended_consumers": [
+        "game-server",
+        "client-runtime"
+      ],
+      "compatibility": []
+    },
+    {
+      "id": "buffs:haste-elixir",
+      "slug": "haste-elixir",
+      "family": "buffs",
+      "name": "haste-elixir",
+      "kind": "buffs-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/buffs/v1.0.0/schema.json",
+      "file": "templates/buffs/haste-elixir/v1.0.0/template.json",
+      "sha256": "423fda65c90894c6adf9710560a693d73f16c7e7768f15f2db3f423f19a04848",
+      "spec_checksum": "sha256:b37362b3c46c562567fa6685fe0ad819c09bcb0c27d20f089d47316b42dbde27",
+      "intended_consumers": [
+        "game-server",
+        "client-runtime"
+      ],
+      "compatibility": []
+    },
+    {
+      "name": "buffs",
+      "kind": "json-schema",
+      "version": "1.0.0",
+      "status": "experimental",
+      "file": "templates/schemas/buffs/v1.0.0/schema.json",
+      "sha256": "ef274c6bc1cdd3f58b3eaa1244967435923a3acec0964bde06d1724b879ff826",
+      "compatibility": [],
+      "validation_profile": "strict-schema-v1",
+      "contract_version": "1.0.0"
+    },
+    {
       "name": "buildings",
       "kind": "rt-template",
       "version": "0.1.0",
@@ -75648,6 +75699,37 @@
       "compatibility": [],
       "validation_profile": "legacy-unvalidated",
       "contract_version": null
+    },
+    {
+      "id": "spawns:example-zone-spawns",
+      "slug": "example-zone-spawns",
+      "family": "spawns",
+      "name": "example-zone-spawns",
+      "kind": "spawns-template",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "validation_profile": "strict-v1",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spawns/v1.0.0/schema.json",
+      "file": "templates/spawns/example-zone-spawns/v1.0.0/template.json",
+      "sha256": "71958e5313780b11ab4c848204cba6bc159b2f1e307a79179c86e6c4e36c9677",
+      "spec_checksum": "sha256:7e9306f1c686cf12d89f93120fb4e9b63eb886d78a47d13421b09926c79fea63",
+      "intended_consumers": [
+        "game-server",
+        "client-editor"
+      ],
+      "compatibility": []
+    },
+    {
+      "name": "spawns",
+      "kind": "json-schema",
+      "version": "1.0.0",
+      "status": "experimental",
+      "file": "templates/schemas/spawns/v1.0.0/schema.json",
+      "sha256": "c79fc8eb0e282e813fa5cf59e792a265f9475a0a7ef58116afe34bb9dac10553",
+      "compatibility": [],
+      "validation_profile": "strict-schema-v1",
+      "contract_version": "1.0.0"
     },
     {
       "name": "spell",

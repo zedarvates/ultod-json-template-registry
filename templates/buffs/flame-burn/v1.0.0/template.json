@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/buffs/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "buffs:flame-burn",
+  "slug": "flame-burn",
+  "family": "buffs",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "game-server",
+    "client-runtime"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:3f8fc271ad1fe14501712d20e4d84ecb09c06c95eb04ea5eadf810b652339d18",
+  "spec": {
+    "id": "flame_burn",
+    "label": "Flame Burn",
+    "is_debuff": true,
+    "stat": "dot",
+    "magnitude": 5.0,
+    "duration": 6.0,
+    "icon": "status_burn"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/buffs/v1.0.0/schema.json",
+  "contract_version": "1.0.0",
+  "id": "buffs:haste-elixir",
+  "slug": "haste-elixir",
+  "family": "buffs",
+  "version": "1.0.0",
+  "authority": "declarative",
+  "intended_consumers": [
+    "game-server",
+    "client-runtime"
+  ],
+  "compatibility": [],
+  "dependencies": [],
+  "spec_checksum": "sha256:b37362b3c46c562567fa6685fe0ad819c09bcb0c27d20f089d47316b42dbde27",
+  "spec": {
+    "id": "haste_elixir",
+    "label": "Haste",
+    "is_debuff": false,
+    "stat": "speed_mult",
+    "magnitude": 1.25,
+    "duration": 20.0,
+    "icon": "status_speed_up"
+  }
+}
