@@ -82,3 +82,5 @@ Recettes procédurales ; modèles disponibles dans les packs du site. / Procedur
 | --- | --- | --- | --- |
 | [Roseaux sombres](../../assets/plantlab-editor/library/v1.0.0/plantlab_reed_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-reed-dark/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-reed-dark.zip) | — |
 | [Roseaux sombres affinés](../../assets/plantlab-editor/library/v1.0.0/plantlab_reed_dark_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-reed-dark-refined/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-reed-dark-refined.zip) | — |
+
+[Champignon, plantes aquatiques et algue · six modèles et recettes de revue](plantlab-organismes/v1.0.0/README.md)
