@@ -1,8 +1,8 @@
 # PlantLab · Bibliothèque / Library
 
-50 profils et variantes du catalogue public pour prototyper des environnements. La galerie web présente les 62 profils de la bibliothèque de référence. Ouvrez le JSON dans PlantLab pour modifier la plante. Le GLB donne sa forme statique en 3D. Conservez les fichiers compagnons indiqués à côté du JSON.
+60 profils et variantes du catalogue public pour prototyper des environnements. La galerie web présente les 62 profils de la bibliothèque de référence. Ouvrez le JSON dans PlantLab pour modifier la plante. Le GLB donne sa forme statique en 3D. Conservez les fichiers compagnons indiqués à côté du JSON.
 
-50 editable profiles and variants in the public registry. The web gallery covers all 62 reference profiles. Open the JSON in PlantLab to edit the plant, or import its static GLB into a 3D scene. Keep companion files next to the profile.
+60 editable profiles and variants in the public registry. The web gallery covers all 62 reference profiles. Open the JSON in PlantLab to edit the plant, or import its static GLB into a 3D scene. Keep companion files next to the profile.
 
 [Galerie 3D en français](https://www.ultimateodycer.com/fr/templates/plantlab/) · [US 3D gallery](https://www.ultimateodycer.com/templates/plantlab/)
 
@@ -58,3 +58,20 @@
 | [Palmier aux jeunes lances / Palm with young spears](../../assets/plantlab-editor/library/v1.0.0/odycer_palm_transitions_spears_20261018.visual.json) | [v1.0.0](../../templates/plantlab-editor/odycer-palm-transitions-spears-20261018/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/odycer_palm_transitions_spears_20261018-preview.glb) | — |
 | [Palmier aux pointes patinées / Palm with weathered tips](../../assets/plantlab-editor/library/v1.0.0/odycer_palm_transitions_tips_20261018.visual.json) | [v1.0.0](../../templates/plantlab-editor/odycer-palm-transitions-tips-20261018/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/odycer_palm_transitions_tips_20261018-preview.glb) | — |
 | [Tronc mort à polypores / Dead broadleaf trunk with fungi](../../assets/plantlab-editor/library/v1.0.0/tronc-mort-feuillu.preset.json) | [v1.0.0](../../templates/plantlab-editor/tronc-mort-feuillu/v1.0.0/template.json) | [GLB](../../assets/plantlab-editor/library/v1.0.0/tronc-mort-feuillu-preview.glb) | [tronc-mort-feuillu.glb](../../assets/plantlab-editor/library/v1.0.0/tronc-mort-feuillu.glb) |
+
+## Profils terrestres supplémentaires / Additional terrestrial profiles
+
+Recettes procédurales ; modèles disponibles dans les packs du site. / Procedural profiles; models are available in the website packs.
+
+| Profil / Profile | Registre / Registry | Pack sur le site / Website pack | Fichiers compagnons / Companion files |
+| --- | --- | --- | --- |
+| [Cactus compact](../../assets/plantlab-editor/library/v1.0.0/plantlab_cactus_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-cactus-dark/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-cactus-dark.zip) | — |
+| [Cactus ramifié](../../assets/plantlab-editor/library/v1.0.0/plantlab_cactus_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-cactus-light/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-cactus-light.zip) | — |
+| [Fougère claire](../../assets/plantlab-editor/library/v1.0.0/plantlab_fern_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-fern-light/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-fern-light.zip) | — |
+| [Fleur claire](../../assets/plantlab-editor/library/v1.0.0/plantlab_flower_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-flower-light/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-flower-light.zip) | — |
+| [Fleur claire affinée](../../assets/plantlab-editor/library/v1.0.0/plantlab_flower_light_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-flower-light-refined/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-flower-light-refined.zip) | — |
+| [Feuillu clair](../../assets/plantlab-editor/library/v1.0.0/plantlab_leafy_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-leafy-light/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-leafy-light.zip) | — |
+| [Feuillu clair affiné](../../assets/plantlab-editor/library/v1.0.0/plantlab_leafy_light_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-leafy-light-refined/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-leafy-light-refined.zip) | — |
+| [Chêne clair](../../assets/plantlab-editor/library/v1.0.0/plantlab_oak_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-oak-light/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-oak-light.zip) | — |
+| [Arbuste sombre](../../assets/plantlab-editor/library/v1.0.0/plantlab_shrub_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-shrub-dark/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-shrub-dark.zip) | — |
+| [Arbuste sombre affiné](../../assets/plantlab-editor/library/v1.0.0/plantlab_shrub_dark_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-shrub-dark-refined/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-shrub-dark-refined.zip) | — |
