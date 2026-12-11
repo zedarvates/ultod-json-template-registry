@@ -1,0 +1,96 @@
+{
+  "schema": "uo.plant-visual-profile/v1",
+  "label": "Fleurs claires",
+  "preset": {
+    "barkStyle": "temperate",
+    "environment": {
+      "fertility": 0.5,
+      "moisture": 0.5,
+      "sun": 0.5,
+      "windExposure": 0.5
+    },
+    "recipe": {
+      "schema": "uo.plant-species/v1",
+      "algorithmVersion": 1,
+      "speciesId": "aion_flower_light",
+      "seed": 202610111,
+      "habit": "flower",
+      "authoringStates": [
+        "growing",
+        "mature",
+        "burning",
+        "burned",
+        "calcine",
+        "dead"
+      ],
+      "previewState": "mature",
+      "trunk": {
+        "height": 1.0736121692657472,
+        "radiusBase": 0.019325019046783447,
+        "radiusTip": 0.002898752857017517,
+        "curvature": 0.1,
+        "curvatureFrequency": 1.4,
+        "radialSegments": 5,
+        "lengthSegments": 6
+      },
+      "branchRules": [
+        {
+          "level": 1,
+          "startRatio": 0.55,
+          "endRatio": 0.94,
+          "density": 8,
+          "branchAngleDegrees": 28,
+          "lengthScale": 0.45,
+          "radiusScale": 0.48,
+          "gravitropism": 0.18
+        }
+      ],
+      "foliage": {
+        "placementOrder": 1,
+        "cardType": "petalQuad",
+        "leafScale": 0.20398631216049198,
+        "densityPerBranch": 4,
+        "normalMode": "sphericalOutward"
+      },
+      "roots": {
+        "enabled": false,
+        "depth": 0.1610418253898621,
+        "spreadRadius": 0.4887969970703125,
+        "primaryCount": 4,
+        "remainAfterFelling": false
+      },
+      "fellingRemainder": {
+        "keepRoots": false,
+        "keepStump": true,
+        "stumpHeight": 0.06441673015594483
+      },
+      "habitat": {
+        "targetBiomes": [
+          "grassland",
+          "temperate_forest"
+        ],
+        "minMoisture": 0,
+        "maxMoisture": 1,
+        "maxSlopeDegrees": 32,
+        "minElevation": -100,
+        "maxElevation": 3000
+      }
+    },
+    "schema": "uo.plant-studio-preset/v1",
+    "season": "summer",
+    "seed": 202610111,
+    "state": "mature",
+    "wind": 0.25
+  },
+  "foliageColor": {
+    "r": 0.78,
+    "g": 0.44,
+    "b": 0.72
+  },
+  "stemColor": {
+    "r": 0.23,
+    "g": 0.39,
+    "b": 0.16
+  },
+  "detailLevel": 0
+}
