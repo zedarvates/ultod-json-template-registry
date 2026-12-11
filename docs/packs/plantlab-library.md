@@ -1,8 +1,8 @@
 # PlantLab · Bibliothèque / Library
 
-60 profils et variantes du catalogue public pour prototyper des environnements. La galerie web présente les 62 profils de la bibliothèque de référence. Ouvrez le JSON dans PlantLab pour modifier la plante. Le GLB donne sa forme statique en 3D. Conservez les fichiers compagnons indiqués à côté du JSON.
+62 profils et variantes du catalogue public pour prototyper des environnements. La galerie web présente les 62 profils de la bibliothèque de référence. Ouvrez le JSON dans PlantLab pour modifier la plante. Le GLB donne sa forme statique en 3D. Conservez les fichiers compagnons indiqués à côté du JSON.
 
-60 editable profiles and variants in the public registry. The web gallery covers all 62 reference profiles. Open the JSON in PlantLab to edit the plant, or import its static GLB into a 3D scene. Keep companion files next to the profile.
+62 editable profiles and variants in the public registry. The web gallery covers all 62 reference profiles. Open the JSON in PlantLab to edit the plant, or import its static GLB into a 3D scene. Keep companion files next to the profile.
 
 [Galerie 3D en français](https://www.ultimateodycer.com/fr/templates/plantlab/) · [US 3D gallery](https://www.ultimateodycer.com/templates/plantlab/)
 
@@ -75,3 +75,10 @@ Recettes procédurales ; modèles disponibles dans les packs du site. / Procedur
 | [Chêne clair](../../assets/plantlab-editor/library/v1.0.0/plantlab_oak_light.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-oak-light/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-oak-light.zip) | — |
 | [Arbuste sombre](../../assets/plantlab-editor/library/v1.0.0/plantlab_shrub_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-shrub-dark/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-shrub-dark.zip) | — |
 | [Arbuste sombre affiné](../../assets/plantlab-editor/library/v1.0.0/plantlab_shrub_dark_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-shrub-dark-refined/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-shrub-dark-refined.zip) | — |
+
+## Roseaux / Reeds
+
+| Profil / Profile | Registre / Registry | Pack sur le site / Website pack | Fichiers compagnons / Companion files |
+| --- | --- | --- | --- |
+| [Roseaux sombres](../../assets/plantlab-editor/library/v1.0.0/plantlab_reed_dark.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-reed-dark/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-reed-dark.zip) | — |
+| [Roseaux sombres affinés](../../assets/plantlab-editor/library/v1.0.0/plantlab_reed_dark_refined.visual.json) | [v1.0.0](../../templates/plantlab-editor/plantlab-reed-dark-refined/v1.0.0/template.json) | [Pack GLB et recette](https://www.ultimateodycer.com/templates/plantlab/packs/aion-reed-dark-refined.zip) | — |
