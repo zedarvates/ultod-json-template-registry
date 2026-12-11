@@ -13,7 +13,7 @@ Ultimate Odycer est un écosystème de serveurs de jeu modulaires. Ce dépôt ra
 | Modifier une tour ou un immeuble moderne | [Atelier d’architecture moderne](assets/architecture-editor/architecture-moderne-contemporaine/README.md) | Télécharger `recette.json`, puis choisir **Ouvrir un projet JSON** dans « Bâtiment depuis une référence ». Ces exemples se consultent directement dans l’atelier, hors catalogue. |
 | Examiner une porte, un mur ou une dalle en 3D | [Pièces de l’éditeur](assets/architecture-editor/parts/editor-selection-v1/README.md) · [Volumes simples cotés](assets/architecture-editor/parts/base-modulaire-v1/README.md) | Choisir le GLB de la pièce ou ouvrir [l’assemblage dalle–porte](assets/architecture-editor/parts/editor-selection-v1/raccord-v1/README.md). Chaque kit précise son origine, les contrôles réalisés et les conditions de réutilisation connues. |
 | Adapter une créature dans Xéno | [Galerie des créatures](docs/creature-editor/GALERIE.md) | Ouvrir la fiche de la variante pour trouver sa recette, ses dépendances et, lorsqu’il est disponible, son export GLB. |
-| Parcourir les 60 profils de plantes du registre | [Bibliothèque PlantLab](docs/packs/plantlab-library.md) | Choisir le profil éditable, ses fichiers compagnons et le GLB de la plante. |
+| Parcourir les 62 profils de plantes du registre | [Bibliothèque PlantLab](docs/packs/plantlab-library.md) | Choisir le profil éditable, ses fichiers compagnons et le GLB de la plante. |
 | Prototyper une clairière | [Recettes et modèles PlantLab](docs/packs/plantlab-clearing.md) | Ouvrir les trois profils dans PlantLab ou importer les deux pins GLB dans une scène. |
 
 ## Exemple à essayer
