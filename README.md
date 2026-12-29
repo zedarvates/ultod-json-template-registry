@@ -16,6 +16,25 @@ Ultimate Odycer est un écosystème de serveurs de jeu modulaires. Ce dépôt ra
 | Parcourir les 62 profils de plantes du registre | [Bibliothèque PlantLab](docs/packs/plantlab-library.md) | Choisir le profil éditable, ses fichiers compagnons et le GLB de la plante. |
 | Prototyper une clairière | [Recettes et modèles PlantLab](docs/packs/plantlab-clearing.md) | Ouvrir les trois profils dans PlantLab ou importer les deux pins GLB dans une scène. |
 
+## Créer son MMORPG avec Codex
+
+Choisissez un prompt en anglais, puis copiez son contenu dans une nouvelle conversation Codex. Vous pouvez répondre en français.
+
+- [Version express](docs/prompts/codex-mmorpg-express-v5.txt) pour essayer une idée et définir les 15 premières minutes.
+- [Version complète](docs/prompts/codex-mmorpg-v5.txt) pour préparer les scènes, adapter les modèles JSON et tester le jeu en solo et à plusieurs.
+
+[Prévisualiser, copier ou télécharger les deux prompts sur le site Ultimate Odycer](https://ultimateodycer.com/fr/templates/#codex-mmorpg) · [English page](https://ultimateodycer.com/templates/#codex-mmorpg)
+
+**Exemple de réponse aux trois premières questions**
+
+> Je me réveille sur un port flottant après une tempête. Je veux réparer des bateaux et faire du commerce sans combat. J’aimerais qu’un autre joueur m’aide à remettre un ferry à l’eau.
+
+**Quand Codex propose les deux ouvertures, précisez votre choix.**
+
+> Je choisis une cinématique de 12 secondes. On suit une voile déchirée jusqu’à mon établi, puis je prends les commandes. À la remise à l’eau du ferry, propose une courte scène que chacun peut passer. Cherche les modèles JSON compatibles pour la réparation et la récompense. Montre-moi les adaptations avant de construire.
+
+Codex doit proposer un parcours jouable et distinguer les modèles trouvés, ceux à adapter et les éventuels brouillons. Le plan de scène appartient à votre projet. La présence d’un modèle dans le [catalogue](templates/catalog.json) ne garantit pas sa prise en charge par votre serveur.
+
 ## Exemple à essayer
 
 Ouvrir la [fiche du léopard Or](templates/xeno-editor/leopard-or/v0.1.0/README.md). **Recette** donne les paramètres de l’éditeur. **Catalogue des pièces** décrit les composants. **Export GLB** ouvre le modèle assemblé. La capture Godot montre le résultat du réimport en pose statique.
