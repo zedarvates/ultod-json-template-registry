@@ -25,6 +25,16 @@ Choisissez un prompt en anglais, puis copiez son contenu dans une nouvelle conve
 
 [Prévisualiser, copier ou télécharger les deux prompts sur le site Ultimate Odycer](https://ultimateodycer.com/fr/templates/#codex-mmorpg) · [English page](https://ultimateodycer.com/templates/#codex-mmorpg)
 
+### Vous avez déjà commencé votre jeu ?
+
+Utilisez le même prompt avec votre dossier de projet ouvert dans Codex, ou joignez ce que vous avez déjà, même une carte, une capture ou quelques fichiers JSON. Ajoutez par exemple cette consigne au prompt avant de l’envoyer.
+
+> Reprends mon projet Godot. Mon port, les déplacements et l’inventaire fonctionnent déjà. Je veux que deux joueurs puissent réparer le ferry ensemble. Garde mon contrôleur et mes sauvegardes. Commence par un état des lieux en lecture seule et attends mon accord avant de modifier les fichiers.
+
+Codex doit d’abord identifier ce qui existe et ce qui reste à vérifier. Pour ce ferry, le test consiste à vérifier que le matériau est débité une seule fois, que les deux joueurs voient la réparation et qu’elle persiste après reconnexion. Pour obtenir uniquement un diagnostic, ajoutez **« Audit uniquement, sans modification »**.
+
+### Vous partez de zéro ?
+
 **Exemple de réponse aux trois premières questions**
 
 > Je me réveille sur un port flottant après une tempête. Je veux réparer des bateaux et faire du commerce sans combat. J’aimerais qu’un autre joueur m’aide à remettre un ferry à l’eau.
