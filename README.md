@@ -22,7 +22,7 @@ Choisissez un prompt en anglais, puis copiez son contenu dans une nouvelle conve
 
 - [Version express](docs/prompts/codex-mmorpg-express-v5.txt) pour essayer une idée et définir les 15 premières minutes.
 - [Version complète](docs/prompts/codex-mmorpg-v5.txt) pour préparer les scènes, adapter les modèles JSON et tester le jeu en solo et à plusieurs.
-- [Last Rain · exemple complet de western de science-fiction](docs/prompts/codex-last-rain-v1.txt) pour tester un combat et le passage d’un monde partagé à une mission privée.
+- [Last Rain · western de science-fiction · édition complète 1.1](docs/prompts/codex-last-rain-v1.txt) pour construire un premier parcours entre une gare partagée et un train privé.
 
 [Prévisualiser, copier ou télécharger les trois prompts sur le site Ultimate Odycer](https://ultimateodycer.com/fr/templates/#codex-mmorpg) · [English page](https://ultimateodycer.com/templates/#codex-mmorpg)
 
@@ -34,7 +34,7 @@ Un train traverse le désert avec la dernière réserve d’eau de la ville. Tir
 
 > J’ai déjà un personnage et un panorama à 360° de la gare. Garde-les intacts. Dans Godot, commence par un combat de 90 secondes en volumes simples. Fais-moi essayer les deux variantes, avec et sans pompe de récupération. Attends mon avis avant de produire les ressources.
 
-Le prompt propose quinze minutes de jeu, trois origines et trois classes. Il demande de tester la gare publique avec trois comptes, puis de vérifier qu’un duo et un joueur seul restent dans deux trains distincts. Son exemple JSON sert à préparer la séparation tête, corps et vêtements et à réutiliser les murs et les portes dans la clinique. Gardez cette fiche de conception hors des données du serveur.
+Last Rain s’utilise seul. Il reprend les neuf étapes du prompt complet, du premier entretien à la livraison jouable. Il détaille sept séquences de jeu, trois origines, trois classes et quatre quêtes, dont la dernière donne une raison de revenir. Il inclut la reprise dans un autre chat, les sept contrôles WebAdmin et les cinq campagnes de tests. Il demande de tester la gare publique avec trois comptes, puis de vérifier qu’un duo et un joueur seul restent dans deux trains distincts. Son exemple JSON sert à préparer la séparation tête, corps et vêtements et à réutiliser les murs et les portes dans la clinique. Gardez cette fiche de conception hors des données du serveur.
 
 ### Vous avez déjà commencé votre jeu ?
 
