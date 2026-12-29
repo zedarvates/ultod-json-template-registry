@@ -33,6 +33,14 @@ Utilisez le même prompt avec votre dossier de projet ouvert dans Codex, ou joig
 
 Codex doit d’abord identifier ce qui existe et ce qui reste à vérifier. Pour ce ferry, le test consiste à vérifier que le matériau est débité une seule fois, que les deux joueurs voient la réparation et qu’elle persiste après reconnexion. Pour obtenir uniquement un diagnostic, ajoutez **« Audit uniquement, sans modification »**.
 
+### Tester avant de produire les ressources
+
+Demandez d’abord une **greybox**, une petite scène jouable faite de volumes simples. Le premier écran sert à tester les commandes et les conséquences d’un choix. Le second permet de comparer le récit, les quêtes et les pistes visuelles à vos images de référence.
+
+> Fais-moi essayer les deux destinations du ferry. Je veux d’abord tester une réparation simple, puis une version qui demande du timing. Propose quatre auteurs pour l’univers, les personnages, les quêtes et la cohérence. Garde la production des modèles en attente de mon accord.
+
+Vous pouvez aussi choisir un seul auteur ou ajouter deux rôles pour les cinématiques et la progression. Selon les outils disponibles, StoryCore peut conserver le scénario et le découpage des scènes. Les validations du gameplay, du récit et de la direction artistique restent séparées. La production de la première ressource demande un accord précis.
+
 ### Reprendre dans un nouveau chat
 
 Les deux prompts tiennent un carnet de projet local une fois le travail autorisé. Les décisions confirmées y restent distinctes des hypothèses et des pistes abandonnées. Le carnet indique aussi les fichiers touchés, les tests effectués, les blocages et la prochaine étape.
