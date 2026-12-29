@@ -33,6 +33,18 @@ Utilisez le même prompt avec votre dossier de projet ouvert dans Codex, ou joig
 
 Codex doit d’abord identifier ce qui existe et ce qui reste à vérifier. Pour ce ferry, le test consiste à vérifier que le matériau est débité une seule fois, que les deux joueurs voient la réparation et qu’elle persiste après reconnexion. Pour obtenir uniquement un diagnostic, ajoutez **« Audit uniquement, sans modification »**.
 
+### Reprendre dans un nouveau chat
+
+Les deux prompts tiennent un carnet de projet local une fois le travail autorisé. Les décisions confirmées y restent distinctes des hypothèses et des pistes abandonnées. Le carnet indique aussi les fichiers touchés, les tests effectués, les blocages et la prochaine étape.
+
+1. Dans le chat actuel, dites **« Sauvegarde la progression »**. Vérifiez le chemin et l’identifiant du point de reprise indiqués par Codex.
+2. Ouvrez le même dossier de jeu dans un nouveau chat. Si vous changez de machine, transférez aussi le projet et le carnet par un moyen privé.
+3. Envoyez ce message en adaptant le chemin si nécessaire.
+
+> Lis `.uo-project/RESUME.md`, puis compare-le au projet actuel. Résume mes choix confirmés, les progrès vérifiés et les écarts. Reprends la prochaine étape convenue sans refaire l’entretien, puis actualise le carnet. Demande-moi uniquement les décisions qui manquent.
+
+Si le dernier point est illisible, Codex cherche la version précédente dans `.uo-project/PREVIOUS.md`. En lecture seule, conservez la fiche fournie dans le chat et joignez-la à la conversation suivante. Le [modèle vierge](docs/prompts/RESUME.md) peut aussi servir à reprendre un projet ancien. Gardez les fiches remplies privées et sauvegardez séparément les sources, les ressources et les données du jeu.
+
 ### Vous partez de zéro ?
 
 **Exemple de réponse aux trois premières questions**
