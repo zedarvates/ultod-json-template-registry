@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:starter-ranger",
+  "slug": "starter-ranger",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:119375903fee65620c7fe3f836f6554f210f3a645e4acc629486d8ac63afa00f",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:starter-snap-shot@1.0.0",
+    "spells:starter-long-shot@1.0.0",
+    "spells:starter-fan-shot@1.0.0"
+  ],
+  "spec": {
+    "id": "starter_ranger",
+    "display_name": "Rôdeur",
+    "description": "Tireur mobile. Conservez vos distances et alignez les cibles pour le tir précis.",
+    "base_hp": 100.0,
+    "attack_mod": 3.0,
+    "run_speed": 7.0,
+    "display_order": 101,
+    "starter_items": {}
+  }
+}

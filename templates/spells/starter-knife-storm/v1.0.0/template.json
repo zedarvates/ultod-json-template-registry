@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-knife-storm",
+  "slug": "starter-knife-storm",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:0f18525567e45195ab34d7ff22d9d3e3d2502591e97851bf9a4e78c469fc5bcf",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_knife_storm",
+    "display_name": "Tempête de lames",
+    "short": "Lames",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Whirlwind",
+    "duration": 1.04,
+    "hit_time": 0.55,
+    "cooldown": 9.0,
+    "mana_cost": 22.0,
+    "damage_mult": 1.55,
+    "heal_mult": 0.0,
+    "range": 3.4,
+    "arc_deg": 360.0
+  }
+}

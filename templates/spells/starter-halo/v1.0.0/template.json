@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-halo",
+  "slug": "starter-halo",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:3cd478fcdf540c79c59e2cea4aa8e25cb5f19f0d8084ea51dbe324488e9ec026",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_halo",
+    "display_name": "Halo solaire",
+    "short": "Halo",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Whirlwind",
+    "duration": 1.26,
+    "hit_time": 0.68,
+    "cooldown": 10.0,
+    "mana_cost": 24.0,
+    "damage_mult": 1.6,
+    "heal_mult": 0.0,
+    "range": 7.0,
+    "arc_deg": 360.0
+  }
+}

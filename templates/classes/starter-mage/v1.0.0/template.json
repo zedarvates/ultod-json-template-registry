@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:starter-mage",
+  "slug": "starter-mage",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:35ec36276a7455ba22498323698454bdc8140d8bbc9cf721e47ecc8576a4e462",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:starter-spark@1.0.0",
+    "spells:starter-fireball@1.0.0",
+    "spells:starter-nova@1.0.0"
+  ],
+  "spec": {
+    "id": "starter_mage",
+    "display_name": "Mage",
+    "description": "Lanceur de sorts à distance. Gardez une réserve de mana pour la nova de proximité.",
+    "base_hp": 85.0,
+    "attack_mod": 4.0,
+    "run_speed": 6.0,
+    "display_order": 102,
+    "starter_items": {}
+  }
+}

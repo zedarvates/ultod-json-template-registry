@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:starter-paladin",
+  "slug": "starter-paladin",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:e20361aa189c17992d3c59d2386e3800e8ba121a2ad81b04a08abc0b82a5badf",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:starter-hammer@1.0.0",
+    "spells:starter-judgement@1.0.0",
+    "spells:starter-resolve@1.0.0"
+  ],
+  "spec": {
+    "id": "starter_paladin",
+    "display_name": "Paladin",
+    "description": "Gardien au contact. Tenez la ligne avec des frappes larges et un soin personnel.",
+    "base_hp": 155.0,
+    "attack_mod": 1.5,
+    "run_speed": 5.5,
+    "display_order": 105,
+    "starter_items": {}
+  }
+}

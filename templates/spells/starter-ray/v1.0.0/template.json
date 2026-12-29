@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-ray",
+  "slug": "starter-ray",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:2fa4a7d7e43903b83e709a81f503a8117a47fa68f5499ccdb7a696f9a7bb7749",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_ray",
+    "display_name": "Rayon d’aube",
+    "short": "Rayon",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 0.85,
+    "hit_time": 0.42,
+    "cooldown": 1.7,
+    "mana_cost": 0.0,
+    "damage_mult": 1.0,
+    "heal_mult": 0.0,
+    "range": 16.0,
+    "arc_deg": 38.0
+  }
+}

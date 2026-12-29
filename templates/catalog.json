@@ -9427,6 +9427,120 @@
       ]
     },
     {
+      "id": "classes:starter-mage",
+      "slug": "starter-mage",
+      "family": "classes",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:35ec36276a7455ba22498323698454bdc8140d8bbc9cf721e47ecc8576a4e462",
+      "name": "starter-mage",
+      "kind": "classe-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/classes/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/classes/starter-mage/v1.0.0/template.json",
+      "sha256": "0687d73a5444c0ce2e53e3f16297f81b9007062632c59e0ead10905e223fc7ac"
+    },
+    {
+      "id": "classes:starter-paladin",
+      "slug": "starter-paladin",
+      "family": "classes",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:e20361aa189c17992d3c59d2386e3800e8ba121a2ad81b04a08abc0b82a5badf",
+      "name": "starter-paladin",
+      "kind": "classe-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/classes/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/classes/starter-paladin/v1.0.0/template.json",
+      "sha256": "783f56dcfa343076c69b2d8b04564f5648e26a57d0454b4e8a7d683e1c48f0e9"
+    },
+    {
+      "id": "classes:starter-priest",
+      "slug": "starter-priest",
+      "family": "classes",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:a6522f60fc6d9bddc4b9baa80dbb6ab56e320ac2b04f411ca34dfa0f58e58c50",
+      "name": "starter-priest",
+      "kind": "classe-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/classes/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/classes/starter-priest/v1.0.0/template.json",
+      "sha256": "e2b9317209f4a2c177b746294d91e506c081640192b571571987bf87cbb89d44"
+    },
+    {
+      "id": "classes:starter-ranger",
+      "slug": "starter-ranger",
+      "family": "classes",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:119375903fee65620c7fe3f836f6554f210f3a645e4acc629486d8ac63afa00f",
+      "name": "starter-ranger",
+      "kind": "classe-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/classes/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/classes/starter-ranger/v1.0.0/template.json",
+      "sha256": "d596afa785613290ce40fc30b16064d83556683e99a86fb2bf3bafd6352b7148"
+    },
+    {
+      "id": "classes:starter-rogue",
+      "slug": "starter-rogue",
+      "family": "classes",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:0c6a66c9a6250923fe8e0adef2af9f4521afcbe7de2a9e2c0760b81bca30ace4",
+      "name": "starter-rogue",
+      "kind": "classe-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/classes/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/classes/starter-rogue/v1.0.0/template.json",
+      "sha256": "dc1085e1f46b19d702f60297f59e10ac9ec6fd9072f09c79e33982347a8d355a"
+    },
+    {
+      "id": "classes:starter-warrior",
+      "slug": "starter-warrior",
+      "family": "classes",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:e7feef5c0ec16abe13d44213e66e1e552a00066597666ab36f2699e07f9b0f85",
+      "name": "starter-warrior",
+      "kind": "classe-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/classes/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/classes/starter-warrior/v1.0.0/template.json",
+      "sha256": "231992dc21a897c41ff4f34ce108c318dba811fe863fa555d7f3697262430b76"
+    },
+    {
       "name": "summoner",
       "kind": "class-template",
       "version": "0.1.0",
@@ -133885,6 +133999,348 @@
       "supersedes": [
         "spells:spiritualism-spell-1418@0.1.0"
       ]
+    },
+    {
+      "id": "spells:starter-cleave",
+      "slug": "starter-cleave",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:7129a759fb7588c6dfa15b9a67b3d9c53dbed86fde6fc24b4e6b55d8e25742ad",
+      "name": "starter-cleave",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-cleave/v1.0.0/template.json",
+      "sha256": "9725237dd63f5e3fac11bcd530f17c02d9f9231743bd94530d3fda60f21aac72"
+    },
+    {
+      "id": "spells:starter-fan-shot",
+      "slug": "starter-fan-shot",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:72563af864d05d0e90f5fbdd491e15e3a0a4d214f630809dc6103d2cccb7ce86",
+      "name": "starter-fan-shot",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-fan-shot/v1.0.0/template.json",
+      "sha256": "3f5fc6544c142348fec3101c4801b90a71e3cef65bb509bf2cf893b8a1063bd7"
+    },
+    {
+      "id": "spells:starter-fireball",
+      "slug": "starter-fireball",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:54dfe0d4d710a210672761b1b27839674a4e547303c8793cd607934aab03b816",
+      "name": "starter-fireball",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-fireball/v1.0.0/template.json",
+      "sha256": "ce3b8909c9a396e87e5cbc14bb7c22a335d37831060e41d597587523ef516c62"
+    },
+    {
+      "id": "spells:starter-halo",
+      "slug": "starter-halo",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:3cd478fcdf540c79c59e2cea4aa8e25cb5f19f0d8084ea51dbe324488e9ec026",
+      "name": "starter-halo",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-halo/v1.0.0/template.json",
+      "sha256": "6523ed074f520b28e6239627394e5946eb3817128bb7eb0d7333b736d9adf1d9"
+    },
+    {
+      "id": "spells:starter-hammer",
+      "slug": "starter-hammer",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:00f5e0e5babb31d0c9d80ade492cb23b229107bbad1ca10c815900f6376862de",
+      "name": "starter-hammer",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-hammer/v1.0.0/template.json",
+      "sha256": "f59d570243c83d796d0466ac5460cc711ecab930b179ecbaaf9826f9c23bf941"
+    },
+    {
+      "id": "spells:starter-jab",
+      "slug": "starter-jab",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:2b285c0774e0848bb8db19841c2c818e27928f15c7e8e0b146f91e5d1e7729f1",
+      "name": "starter-jab",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-jab/v1.0.0/template.json",
+      "sha256": "565df050bdff6df8a6f3ae13a3e42dfe57d41c5f5355820fff826e69d516e30b"
+    },
+    {
+      "id": "spells:starter-judgement",
+      "slug": "starter-judgement",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:6f0dabdd2d1ed1f7b224cf3292a64aefb72eb72208b20768621f1a515fd910db",
+      "name": "starter-judgement",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-judgement/v1.0.0/template.json",
+      "sha256": "34b23b4781970c3646a247b27990088d472a37637bebea4e4b4a224e2ce79322"
+    },
+    {
+      "id": "spells:starter-knife-storm",
+      "slug": "starter-knife-storm",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:0f18525567e45195ab34d7ff22d9d3e3d2502591e97851bf9a4e78c469fc5bcf",
+      "name": "starter-knife-storm",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-knife-storm/v1.0.0/template.json",
+      "sha256": "1b6a21e97181778c8ebc72e2ca9235c99954e5eafceadd3654ac564b6000aa5c"
+    },
+    {
+      "id": "spells:starter-long-shot",
+      "slug": "starter-long-shot",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:50c3dd712729f3aec9a83b2bd1d948f64327d7396072ea02884b99df8b87b092",
+      "name": "starter-long-shot",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-long-shot/v1.0.0/template.json",
+      "sha256": "1d4497f53a3cacf9eca234686a9ffcffd1cc881e73369db00b3073d86790b30c"
+    },
+    {
+      "id": "spells:starter-lunge",
+      "slug": "starter-lunge",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:fd37da194a656dd6e434a17477059baafea030d0457cdda06c4a0f8f0db852bc",
+      "name": "starter-lunge",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-lunge/v1.0.0/template.json",
+      "sha256": "bbd7b54d4ab82cb1b1ec70bb8a529de3f68a6ac656d669d92e4303d97fed95ce"
+    },
+    {
+      "id": "spells:starter-nova",
+      "slug": "starter-nova",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:446f3ac74fd2869dc3ef617bf1a4b536fd7add5ac05eaf6b773e99ed9433d2c5",
+      "name": "starter-nova",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-nova/v1.0.0/template.json",
+      "sha256": "891b8490ae66795e440ce21692de629a5e8b1f348380656523b3063270fc2fca"
+    },
+    {
+      "id": "spells:starter-ray",
+      "slug": "starter-ray",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:2fa4a7d7e43903b83e709a81f503a8117a47fa68f5499ccdb7a696f9a7bb7749",
+      "name": "starter-ray",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-ray/v1.0.0/template.json",
+      "sha256": "c37b856469d763988e56133e7392abd959ddc8f7e0b5f8eb0352eba10db2259a"
+    },
+    {
+      "id": "spells:starter-renew",
+      "slug": "starter-renew",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:9d165dd3f47aa54c13947c57703062d8b821ecd42f1ceb2c20ecc8aa897f1b2e",
+      "name": "starter-renew",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-renew/v1.0.0/template.json",
+      "sha256": "7e036147a0ee736d33abd90163eec8b9b9de34644c5b8f96194437f84c01c172"
+    },
+    {
+      "id": "spells:starter-resolve",
+      "slug": "starter-resolve",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:595c0ead86ae602007f9bf3e067d1e2b0fd9d3e448872173858b316b154c6e5c",
+      "name": "starter-resolve",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-resolve/v1.0.0/template.json",
+      "sha256": "91231b45c7c0b1cd7e87aba9e7eda3e7b6bfee93d1fb67a8166975279303679d"
+    },
+    {
+      "id": "spells:starter-sabre",
+      "slug": "starter-sabre",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:9d1588a4a0b36ce0bdab9cde7843369edb1b99df0b13c3debbc46994b23eafa5",
+      "name": "starter-sabre",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-sabre/v1.0.0/template.json",
+      "sha256": "420a087a5528078e2bef7846dc1af2925a312b8f08414ea8438bc62481a0457c"
+    },
+    {
+      "id": "spells:starter-snap-shot",
+      "slug": "starter-snap-shot",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:4ae2e4fda855231787d095a8d606faa6ca75e2cc212b0298bfc972dd3c1a9c7b",
+      "name": "starter-snap-shot",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-snap-shot/v1.0.0/template.json",
+      "sha256": "f206aab57f8132b395a0545f108e529acbb0baa8c5a6f6e357a73f59aac9e04e"
+    },
+    {
+      "id": "spells:starter-spark",
+      "slug": "starter-spark",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:d1ed5ce1b2915643ebfc9d3cb8ee89216904f0ef6929b46477849421ec711a73",
+      "name": "starter-spark",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-spark/v1.0.0/template.json",
+      "sha256": "9f5838d11ea8c24ce839a63d6979eeaa35892c95ad76ccb3df4788c984f2fa7d"
+    },
+    {
+      "id": "spells:starter-steel-ring",
+      "slug": "starter-steel-ring",
+      "family": "spells",
+      "version": "1.0.0",
+      "contract_version": "1.0.0",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "spec_checksum": "sha256:9a59695ed8cf0e0c04146d97e54277ab73367ce58263f66463f78adff6d0e0fd",
+      "name": "starter-steel-ring",
+      "kind": "spell-template",
+      "status": "experimental",
+      "schema_file": "templates/schemas/spells/v1.2.0/schema.json",
+      "validation_profile": "strict-v1",
+      "file": "templates/spells/starter-steel-ring/v1.0.0/template.json",
+      "sha256": "21bcab931e4e828935adc70911d202b4d9cccb7a220e39485830fbb9af5fb98c"
     },
     {
       "name": "survival-spell-0675",

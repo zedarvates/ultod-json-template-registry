@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:starter-warrior",
+  "slug": "starter-warrior",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:e7feef5c0ec16abe13d44213e66e1e552a00066597666ab36f2699e07f9b0f85",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:starter-sabre@1.0.0",
+    "spells:starter-cleave@1.0.0",
+    "spells:starter-steel-ring@1.0.0"
+  ],
+  "spec": {
+    "id": "starter_warrior",
+    "display_name": "Guerrier",
+    "description": "Combattant de mêlée robuste. Alternez coups courts et attaques circulaires.",
+    "base_hp": 145.0,
+    "attack_mod": 3.0,
+    "run_speed": 5.8,
+    "display_order": 100,
+    "starter_items": {}
+  }
+}

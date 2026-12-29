@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-snap-shot",
+  "slug": "starter-snap-shot",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:4ae2e4fda855231787d095a8d606faa6ca75e2cc212b0298bfc972dd3c1a9c7b",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_snap_shot",
+    "display_name": "Flèche vive",
+    "short": "Vive",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 0.68,
+    "hit_time": 0.32,
+    "cooldown": 1.6,
+    "mana_cost": 0.0,
+    "damage_mult": 1.0,
+    "heal_mult": 0.0,
+    "range": 18.0,
+    "arc_deg": 24.0
+  }
+}

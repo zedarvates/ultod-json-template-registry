@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-nova",
+  "slug": "starter-nova",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:446f3ac74fd2869dc3ef617bf1a4b536fd7add5ac05eaf6b773e99ed9433d2c5",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_nova",
+    "display_name": "Nova de givre",
+    "short": "Nova",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Whirlwind",
+    "duration": 1.3,
+    "hit_time": 0.75,
+    "cooldown": 14.0,
+    "mana_cost": 30.0,
+    "damage_mult": 1.8,
+    "heal_mult": 0.0,
+    "range": 6.0,
+    "arc_deg": 360.0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-fireball",
+  "slug": "starter-fireball",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:54dfe0d4d710a210672761b1b27839674a4e547303c8793cd607934aab03b816",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_fireball",
+    "display_name": "Boule de feu",
+    "short": "Feu",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 1.6,
+    "hit_time": 1.22,
+    "cooldown": 6.5,
+    "mana_cost": 24.0,
+    "damage_mult": 2.6,
+    "heal_mult": 0.0,
+    "range": 24.0,
+    "arc_deg": 28.0
+  }
+}

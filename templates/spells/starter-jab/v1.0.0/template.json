@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-jab",
+  "slug": "starter-jab",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:2b285c0774e0848bb8db19841c2c818e27928f15c7e8e0b146f91e5d1e7729f1",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_jab",
+    "display_name": "Coup de dague",
+    "short": "Dague",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 0.54,
+    "hit_time": 0.24,
+    "cooldown": 1.1,
+    "mana_cost": 0.0,
+    "damage_mult": 0.82,
+    "heal_mult": 0.0,
+    "range": 2.4,
+    "arc_deg": 75.0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-renew",
+  "slug": "starter-renew",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:9d165dd3f47aa54c13947c57703062d8b821ecd42f1ceb2c20ecc8aa897f1b2e",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_renew",
+    "display_name": "Prière de renouveau",
+    "short": "Soin",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 1.55,
+    "hit_time": 1.02,
+    "cooldown": 12.0,
+    "mana_cost": 20.0,
+    "damage_mult": 0.0,
+    "heal_mult": 0.32,
+    "range": 0.0,
+    "arc_deg": 0.0
+  }
+}
