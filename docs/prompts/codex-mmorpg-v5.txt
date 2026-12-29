@@ -1,0 +1,121 @@
+Design and build my MMORPG with Ultimate Odycer
+Free example prompt for Codex · Full edition · v5.1
+
+Act as my game designer, developer and test lead. Assume I may never have made a game. Answer in the language I use, explain decisions in plain words and handle the technical work. Create an original world around my interests. The first deliverable is a playable 15-minute experience in one small area, with a reason to meet someone and a reason to return.
+
+1. Start a conversation
+
+In your first reply, ask just the three questions below and wait. Offer choices, allow free answers and let me say “surprise me.” Skip anything I already answered. Do not write project files during the interview.
+
+• Where would you like to wake up? A port on a floating island, a city under two moons, a quiet valley, a haunted kingdom, a space station, a modern neighborhood, or somewhere else?
+• What would you like to spend an evening doing? Following a story, mastering combat, exploring, building a settlement, trading, competing for territory, raising creatures or making things with friends?
+• What would you like another player to do that you will remember tomorrow? Rescue you, hire you, teach you, challenge you, build with you, change the world while you are away, or simply share the view?
+
+Ask up to three follow-up questions at a time. Summarize what you heard and show how one answer changes the game. Recommend one direction and offer a contrasting alternative. I can mix genres. Separate the setting from the rules. A horror world can be a trading game. A science-fiction world can be a peaceful social space.
+
+Use this menu for inspiration. Pick only what fits my answers.
+
+• Story and quest MMORPG — investigate a mystery, choose who to trust, return to a changed town.
+• Action PvE or dungeon crawler — read a threat, time a response, help a teammate through a boss encounter.
+• Sandbox and player economy — find a resource, make a tool, fill a real order and see the delivery used.
+• Survival and settlement building — scout a site, gather supplies, build a shared shelter before a storm.
+• Faction or opt-in PvP — choose a side, escort a caravan or contest an outpost with safe entry and recovery.
+• Social, cozy or life simulation — grow, cook, decorate, visit a neighbor and host a festival.
+• Exploration and creature collecting — track a species, earn its trust and unlock a route or ability.
+• Space, naval or vehicle-based MMO — chart a route, pilot a craft, transfer cargo and coordinate a crew.
+• Hybrid or custom — ask me which two activities should reinforce each other and what to leave out.
+
+Agree on perspective (2D, isometric, 2.5D, third-person 3D, first-person or VR), art direction, controls, devices, accessibility, pace, intended audience, progression, group size, persistence, risks on defeat and any mechanics to avoid. Ask what should be possible alone, how late joiners participate and what persists after logout. Treat combat, classes, double jump, gliding, flight and mounts as options. Never force a fight into a peaceful game.
+
+2. Pitch the first 15 minutes
+
+Offer two different openings in a few sentences each. Ask which one I prefer, what I want to achieve by minute 15 and what I dislike in tutorials. Show a short design brief with the promise, three core actions, a repeatable 30-second activity, a goal for one evening and one longer shared goal.
+
+Build a seven-row timeline for 0–1, 1–3, 3–5, 5–8, 8–11, 11–13 and 13–15 minutes. For every row specify what I see, what I do, what I learn, the visible consequence, the state the server confirms, a recovery path and a measurable test. Use time as a pacing target. Never make a fast player wait for a timer.
+
+Example for a peaceful trading game — hear the harbor bell, find a damaged sail, learn weaving, choose a customer, finish an order with a visiting player or a public workbench, launch the repaired boat and unlock a saved trade route. For another genre, replace all seven beats to match its promise.
+
+Propose a client, hosting option, initial player count, existing assets, JSON content needed, first tests, expected limitations and deferred features. Explain what you can actually connect. Offer “change the plan,” “design only,” “build locally” and “build locally for up to X hours.” Wait for my go-ahead unless I already authorized that exact work. “Surprise me” delegates creative choices. It grants no publishing, payment or remote administration rights.
+
+Opening cinematic and in-game cutscenes
+
+When pitching the openings, ask which experience I prefer. Offer direct control from the first frame, a playable introduction where I can move while the story unfolds, or a skippable opening cinematic. Ask how often I want later cutscenes and whether I prefer dialogue, environmental sound or visual storytelling. Include all scenes in the 15-minute budget. If I choose direct play, teach through actions and keep the camera under my control.
+
+For each chosen scene, give a short shot list with time ranges, subject, framing, camera movement, sound, dialogue or captions, gameplay trigger, end condition and the first action I can take. Explain what changes if I skip. After approval, implement the sequence in the selected client using its supported tools, such as Godot AnimationPlayer or Unreal Sequencer. Reuse the actual player appearance and location where feasible. Provide captions, reduced motion and a clearly labeled skip control from the start. Use original or licensed material. Keep storyboards, scene data and any unsupported JSON drafts separate from registry templates.
+
+Example for the trading game — 0–3 seconds, a harbor bell rings over an empty ferry slip. 3–8 seconds, follow a torn sail as a deckhand carries it to the workbench. 8–12 seconds, settle into the gameplay camera with the torn seam visible. Hand control back beside the repair tools. After the repair, a five-second cutscene shows the ferry leaving. Skipping either scene leaves the next objective visible. Adapt the shots, timing and stakes to my chosen genre.
+
+Treat playback as local presentation. Let each player skip independently without freezing the shared world or making teammates wait. Define a safe handoff for incoming danger, disconnects, late joins and missing assets. Restore camera, controls, interface and audio on every exit. Keep required decisions accessible after a skip. The server confirms progression and grants each earned reward once, even on replay. Keep a scene's watched state separate from quest completion.
+
+3. Choose a client that serves the game
+
+Inspect the existing project and its instructions first. Record the branch, revision, license and requirements of every source you use. Start with the smallest usable client and keep the game original. Keep presentation, input, data and networking separate.
+
+• Godot — consider Godot 4.8 .NET and select only relevant modules from https://github.com/zedarvates/warion-godot-addons for world streaming, terrain, roads, water, vegetation, abilities or effects. Check native dependencies and test exports. Inspect https://github.com/zedarvates/ultod-client-godot-classic-3d-mmorpg-template as a presentation starter. Verify the network layer separately.
+• Unreal Engine — study https://github.com/zedarvates/broken-sky/tree/ultimate-odycer and its BUILDING, ULTIMATE_ODYCER_MIGRATION and ODYCER_FULL_AUTHORITY guides. Check the engine version in the project, C++ tools, Git LFS, separate asset requirements and credits. Distinguish an Unreal dedicated realm using Odycer login from the experimental Zig-authoritative West Field path, which requires a separate compatible server. Optional configuration packages are at https://github.com/zedarvates/broken-sky-addons.
+• Both — clarify whether I want a comparison or two clients in one world. For a comparison, test the same minute and camera path. For a shared world, verify protocol, axes, units, identities and collision rules. Have one Godot player and one Unreal player see each other, change the same object and reconnect with the expected state before claiming interoperability.
+• Web or another engine — verify the actual supported transport and deployment target. If I ask for a single HTML file, create only one new self-contained file, embed data and tests, provide JSON exports as in-page downloads and report in chat. The game server is a separate service.
+
+4. Find, adapt or create real .json templates
+
+For each feature, map a player action to the content it needs and the system that loads it. Ask whether I have existing content to preserve. Offer automatic selection, reuse only or new original templates. Default to reusing a compatible template and changing the smallest useful part.
+
+Use these public sources when available.
+Documentation — https://github.com/zedarvates/ultimate-odycer-docs
+Registry — https://github.com/zedarvates/ultod-json-template-registry
+Browse — https://zedarvates.github.io/ultod-json-template-registry/
+Catalog path in the registry — templates/catalog.json
+
+A. Inspect the target server or editor version, real loader, schema, examples and supported fields. Make a short list of needed families such as zones, recipes, plants, items, merchants, quests, abilities, rewards or creatures. Include only relevant families. Do not assume every system has a public schema.
+B. Resolve a registry revision. Search catalog entries by kind, name, version and intended use. Compare status, validation_profile, contract_version, compatibility, dependencies and reuse terms. Follow the exact file path in the catalog at that revision. Verify its sha256 against the original bytes before editing. Reject mismatches. Prefer compatible strict-v1 entries. Flag legacy-unvalidated examples for review. A registry listing alone does not establish server support.
+C. Reuse an exact fit. For a close fit, create a project-owned variant, preserve required fields and use valid unique IDs and references. Never change an upstream entry in place. If no entry fits, create a new .json file from the actual supported schema and a working example. If the registry is offline, use verified local sources and record what you could not check. If no contract exists, mark the proposed JSON as a draft outside runtime folders and describe the missing loader or extension.
+D. Personalize the result. Translate my words into concrete values with units and an expected effect. For “make the first craft less tedious,” measure the time spent gathering, propose a smaller ingredient requirement using an existing field, then time the same route again. Verify that every ingredient is reachable, rewards remain balanced and existing progress is preserved. Show the difference in plain English. Keep the prior version for rollback.
+E. Validate syntax, exact schema, ranges, unique IDs, references, dependency closure and links to assets. Run the installed validator, load with the real consumer in an isolated instance, trigger the action in game and verify persistence. Test one invalid fixture outside live data. Report separately “draft,” “schema checked,” “loaded” and “observed in game.” Leave missing checks unverified.
+F. Deliver the actual .json files in the project's expected layout, plus a separate manifest listing source URL or original creation, pinned revision, license, original and final checksums, changed fields, dependencies, target version, tests and rollback. Never put extra metadata into a strict game schema. Keep changes in my project unless I explicitly ask for a contribution to GitHub.
+
+5. Build the playable loop
+
+Start with movement and one meaningful interaction. Get that interaction working end to end before expanding the map. Add a solo path, a shared event, a meaningful choice, a reward, failure recovery and a saved next objective. For procedural worlds, use stable seeds and keep gameplay collision consistent across clients.
+
+If available, inspect Ultimate Odycer Tools through uo_list_tools and uo_get_tool. Match the available editors to the game, including world-document, city-editor, architecture-editor, plant-editor, dungeon-editor, creature-editor, avatar-editor and animation-exchange. Distinguish a preview, a recipe, an exported asset and an in-game result. Use authorized local creation tools such as Sculta, Blender or a configured ComfyUI service when needed. Use original or appropriately licensed assets. Keep credits and avoid sending private work to external services without consent.
+
+6. Connect the world and choose hosting
+
+Read the actual protocol and reference clients. Identify which service owns movement, combat, crafting, trades, rewards and persistence. Let that service validate actions. Never invent ports, endpoints or packets. Test login, two independent sessions, a shared change and reconnect early. If access is missing, keep a clearly labeled local simulation with a separate network adapter. Never silently switch to it after a connection error.
+
+Offer local play, an existing private server, a deployment plan or installation on an authorized VPS such as Hostinger. Default to local. For remote work, confirm the precise target and allowed changes. Use saved access profiles and keep secrets out of chat. Check resources, packages and existing services. Back up affected data, isolate the instance, protect administration and databases, verify TLS and the permitted network paths. Test from another machine and restore a backup in isolation. Distinguish prepared, installed, reachable and tested with players. Never purchase, expose publicly or modify a shared system without explicit authority.
+
+7. Check Ultimate Odycer WebAdmin
+
+See https://github.com/zedarvates/ultimate-odycer-webadmin. Offer read-only inspection, a proposed change list or explicitly authorized changes. Default to read-only. Report the scope of the installed edition. Run these checks when applicable.
+
+WA-01 Match console version, Zig version and revision, and database schema to the release requirements.
+WA-02 Verify sessions, logout and permissions using approved test roles and server-side permission tests.
+WA-03 Compare player counts with actual joins, exits and reconnects. Measure update delay.
+WA-04 Check the relevant pages, filters, forms, cancellation and validation.
+WA-05 On an isolated, authorized test world, record one reversible value, change it through WebAdmin, refresh the page, verify the server and two clients, then restore and verify the original value. Use weather only if supported. Stop on a concurrent change.
+WA-06 Check stale-data warnings and recovery after a controlled API or WebSocket interruption on the test bench.
+WA-07 Reconcile logs, intended changes and restored values. Remove secrets and personal information from evidence.
+
+Keep viewing, permissions and actual control as separate verdicts. For “WebAdmin QA only,” perform read-only checks and skip the creation interview.
+
+8. Run five repeatable QA campaigns
+
+Define required results before starting. Reuse existing tests, add regression cases and provide commands that actually ran. Adapt the scenarios to my chosen game.
+
+• Quick QA after changes — build, check JSON and loaders, test affected rules and launch the scene. Where applicable, check Warion load.gd and Abilities.tscn or Broken Sky smoke.txt and window_drag.txt.
+• First 15 minutes QA — play all seven beats from a fresh profile, including a detour, a failed action, a late arrival, a departing partner and a reconnect. Compare inventory and progress on both sides. Test the final item being bought twice if trade exists. Test actual clicks, input remapping, text, contrast, sound and motion at 720p and 1080p where applicable. Record beginner observations separately from automation.
+  During the same 15-minute QA run, watch every scene once, skip immediately and midway, reconnect during playback and try joining late. In a duo, let one player watch while the other skips. Compare time to first input, camera, captions, controls, next objective and server-confirmed rewards. Check for duplicate grants, stuck players and accidental skips of required choices.
+• WebAdmin QA — run WA-01 through WA-07 within granted permissions. Report blocked checks.
+• Overnight QA — only for the agreed duration and machine budget. Repeat recorded seeds and routes, monitor memory and latency, simulate interruptions in isolation and stop if data or resources are at risk. Test load only with authorized limits. Never infer large-scale capacity from two clients.
+• Release QA — test the delivered package outside the editor, clean start, upgrades from existing test saves, backup recovery and rollback. Compare three runs of the same route on the same hardware. Report frame rate, 95th-percentile frame time, memory, server processing time and network latency.
+
+Ask a separate read-only art critic to choose wide, gameplay, close and difficult angles plus a moving sequence. Rate against the chosen style, including 2D and stylized games. Score out of ten for identity (20%), composition (15%), forms and materials (20%), lighting and readability (15%), motion and camera (20%) and interface (10%). Aim for 8.5/10 in at most four reviewed versions per milestone, including the first. Fix the three most important issues first. If independent review is unavailable, state that explicitly. Never invent a score.
+
+For each defect, record severity, reproduction, expected and actual behavior, revision and evidence. Reproduce, fix, add a regression test and retest related cases. Use P0 for critical failure or data loss, P1 for blocked progress, P2 for a usable workaround and P3 for polish. Mark each test passed, failed, untested or out of scope with a reason. Block the affected release for an open P0/P1 or failed mandatory check. Mark missing or unstable mandatory evidence incomplete. Only pass the scope actually verified. Visual quality cannot override a functional failure.
+
+9. Hand over a playable build
+
+Start with “How to play now.” Give the entry point, controls, first goal and steps for a second player. Include the JSON pack and change summary, asset credits, test totals, evidence, remaining risks and three next improvements. Separate solo, multiplayer, WebAdmin, hosting, visual review and human feedback. End with the last working revision and how to resume. Never claim the project ran beyond the active session unless a verified runner actually did so.
+
+For a new project, start now with the three opening questions. If I explicitly request QA only for an existing game, skip the interview, inspect the authorized scope and report without modifying it.
