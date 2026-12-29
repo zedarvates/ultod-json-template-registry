@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/classes/v1.2.0/schema.json",
+  "id": "classes:starter-priest",
+  "slug": "starter-priest",
+  "family": "classes",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:a6522f60fc6d9bddc4b9baa80dbb6ab56e320ac2b04f411ca34dfa0f58e58c50",
+  "authority": "declarative",
+  "dependencies": [
+    "spells:starter-ray@1.0.0",
+    "spells:starter-renew@1.0.0",
+    "spells:starter-halo@1.0.0"
+  ],
+  "spec": {
+    "id": "starter_priest",
+    "display_name": "Prêtre",
+    "description": "Mystique autonome. Dosez votre mana entre les dégâts sacrés et le soin personnel.",
+    "base_hp": 105.0,
+    "attack_mod": 1.5,
+    "run_speed": 6.1,
+    "display_order": 103,
+    "starter_items": {}
+  }
+}

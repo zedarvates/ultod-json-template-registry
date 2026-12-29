@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-sabre",
+  "slug": "starter-sabre",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:9d1588a4a0b36ce0bdab9cde7843369edb1b99df0b13c3debbc46994b23eafa5",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_sabre",
+    "display_name": "Coup de taille",
+    "short": "Taille",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 0.75,
+    "hit_time": 0.32,
+    "cooldown": 1.5,
+    "mana_cost": 0.0,
+    "damage_mult": 1.05,
+    "heal_mult": 0.0,
+    "range": 3.0,
+    "arc_deg": 95.0
+  }
+}

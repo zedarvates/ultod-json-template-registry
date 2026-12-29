@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-hammer",
+  "slug": "starter-hammer",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:00f5e0e5babb31d0c9d80ade492cb23b229107bbad1ca10c815900f6376862de",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_hammer",
+    "display_name": "Marteau de garde",
+    "short": "Marteau",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 0.9,
+    "hit_time": 0.45,
+    "cooldown": 1.8,
+    "mana_cost": 0.0,
+    "damage_mult": 1.0,
+    "heal_mult": 0.0,
+    "range": 3.2,
+    "arc_deg": 110.0
+  }
+}

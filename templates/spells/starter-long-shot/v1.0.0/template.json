@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-long-shot",
+  "slug": "starter-long-shot",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:50c3dd712729f3aec9a83b2bd1d948f64327d7396072ea02884b99df8b87b092",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_long_shot",
+    "display_name": "Tir de précision",
+    "short": "Précision",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 1.65,
+    "hit_time": 1.24,
+    "cooldown": 7.0,
+    "mana_cost": 18.0,
+    "damage_mult": 2.4,
+    "heal_mult": 0.0,
+    "range": 30.0,
+    "arc_deg": 12.0
+  }
+}

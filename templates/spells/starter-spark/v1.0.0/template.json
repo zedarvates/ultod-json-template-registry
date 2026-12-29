@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-spark",
+  "slug": "starter-spark",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:d1ed5ce1b2915643ebfc9d3cb8ee89216904f0ef6929b46477849421ec711a73",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_spark",
+    "display_name": "Étincelle",
+    "short": "Éclair",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 0.85,
+    "hit_time": 0.45,
+    "cooldown": 1.8,
+    "mana_cost": 0.0,
+    "damage_mult": 1.0,
+    "heal_mult": 0.0,
+    "range": 17.0,
+    "arc_deg": 32.0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/spells/v1.2.0/schema.json",
+  "id": "spells:starter-judgement",
+  "slug": "starter-judgement",
+  "family": "spells",
+  "version": "1.0.0",
+  "contract_version": "1.0.0",
+  "intended_consumers": [
+    "warion-re"
+  ],
+  "compatibility": [],
+  "spec_checksum": "sha256:6f0dabdd2d1ed1f7b224cf3292a64aefb72eb72208b20768621f1a515fd910db",
+  "authority": "declarative",
+  "dependencies": [],
+  "spec": {
+    "id": "starter_judgement",
+    "display_name": "Jugement",
+    "short": "Jugement",
+    "icon": "",
+    "anim": "",
+    "sfx": "",
+    "shape": "Target",
+    "duration": 1.24,
+    "hit_time": 0.8,
+    "cooldown": 7.0,
+    "mana_cost": 16.0,
+    "damage_mult": 1.75,
+    "heal_mult": 0.0,
+    "range": 5.0,
+    "arc_deg": 95.0
+  }
+}

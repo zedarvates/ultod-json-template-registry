@@ -5,7 +5,7 @@
   "source_of_truth": {
     "registry": "https://github.com/zedarvates/ultod-json-template-registry",
     "catalog_file": "templates/catalog.json",
-    "catalog_sha256": "6da862eb08a497cd6530eba13b4e41731280f3ae63f65901ad6c11064b7960fd",
+    "catalog_sha256": "39931c048df83aa964c509c374cdca328aa4daec11233cdbf6fa04dd4b4116b4",
     "registry_version": "2.0.0"
   },
   "license": "See the repository LICENSE file; the projection inherits it and adds no rights.",
@@ -10247,6 +10247,150 @@
       "source": {
         "file": "templates/classes/spiritmaster/v1.0.0/template.json",
         "sha256": "9e648e30e6898bec675f1fb83e509b88369547f135cec22002d4aa3c8270a843"
+      }
+    },
+    {
+      "ref": "classes:starter-mage@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "starter-mage",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:starter-spark@1.0.0",
+        "spells:starter-fireball@1.0.0",
+        "spells:starter-nova@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/starter-mage/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/starter-mage/v1.0.0/template.json",
+        "sha256": "0687d73a5444c0ce2e53e3f16297f81b9007062632c59e0ead10905e223fc7ac"
+      }
+    },
+    {
+      "ref": "classes:starter-paladin@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "starter-paladin",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:starter-hammer@1.0.0",
+        "spells:starter-judgement@1.0.0",
+        "spells:starter-resolve@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/starter-paladin/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/starter-paladin/v1.0.0/template.json",
+        "sha256": "783f56dcfa343076c69b2d8b04564f5648e26a57d0454b4e8a7d683e1c48f0e9"
+      }
+    },
+    {
+      "ref": "classes:starter-priest@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "starter-priest",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:starter-ray@1.0.0",
+        "spells:starter-renew@1.0.0",
+        "spells:starter-halo@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/starter-priest/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/starter-priest/v1.0.0/template.json",
+        "sha256": "e2b9317209f4a2c177b746294d91e506c081640192b571571987bf87cbb89d44"
+      }
+    },
+    {
+      "ref": "classes:starter-ranger@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "starter-ranger",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:starter-snap-shot@1.0.0",
+        "spells:starter-long-shot@1.0.0",
+        "spells:starter-fan-shot@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/starter-ranger/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/starter-ranger/v1.0.0/template.json",
+        "sha256": "d596afa785613290ce40fc30b16064d83556683e99a86fb2bf3bafd6352b7148"
+      }
+    },
+    {
+      "ref": "classes:starter-rogue@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "starter-rogue",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:starter-jab@1.0.0",
+        "spells:starter-lunge@1.0.0",
+        "spells:starter-knife-storm@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/starter-rogue/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/starter-rogue/v1.0.0/template.json",
+        "sha256": "dc1085e1f46b19d702f60297f59e10ac9ec6fd9072f09c79e33982347a8d355a"
+      }
+    },
+    {
+      "ref": "classes:starter-warrior@1.0.0",
+      "kind": "classe-template",
+      "family": "classes",
+      "slug": "starter-warrior",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "spells:starter-sabre@1.0.0",
+        "spells:starter-cleave@1.0.0",
+        "spells:starter-steel-ring@1.0.0"
+      ],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/classes/starter-warrior/v1.0.0/template.json",
+      "source": {
+        "file": "templates/classes/starter-warrior/v1.0.0/template.json",
+        "sha256": "231992dc21a897c41ff4f34ce108c318dba811fe863fa555d7f3697262430b76"
       }
     },
     {
@@ -141415,6 +141559,366 @@
       "source": {
         "file": "templates/spells/spiritualism-spell-1418/v1.0.0/template.json",
         "sha256": "da6583746350fe2958d40d3400fc4cd340dde674383ff209c716f3e97cfdfe2c"
+      }
+    },
+    {
+      "ref": "spells:starter-cleave@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-cleave",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-cleave/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-cleave/v1.0.0/template.json",
+        "sha256": "9725237dd63f5e3fac11bcd530f17c02d9f9231743bd94530d3fda60f21aac72"
+      }
+    },
+    {
+      "ref": "spells:starter-fan-shot@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-fan-shot",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-fan-shot/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-fan-shot/v1.0.0/template.json",
+        "sha256": "3f5fc6544c142348fec3101c4801b90a71e3cef65bb509bf2cf893b8a1063bd7"
+      }
+    },
+    {
+      "ref": "spells:starter-fireball@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-fireball",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-fireball/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-fireball/v1.0.0/template.json",
+        "sha256": "ce3b8909c9a396e87e5cbc14bb7c22a335d37831060e41d597587523ef516c62"
+      }
+    },
+    {
+      "ref": "spells:starter-halo@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-halo",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-halo/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-halo/v1.0.0/template.json",
+        "sha256": "6523ed074f520b28e6239627394e5946eb3817128bb7eb0d7333b736d9adf1d9"
+      }
+    },
+    {
+      "ref": "spells:starter-hammer@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-hammer",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-hammer/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-hammer/v1.0.0/template.json",
+        "sha256": "f59d570243c83d796d0466ac5460cc711ecab930b179ecbaaf9826f9c23bf941"
+      }
+    },
+    {
+      "ref": "spells:starter-jab@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-jab",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-jab/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-jab/v1.0.0/template.json",
+        "sha256": "565df050bdff6df8a6f3ae13a3e42dfe57d41c5f5355820fff826e69d516e30b"
+      }
+    },
+    {
+      "ref": "spells:starter-judgement@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-judgement",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-judgement/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-judgement/v1.0.0/template.json",
+        "sha256": "34b23b4781970c3646a247b27990088d472a37637bebea4e4b4a224e2ce79322"
+      }
+    },
+    {
+      "ref": "spells:starter-knife-storm@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-knife-storm",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-knife-storm/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-knife-storm/v1.0.0/template.json",
+        "sha256": "1b6a21e97181778c8ebc72e2ca9235c99954e5eafceadd3654ac564b6000aa5c"
+      }
+    },
+    {
+      "ref": "spells:starter-long-shot@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-long-shot",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-long-shot/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-long-shot/v1.0.0/template.json",
+        "sha256": "1d4497f53a3cacf9eca234686a9ffcffd1cc881e73369db00b3073d86790b30c"
+      }
+    },
+    {
+      "ref": "spells:starter-lunge@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-lunge",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-lunge/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-lunge/v1.0.0/template.json",
+        "sha256": "bbd7b54d4ab82cb1b1ec70bb8a529de3f68a6ac656d669d92e4303d97fed95ce"
+      }
+    },
+    {
+      "ref": "spells:starter-nova@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-nova",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-nova/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-nova/v1.0.0/template.json",
+        "sha256": "891b8490ae66795e440ce21692de629a5e8b1f348380656523b3063270fc2fca"
+      }
+    },
+    {
+      "ref": "spells:starter-ray@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-ray",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-ray/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-ray/v1.0.0/template.json",
+        "sha256": "c37b856469d763988e56133e7392abd959ddc8f7e0b5f8eb0352eba10db2259a"
+      }
+    },
+    {
+      "ref": "spells:starter-renew@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-renew",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-renew/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-renew/v1.0.0/template.json",
+        "sha256": "7e036147a0ee736d33abd90163eec8b9b9de34644c5b8f96194437f84c01c172"
+      }
+    },
+    {
+      "ref": "spells:starter-resolve@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-resolve",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-resolve/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-resolve/v1.0.0/template.json",
+        "sha256": "91231b45c7c0b1cd7e87aba9e7eda3e7b6bfee93d1fb67a8166975279303679d"
+      }
+    },
+    {
+      "ref": "spells:starter-sabre@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-sabre",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-sabre/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-sabre/v1.0.0/template.json",
+        "sha256": "420a087a5528078e2bef7846dc1af2925a312b8f08414ea8438bc62481a0457c"
+      }
+    },
+    {
+      "ref": "spells:starter-snap-shot@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-snap-shot",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-snap-shot/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-snap-shot/v1.0.0/template.json",
+        "sha256": "f206aab57f8132b395a0545f108e529acbb0baa8c5a6f6e357a73f59aac9e04e"
+      }
+    },
+    {
+      "ref": "spells:starter-spark@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-spark",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-spark/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-spark/v1.0.0/template.json",
+        "sha256": "9f5838d11ea8c24ce839a63d6979eeaa35892c95ad76ccb3df4788c984f2fa7d"
+      }
+    },
+    {
+      "ref": "spells:starter-steel-ring@1.0.0",
+      "kind": "spell-template",
+      "family": "spells",
+      "slug": "starter-steel-ring",
+      "version": "1.0.0",
+      "maturity": "experimental",
+      "validation_profile": "strict-v1",
+      "intended_consumers": [
+        "warion-re"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "provenance": null,
+      "docs_url": "https://github.com/zedarvates/ultod-json-template-registry/blob/main/templates/spells/starter-steel-ring/v1.0.0/template.json",
+      "source": {
+        "file": "templates/spells/starter-steel-ring/v1.0.0/template.json",
+        "sha256": "21bcab931e4e828935adc70911d202b4d9cccb7a220e39485830fbb9af5fb98c"
       }
     },
     {
